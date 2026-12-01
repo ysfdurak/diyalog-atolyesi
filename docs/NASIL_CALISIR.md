@@ -71,6 +71,16 @@ Model bozuk ya da eksik bir cevap dönerse (`puanlama.js → degerlendirmeyiDuze
 - **Uzman puanlı örnek set:** `degerlendirme/uzman-seti.json` altı senaryodan 8 konuşma, 30 soru içerir: soru soru açık/kapalı ve yönlendirici etiketleri, derinleşme ve sonuç puanları. **Şu an taslak:** etiketleri Claude hazırladı; bir eğitmen ya da İK uzmanı gözden geçirip `"durum": "onaylandi"` yapmalı. Yeni konuşma eklemek için `tools/uzman-seti-uret.js` (sorular el yazısı, cevaplar sahte karakterle sabitlenir).
 - **Karşılaştırma:** `node tools/uzman-karsilastir.js` (sahte değerlendirici, aracın çalıştığını gösterir) ya da `ANTHROPIC_API_KEY=… node tools/uzman-karsilastir.js --gercek` (gerçek değerlendirici). Çıktı `degerlendirme/son-karsilastirma.md`: soru türü ve yönlendirici etiketinde uyum ve Cohen κ, derinleşme ve sonuçta aynı/±1 uyum ve ortalama fark, toplam skorda fark ve her uyuşmazlık (soru metni, model notu). Önerilen kabul: κ ≥ 0,6; ±1 uyum ≥ %80; toplam skorda ortalama fark ≤ 10.
 
+## Değerlendirme sürümü (Aralık 2026, denetim GH-035)
+
+Modelin puanladığı iki boyut (derinleşme, sonuç) model adına ve değerlendirici istemine bağlıdır: aynı konuşma farklı tarihte farklı puan alabilir. Bu yüzden:
+
+- Her rapor `surum: { model, icerik }` taşır; `icerik`, değerlendirici istemi + araç tanımı + rubrik ağırlıklarının 12 haneli özetidir (`src/cekirdek/surum.js`). Oturum özeti tablosuna `model@özet` olarak yazılır; istatistikte puan değişimi sürüm değişimiyle karşılaştırılabilir.
+- **Sürüm kapısı:** onaylı özet `degerlendirme/surum.json`'da. İstem, araç ya da rubrik değişince test kırılır. Birleştirmeden önce `node tools/uzman-karsilastir.js` ile uzman setinde yeniden karşılaştır, [son-karsilastirma.md](../degerlendirme/son-karsilastirma.md)'deki kabul ölçütlerine bak (κ ≥ 0,6; ±1 uyum ≥ %80; toplam fark ≤ 10), sonra özeti güncelle.
+- Model adı değişikliği (ör. yeni Claude sürümü) `.env`'den gelir ve kapıya takılmaz; o durumda da aynı karşılaştırma elle çalıştırılmalı. **[sonra]** CI'da gerçek modelle haftalık karşılaştırma (API anahtarı ve maliyet gerektirir).
+
+> ⚠️ Uzman seti hâlâ taslak (Claude etiketledi). Kapı "değişiklik fark edilmeden geçmesin" işini yapar; "puan doğru mu" sorusunun cevabı uzman onayından sonra anlamlı olur.
+
 ## Maliyet ve limitler
 
 Tek ek maliyet yapay zekâ API'sidir. Sunucu ve alan adı zaten var.

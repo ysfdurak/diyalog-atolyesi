@@ -7,6 +7,7 @@
 import { randomBytes, randomInt } from 'node:crypto';
 import { degerlendirmeyiDuzelt, puanla } from './puanlama.js';
 import { herkeseAcik, varyantCozumle } from './senaryolar.js';
+import { degerlendirmeSurumu } from './surum.js';
 
 /** Kullanıcıya olduğu gibi gösterilebilen iş kuralı hatası. */
 export class KuralHatasi extends Error {
@@ -139,10 +140,12 @@ export function oturumServisi({ senaryolar, model, limit, kaydet = () => {}, sim
           acilanlar: o.senaryo.gizli_bilgiler.filter((b) => o.acilanlar.includes(b.id)).map(bilgi),
           kacirilanlar: o.senaryo.gizli_bilgiler.filter((b) => !o.acilanlar.includes(b.id)).map(bilgi),
           idealSorular: o.senaryo.ideal_sorular,
+          // GH-035: hangi model + istem + rubrikle puanlandı (sahte modelde model 'sahte').
+          surum: degerlendirmeSurumu(model.degerlendiriciModeli || model.ad),
         };
         o.durum = 'bitti';
         try {
-          kaydet({ senaryo: o.senaryo.id, varyant: o.senaryo.varyant, kanal: o.kanal, soruSayisi: o.gecmis.length, toplam: skor.toplam, kritikAcilan: skor.kritikAcilan, sureSn: Math.round((simdi() - o.baslangic) / 1000) });
+          kaydet({ senaryo: o.senaryo.id, varyant: o.senaryo.varyant, surum: `${o.rapor.surum.model}@${o.rapor.surum.icerik}`, kanal: o.kanal, soruSayisi: o.gecmis.length, toplam: skor.toplam, kritikAcilan: skor.kritikAcilan, sureSn: Math.round((simdi() - o.baslangic) / 1000) });
         } catch (err) {
           log(`Oturum özeti kaydedilemedi: ${err.message}`);
         }

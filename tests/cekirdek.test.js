@@ -120,6 +120,8 @@ test('oturum: baştan sona akış, gizli bilgi yalnızca raporda görünür', as
   assert.equal(rapor.kokNeden, depo.kok_neden);
   assert.ok(rapor.toplam > 20 && rapor.toplam < 100);
   assert.deepEqual(kayitlar.map((k) => [k.senaryo, k.soruSayisi, k.toplam]), [['depo-verim-dususu', 2, rapor.toplam]]);
+  assert.equal(rapor.surum.model, 'sahte', 'GH-035: rapor hangi modelle puanlandığını taşır');
+  assert.match(kayitlar[0].surum, /^sahte@[0-9a-f]{12}$/, 'oturum kaydında model@istem-özeti');
   // Rapor bir kez üretilir; ikinci çağrı aynısını döner, model yeniden çağrılmaz
   assert.equal(await servis.degerlendir({ oturumId: b.oturumId, tahmin: 'başka' }), rapor);
   await assert.rejects(servis.soruSor({ oturumId: b.oturumId, soru: 'Bir soru daha?' }), /soru aşaması bitti/);
@@ -317,4 +319,11 @@ test('senaryolar: sektör yazılmamışsa depo ve lojistik sayılır, herkese a�
   const s = [...senaryolar.values()][0];
   assert.equal(herkeseAcik(s).sektor, s.sektor || 'Depo ve lojistik');
   assert.equal(herkeseAcik({ ...s, sektor: 'Bankacılık' }).sektor, 'Bankacılık');
+});
+
+test('GH-035 değerlendirme sürümü: istem/araç/rubrik değişikliği onaysız geçmez; rapor ve kayıt sürümü taşır', async () => {
+  const { ICERIK_OZETI, degerlendirmeSurumu } = await import('../src/cekirdek/surum.js');
+  const onay = JSON.parse((await import('node:fs')).readFileSync(new URL('../degerlendirme/surum.json', import.meta.url), 'utf8'));
+  assert.equal(ICERIK_OZETI, onay.ozet, 'Değerlendirici istemi, aracı ya da rubrik değişti: uzman setiyle yeniden karşılaştırıp degerlendirme/surum.json\'u güncelle.');
+  assert.deepEqual(degerlendirmeSurumu('claude-x'), { model: 'claude-x', icerik: ICERIK_OZETI });
 });
