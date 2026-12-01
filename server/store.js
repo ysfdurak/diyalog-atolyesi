@@ -26,6 +26,10 @@ export function openStore(dosya) {
     db.exec("ALTER TABLE oturum ADD COLUMN varyant TEXT NOT NULL DEFAULT 'v1'");
   }
 
+  if (!db.prepare('PRAGMA table_info(oturum)').all().some((c) => c.name === 'surum')) {
+    db.exec("ALTER TABLE oturum ADD COLUMN surum TEXT NOT NULL DEFAULT ''"); // GH-035: model@istem-özeti
+  }
+
   const oku = db.prepare('SELECT sayi FROM sayac WHERE gun = ? AND anahtar = ?');
   const artir = db.prepare('INSERT INTO sayac (gun, anahtar, sayi) VALUES (?, ?, 1) ON CONFLICT(gun, anahtar) DO UPDATE SET sayi = sayi + 1');
   const sayi = (gun, anahtar) => oku.get(gun, anahtar)?.sayi || 0;
@@ -74,8 +78,8 @@ export function openStore(dosya) {
     },
 
     oturumKaydet(gun, o) {
-      db.prepare('INSERT INTO oturum (zaman, gun, senaryo, varyant, kanal, soru_sayisi, toplam, kritik_acilan, sure_sn) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)')
-        .run(Date.now(), gun, o.senaryo, o.varyant || 'v1', o.kanal, o.soruSayisi, o.toplam, o.kritikAcilan, o.sureSn);
+      db.prepare('INSERT INTO oturum (zaman, gun, senaryo, varyant, surum, kanal, soru_sayisi, toplam, kritik_acilan, sure_sn) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)')
+        .run(Date.now(), gun, o.senaryo, o.varyant || 'v1', o.surum || '', o.kanal, o.soruSayisi, o.toplam, o.kritikAcilan, o.sureSn);
     },
 
     kullanimKaydet(gun, k) {

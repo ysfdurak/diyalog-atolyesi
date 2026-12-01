@@ -84,6 +84,7 @@ export function anthropicModel({ apiKey, karakterModeli, degerlendiriciModeli, f
 
   return {
     ad: 'anthropic',
+    degerlendiriciModeli,
     async karakter({ senaryo, gecmis, soru, acilanlar }) {
       const messages = [];
       for (const t of gecmis) {

@@ -1,0 +1,6 @@
+{
+  "aciklama": "Onaylı değerlendirme içeriği (istem + araç + rubrik) özeti. İstem, araç ya da rubrik değişince tests/cekirdek.test.js kırmızıya düşer. Yapılacak: node tools/uzman-karsilastir.js ile uzman setinde yeniden karşılaştır, son-karsilastirma.md'deki kabul ölçütlerine bak, sonra bu dosyadaki ozet ve tarih alanlarını güncelle (denetim GH-035).",
+  "ozet": "c075b968a899",
+  "tarih": "2026-12-01",
+  "karsilastirma": "degerlendirme/son-karsilastirma.md"
+}
