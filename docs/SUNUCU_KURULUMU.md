@@ -76,3 +76,15 @@ Veritabanında yalnızca günlük sayaçlar ve anonim özetler durur; kaybı kul
 
 - **"Yapay zekâ servisi şu an cevap vermiyor":** `sudo docker logs diyalog --tail 50`. "HTTP 401" anahtar yanlış, "HTTP 400" model adı yanlış ya da bakiye bitmiş, "HTTP 429" Anthropic tarafında hız limiti demektir.
 - **Herkes aynı ziyaretçi sayılıyor:** Caddy'nin `X-Forwarded-For` başlığını ilettiğinden emin ol (varsayılan olarak iletir). Cloudflare proxy açıkken `CF-Connecting-IP` kullanılır.
+
+## Yapay zekâ bağlantısı (MCP) ve dışarıya giden veri
+
+MCP için ayrı bir "MCP'siz sürüm" yoktur: tek paket, bağlantı bir ayarla açılır. Kurum kurulumunda varsayılan **kapalıdır**;
+açma kararı kurumun BT'sinindir (yapay zekâ kullanım politikasına bakın).
+
+| Durum | Nasıl | Dışarıya ne gider |
+|---|---|---|
+| Kapalı (varsayılan) | Ayar yazılmaz | Hiçbir şey. `/mcp` 404 döner; yapay zekâ aracı sunucuya bağlanamaz. |
+| Açık | `MCP_ENABLED=true` ve `MCP_ANAHTARLARI` (en az 32 karakter) | Yalnız kurumun bağladığı yapay zekâ istemcisi (ör. Claude) bir araç çağırdığında, o aracın döndürdüğü kayıtlar o istemciye gider. Sunucu kendiliğinden hiçbir yere veri göndermez. Araç listesi: README → MCP. |
+
+Kapalı kipin testi CI'da koşar (`/mcp` → 404). Portföy demosu (ysfdurak.com) bağlantıyı açık çalıştırır.
