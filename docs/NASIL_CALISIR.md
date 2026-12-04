@@ -89,6 +89,7 @@ Tek ek maliyet yapay zekâ API'sidir. Sunucu ve alan adı zaten var.
 - Limit oturum açılırken düşer. En kötü durumda günde 30 × 6 = 180 model çağrısı yapılır.
 - Soru 300, tahmin 500 karakterle sınırlı; karakter cevabı ve rapor için çıktı üst sınırı var.
 - **Örnek oturum** model çağırmaz; işverenlerin çoğu yalnızca ona bakar.
+- **Aynı anda açık oturum sınırı (varsayılan 500, `AZAMI_ACIK_OTURUM`)** ayrı bir şeydir: günlük hak *kaç* oturum açılacağını, bu sınır *aynı anda* kaçının bellekte duracağını belirler. Dolunca yeni oturum "Şu an çok fazla açık oturum var" (503) alır. Değerlendirmesi biten oturum sınıra sayılmaz, raporu 5 dk daha istenebilir, sonra silinir.
 - **Asıl güvence Anthropic Console'daki aylık harcama limitidir.** Kodda hata olsa bile fatura o sınırı geçmez.
 
 Gerçek kullanımı görmek için sunucuda:

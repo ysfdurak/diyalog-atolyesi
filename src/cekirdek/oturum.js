@@ -22,7 +22,7 @@ export const SORU_UZUNLUGU = 300;
 export const TAHMIN_UZUNLUGU = 500;
 const OTURUM_OMRU_MS = 45 * 60_000;
 const BITEN_OMRU_MS = 5 * 60_000; // biten oturumun raporu bu süre yeniden istenebilir
-const AZAMI_ACIK_OTURUM = 500;
+const AZAMI_ACIK_OTURUM = 500; // varsayılan; sunucu AZAMI_ACIK_OTURUM ayarıyla değiştirir
 
 const temizle = (v, uzunluk) => (typeof v === 'string' ? v.replace(/\s+/g, ' ').trim().slice(0, uzunluk + 1) : '');
 
@@ -35,7 +35,7 @@ const temizle = (v, uzunluk) => (typeof v === 'string' ? v.replace(/\s+/g, ' ').
  * @param {() => number} [o.simdi]
  * @param {(adaylar: string[]) => string} [o.varyantSec]   testlerde ve örnek üretiminde sabit seçim için
  */
-export function oturumServisi({ senaryolar, model, limit, kaydet = () => {}, simdi = Date.now, log = () => {}, varyantSec = (a) => a[randomInt(a.length)] }) {
+export function oturumServisi({ senaryolar, model, limit, kaydet = () => {}, simdi = Date.now, log = () => {}, varyantSec = (a) => a[randomInt(a.length)], azamiAcik = AZAMI_ACIK_OTURUM }) {
   /** @type {Map<string, any>} */
   const oturumlar = new Map();
 
@@ -85,7 +85,7 @@ export function oturumServisi({ senaryolar, model, limit, kaydet = () => {}, sim
       const senaryo = senaryolar.get(String(senaryoId || ''));
       if (!senaryo) throw new KuralHatasi('Böyle bir senaryo yok.', { durum: 404, kod: 'senaryo-yok' });
       supur();
-      if (acikSayisi() >= AZAMI_ACIK_OTURUM) {
+      if (acikSayisi() >= azamiAcik) {
         throw new KuralHatasi('Şu an çok fazla açık oturum var. Birkaç dakika sonra tekrar dene.', { durum: 503, kod: 'yogun' });
       }
       const hak = limit(kanal, ziyaretci);

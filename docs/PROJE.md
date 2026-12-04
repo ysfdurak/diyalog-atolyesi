@@ -103,7 +103,7 @@ Ortak altyapı (VPS, Docker, ortak Caddy, Cloudflare) site deposunda anlatılır
 
 ## 7. Testler
 
-- **Otomatik:** `npm test` (35 test, yapay zekâ çağrısı yok) ve tarayıcı duman testi. İkisi de her pull request'te GitHub Actions'ta çalışır.
+- **Otomatik:** `npm test` (42 test, yapay zekâ çağrısı yok) ve tarayıcı duman testi. İkisi de her pull request'te GitHub Actions'ta çalışır.
 - **Her varyant testi:** Her senaryonun her kök nedeninde, sahte modelle ideal sorular en az iki kritik bilgiyi açmalı ve suçlayıcı ilk soru "yönlendirici" sayılmalı. Yeni senaryo eklerken en çok bu test yakalar.
 - **Uzman karşılaştırması:** `degerlendirme/son-karsilastirma.md`. Set **taslak** (etiketleri Claude hazırladı) ve yalnız ilk altı senaryodan.
 
@@ -126,6 +126,7 @@ Ortak altyapı (VPS, Docker, ortak Caddy, Cloudflare) site deposunda anlatılır
 - **Uzman seti taslak** ve yeni senaryoları kapsamıyor; bir eğitmen ya da İK uzmanı onaylamalı.
 - Metin tabanlı; ses tonu ve beden dili yok. Hesap yok; gelişim başka cihaza taşınmaz.
 - Sunucu yeniden başlarsa yarım oturumlar kaybolur.
+- Aynı anda en çok 500 açık oturum (`AZAMI_ACIK_OTURUM`); canlı demoda günlük 30 oturum hakkı yüzünden bu sınıra hiç gelinmez. Kurum kurulumunda yükseltilirse bellek de yükseltilmeli (SUNUCU_KURULUMU.md → Kapasite).
 - Sonraki büyük adım: zor konuşma modu (geri bildirim, görev devri, çatışma, davranışsal liderlik), o da varyantlı. Ardından vaka sayfası ve Aday Atölyesi köprüsü.
 
 ## 9. Mülakat soruları
@@ -140,6 +141,12 @@ Hesap yok. Tarayıcı, oynadığı varyantların kimliklerini (v1, v2…) gönde
 
 **"Neden 'Proje yönetimi' diye yeni bir alan?"**
 Soru sorma becerisi yalnız operasyona özgü değil. Proje gecikmesinde de aynı kalıplar ("ne değişti, en çok ne bekletiyor") farklı kök nedenlere (kapsam, tek anahtar kullanıcı, dış tedarikçi) götürüyor.
+
+**"1000 kişi aynı anda gelirse ne olur?"**
+Canlı demoda günde en çok 30 oturum açılır; bu yapay zekâ maliyetini sınırlayan bilinçli karar, gelen 31. kişi "bugünkü hak doldu" görür. Kapasiteyi ayrıca ölçtüm: yük testinde günlük hakkı atlayan bir test anahtarıyla 1000 sanal kullanıcı koştu. Bunda bir hata buldum: değerlendirmesi biten oturumlar 45 dakika açık sayılıyor, 500'lük sınırı 150 kullanıcıda dolduruyordu. Biten oturumları sınırdan çıkarınca bellek 364'ten 225 MB'a indi, hata oranı %27'den %10'a. Kalan %10 sınırın kendisi: aynı anda 500'den fazla kişi oturum açamaz. Kurumda gerekirse sınır ve bellek birlikte yükseltilir.
+
+**"Günlük sınır ile aynı anda açık oturum sınırı neden ayrı?"**
+Biri maliyeti (günde kaç model çağrısı), diğeri sunucuyu (aynı anda bellekte kaç oturum, aynı anda kaç model çağrısı) korur. Günde 10.000 oturum açılan bir kurumda bile aynı anda 500 kişi nadirdir; tersine günlük hak az olsa da bir eğitim anında herkes aynı dakikada başlayabilir.
 
 **"canonical nedir, neden sabit yazmadın?"**
 Google'a "bu sayfanın asıl adresi bu" diyen etiket. Aynı içerik birden çok adresle açılabiliyorsa (parametreli adres, uzantılı/uzantısız) Google'ın hangisini dizine alacağını söyler. Sabit yazsaydım, uygulamayı kendi sunucusuna kuran bir kurum Google'a benim adresimi göstermiş olurdu; bu yüzden adres kurulumun `APP_URL` ayarından geliyor.
@@ -179,6 +186,7 @@ Aynı kök nedeni ikinci kez bulmak beceri değil hatırlamadır; sayılırsa sk
 
 | Tarih | Değişiklik |
 |---|---|
+| 2026-12-05 | Kapasite: biten oturum açık oturum sınırına sayılmıyor ve 5 dk sonra siliniyor (önceden 45 dk yer tutuyordu; yük testinde 150 kullanıcıda bile sınır doluyordu). Sınır `AZAMI_ACIK_OTURUM` ile ayarlanabilir (varsayılan 500, en çok 2000). Yük testi anahtarı (`YUK_TESTI_ANAHTARI`, yalnız sahte modelle) ve tarayıcı senaryosu (`tests/yuk/senaryo.py`). Ölçüm: 1000 sanal kullanıcı, bellek 364 → 225 MB, hata %27,5 → %10 (kalan: sınırın kendisi, iş kuralı). Ders: "oturum bitti" ile "oturum silindi" ayrı şeylerdir; sayılan şey bellekte durandır, sınır ise iş yapanı saymalı. |
 | 2026-11-25 | Arama motoru: ana sayfaya ve gizlilik sayfasına `canonical` (ana sayfaya `og:url`) eklendi. Adres HTML'ye sabit yazılmadı; dosyada `__APP_URL__` yer tutucusu var, sunucu açılışta onu `APP_URL` ile değiştiriyor. Böylece bir şirket kendi sunucusuna kurduğunda canonical kendi adresini gösteriyor, Google'a yanlışlıkla diyalog.ysfdurak.com denmiyor. Test: `sunucu.test.js` canonical'ın test sunucusunun adresiyle yazıldığını ve yer tutucunun kalmadığını kontrol ediyor. Ders: canonical her zaman yönlenmeyen son adres olmalı (Aday ve İngilizce Atölyesi'nde `.html` uzantılı canonical bu yüzden sorun çıkardı). |
 | 2026-11-25 | Geri bildirim düğmesi telefonda kartları kapatıyordu. Düğme ortak ölçüm servisinden geliyor (ysfdurak.com → sunucu/olcum/public/olcum.js); orada dar ekranda 48 px simgeye indirildi ve aşağı kaydırırken gizlenip yukarı kaydırınca/durunca geri geliyor (bütün projeler faydalanır). Diyalog'da ayrıca dar ekranda sayfa altına 72 px boşluk eklendi. |
 | 2026-11-25 | Önbellek: sunucu açılışta her arayüz dosyasının içeriğinden 10 haneli parmak izi (SHA-256) hesaplıyor ve HTML'deki bağlantıları `/app.js?v=<iz>` yapıyor. İzli istek 1 yıl `immutable`, izsiz/eski istek 5 dakika, HTML `no-cache`. Böylece yayından sonra Ctrl+F5 gerekmiyor (sorun 25 Kasım'da bilgisayarda eski filtrelerin görünmesiyle fark edildi). Not: Cloudflare kenar önbelleği de izli adresi ayrı anahtar saydığı için ayrıca temizleme gerekmez. |

@@ -67,6 +67,9 @@ export function loadConfig(env = process.env) {
     mcpEnabled,
     mcpAnahtarlari,
     mcpGunluk: sayi(env.MCP_GUNLUK_OTURUM, 10, 1, 1000),
+    // Aynı anda açık (bitmemiş) oturum sınırı: bellek ve eşzamanlı model çağrısı. 500 oturum ≈ 225 MB (384 MB kapta güvenli);
+    // 1000 için kabı 512 MB yapın (docs/SUNUCU_KURULUMU.md → Kapasite).
+    azamiAcikOturum: sayi(env.AZAMI_ACIK_OTURUM, 500, 10, 2000),
     yukTestiAnahtari,
   };
 }

@@ -341,3 +341,13 @@ test('oturum: biten oturum açık sınırına sayılmaz, raporu 5 dk yeniden al�
   servis.supur();
   assert.throws(() => servis.soruSor({ oturumId, soru: 'Ne?' }), /süresi doldu/);
 });
+
+test('oturum: açık oturum sınırı ayarlanabilir; dolunca 503 yoğun, biten oturum yer açar', async () => {
+  const servis = oturumServisi({ varyantSec: ilkVaryant, senaryolar, model: sahteModel(), limit: serbest, azamiAcik: 2 });
+  const a = servis.baslat({ senaryoId: 'depo-verim-dususu' });
+  servis.baslat({ senaryoId: 'depo-verim-dususu' });
+  assert.throws(() => servis.baslat({ senaryoId: 'depo-verim-dususu' }), (e) => e.durum === 503 && e.kod === 'yogun');
+  await servis.soruSor({ oturumId: a.oturumId, soru: 'Ne değişti?' });
+  await servis.degerlendir({ oturumId: a.oturumId, tahmin: 'Vardiya' });
+  assert.ok(servis.baslat({ senaryoId: 'depo-verim-dususu' }).oturumId, 'biten oturumun yeri açıldı');
+});
