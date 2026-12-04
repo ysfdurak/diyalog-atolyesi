@@ -36,7 +36,7 @@ setInterval(() => app.bakim(), 3600e3).unref();
 
 const server = createServer(app.handle);
 server.listen(config.port, config.host, () => {
-  log(`Diyalog Atölyesi: ${config.appUrl} (dinlenen ${config.host}:${config.port}) · model: ${config.modelMode === 'mock' ? 'sahte' : `${config.karakterModeli} / ${config.degerlendiriciModeli}`} · limit: ziyaretçi ${config.ziyaretciGunluk}/gün, site ${config.siteGunluk}/gün · MCP: ${config.mcpEnabled ? 'açık' : 'kapalı'} · bildirim: ${config.bildirimUrl ? 'açık' : 'yalnızca kayıt'} · kredi takibi: ${config.krediUsd ? config.krediUsd + ' $' : 'kapalı'}`);
+  log(`Diyalog Atölyesi: ${config.appUrl} (dinlenen ${config.host}:${config.port}) · model: ${config.modelMode === 'mock' ? 'sahte' : `${config.karakterModeli} / ${config.degerlendiriciModeli}`} · limit: ziyaretçi ${config.ziyaretciGunluk}/gün, site ${config.siteGunluk}/gün · MCP: ${config.mcpEnabled ? 'açık' : 'kapalı'} · bildirim: ${config.bildirimUrl ? 'açık' : 'yalnızca kayıt'} · kredi takibi: ${config.krediUsd ? config.krediUsd + ' $' : 'kapalı'}${config.yukTestiAnahtari ? ' · UYARI: yük testi anahtarı AÇIK (test bitince .env\'den YUK_TESTI_ANAHTARI satırını sil)' : ''}`);
 });
 
 function shutdown(signal) {

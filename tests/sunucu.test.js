@@ -307,3 +307,17 @@ test('varyant: web, oynanan varyantları dışarıda bırakır ve özete yazar; 
   assert.deepEqual(yeni.istatistik('2026-11-01').biten.map((b) => [b.senaryo, b.varyant]), [['eski', 'v1']]);
   yeni.close();
 });
+
+test('yük testi anahtarı: başlık tutarsa sınırlara girmez, yalnız sahte modelle açılır', async () => {
+  const yuk = 'y'.repeat(40);
+  assert.match(loadConfig({ ANTHROPIC_API_KEY: 'x', YUK_TESTI_ANAHTARI: yuk }).errors.join(' '), /MODEL_MODE=mock/);
+  assert.match(loadConfig({ MODEL_MODE: 'mock', YUK_TESTI_ANAHTARI: 'kisa' }).errors.join(' '), /en az 32/);
+  const { post, store } = await baslat({ YUK_TESTI_ANAHTARI: yuk, ZIYARETCI_GUNLUK_OTURUM: '1' });
+  const senaryoId = (await (await fetch((await baslat()).taban + '/api/durum')).json()).senaryolar[0].id;
+  // Anahtarla: ziyaretci hakkı 1 olsa da beş oturum açılır, sayaçlar artmaz
+  for (let i = 0; i < 5; i++) assert.equal((await post('/api/oturum', { senaryoId }, { 'x-yuk-testi': yuk })).durum, 200);
+  assert.equal(store.sayi(istanbulGunu(new Date()), 'site'), 0);
+  // Yanlış anahtar ya da anahtarsız: normal ziyaretçi, ikincisi reddedilir
+  assert.equal((await post('/api/oturum', { senaryoId }, { 'x-yuk-testi': 'z'.repeat(40) })).durum, 200);
+  assert.notEqual((await post('/api/oturum', { senaryoId })).durum, 200);
+});

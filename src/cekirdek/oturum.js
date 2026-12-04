@@ -21,6 +21,7 @@ export class KuralHatasi extends Error {
 export const SORU_UZUNLUGU = 300;
 export const TAHMIN_UZUNLUGU = 500;
 const OTURUM_OMRU_MS = 45 * 60_000;
+const BITEN_OMRU_MS = 5 * 60_000; // biten oturumun raporu bu süre yeniden istenebilir
 const AZAMI_ACIK_OTURUM = 500;
 
 const temizle = (v, uzunluk) => (typeof v === 'string' ? v.replace(/\s+/g, ' ').trim().slice(0, uzunluk + 1) : '');
@@ -38,9 +39,18 @@ export function oturumServisi({ senaryolar, model, limit, kaydet = () => {}, sim
   /** @type {Map<string, any>} */
   const oturumlar = new Map();
 
+  // Biten oturum (rapor üretildi) yalnız raporun yeniden istenmesi için kısa süre tutulur; açık oturum sınırına
+  // sayılmaz. Önceden 45 dk yer tutuyordu: sınır pratik yapan kişi sayısından çok önce doluyordu (yük testi, Aralık 2026).
   function supur() {
-    const esik = simdi() - OTURUM_OMRU_MS;
-    for (const [id, o] of oturumlar) if (o.sonIslem < esik) oturumlar.delete(id);
+    const an = simdi();
+    for (const [id, o] of oturumlar) {
+      if (o.sonIslem < an - OTURUM_OMRU_MS || (o.durum === 'bitti' && o.sonIslem < an - BITEN_OMRU_MS)) oturumlar.delete(id);
+    }
+  }
+  function acikSayisi() {
+    let n = 0;
+    for (const o of oturumlar.values()) if (o.durum !== 'bitti') n++;
+    return n;
   }
 
   function bul(id) {
@@ -75,7 +85,7 @@ export function oturumServisi({ senaryolar, model, limit, kaydet = () => {}, sim
       const senaryo = senaryolar.get(String(senaryoId || ''));
       if (!senaryo) throw new KuralHatasi('Böyle bir senaryo yok.', { durum: 404, kod: 'senaryo-yok' });
       supur();
-      if (oturumlar.size >= AZAMI_ACIK_OTURUM) {
+      if (acikSayisi() >= AZAMI_ACIK_OTURUM) {
         throw new KuralHatasi('Şu an çok fazla açık oturum var. Birkaç dakika sonra tekrar dene.', { durum: 503, kod: 'yogun' });
       }
       const hak = limit(kanal, ziyaretci);
@@ -154,6 +164,6 @@ export function oturumServisi({ senaryolar, model, limit, kaydet = () => {}, sim
     },
 
     supur,
-    acikOturumSayisi: () => oturumlar.size,
+    acikOturumSayisi: acikSayisi,
   };
 }

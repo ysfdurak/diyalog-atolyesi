@@ -327,3 +327,17 @@ test('GH-035 değerlendirme sürümü: istem/araç/rubrik değişikliği onaysı
   assert.equal(ICERIK_OZETI, onay.ozet, 'Değerlendirici istemi, aracı ya da rubrik değişti: uzman setiyle yeniden karşılaştırıp degerlendirme/surum.json\'u güncelle.');
   assert.deepEqual(degerlendirmeSurumu('claude-x'), { model: 'claude-x', icerik: ICERIK_OZETI });
 });
+
+test('oturum: biten oturum açık sınırına sayılmaz, raporu 5 dk yeniden alınır, sonra silinir', async () => {
+  let an = 1_000_000;
+  const servis = oturumServisi({ varyantSec: ilkVaryant, senaryolar, model: sahteModel(), limit: serbest, simdi: () => an });
+  const { oturumId } = servis.baslat({ senaryoId: 'depo-verim-dususu' });
+  await servis.soruSor({ oturumId, soru: 'Ne değişti?' });
+  const rapor = await servis.degerlendir({ oturumId, tahmin: 'Vardiya değişimi' });
+  assert.equal(servis.acikOturumSayisi(), 0, 'biten oturum yer tutmaz');
+  an += 4 * 60_000;
+  assert.deepEqual(await servis.degerlendir({ oturumId, tahmin: 'x' }), rapor, 'rapor kısa süre yeniden alınır');
+  an += 6 * 60_000;
+  servis.supur();
+  assert.throws(() => servis.soruSor({ oturumId, soru: 'Ne?' }), /süresi doldu/);
+});
