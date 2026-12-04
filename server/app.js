@@ -104,7 +104,16 @@ export function createApp({ config, store, model: hamModel, bildirim = { gonder:
   }
 
   /** Kullanım limiti: oturum başlatılırken çağrılır. Web'de ziyaretçi ve site sayaçları, MCP'de ayrı bir sayaç düşer. */
+  // Yük testi isteği (X-Yuk-Testi başlığı YUK_TESTI_ANAHTARI ile tutarsa): ziyaretçi ve site sayacına girmez, hız sınırı yok.
+  const YUK = 'yuk-testi'; // gerçek ziyaretçi kimliği 22 karakterlik özet; bu değerle çakışmaz
+  const yukOzet = config.yukTestiAnahtari ? ozet(config.yukTestiAnahtari) : null;
+  const yukTestiMi = (req) => {
+    const v = req.headers['x-yuk-testi'];
+    return !!yukOzet && typeof v === 'string' && v.length > 0 && timingSafeEqual(ozet(v), yukOzet);
+  };
+
   function limit(kanal, ziyaretci) {
+    if (ziyaretci === YUK) return { izin: true };
     const neden = kapaliNedeni();
     if (neden) return { izin: false, mesaj: KAPALI_MESAJI[neden] }; // hak düşmeden reddedilir
     const gun = istanbulGunu(simdi());
@@ -201,8 +210,9 @@ export function createApp({ config, store, model: hamModel, bildirim = { gonder:
   }
 
   async function api(req, res, path) {
-    const kim = ziyaretci(req);
-    if (!hizSiniri(kim)) return json(res, 429, { hata: 'Çok hızlı istek gönderiyorsun. Bir dakika sonra tekrar dene.' });
+    const yuk = yukTestiMi(req);
+    const kim = yuk ? YUK : ziyaretci(req);
+    if (!yuk && !hizSiniri(kim)) return json(res, 429, { hata: 'Çok hızlı istek gönderiyorsun. Bir dakika sonra tekrar dene.' });
     if (path === '/api/durum' && req.method === 'GET') return json(res, 200, durum(kim));
     if (req.method !== 'POST') return json(res, 405, { hata: 'Yöntem desteklenmiyor.' });
     // Yazma istekleri yalnızca uygulamanın kendi sayfasından kabul edilir (başka sitelerin ziyaretçi adına oturum açmasını önler).

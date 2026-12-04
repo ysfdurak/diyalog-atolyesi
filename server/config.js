@@ -31,6 +31,11 @@ export function loadConfig(env = process.env) {
 
   // Bildirim ve kredi takibi (docs/NASIL_CALISIR.md → Kredi biterse)
   const bildirimUrl = String(env.BILDIRIM_URL || '').trim();
+  // Geçici yük testi anahtarı: yalnız tanımlıyken ve X-Yuk-Testi başlığı tutuyorsa istek kullanım ve hız sınırına girmez.
+  // Yalnız sahte modelle açılır: yük testi gerçek yapay zekâ kredisini harcayamasın.
+  const yukTestiAnahtari = String(env.YUK_TESTI_ANAHTARI || '').trim() || null;
+  if (yukTestiAnahtari && !/^[A-Za-z0-9_-]{32,128}$/.test(yukTestiAnahtari)) errors.push('YUK_TESTI_ANAHTARI: en az 32 harf/rakam/tire olmalı (üretmek için: openssl rand -hex 32).');
+  if (yukTestiAnahtari && modelMode !== 'mock') errors.push('YUK_TESTI_ANAHTARI yalnız MODEL_MODE=mock ile kullanılabilir (yük testi yapay zekâ kredisi harcamasın).');
   if (bildirimUrl && !/^https:\/\/\S+$/.test(bildirimUrl)) errors.push('BILDIRIM_URL https:// ile başlayan bir adres olmalı (ör. https://ntfy.sh/gizli-konu-adi).');
   const krediUsd = Number(env.KREDI_USD || 0);
   if (!Number.isFinite(krediUsd) || krediUsd < 0) errors.push('KREDI_USD sıfır ya da pozitif bir sayı olmalı (ör. 5).');
@@ -62,5 +67,6 @@ export function loadConfig(env = process.env) {
     mcpEnabled,
     mcpAnahtarlari,
     mcpGunluk: sayi(env.MCP_GUNLUK_OTURUM, 10, 1, 1000),
+    yukTestiAnahtari,
   };
 }
