@@ -37,6 +37,7 @@ Gizlilik sayfasını ve IP okuma kuralını baştan yazardım; ikisi de sonradan
 
 - **Yurt dışına aktarım:** Sorular ABD'ye gidiyor → ilk soruda not ve ayrı gizlilik sayfası → kullanıcıyı uyarmak dışında aktarımı engellemiyor.
 - **Sahte IP başlığı:** Ziyaretçi sınırı başlıkla aşılabiliyordu → güvenilen vekil kuralı → Cloudflare adres listesi elle güncel tutulmalı.
+- **Kapasite:** Biten oturumlar 500'lük sınırı dolduruyordu (yük testi) → biten oturum sınıra sayılmaz, 5 dk sonra silinir; sınır ayarlanabilir → 1000 eşzamanlı oturum için bellek de 512 MB'a çıkarılmalı.
 
 ---
 Son güncelleme: 19 Kasım 2026.

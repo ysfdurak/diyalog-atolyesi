@@ -129,7 +129,7 @@ export function createApp({ config, store, model: hamModel, bildirim = { gonder:
   }
 
   const servis = oturumServisi({
-    senaryolar, model, limit, simdi, log, varyantSec,
+    senaryolar, model, limit, simdi, log, varyantSec, azamiAcik: config.azamiAcikOturum,
     kaydet: (o) => {
       store.oturumKaydet(istanbulGunu(simdi()), o);
       krediKontrol();

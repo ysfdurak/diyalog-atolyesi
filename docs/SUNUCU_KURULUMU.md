@@ -62,6 +62,22 @@ KREDI_BASLANGIC=2026-12-20   # yükleme tarihi
 
 Kredi bittiği için kapanmış oturumlar, yüklemeden sonra en geç 30 dakikada kendiliğinden açılır.
 
+## Kapasite (aynı anda kaç kişi?)
+
+İki ayrı sınır var, ikisi de `.env`'de:
+
+| Ayar | Ne sınırlar | Varsayılan | Ne zaman değiştirilir |
+|---|---|---|---|
+| `SITE_GUNLUK_OTURUM`, `ZIYARETCI_GUNLUK_OTURUM` | Günde kaç oturum (yapay zekâ maliyeti) | 30 / 3 | Kurum kendi anahtarıyla kullanıyorsa yükseltir (en çok 10.000 / 100) |
+| `AZAMI_ACIK_OTURUM` | Aynı anda açık oturum (bellek, eşzamanlı model çağrısı) | 500 | Aynı anda 500'den fazla kişi pratik yapacaksa |
+
+Ölçüm (ortak yük testi, 1000 sanal kullanıcı, sahte model, Aralık 2026): 500 açık oturumda kap belleği **≈ 225 MB**. Kural:
+
+- 500 oturum → `mem_limit: 384m` (varsayılan kurulum) yeter.
+- 1000 oturum → `AZAMI_ACIK_OTURUM=1000` **ve** `deploy/docker-compose.ortak.yml`'de `mem_limit: 512m`.
+
+Sınırı bellek artırmadan yükseltmeyin: 384 MB'lık kap 800 oturumda sınıra dayanır, aşarsa sistem kabı kapatır ve açık oturumların hepsi kaybolur.
+
 ## Bildirimler (ntfy)
 
 1. Telefona **ntfy** uygulamasını kur (App Store / Google Play).

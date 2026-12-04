@@ -43,6 +43,9 @@ test('ayarlar: anahtarsız yayın ve anahtarsız MCP reddedilir', () => {
   assert.match(loadConfig({ MODEL_MODE: 'mock', MCP_ENABLED: 'true' }).errors.join(' '), /MCP_ANAHTARLARI/);
   assert.match(loadConfig({ MODEL_MODE: 'mock', MCP_ANAHTARLARI: 'kisa' }).errors.join(' '), /en az 32/);
   const c = loadConfig({ MODEL_MODE: 'mock', ZIYARETCI_GUNLUK_OTURUM: '5', APP_URL: 'https://ornek.test' });
+  assert.equal(loadConfig({ MODEL_MODE: 'mock' }).azamiAcikOturum, 500);
+  assert.equal(loadConfig({ MODEL_MODE: 'mock', AZAMI_ACIK_OTURUM: '1000' }).azamiAcikOturum, 1000);
+  assert.equal(loadConfig({ MODEL_MODE: 'mock', AZAMI_ACIK_OTURUM: '99999' }).azamiAcikOturum, 2000, 'üst sınır');
   assert.deepEqual([c.errors, c.ziyaretciGunluk, c.siteGunluk, c.appUrl], [[], 5, 30, 'https://ornek.test/']);
 });
 
