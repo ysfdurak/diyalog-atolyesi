@@ -111,8 +111,15 @@ test('web: hatalar anlaşılır mesajla ve doğru durum koduyla döner', async (
   assert.equal((await post('/api/oturum', { senaryoId: 'musteri-sozlesme' }, { origin: 'https://baska-site.test' })).durum, 403);
   const bozuk = await fetch(taban + '/api/oturum', { method: 'POST', body: '{bozuk' });
   assert.equal(bozuk.status, 400);
-  const buyuk = await fetch(taban + '/api/oturum', { method: 'POST', body: JSON.stringify({ x: 'a'.repeat(9000) }) }).catch(() => ({ status: 413 }));
+  // Sınırı aşan gövde bağlantı koparılmadan 413 ile reddedilir (gece ajanı 2 MB ile dener; eskiden ECONNRESET dönüyordu).
+  const buyuk = await fetch(taban + '/api/oturum', { method: 'POST', body: JSON.stringify({ x: 'a'.repeat(9000) }) });
   assert.equal(buyuk.status, 413);
+  const ikiMb = await fetch(taban + '/api/oturum/soru', { method: 'POST', body: JSON.stringify({ x: 'a'.repeat(2 * 1024 * 1024) }) });
+  assert.equal(ikiMb.status, 413);
+  // Boyut beyan etmeden (parça parça) gönderilen büyük gövde de 413 alır.
+  const akis = new ReadableStream({ start(c) { for (let i = 0; i < 32; i++) c.enqueue(new TextEncoder().encode('a'.repeat(4096))); c.close(); } });
+  const parcali = await fetch(taban + '/api/oturum/degerlendir', { method: 'POST', body: akis, duplex: 'half' });
+  assert.equal(parcali.status, 413);
   assert.equal((await fetch(taban + '/api/oturum')).status, 405);
 });
 
