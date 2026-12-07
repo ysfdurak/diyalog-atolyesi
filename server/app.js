@@ -172,16 +172,30 @@ export function createApp({ config, store, model: hamModel, bildirim = { gonder:
 
   function readJson(req) {
     return new Promise((resolve, reject) => {
+      const buyuk = () => new KuralHatasi('İstek çok büyük.', { durum: 413 });
+      // Beyan edilen boyut sınırı aşıyorsa gövde hiç okunmaz: yanıt 413 olur, bağlantı yanıttan sonra kapanır.
+      if (Number(req.headers['content-length']) > GOVDE_SINIRI) {
+        req.resume();
+        return reject(buyuk());
+      }
       let boyut = 0;
+      let asti = false;
       const parcalar = [];
       req.on('data', (p) => {
         boyut += p.length;
+        if (asti) {
+          // Boyutunu beyan etmeden çok büyük gövde gönderen bağlantı kesilir (bellek ve bant koruması).
+          if (boyut > GOVDE_SINIRI * 64) req.destroy();
+          return;
+        }
         if (boyut > GOVDE_SINIRI) {
-          reject(new KuralHatasi('İstek çok büyük.', { durum: 413 }));
-          req.destroy();
+          // Bağlantı hemen kesilmez: istemci yanıtsız kalırdı (ECONNRESET). Gövde atılarak okunur, sonra 413 döner.
+          asti = true;
+          parcalar.length = 0;
         } else parcalar.push(p);
       });
       req.on('end', () => {
+        if (asti) return reject(buyuk());
         try {
           const metin = Buffer.concat(parcalar).toString('utf8');
           const veri = metin ? JSON.parse(metin) : {};
@@ -271,7 +285,10 @@ export function createApp({ config, store, model: hamModel, bildirim = { gonder:
       return res.end(req.method === 'HEAD' ? undefined : dosya.icerik);
     } catch (err) {
       if (res.headersSent) return res.end();
-      if (err instanceof KuralHatasi) return json(res, err.durum, { hata: err.message, kod: err.kod });
+      if (err instanceof KuralHatasi) {
+        if (err.durum === 413) res.setHeader('Connection', 'close');
+        return json(res, err.durum, { hata: err.message, kod: err.kod });
+      }
       if (err instanceof ModelHatasi && KAPALI_MESAJI[err.kod]) return json(res, 503, { hata: err.message, kod: 'kapali' });
       if (err instanceof ModelHatasi) {
         log(`Model hatası: ${err.message}`);
