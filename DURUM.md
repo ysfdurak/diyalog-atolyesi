@@ -5,8 +5,8 @@ Her sürümde ya da doğrulamada güncellenir; `tools/durum-kontrol.mjs` CI'da t
 
 | Alan | Değer |
 |---|---|
-| **Sürüm** | 0.1.0 |
-| **Son doğrulama** | 2026-12-01 · GitHub proje denetim kaydı (GH-001…038) gözden geçirmesi, CI yeşil |
+| **Sürüm** | 0.1.1 |
+| **Son doğrulama** | 2026-12-08 · senaryolar 12'şer gösteriliyor ('N senaryo daha göster'; süzgeçle birlikte çalışır): telefonda açılış sayfası 63.500 px yerine 6.800 px; ajan senaryosu yalnız görünen kartları seçer; 42 test · önceki: 2026-12-01 · GitHub proje denetim kaydı (GH-001…038) gözden geçirmesi, CI yeşil |
 | **Test** | `npm test` + Chrome duman testi; değerlendirme seti özeti `degerlendirme/surum.json` |
 | **Demo** | https://diyalog.ysfdurak.com/ |
 | **Yayın** | VPS, Docker Compose + Caddy (ters vekil); elle `docker compose up -d` |

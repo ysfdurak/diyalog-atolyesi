@@ -46,7 +46,7 @@ def soru_sor(sayfa, soru):
 
 def oturum(sayfa, soru_sayisi, degerlendir=True):
     ana_sayfa(sayfa)
-    dugmeler = sayfa.locator("button:has-text('Başla'):not([disabled])")
+    dugmeler = sayfa.locator("button:has-text('Başla'):not([disabled]):visible")
     dugmeler.nth(random.randrange(min(8, dugmeler.count()))).click()
     sayfa.wait_for_selector("textarea")
     for soru in random.sample(SORULAR, soru_sayisi):
