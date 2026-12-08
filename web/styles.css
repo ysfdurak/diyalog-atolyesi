@@ -218,3 +218,5 @@ h1[tabindex]:focus { outline: none; }
 
 /* Dar ekranda sağ alttaki geri bildirim düğmesi (ortak ölçüm servisi) sayfa sonundaki metni kapatmasın. */
 @media (max-width: 599px) { body { padding-bottom: 72px; } }
+.daha-fazla { margin-top: 0.9rem; width: 100%; }
+.daha-fazla[hidden] { display: none; }

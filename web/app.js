@@ -86,16 +86,37 @@ function kokNedenMetni(senaryolar) {
 
 const VARSAYILAN_SEKTOR = 'Depo ve lojistik';
 
+// Senaryolar 12'şer gösterilir: 163 kartın hepsi birden açılınca telefonda sayfa 63.000 px oluyordu (Aralık 2026 taraması).
+// Süzgeç kartı data-suz ile dışlar; sayfalama yalnız süzgeçten geçenler arasında yapılır.
+const SAYFA = 12;
+let gosterilecek = SAYFA;
+function sayfala() {
+  const tumu = [...document.querySelectorAll('.senaryo-kartlari .kart')];
+  const kartlar = tumu.filter((k) => k.dataset.suz !== '1');
+  for (const k of tumu) k.hidden = k.dataset.suz === '1';
+  kartlar.forEach((k, i) => { k.hidden = i >= gosterilecek; });
+  const d = document.getElementById('daha-fazla');
+  if (d) {
+    const kalan = kartlar.length - gosterilecek;
+    d.hidden = kalan <= 0;
+    d.textContent = `${Math.min(kalan, SAYFA)} senaryo daha göster (kalan ${kalan})`;
+  }
+}
+
 function filtreler(senaryolar, durumu) {
   const secim = { sektor: '', alan: '', durum: '' };
   const satirlar = []; // her biri { anahtar, dugum }
   const uygula = () => {
+    let gorunen = 0;
     for (const k of document.querySelectorAll('.senaryo-kartlari .kart')) {
-      k.hidden = (secim.sektor && k.dataset.sektor !== secim.sektor)
+      const suz = (secim.sektor && k.dataset.sektor !== secim.sektor)
         || (secim.alan && k.dataset.alan !== secim.alan)
         || (secim.durum && k.dataset.durum !== secim.durum);
+      k.dataset.suz = suz ? '1' : '';
+      if (!suz) gorunen += 1;
     }
-    const gorunen = document.querySelectorAll('.senaryo-kartlari .kart:not([hidden])').length;
+    gosterilecek = SAYFA;
+    sayfala();
     const bos = document.getElementById('filtre-bos');
     if (bos) bos.hidden = gorunen > 0;
   };
@@ -202,7 +223,8 @@ async function anaSayfa() {
       el('h2', { id: 'b-senaryolar' }, 'Senaryolar'),
       s.senaryolar.some((x) => x.varyantlar.length > 1) && el('p', { class: 'soluk kucuk' }, kokNedenMetni(s.senaryolar)),
       filtreler(s.senaryolar, oynamaDurumu),
-      el('div', { class: 'kartlar senaryo-kartlari' }, [gunun, ...s.senaryolar.filter((x) => x.id !== gunun.id)].map(kart))),
+      el('div', { class: 'kartlar senaryo-kartlari' }, [gunun, ...s.senaryolar.filter((x) => x.id !== gunun.id)].map(kart)),
+      el('button', { id: 'daha-fazla', type: 'button', class: 'dugme daha-fazla', onclick: () => { gosterilecek += SAYFA; sayfala(); } }, 'Daha fazla senaryo göster')),
 
     el('section', { class: 'bolum', 'aria-labelledby': 'b-nasil' },
       el('h2', { id: 'b-nasil' }, 'Nasıl çalışır'),
@@ -220,6 +242,8 @@ async function anaSayfa() {
         el('p', {}, b.aciklama)))),
       el('p', { class: 'kucuk soluk uyari' }, 'Her senaryo aynı rubrikle puanlanır. Bilgi keşfi oturum kaydından, açık uçluluk ve varsayımsızlık soru etiketlerinden hesaplanır; derinleşme ve sonucu yapay zekâ yazılı ölçütlere göre puanlar.')),
   );
+  gosterilecek = SAYFA;
+  sayfala();
 }
 
 const RUBRIK = [
