@@ -52,6 +52,7 @@ export function loadConfig(env = process.env) {
     dbFile: join(dataDir, 'diyalog.db'),
     webDir: join(kok, 'web'),
     senaryoDir: join(kok, 'senaryolar'),
+    senaryoEnDosyasi: join(kok, 'senaryolar-en', 'ozet.json'),
     modelMode,
     apiKey,
     // Karakter kısa ve hızlı cevap verir; değerlendirici raporun kalitesini belirler. İkisi ayrı ayrı değiştirilebilir.

@@ -9,6 +9,7 @@ RUN npm ci --omit=dev --no-audit --no-fund && npm cache clean --force
 COPY server ./server
 COPY src ./src
 COPY senaryolar ./senaryolar
+COPY senaryolar-en ./senaryolar-en
 COPY web ./web
 RUN mkdir -p /data && chown node:node /data
 USER node

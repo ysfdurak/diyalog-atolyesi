@@ -1,0 +1,165 @@
+{
+  "dil": "en",
+  "senaryo": {
+    "id": "depo-verim-dususu",
+    "baslik": "Why has productivity dropped on the night shift?",
+    "karakterAdi": "Serkan",
+    "varyant": "v1",
+    "varyantNo": 1,
+    "varyantSayisi": 3
+  },
+  "toplam": 76,
+  "boyutlar": [
+    {
+      "anahtar": "acik",
+      "ad": "Açık uçlu soru",
+      "agirlik": 20,
+      "aciklama": "Sorular \"ne, nasıl, neler\" ile mi açılıyor, yoksa evet/hayır mı?",
+      "puan": 3,
+      "yorum": "5 sorudan 3 tanesi açık uçluydu.",
+      "kaynak": "kod",
+      "dayanak": [
+        {
+          "no": 1,
+          "soru": "Has the team been working half-heartedly lately?",
+          "etiket": "kapalı"
+        },
+        {
+          "no": 4,
+          "soru": "Does this error happen on the day shift too?",
+          "etiket": "kapalı"
+        }
+      ]
+    },
+    {
+      "anahtar": "derinlesme",
+      "ad": "Derinleşme",
+      "agirlik": 20,
+      "aciklama": "Alınan cevap bir sonraki soruda kullanılıyor mu?",
+      "puan": 4,
+      "yorum": "After the second question you followed up on the answers: you continued \"what changed\" with \"where do they struggle\". The chain broke at the fourth question.",
+      "kaynak": "model",
+      "dayanak": []
+    },
+    {
+      "anahtar": "varsayimsiz",
+      "ad": "Varsayımsız soru",
+      "agirlik": 15,
+      "aciklama": "Soru, cevabı ya da suçlamayı içinde taşımıyor mu?",
+      "puan": 4,
+      "yorum": "5 sorudan 1 tanesi yönlendiriciydi.",
+      "kaynak": "kod",
+      "dayanak": [
+        {
+          "no": 1,
+          "soru": "Has the team been working half-heartedly lately?",
+          "etiket": "yönlendirici"
+        }
+      ]
+    },
+    {
+      "anahtar": "kesif",
+      "ad": "Bilgi keşfi",
+      "agirlik": 25,
+      "aciklama": "Kritik bilgilerin kaçı ortaya çıktı?",
+      "puan": 4,
+      "yorum": "3 kritik bilgiden 2 tanesi ortaya çıktı.",
+      "kaynak": "kod",
+      "dayanak": []
+    },
+    {
+      "anahtar": "sonuc",
+      "ad": "Sonuç",
+      "agirlik": 20,
+      "aciklama": "Kök neden tahmini doğru ve gerekçeli mi?",
+      "puan": 4,
+      "yorum": "You correctly combined the lack of training and the temporary staff. Because the night-time terminal updates never came out, the guess is slightly incomplete.",
+      "kaynak": "model",
+      "dayanak": [
+        {
+          "alinti": "The new addressing scheme went live without training for the night team; and because temporary staff keep changing, nobody who learns it stays."
+        }
+      ]
+    }
+  ],
+  "ozet": "Information started to flow the moment you dropped the assumption in your first question. Next time, rebuild your yes/no questions with \"what\" and \"how\".",
+  "sorular": [
+    {
+      "no": 1,
+      "tur": "kapali",
+      "yonlendirici": true,
+      "not": "The question assumes from the start that the cause is \"unwillingness\", and Serkan fell back on a ready-made answer.",
+      "dahaIyi": "How have things been going on the night shift in recent weeks?",
+      "soru": "Has the team been working half-heartedly lately?",
+      "cevap": "There's some tiredness, of course; night work isn't easy."
+    },
+    {
+      "no": 2,
+      "tur": "acik",
+      "yonlendirici": false,
+      "not": "An open question about timing; it brought out the first critical fact.",
+      "dahaIyi": "",
+      "soru": "What changed in the warehouse just before productivity dropped?",
+      "cevap": "About three weeks ago we moved to a new location addressing scheme. The day team got training, but our turn never came."
+    },
+    {
+      "no": 3,
+      "tur": "acik",
+      "yonlendirici": false,
+      "not": "Built on the previous answer; a good example of follow-through.",
+      "dahaIyi": "",
+      "soru": "Without training, where do pickers struggle most with the new scheme?",
+      "cevap": "They often get a \"location not found\" error. Time goes on searching for the product."
+    },
+    {
+      "no": 4,
+      "tur": "kapali",
+      "yonlendirici": false,
+      "not": "You're looking in the right place, but the yes/no question got a one-word answer; the reason for the difference didn't come out.",
+      "dahaIyi": "What does the day team have that the night team doesn't?",
+      "soru": "Does this error happen on the day shift too?",
+      "cevap": "Not really."
+    },
+    {
+      "no": 5,
+      "tur": "acik",
+      "yonlendirici": false,
+      "not": "An open question about the team's make-up; the second critical fact came out.",
+      "dahaIyi": "",
+      "soru": "Who works on the night team, and how is the team made up?",
+      "cevap": "About forty percent of the team are temporary staff, and they keep changing. We explain everything from scratch to each new person."
+    }
+  ],
+  "tahmin": "The new addressing scheme went live without training for the night team; and because temporary staff keep changing, nobody who learns it stays.",
+  "kokNeden": "The addressing change was not carried over to the night shift with training and a system update; constantly changing temporary staff amplified the effect.",
+  "acilanlar": [
+    {
+      "bilgi": "A new location addressing scheme went live 3 weeks ago. The day team was trained; the night team was not.",
+      "onem": "kritik"
+    },
+    {
+      "bilgi": "About 40% of the night team are temporary staff, and these people keep changing.",
+      "onem": "kritik"
+    },
+    {
+      "bilgi": "At night the \"location not found\" error comes up often; pickers lose time searching for products.",
+      "onem": "destek"
+    }
+  ],
+  "kacirilanlar": [
+    {
+      "bilgi": "Location data on the handheld terminals stays un-updated at night; updates are done only during the day.",
+      "onem": "kritik"
+    }
+  ],
+  "idealSorular": [
+    "What changed in the process or the layout just before productivity dropped?",
+    "Where do pickers lose the most time while picking an order?",
+    "How is the night team's make-up different from the day team's?",
+    "What does the day team have that the night team doesn't?"
+  ],
+  "surum": {
+    "model": "ornek",
+    "icerik": "en-d773762fc8b8"
+  }
+}

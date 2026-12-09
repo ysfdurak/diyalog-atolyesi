@@ -23,6 +23,8 @@ jobs:
         run: npm ci
       - name: Testler (yapay zekâ çağrısı yok, sahte model)
         run: npm test
+      - name: İngilizce arayüz çevirisi tam mı (ortak çevirmen denetimi)
+        run: python3 tools/ceviri/ceviri_kontrol.py
       - uses: actions/setup-python@v7
         with:
           python-version: '3.12'

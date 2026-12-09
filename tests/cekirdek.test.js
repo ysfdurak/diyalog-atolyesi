@@ -2,14 +2,15 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { dirname, join } from 'node:path';
-import { mkdtempSync, readdirSync, writeFileSync } from 'node:fs';
+import { mkdtempSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { fileURLToPath } from 'node:url';
-import { gununSenaryosu, herkeseAcik, senaryoDogrula, senaryolariYukle, varyantCozumle } from '../src/cekirdek/senaryolar.js';
+import { EN_ALANLARI, gununSenaryosu, herkeseAcik, ingilizceOzetYukle, senaryoDogrula, senaryolariYukle, varyantCozumle } from '../src/cekirdek/senaryolar.js';
 import { BOYUTLAR, degerlendirmeyiDuzelt, orandanPuana, puanla } from '../src/cekirdek/puanlama.js';
 import { KuralHatasi, oturumServisi } from '../src/cekirdek/oturum.js';
 import { anthropicModel, ModelHatasi, sahteModel } from '../src/cekirdek/model.js';
-import { karakterIstemi } from '../src/cekirdek/istemler.js';
+import { DEGERLENDIRICI_ARACI_EN, DEGERLENDIRICI_ISTEMI, DEGERLENDIRICI_ISTEMI_EN, degerlendirmeMesaji, karakterIstemi } from '../src/cekirdek/istemler.js';
+import { ICERIK_OZETI } from '../src/cekirdek/surum.js';
 
 const kok = join(dirname(fileURLToPath(import.meta.url)), '..');
 const senaryolar = senaryolariYukle(join(kok, 'senaryolar'));
@@ -350,4 +351,86 @@ test('oturum: açık oturum sınırı ayarlanabilir; dolunca 503 yoğun, biten o
   await servis.soruSor({ oturumId: a.oturumId, soru: 'Ne değişti?' });
   await servis.degerlendir({ oturumId: a.oturumId, tahmin: 'Vardiya' });
   assert.ok(servis.baslat({ senaryoId: 'depo-verim-dususu' }).oturumId, 'biten oturumun yeri açıldı');
+});
+
+// --- İngilizce (beta) --------------------------------------------------------------------
+const ingilizce = ingilizceOzetYukle(join(kok, 'senaryolar-en', 'ozet.json'));
+
+test('ingilizce: her senaryonun İngilizce özeti eksiksiz; fazlalık yok', () => {
+  for (const id of senaryolar.keys()) {
+    const e = ingilizce[id];
+    assert.ok(e, `senaryolar-en/ozet.json içinde "${id}" yok`);
+    for (const alan of EN_ALANLARI) assert.ok(typeof e[alan] === 'string' && e[alan].trim(), `${id}.${alan} boş`);
+    // Türkçe kalmış alan yakalansın: İngilizce metinde Türkçeye özgü harf olmaz (kişi adları hariç tutulur).
+    const ad = senaryolar.get(id).karakter.ad;
+    for (const alan of EN_ALANLARI) assert.ok(!/[ğışĞŞİ]/.test(e[alan].replaceAll(ad, '').replace(/\b[A-ZÇĞİÖŞÜ][a-zçğıöşü]+\b/g, '')), `${id}.${alan} Türkçe görünüyor`);
+  }
+  for (const id of Object.keys(ingilizce)) assert.ok(senaryolar.has(id), `fazla kayıt: ${id}`);
+});
+
+test('ingilizce: liste ve oturum İngilizce alanları döner, gizli bilgi sızmaz; Türkçe değişmez', async () => {
+  const servis = oturumServisi({ varyantSec: ilkVaryant, senaryolar, ingilizce, model: sahteModel(), limit: serbest });
+  const tr = servis.senaryoListesi().find((x) => x.id === 'depo-verim-dususu');
+  const en = servis.senaryoListesi('en').find((x) => x.id === 'depo-verim-dususu');
+  assert.deepEqual(tr, herkeseAcik(depoTemel));
+  assert.equal(en.baslik, ingilizce['depo-verim-dususu'].baslik);
+  assert.equal(en.karakter.ilkSoz, ingilizce['depo-verim-dususu'].ilk_soz);
+  assert.equal(en.karakter.ad, tr.karakter.ad);
+  assert.ok(!JSON.stringify(en).includes('gizli_bilgiler'));
+
+  const b = servis.baslat({ senaryoId: 'depo-verim-dususu', dil: 'en' });
+  assert.equal(b.senaryo.acilis, ingilizce['depo-verim-dususu'].acilis);
+  const c = await servis.soruSor({ oturumId: b.oturumId, soru: 'What changed recently?' });
+  assert.ok(!/[ğış]/.test(c.cevap), 'sahte karakter İngilizce sabit cevap vermeli');
+  const r = await servis.degerlendir({ oturumId: b.oturumId, tahmin: 'The layout changed.' });
+  assert.equal(r.dil, 'en');
+  assert.equal(r.senaryo.baslik, ingilizce['depo-verim-dususu'].baslik);
+  assert.equal(r.sorular[0].tur, 'acik');
+  assert.match(r.surum.icerik, /^en-[0-9a-f]{12}$/);
+  // sahte model çeviri vermez: senaryo metinleri Türkçeye düşer, rapor yine eksiksiz
+  assert.equal(r.kokNeden, depo.kok_neden);
+});
+
+test('ingilizce: değerlendiricinin "cevir" alanı rapora girer; bozuk ya da eksik çeviri Türkçeye düşer', async () => {
+  const bilgiler = depo.gizli_bilgiler;
+  const model = (cevir) => ({
+    karakter: async () => ({ cevap: 'Fine.', acilan: [bilgiler[0].id] }),
+    degerlendir: async () => ({ cevir }),
+  });
+  const calistir = async (cevir) => {
+    const servis = oturumServisi({ varyantSec: ilkVaryant, senaryolar, ingilizce, model: model(cevir), limit: serbest });
+    const { oturumId } = servis.baslat({ senaryoId: 'depo-verim-dususu', dil: 'en' });
+    await servis.soruSor({ oturumId, soru: 'What happened?' });
+    return servis.degerlendir({ oturumId, tahmin: 'x' });
+  };
+  const tam = await calistir({
+    kok_neden: 'EN root cause',
+    bilgiler: [{ id: bilgiler[0].id, bilgi: 'EN fact 0' }, { id: 'uydurma', bilgi: 'nope' }],
+    ideal_sorular: depo.ideal_sorular.map((_, i) => `EN q${i}`),
+  });
+  assert.equal(tam.kokNeden, 'EN root cause');
+  assert.deepEqual(tam.acilanlar, [{ bilgi: 'EN fact 0', onem: bilgiler[0].onem }]);
+  assert.equal(tam.kacirilanlar[0].bilgi, bilgiler[1].bilgi, 'çevirisi gelmeyen bilgi Türkçe kalır');
+  assert.equal(tam.idealSorular[0], 'EN q0');
+  const eksik = await calistir({ kok_neden: 42, bilgiler: 'bozuk', ideal_sorular: ['tek'] });
+  assert.equal(eksik.kokNeden, depo.kok_neden);
+  assert.deepEqual(eksik.idealSorular, depo.ideal_sorular);
+});
+
+test('ingilizce: Türkçe istemler aynen kalır; İngilizce istem dili ve çeviri alanını ister', () => {
+  assert.match(karakterIstemi(depo, []), /doğal konuşma diliyle, Türkçe\./);
+  assert.match(karakterIstemi(depo, [], 'en'), /yalnızca İngilizce cevap ver/);
+  assert.ok(DEGERLENDIRICI_ISTEMI.includes('Türkçe yaz;') && !DEGERLENDIRICI_ISTEMI_EN.includes('Türkçe yaz;'));
+  assert.ok(DEGERLENDIRICI_ARACI_EN.input_schema.required.includes('cevir'));
+  const surum = JSON.parse(readFileSync(join(kok, 'degerlendirme', 'surum.json'), 'utf8'));
+  assert.equal(ICERIK_OZETI, surum.ozet, 'İngilizce ekleme Türkçe değerlendirme sürümünü değiştirmemeli');
+  const mesaj = { senaryo: depo, gecmis: [{ soru: 'S', cevap: 'C' }], acilanlar: [], tahmin: 't' };
+  assert.ok(!degerlendirmeMesaji(mesaj).includes('kimlik:'));
+  const en = degerlendirmeMesaji({ ...mesaj, dil: 'en' });
+  assert.ok(en.includes(`kimlik: ${depo.gizli_bilgiler[0].id}`) && en.includes('İDEAL SORULAR'));
+});
+
+test('senaryo doğrulama: geçersiz sektör hata mesajı verir (çökmez)', () => {
+  const h = senaryoDogrula({ ...JSON.parse(readFileSync(join(kok, 'senaryolar', 'depo-verim-dususu.json'), 'utf8')), sektor: '' });
+  assert.ok(h.some((x) => x.includes('sektor')), h.join(' '));
 });

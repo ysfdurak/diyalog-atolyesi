@@ -1,0 +1,31 @@
+{
+ "sozluk": "web/ceviri-en.js",
+ "kaynaklar": [
+  "web/app.js",
+  "web/index.html",
+  "server/app.js",
+  "src/cekirdek/oturum.js",
+  "src/cekirdek/puanlama.js"
+ ],
+ "dokunma": [
+  "Allow",
+  "Anthropic API anahtarı reddedildi. Canlı oturumlar kapalı. Sunucuda ~/diyalog-atolyesi/.env içindeki ANTHROPIC_API_KEY değerini kontrol et.",
+  "Anthropic kredisi bitti. Canlı oturumlar kapalı, ziyaretçiler örnek oturuma yönlendiriliyor. console.anthropic.com → Billing üzerinden yükleme yapınca en geç 30 dakika içinde kendiliğinden açılır.",
+  "Beklenmeyen hata: {0}",
+  "Bugünkü MCP oturum hakkı doldu. Yarın tekrar dene.",
+  "Bugünkü site tavanı ({0} oturum) doldu; yeni ziyaretçiler yarına kadar oturum açamıyor. Sık oluyorsa .env içinde SITE_GUNLUK_OTURUM değerini yükselt.",
+  "Canlı oturumlar kapandı ({0}): {1}",
+  "Canlı oturumlar yeniden açıldı.",
+  "Connection",
+  "Enter",
+  "Geçerli bir MCP erişim anahtarı gerekli.",
+  "MCP kapısı bu kurulumda kapalı.",
+  "Model hatası: {0}",
+  "Oturum özeti kaydedilemedi: {0}",
+  "Tahmini kalan kredi {0} $ ({1} $ içinden {2} $ harcandı). Bitmeden yükleme yapmak için: console.anthropic.com → Billing. Yükledikten sonra .env içinde KREDI_USD ve KREDI_BASLANGIC değerlerini güncelle.",
+  "etiket sektor",
+  "mesaj {0}{1}",
+  "nesne değil"
+ ],
+ "dokunma_desen": []
+}

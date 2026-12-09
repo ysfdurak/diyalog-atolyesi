@@ -4,7 +4,7 @@ import { createHash, timingSafeEqual } from 'node:crypto';
 import { readFileSync, readdirSync } from 'node:fs';
 import { extname, join } from 'node:path';
 import { gercekIp } from './gercek-ip.js';
-import { gununSenaryosu, senaryolariYukle } from '../src/cekirdek/senaryolar.js';
+import { gununSenaryosu, ingilizceOzetYukle, senaryolariYukle } from '../src/cekirdek/senaryolar.js';
 import { KuralHatasi, oturumServisi, SORU_UZUNLUGU, TAHMIN_UZUNLUGU } from '../src/cekirdek/oturum.js';
 import { ModelHatasi } from '../src/cekirdek/model.js';
 import { createMcpHandler } from './mcp.js';
@@ -31,6 +31,8 @@ const KAPALI_MESAJI = {
 
 export function createApp({ config, store, model: hamModel, bildirim = { gonder: () => false }, log = () => {}, simdi = Date.now, varyantSec }) {
   const senaryolar = senaryolariYukle(config.senaryoDir);
+  // İngilizce (beta): senaryoların başlık, açılış, rol ve ilk söz çevirileri; senaryo dosyaları Türkçe kalır.
+  const ingilizce = config.senaryoEnDosyasi ? ingilizceOzetYukle(config.senaryoEnDosyasi) : {};
   const tuz = store.tuz();
   const ozet = (v) => createHash('sha256').update(String(v)).digest();
   const mcpAnahtarlari = config.mcpAnahtarlari.map(ozet);
@@ -129,7 +131,7 @@ export function createApp({ config, store, model: hamModel, bildirim = { gonder:
   }
 
   const servis = oturumServisi({
-    senaryolar, model, limit, simdi, log, varyantSec, azamiAcik: config.azamiAcikOturum,
+    senaryolar, ingilizce, model, limit, simdi, log, varyantSec, azamiAcik: config.azamiAcikOturum,
     kaydet: (o) => {
       store.oturumKaydet(istanbulGunu(simdi()), o);
       krediKontrol();
@@ -209,10 +211,10 @@ export function createApp({ config, store, model: hamModel, bildirim = { gonder:
     });
   }
 
-  function durum(kim) {
+  function durum(kim, dil) {
     const gun = istanbulGunu(simdi());
     return {
-      senaryolar: servis.senaryoListesi(),
+      senaryolar: servis.senaryoListesi(dil),
       gununSenaryosu: gununSenaryosu(senaryolar, gun).id,
       gunlukHak: config.ziyaretciGunluk,
       kalanOturum: Math.max(0, config.ziyaretciGunluk - store.sayi(gun, 'z:' + kim)),
@@ -227,13 +229,14 @@ export function createApp({ config, store, model: hamModel, bildirim = { gonder:
     const yuk = yukTestiMi(req);
     const kim = yuk ? YUK : ziyaretci(req);
     if (!yuk && !hizSiniri(kim)) return json(res, 429, { hata: 'Çok hızlı istek gönderiyorsun. Bir dakika sonra tekrar dene.' });
-    if (path === '/api/durum' && req.method === 'GET') return json(res, 200, durum(kim));
+    // Arayüz dili: "?dil=en" (durum) ya da gövdede "dil" (oturum). Başka her değer Türkçe sayılır.
+    if (path === '/api/durum' && req.method === 'GET') return json(res, 200, durum(kim, new URL(req.url, 'http://x').searchParams.get('dil')));
     if (req.method !== 'POST') return json(res, 405, { hata: 'Yöntem desteklenmiyor.' });
     // Yazma istekleri yalnızca uygulamanın kendi sayfasından kabul edilir (başka sitelerin ziyaretçi adına oturum açmasını önler).
     const origin = req.headers.origin;
     if (origin && origin !== new URL(config.appUrl).origin) return json(res, 403, { hata: 'İstek kaynağı reddedildi.' });
     const govde = await readJson(req);
-    if (path === '/api/oturum') return json(res, 200, servis.baslat({ senaryoId: govde.senaryoId, kanal: 'web', ziyaretci: kim, oynananlar: govde.oynananVaryantlar }));
+    if (path === '/api/oturum') return json(res, 200, servis.baslat({ senaryoId: govde.senaryoId, kanal: 'web', ziyaretci: kim, oynananlar: govde.oynananVaryantlar, dil: govde.dil }));
     if (path === '/api/oturum/soru') return json(res, 200, await servis.soruSor({ oturumId: govde.oturumId, soru: govde.soru }));
     if (path === '/api/oturum/degerlendir') return json(res, 200, await servis.degerlendir({ oturumId: govde.oturumId, tahmin: govde.tahmin }));
     return json(res, 404, { hata: 'Bulunamadı.' });

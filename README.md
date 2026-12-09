@@ -35,10 +35,38 @@ Node.js 22.13 ya da üstü gerekir.
 ```bash
 npm install
 npm run start:dev      # yapay zekâsız deneme modu: http://localhost:8080
-npm test               # 35 test
+npm test               # 48 test
 ```
 
 Gerçek modelle çalıştırmak için `.env.example` dosyasını `.env` olarak kopyala ve `ANTHROPIC_API_KEY` değerini yaz.
+
+## Dil / Language
+
+Arayüzün İngilizcesi **beta** durumunda: sağ üstteki **English (beta)** düğmesi ya da adresin sonuna `?lang=en`.
+The English interface is in **beta**: use the **English (beta)** button at the top right, or add `?lang=en` to the address.
+
+Nasıl çalışır:
+
+- **Arayüz metinleri** kaynakta Türkçe yazılıdır. Ekrana gelirken `web/ceviri-en.js` sözlüğüyle çevrilirler. Çevirmen ortak bir araçtır: `ysfdurak.com/araclar/ceviri`. Projedeki kopyayı elle değiştirme; `esitle.sh` ile güncelle.
+- **Eksik çeviri denetimi:** `python3 tools/ceviri/ceviri_kontrol.py`. CI de çalıştırır.
+  - Yalnız site sahibine giden bildirimler ve MCP iletileri bilerek Türkçe kalır; `ceviri.json` → `dokunma` listesinde durur.
+- **Senaryolar:** 163 senaryonun başlık, açılış, rol, karakter rolü ve ilk sözü `senaryolar-en/ozet.json` dosyasındadır. Senaryo dosyaları değişmez. Yeni senaryo eklenince İngilizcesi de bu dosyaya yazılır; yazılmazsa `npm test` kırmızıya düşer.
+- **Yapay zekâ:** İngilizce oturumda karakter İngilizce konuşur.
+  - Değerlendirici raporu İngilizce yazar.
+  - Senaryodan gelen kök neden, gizli bilgiler ve ideal soruların İngilizcesini aynı araç çağrısında (`cevir` alanı) verir. Ek API çağrısı yapılmaz.
+  - Çeviri eksik gelirse o alan Türkçe gösterilir.
+  - Türkçe istem ve araç değişmedi (sürüm özeti aynı). İngilizce raporun sürüm etiketi `en-` ile başlar.
+- **Denemeler:**
+  - `python3 tests/tarayici/ingilizce_test.py --ekran` ana sayfayı, oturumu ve raporu açar. Her ekranda çevrilmemiş metin kalmadığını denetler ve `docs/ekranlar/*-en.png` görüntülerini üretir.
+
+Bilinen sınırlar:
+
+- **İngilizce değerlendirme uzman setiyle doğrulanmadı.** Türkçe değerlendirmenin uzman puanlarıyla karşılaştırması (`degerlendirme/`) İngilizce için yapılmadı; puanlar yön gösterir.
+- Gizli bilgiler, karakter tavrı ve yanıltıcı ipuçları Türkçe yazılı. Karakter bunları İngilizceye kendisi aktarır.
+- Yapay zekâsız deneme modunda (`MODEL_MODE=mock`):
+  - sahte karakter İngilizce soruya bilgi açmaz (ipucu kelimeleri Türkçe);
+  - rapordaki senaryo metinleri Türkçe kalır.
+- API alan adları (`baslik`, `kokNeden`…), MCP aracı ve gizlilik sayfası Türkçe.
 
 ## Belgeler
 

@@ -60,6 +60,10 @@ a { color: var(--vurgu); text-underline-offset: 3px; }
 .ust nav { display: flex; gap: 1rem; font-size: 0.9rem; }
 .ust nav a { color: var(--soluk); text-decoration: none; }
 .ust nav a:hover { color: var(--murekkep); }
+.ust nav { align-items: center; }
+.dil-dugmesi { font: inherit; font-size: 0.82rem; min-height: 32px; padding: 0 0.7rem; border: 1px solid currentColor; border-radius: 999px; background: transparent; color: var(--soluk); cursor: pointer; white-space: nowrap; }
+.dil-dugmesi:hover { color: var(--murekkep); }
+.dil-dugmesi:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
 .alt { border-top: 1px solid var(--cizgi); margin-top: 3rem; padding: 1.4rem 0 2rem; font-size: 0.85rem; color: var(--soluk); }
 .alt p + p { margin-top: 0.4rem; }
 

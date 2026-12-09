@@ -26,6 +26,7 @@
       <nav aria-label="Bağlantılar">
         <a href="https://ysfdurak.com/">ysfdurak.com</a>
         <a href="https://github.com/ysfdurak/diyalog-atolyesi">Kaynak kod</a>
+        <button type="button" class="dil-dugmesi" id="dil" lang="en" translate="no">English (beta)</button>
       </nav>
     </div>
   </header>
@@ -34,7 +35,7 @@
     <div id="uygulama" class="sarici">
       <p class="bekle">Yükleniyor…</p>
     </div>
-    <noscript><p class="sarici uyari">Diyalog Atölyesi'ni kullanmak için tarayıcında JavaScript açık olmalı.</p></noscript>
+    <noscript translate="no"><p class="sarici uyari">Diyalog Atölyesi'ni kullanmak için tarayıcında JavaScript açık olmalı.</p></noscript>
   </main>
 
   <footer class="alt">
@@ -43,6 +44,9 @@
       <p>Konuşmaların sunucuda saklanmaz; yalnızca anonim özet (senaryo, soru sayısı, skor) tutulur. Gelişimin bu tarayıcıda durur. Karakterler ve değerlendirme yapay zekâ ile üretilir, hata yapabilir. <a href="/gizlilik.html">Gizlilik ve veri</a></p>
     </div>
   </footer>
+  <!-- Çevirmen app.js'ten önce: dil seçimi ve sözlük (ortak araç: ysfdurak.com/araclar/ceviri) -->
+  <script src="/ceviri-en.js"></script>
+  <script src="/ceviri.js"></script>
   <script src="/app.js" type="module"></script>
   <script src="/olcum.js" defer></script>
 </body>
