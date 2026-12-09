@@ -24,18 +24,37 @@ const OTURUM_OMRU_MS = 45 * 60_000;
 const BITEN_OMRU_MS = 5 * 60_000; // biten oturumun raporu bu süre yeniden istenebilir
 const AZAMI_ACIK_OTURUM = 500; // varsayılan; sunucu AZAMI_ACIK_OTURUM ayarıyla değiştirir
 
+/** Değerlendiricinin "cevir" alanını güvenli hale getirir: yalnız senaryodaki kimlikler, sınırlı uzunluk. */
+function cevirDuzelt(c, senaryo) {
+  if (!c || typeof c !== 'object') return null;
+  const kisa = (v, n) => (typeof v === 'string' ? v.trim().slice(0, n) : '');
+  const kimlikler = new Set(senaryo.gizli_bilgiler.map((b) => b.id));
+  const bilgiler = {};
+  for (const b of Array.isArray(c.bilgiler) ? c.bilgiler : []) {
+    if (kimlikler.has(b?.id) && kisa(b.bilgi, 600)) bilgiler[b.id] = kisa(b.bilgi, 600);
+  }
+  const ideal = Array.isArray(c.ideal_sorular) ? c.ideal_sorular.map((q) => kisa(q, 300)).filter(Boolean) : [];
+  return {
+    kokNeden: kisa(c.kok_neden, 1200),
+    bilgiler,
+    // Sayı tutmuyorsa karışık (yarısı Türkçe) liste yerine Türkçe liste gösterilir.
+    idealSorular: ideal.length === senaryo.ideal_sorular.length ? ideal : null,
+  };
+}
+
 const temizle = (v, uzunluk) => (typeof v === 'string' ? v.replace(/\s+/g, ' ').trim().slice(0, uzunluk + 1) : '');
 
 /**
  * @param {object} o
  * @param {Map<string, object>} o.senaryolar
+ * @param {Record<string, object>} [o.ingilizce]   senaryoların İngilizce özetleri (senaryolar-en/ozet.json)
  * @param {{karakter: Function, degerlendir: Function}} o.model
  * @param {(kanal: string, ziyaretci: string) => {izin: boolean, mesaj?: string}} o.limit   oturum hakkı varsa düşer
  * @param {(ozet: object) => void} [o.kaydet]   biten oturumun anonim özeti
  * @param {() => number} [o.simdi]
  * @param {(adaylar: string[]) => string} [o.varyantSec]   testlerde ve örnek üretiminde sabit seçim için
  */
-export function oturumServisi({ senaryolar, model, limit, kaydet = () => {}, simdi = Date.now, log = () => {}, varyantSec = (a) => a[randomInt(a.length)], azamiAcik = AZAMI_ACIK_OTURUM }) {
+export function oturumServisi({ senaryolar, ingilizce = {}, model, limit, kaydet = () => {}, simdi = Date.now, log = () => {}, varyantSec = (a) => a[randomInt(a.length)], azamiAcik = AZAMI_ACIK_OTURUM }) {
   /** @type {Map<string, any>} */
   const oturumlar = new Map();
 
@@ -73,15 +92,19 @@ export function oturumServisi({ senaryolar, model, limit, kaydet = () => {}, sim
     }
   }
 
+  const dilSec = (dil) => (dil === 'en' ? 'en' : 'tr');
+  const acik = (s, dil) => herkeseAcik(s, dil === 'en' ? ingilizce[s.id] : undefined);
+
   return {
-    senaryoListesi: () => [...senaryolar.values()].map(herkeseAcik),
+    /** @param {string} [dil] 'en' ise başlık, açılış, rol ve ilk söz İngilizce döner */
+    senaryoListesi: (dil) => [...senaryolar.values()].map((s) => acik(s, dilSec(dil))),
 
     /**
      * Yeni oturum. Kullanım limiti burada düşer: bir oturum en fazla (soru hakkı + 1) model çağrısı yapar.
      * Varyant: `oynananlar` (tarayıcının bildirdiği, bu kişinin daha önce oynadığı varyant kimlikleri) dışındakilerden
      * rastgele seçilir; hepsi oynandıysa tümü arasından. Hangi varyantın seçildiği rapora kadar söylenmez.
      */
-    baslat({ senaryoId, kanal = 'web', ziyaretci = '', oynananlar = [] }) {
+    baslat({ senaryoId, kanal = 'web', ziyaretci = '', oynananlar = [], dil }) {
       const senaryo = senaryolar.get(String(senaryoId || ''));
       if (!senaryo) throw new KuralHatasi('Böyle bir senaryo yok.', { durum: 404, kod: 'senaryo-yok' });
       supur();
@@ -96,11 +119,11 @@ export function oturumServisi({ senaryolar, model, limit, kaydet = () => {}, sim
       const secilen = varyantSec(adaylar.length ? adaylar : tumu);
       const o = {
         id: randomBytes(18).toString('base64url'),
-        senaryo: varyantCozumle(senaryo, secilen), kanal, gecmis: [], acilanlar: [], durum: 'soru', rapor: null, mesgul: false,
+        senaryo: varyantCozumle(senaryo, secilen), kanal, dil: dilSec(dil), gecmis: [], acilanlar: [], durum: 'soru', rapor: null, mesgul: false,
         baslangic: simdi(), sonIslem: simdi(),
       };
       oturumlar.set(o.id, o);
-      return { oturumId: o.id, senaryo: herkeseAcik(senaryo), kalanSoru: senaryo.soru_hakki };
+      return { oturumId: o.id, senaryo: acik(senaryo, o.dil), kalanSoru: senaryo.soru_hakki };
     },
 
     /** Karaktere bir soru sorar. Cevap ve kalan soru hakkı döner; hangi bilgilerin açıldığı oyun sırasında söylenmez. */
@@ -113,7 +136,7 @@ export function oturumServisi({ senaryolar, model, limit, kaydet = () => {}, sim
         if (metin.length > SORU_UZUNLUGU) throw new KuralHatasi(`Soru en fazla ${SORU_UZUNLUGU} karakter olabilir.`);
         if (o.gecmis.length >= o.senaryo.soru_hakki) throw new KuralHatasi('Soru hakkın bitti. Kök neden tahminini yaz.', { kod: 'hak-bitti' });
 
-        const yanit = await model.karakter({ senaryo: o.senaryo, gecmis: o.gecmis, soru: metin, acilanlar: o.acilanlar });
+        const yanit = await model.karakter({ senaryo: o.senaryo, gecmis: o.gecmis, soru: metin, acilanlar: o.acilanlar, dil: o.dil });
         const cevap = temizle(yanit?.cevap, 800) || '…';
         // Model yalnızca senaryoda tanımlı kimlikleri açabilir; tanımadığı kimlik yok sayılır.
         const gecerli = new Set(o.senaryo.gizli_bilgiler.map((b) => b.id));
@@ -135,23 +158,27 @@ export function oturumServisi({ senaryolar, model, limit, kaydet = () => {}, sim
         const metin = temizle(tahmin, TAHMIN_UZUNLUGU);
         if (metin.length > TAHMIN_UZUNLUGU) throw new KuralHatasi(`Tahmin en fazla ${TAHMIN_UZUNLUGU} karakter olabilir.`);
 
-        const ham = await model.degerlendir({ senaryo: o.senaryo, gecmis: o.gecmis, acilanlar: o.acilanlar, tahmin: metin });
+        const ham = await model.degerlendir({ senaryo: o.senaryo, gecmis: o.gecmis, acilanlar: o.acilanlar, tahmin: metin, dil: o.dil });
         const degerlendirme = degerlendirmeyiDuzelt(ham, o.gecmis.length);
         const skor = puanla({ senaryo: o.senaryo, acilanlar: o.acilanlar, degerlendirme, gecmis: o.gecmis, tahmin: metin });
-        const bilgi = (b) => ({ bilgi: b.bilgi, onem: b.onem });
+        // İngilizce oturum: senaryodan gelen metinlerin İngilizcesi değerlendiricinin "cevir" alanından gelir;
+        // eksik olan her alan Türkçe kalır (rapor yine tutarlı çıkar).
+        const cv = o.dil === 'en' ? cevirDuzelt(ham?.cevir, o.senaryo) : null;
+        const bilgi = (b) => ({ bilgi: cv?.bilgiler[b.id] || b.bilgi, onem: b.onem });
         o.rapor = {
-          senaryo: { id: o.senaryo.id, baslik: o.senaryo.baslik, karakterAdi: o.senaryo.karakter.ad, varyant: o.senaryo.varyant, varyantNo: o.senaryo.varyantNo, varyantSayisi: o.senaryo.varyantSayisi },
+          dil: o.dil,
+          senaryo: { id: o.senaryo.id, baslik: (o.dil === 'en' && ingilizce[o.senaryo.id]?.baslik) || o.senaryo.baslik, karakterAdi: o.senaryo.karakter.ad, varyant: o.senaryo.varyant, varyantNo: o.senaryo.varyantNo, varyantSayisi: o.senaryo.varyantSayisi },
           toplam: skor.toplam,
           boyutlar: skor.boyutlar,
           ozet: degerlendirme.ozet,
           sorular: o.gecmis.map((t, i) => ({ ...degerlendirme.sorular[i], soru: t.soru, cevap: t.cevap })),
           tahmin: metin,
-          kokNeden: o.senaryo.kok_neden,
+          kokNeden: cv?.kokNeden || o.senaryo.kok_neden,
           acilanlar: o.senaryo.gizli_bilgiler.filter((b) => o.acilanlar.includes(b.id)).map(bilgi),
           kacirilanlar: o.senaryo.gizli_bilgiler.filter((b) => !o.acilanlar.includes(b.id)).map(bilgi),
-          idealSorular: o.senaryo.ideal_sorular,
+          idealSorular: cv?.idealSorular || o.senaryo.ideal_sorular,
           // GH-035: hangi model + istem + rubrikle puanlandı (sahte modelde model 'sahte').
-          surum: degerlendirmeSurumu(model.degerlendiriciModeli || model.ad),
+          surum: degerlendirmeSurumu(model.degerlendiriciModeli || model.ad, o.dil),
         };
         o.durum = 'bitti';
         try {

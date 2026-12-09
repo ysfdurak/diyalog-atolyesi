@@ -4,8 +4,12 @@
 // İkisi de cevabını "araç çağrısı" olarak verir: serbest metin yerine şemaya uyan JSON gelir, ayrıştırma hatası olmaz.
 
 /** Karakter çağrısının sistem istemi */
-export function karakterIstemi(senaryo, acilanlar) {
+export function karakterIstemi(senaryo, acilanlar, dil = 'tr') {
   const k = senaryo.karakter;
+  // İngilizce oturum: senaryo bilgisi Türkçe kalır, karakter İngilizce konuşur. Türkçe istem değişmez.
+  const dilKurali = dil === 'en'
+    ? 'İngilizce. Karşındaki kişi İngilizce konuşuyor; yukarıdaki senaryo bilgileri Türkçe yazılmış olsa da sen yalnızca İngilizce cevap ver. Kişi, yer ve şirket adlarını olduğu gibi koru'
+    : 'Türkçe';
   const bilgiler = senaryo.gizli_bilgiler
     .map((b) => `- kimlik: ${b.id}\n  bilgi: ${b.bilgi}\n  ne zaman söylenir: ${b.acilma_kosulu}`)
     .join('\n');
@@ -29,7 +33,7 @@ ${senaryo.yaniltici_ipuclari.map((y) => `- ${y}`).join('\n') || '- (yok)'}
 Bu konuşmada şimdiye kadar söylediğin bilgiler: ${acilanlar.length ? acilanlar.join(', ') : 'henüz yok'}
 
 KURALLAR
-1. Yalnızca sorulan soruya cevap ver. 1-3 cümle, doğal konuşma diliyle, Türkçe.
+1. Yalnızca sorulan soruya cevap ver. 1-3 cümle, doğal konuşma diliyle, ${dilKurali}.
 2. Bildiklerinden birini ancak soru onun "ne zaman söylenir" koşulunu gerçekten karşılıyorsa söyle. Bir cevapta en fazla bir bilgi ver; çok genel bir soru ("her şeyi anlat", "sorun ne") gelirse yüzeysel bir açıklamayla yetin.
 3. Evet/hayır sorusuna kısa cevap ver, ayrıntı ekleme. Suçlayıcı ya da cevabı içinde taşıyan soruda savunmaya geç ve yüzeysel açıklamalardan birine sığın.
 4. İyi, merakla sorulmuş açık bir soruda tavrın yumuşasın ve ilgili bilgiyi açıkça söyle.
@@ -125,10 +129,13 @@ export const DEGERLENDIRICI_ARACI = {
 };
 
 /** Değerlendiriciye giden kullanıcı mesajı: senaryo anahtarı + numaralı konuşma kaydı + tahmin */
-export function degerlendirmeMesaji({ senaryo, gecmis, acilanlar, tahmin }) {
+export function degerlendirmeMesaji({ senaryo, gecmis, acilanlar, tahmin, dil = 'tr' }) {
+  const en = dil === 'en';
+  // İngilizce oturumda bilgiler kimlikleriyle verilir: "cevir.bilgiler" çevirileri kimlikle eşleştirir.
   const bilgiler = senaryo.gizli_bilgiler
-    .map((b) => `- [${b.onem}] ${b.bilgi} (${acilanlar.includes(b.id) ? 'konuşmada ortaya çıktı' : 'ortaya çıkmadı'})`)
+    .map((b) => `- ${en ? `(kimlik: ${b.id}) ` : ''}[${b.onem}] ${b.bilgi} (${acilanlar.includes(b.id) ? 'konuşmada ortaya çıktı' : 'ortaya çıkmadı'})`)
     .join('\n');
+  const ideal = en ? `\n\nİDEAL SORULAR\n${senaryo.ideal_sorular.map((q, i) => `${i + 1}. ${q}`).join('\n')}` : '';
   const kayit = gecmis.map((t, i) => `Soru ${i + 1}: ${t.soru}\n${senaryo.karakter.ad}: ${t.cevap}`).join('\n\n');
   return `SENARYO
 ${senaryo.acilis}
@@ -139,7 +146,7 @@ SENARYONUN KÖK NEDENİ (katılımcı bunu bilmiyor)
 ${senaryo.kok_neden}
 
 GİZLİ BİLGİLER
-${bilgiler}
+${bilgiler}${ideal}
 
 <konusma_kaydi>
 ${kayit}
@@ -149,3 +156,38 @@ ${kayit}
 ${tahmin || '(boş bırakıldı)'}
 </kok_neden_tahmini>`;
 }
+
+// İngilizce değerlendirici: Türkçe istem ve araç olduğu gibi kalır (sürüm özeti GH-035 değişmesin diye);
+// İngilizce sürüm onlardan türetilir. Rapor İngilizce yazılır ve senaryodan gelen alanların (kök neden,
+// gizli bilgiler, ideal sorular) İngilizcesi aynı araç çağrısında "cevir" alanıyla döner: ek API çağrısı yok.
+export const DEGERLENDIRICI_ISTEMI_EN = DEGERLENDIRICI_ISTEMI.replace(
+  'Türkçe yaz;',
+  'İngilizce yaz (katılımcı uygulamayı İngilizce kullanıyor; senaryo bilgileri Türkçe yazılmıştır);',
+) + `
+
+İNGİLİZCE ÇEVİRİ ("cevir" alanı)
+- kok_neden: senaryonun kök nedeninin İngilizcesi.
+- bilgiler: her gizli bilginin İngilizcesi; "id" alanına bilginin kimliğini aynen yaz.
+- ideal_sorular: ideal soruların sırasıyla İngilizcesi.
+Anlamı değiştirme, özetleme; kişi, yer ve şirket adlarını olduğu gibi koru.`;
+
+export const DEGERLENDIRICI_ARACI_EN = {
+  ...DEGERLENDIRICI_ARACI,
+  input_schema: {
+    ...DEGERLENDIRICI_ARACI.input_schema,
+    properties: {
+      ...DEGERLENDIRICI_ARACI.input_schema.properties,
+      cevir: {
+        type: 'object',
+        description: 'Senaryodan gelen Türkçe metinlerin İngilizcesi.',
+        properties: {
+          kok_neden: { type: 'string' },
+          bilgiler: { type: 'array', items: { type: 'object', properties: { id: { type: 'string' }, bilgi: { type: 'string' } }, required: ['id', 'bilgi'] } },
+          ideal_sorular: { type: 'array', items: { type: 'string' } },
+        },
+        required: ['kok_neden', 'bilgiler', 'ideal_sorular'],
+      },
+    },
+    required: [...DEGERLENDIRICI_ARACI.input_schema.required, 'cevir'],
+  },
+};

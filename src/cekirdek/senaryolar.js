@@ -45,7 +45,7 @@ function icerikDogrula(x, onEk) {
 export function senaryoDogrula(s) {
   const h = [];
   if (!s || typeof s !== 'object') return ['Senaryo bir nesne olmalı.'];
-  if (s.sektor !== undefined && (typeof s.sektor !== 'string' || !s.sektor.trim())) hatalar.push('sektor boş olmayan bir metin olmalı');
+  if (s.sektor !== undefined && (typeof s.sektor !== 'string' || !s.sektor.trim())) h.push('"sektor" boş olmayan bir metin olmalı.');
   for (const alan of ['id', 'baslik', 'yetkinlik', 'alan', 'acilis', 'rolun']) {
     if (!metin(s[alan])) h.push(`"${alan}" boş olamaz.`);
   }
@@ -111,20 +111,37 @@ export function senaryolariYukle(klasor) {
 /** Sektör alanı isteğe bağlı; yazılmamışsa senaryo depo ve lojistik dünyasındandır. */
 export const VARSAYILAN_SEKTOR = 'Depo ve lojistik';
 
-export function herkeseAcik(s) {
+/**
+ * İngilizce özet dosyası (senaryolar-en/ozet.json): {id: {baslik, acilis, rolun, karakter_rol, ilk_soz}}.
+ * Senaryo dosyalarına dokunulmaz; İngilizce oturumda bu alanlar Türkçenin yerine geçer. Eksik dosya ya da eksik
+ * senaryo hata değildir (Türkçe gösterilir); tamlığı tests/cekirdek.test.js denetler.
+ */
+export const EN_ALANLARI = ['baslik', 'acilis', 'rolun', 'karakter_rol', 'ilk_soz'];
+export function ingilizceOzetYukle(dosya) {
+  try {
+    return JSON.parse(readFileSync(dosya, 'utf8'));
+  } catch (err) {
+    if (err.code === 'ENOENT') return {};
+    throw new Error(`İngilizce senaryo özeti okunamadı (${dosya}): ${err.message}`);
+  }
+}
+
+/** @param {object} [en] bu senaryonun İngilizce özeti; verilirse metin alanları İngilizce döner */
+export function herkeseAcik(s, en) {
+  const e = (alan, tr) => (en && typeof en[alan] === 'string' && en[alan].trim() ? en[alan] : tr);
   return {
     id: s.id,
-    baslik: s.baslik,
+    baslik: e('baslik', s.baslik),
     yetkinlik: s.yetkinlik,
     alan: s.alan,
     sektor: s.sektor || VARSAYILAN_SEKTOR,
     zorluk: s.zorluk,
     sureDk: s.sure_dk || null,
-    acilis: s.acilis,
-    rolun: s.rolun,
+    acilis: e('acilis', s.acilis),
+    rolun: e('rolun', s.rolun),
     soruHakki: s.soru_hakki,
     varyantlar: s.varyantlar.map((v) => v.id), // yalnızca kimlikler (v1, v2…); içerik rapora kadar gizli
-    karakter: { ad: s.karakter.ad, rol: s.karakter.rol, ilkSoz: s.karakter.ilk_soz },
+    karakter: { ad: s.karakter.ad, rol: e('karakter_rol', s.karakter.rol), ilkSoz: e('ilk_soz', s.karakter.ilk_soz) },
   };
 }
 

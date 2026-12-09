@@ -83,6 +83,18 @@ test('web: arayüz dosyaları parmak iziyle bağlanır ve uzun önbelleğe alın
   assert.equal((await fetch(`${taban}/styles.css`)).headers.get('cache-control'), 'public, max-age=300');
 });
 
+test('web: İngilizce (beta) durum ve oturum İngilizce senaryo alanlarını verir', async () => {
+  const { taban, post } = await baslat();
+  const tr = (await (await fetch(taban + '/api/durum')).json()).senaryolar.find((x) => x.id === 'musteri-sozlesme');
+  const en = (await (await fetch(taban + '/api/durum?dil=en')).json()).senaryolar.find((x) => x.id === 'musteri-sozlesme');
+  assert.equal(en.baslik, "Why won't the customer renew the contract?");
+  assert.notEqual(tr.baslik, en.baslik);
+  const o = await post('/api/oturum', { senaryoId: 'musteri-sozlesme', dil: 'en' });
+  assert.equal(o.veri.senaryo.karakter.ilkSoz, en.karakter.ilkSoz);
+  const r = await post('/api/oturum/degerlendir', { oturumId: o.veri.oturumId, tahmin: 'x' });
+  assert.equal(r.durum, 400, 'soru sormadan değerlendirme yok (dil kuralları değiştirmez)');
+});
+
 test('web: durum gizli bilgi sızdırmaz; baştan sona oturum', async () => {
   const { taban, post, store } = await baslat();
   const durumMetni = await (await fetch(taban + '/api/durum')).text();

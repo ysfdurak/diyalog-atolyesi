@@ -1,4 +1,5 @@
 {
+  "dil": "tr",
   "senaryo": {
     "id": "depo-verim-dususu",
     "baslik": "Gece vardiyasında verim neden düştü?",
@@ -15,7 +16,20 @@
       "agirlik": 20,
       "aciklama": "Sorular \"ne, nasıl, neler\" ile mi açılıyor, yoksa evet/hayır mı?",
       "puan": 3,
-      "yorum": "5 sorudan 3 tanesi açık uçluydu."
+      "yorum": "5 sorudan 3 tanesi açık uçluydu.",
+      "kaynak": "kod",
+      "dayanak": [
+        {
+          "no": 1,
+          "soru": "Ekip son zamanlarda isteksiz mi çalışıyor?",
+          "etiket": "kapalı"
+        },
+        {
+          "no": 4,
+          "soru": "Bu hata gündüz vardiyasında da oluyor mu?",
+          "etiket": "kapalı"
+        }
+      ]
     },
     {
       "anahtar": "derinlesme",
@@ -23,7 +37,9 @@
       "agirlik": 20,
       "aciklama": "Alınan cevap bir sonraki soruda kullanılıyor mu?",
       "puan": 4,
-      "yorum": "İkinci sorudan sonra cevapların peşine düştün: \"ne değişti\" sorusunu \"nerede zorlanıyorlar\" ile sürdürdün. Dördüncü soruda zincir koptu."
+      "yorum": "İkinci sorudan sonra cevapların peşine düştün: \"ne değişti\" sorusunu \"nerede zorlanıyorlar\" ile sürdürdün. Dördüncü soruda zincir koptu.",
+      "kaynak": "model",
+      "dayanak": []
     },
     {
       "anahtar": "varsayimsiz",
@@ -31,7 +47,15 @@
       "agirlik": 15,
       "aciklama": "Soru, cevabı ya da suçlamayı içinde taşımıyor mu?",
       "puan": 4,
-      "yorum": "5 sorudan 1 tanesi yönlendiriciydi."
+      "yorum": "5 sorudan 1 tanesi yönlendiriciydi.",
+      "kaynak": "kod",
+      "dayanak": [
+        {
+          "no": 1,
+          "soru": "Ekip son zamanlarda isteksiz mi çalışıyor?",
+          "etiket": "yönlendirici"
+        }
+      ]
     },
     {
       "anahtar": "kesif",
@@ -39,7 +63,9 @@
       "agirlik": 25,
       "aciklama": "Kritik bilgilerin kaçı ortaya çıktı?",
       "puan": 4,
-      "yorum": "3 kritik bilgiden 2 tanesi ortaya çıktı."
+      "yorum": "3 kritik bilgiden 2 tanesi ortaya çıktı.",
+      "kaynak": "kod",
+      "dayanak": []
     },
     {
       "anahtar": "sonuc",
@@ -47,7 +73,13 @@
       "agirlik": 20,
       "aciklama": "Kök neden tahmini doğru ve gerekçeli mi?",
       "puan": 4,
-      "yorum": "Eğitim eksikliğini ve geçici personeli doğru birleştirdin. El terminallerinin gece güncellenmediği ortaya çıkmadığı için tahmin bir parça eksik kaldı."
+      "yorum": "Eğitim eksikliğini ve geçici personeli doğru birleştirdin. El terminallerinin gece güncellenmediği ortaya çıkmadığı için tahmin bir parça eksik kaldı.",
+      "kaynak": "model",
+      "dayanak": [
+        {
+          "alinti": "Yeni adresleme düzeni gece ekibine eğitim verilmeden devreye girmiş; geçici personel sürekli değiştiği için öğrenen de kalmıyor."
+        }
+      ]
     }
   ],
   "ozet": "İlk sorudaki varsayımı bıraktığın anda bilgi gelmeye başladı. Bir sonraki denemede evet/hayır sorularını \"ne\" ve \"nasıl\" ile yeniden kur.",
@@ -125,5 +157,9 @@
     "Toplayıcılar bir siparişi toplarken en çok nerede vakit kaybediyor?",
     "Gece ekibinin yapısı gündüzden nasıl farklı?",
     "Gündüz ekibinde olup gece ekibinde olmayan ne var?"
-  ]
+  ],
+  "surum": {
+    "model": "ornek",
+    "icerik": "c075b968a899"
+  }
 }

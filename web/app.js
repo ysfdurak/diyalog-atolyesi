@@ -5,6 +5,11 @@
 const kok = document.getElementById('uygulama');
 const SVG = 'http://www.w3.org/2000/svg';
 const DEPO = 'diyalog.v1';
+// Arayüz dili (ceviri.js belirler: ?lang=en ya da kayıtlı seçim). Arayüz metinleri kaynakta Türkçe durur ve
+// ceviri-en.js sözlüğüyle çevrilir. Sunucudan gelen içerik (senaryo, karakter, rapor) zaten seçilen dilde
+// geldiği için translate="no" ile işaretlenir (bkz. icerik()).
+const DIL = window.DIL === 'en' ? 'en' : 'tr';
+const T = typeof window.T === 'function' ? window.T : (x) => x;
 
 /** Küçük DOM yardımcısı: el('p', { class: 'x' }, 'metin', altEleman) */
 function el(etiket, ozellikler = {}, ...cocuklar) {
@@ -18,7 +23,22 @@ function el(etiket, ozellikler = {}, ...cocuklar) {
   return e;
 }
 
+/** Sunucudan ya da kullanıcıdan gelen içerik: çevirmen dokunmaz. */
+const icerik = (etiket, ozellikler, ...cocuklar) => el(etiket, { ...ozellikler, translate: 'no' }, ...cocuklar);
+
 const durum = { sunucu: null, oturum: null, rapor: null, ornek: null };
+
+// Dil düğmesi: Türkçedeyken İngilizceye (beta), İngilizcedeyken Türkçeye geçer. Yarım oturum varsa önce sorar.
+const dilDugmesi = document.getElementById('dil');
+if (dilDugmesi) {
+  dilDugmesi.textContent = DIL === 'en' ? 'Türkçe' : 'English (beta)';
+  dilDugmesi.lang = DIL === 'en' ? 'tr' : 'en';
+  dilDugmesi.addEventListener('click', () => {
+    if (durum.oturum?.mesajlar.length && !confirm('Oturumdan çıkarsan bu oturum hakkın geri gelmez. Çıkılsın mı?')) return;
+    durum.oturum = null;
+    window.dilDegistir?.(DIL === 'en' ? 'tr' : 'en');
+  });
+}
 
 // --- Tarayıcıdaki gelişim kaydı -------------------------------------------------
 // localStorage bazı bağlamlarda (gizli sekme, kısıtlı tarayıcı) hata verebilir; o durumda gelişim yalnızca bu oturumda tutulur.
@@ -170,7 +190,7 @@ async function anaSayfa() {
   durum.oturum = null;
   if (location.hash) history.replaceState(null, '', location.pathname);
   try {
-    durum.sunucu = await istek('/api/durum');
+    durum.sunucu = await istek(DIL === 'en' ? '/api/durum?dil=en' : '/api/durum');
   } catch (err) {
     return goster(el('h1', { tabindex: '-1' }, 'Diyalog Atölyesi'), hataKutusu(err.message), el('p', { class: 'uyari' }, el('button', { class: 'dugme', onclick: anaSayfa }, 'Tekrar dene')));
   }
@@ -201,10 +221,12 @@ async function anaSayfa() {
         sn.sektor && sn.sektor !== 'Depo ve lojistik' && el('span', { class: 'etiket sektor' }, sn.sektor),
         el('span', { class: 'etiket' }, sn.alan),
         zorlukGoster(sn.zorluk)),
-      el('h3', {}, sn.baslik),
-      el('p', {}, sn.acilis),
+      icerik('h3', {}, sn.baslik),
+      icerik('p', {}, sn.acilis),
       el('div', { class: 'kart-alt' },
-        el('span', { class: 'kucuk soluk' }, `${sn.karakter.ad} · ${sn.karakter.rol}${n > 1 ? ` · ${n} farklı kök neden${oynanan ? `, ${oynanan} tanesini oynadın` : ''}` : ''}${enIyi ? ` · En iyi skorun ${enIyi}` : ''}`),
+        el('span', { class: 'kucuk soluk' }, icerik('span', {}, `${sn.karakter.ad} · ${sn.karakter.rol}`),
+          n > 1 && [' · ', el('span', {}, `${n} farklı kök neden${oynanan ? `, ${oynanan} tanesini oynadın` : ''}`)],
+          enIyi ? [' · ', el('span', {}, `En iyi skorun ${enIyi}`)] : null),
         el('button', { class: 'dugme' + (sn.id === gunun.id ? ' ana' : ''), disabled: !oynanabilir, onclick: (e) => oturumBaslat(sn.id, e.currentTarget) }, 'Başla')));
   };
 
@@ -268,8 +290,9 @@ function gelisimBolumu(gecmis, senaryolar) {
   const adim = alan / ilkler.length;
   const en = Math.min(46, adim * 0.6);
   const y = (v) => ust + (Y - ust - alt) * (1 - v / 100);
-  const ad = (id) => (senaryolar.find((s) => s.id === id)?.alan || id);
-  const grafik = el('svg', { class: 'grafik', viewBox: `0 0 ${G} ${Y}`, role: 'img', 'aria-label': 'İlk denemelerdeki skorlar: ' + ilkler.map((g) => `${ad(g.senaryoId)} ${g.toplam}`).join(', ') },
+  const ad = (id) => T(senaryolar.find((s) => s.id === id)?.alan || id);
+  // Grafik etiketleri ad() ile zaten çevrilmiş olarak yazılır (kısaltma çeviriden sonra); çevirmen grafiğe dokunmaz.
+  const grafik = el('svg', { class: 'grafik', viewBox: `0 0 ${G} ${Y}`, role: 'img', translate: 'no', 'aria-label': T('İlk denemelerdeki skorlar:') + ' ' + ilkler.map((g) => `${ad(g.senaryoId)} ${g.toplam}`).join(', ') },
     [0, 50, 100].map((v) => [
       el('line', { svg: true, class: 'eksen', x1: sol, x2: G - 8, y1: y(v), y2: y(v) }),
       el('text', { svg: true, x: sol - 6, y: y(v) + 4, 'text-anchor': 'end' }, String(v)),
@@ -302,7 +325,7 @@ function gelisimBolumu(gecmis, senaryolar) {
 async function oturumBaslat(senaryoId, dugme) {
   if (dugme) dugme.disabled = true;
   try {
-    const y = await istek('/api/oturum', { senaryoId, oynananVaryantlar: oynananVaryantlar(senaryoId) });
+    const y = await istek('/api/oturum', { senaryoId, oynananVaryantlar: oynananVaryantlar(senaryoId), dil: DIL });
     durum.oturum = { id: y.oturumId, senaryo: y.senaryo, kalan: y.kalanSoru, mesajlar: [], asama: 'soru' };
     history.pushState(null, '', '#oturum');
     oturumEkrani();
@@ -319,7 +342,8 @@ function oturumEkrani() {
   const sn = o.senaryo;
   const sohbet = el('ol', { class: 'sohbet', 'aria-live': 'polite' });
   const mesajEkle = (kim, metin, ek = '') => {
-    const li = el('li', { class: `mesaj ${kim}${ek}` }, el('small', {}, kim === 'ben' ? 'Sen' : sn.karakter.ad), metin);
+    // "yazıyor…" arayüz metnidir, çevrilir; soru ve cevaplar içeriktir.
+    const li = el('li', { class: `mesaj ${kim}${ek}` }, kim === 'ben' ? el('small', {}, 'Sen') : icerik('small', {}, sn.karakter.ad), ek ? metin : icerik('span', {}, metin));
     sohbet.append(li);
     li.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
     return li;
@@ -370,7 +394,7 @@ function oturumEkrani() {
 
   function soruFormu() {
     const { form, alan } = metinAlani({
-      id: 'soru', etiket: `${sn.karakter.ad} için sorun`, sinir: durum.sunucu.sinirlar.soru, yer: 'Sorunu yaz…', gonderMetni: 'Sor',
+      id: 'soru', etiket: [icerik('span', {}, sn.karakter.ad), el('span', {}, ' için sorun')], sinir: durum.sunucu.sinirlar.soru, yer: 'Sorunu yaz…', gonderMetni: 'Sor',
       ikincil: o.mesajlar.length ? el('button', { class: 'dugme', type: 'button', onclick: tahmineGec }, 'Sorularım bitti') : null,
       gonder: async (metin) => {
         if (!metin) throw new Error('Önce bir soru yaz.');
@@ -429,11 +453,11 @@ function oturumEkrani() {
 
   goster(
     el('a', { class: 'geri', href: '#', onclick: (e) => { e.preventDefault(); if (!o.mesajlar.length || confirm('Oturumdan çıkarsan bu oturum hakkın geri gelmez. Çıkılsın mı?')) anaSayfa(); } }, '← Senaryolar'),
-    el('h1', { tabindex: '-1' }, sn.baslik),
+    icerik('h1', { tabindex: '-1' }, sn.baslik),
     el('dl', { class: 'brifing' },
-      el('dt', {}, 'Durum'), el('dd', {}, sn.acilis),
-      el('dt', {}, 'Senin rolün'), el('dd', {}, sn.rolun),
-      el('dt', {}, 'Karşındaki'), el('dd', {}, `${sn.karakter.ad}, ${sn.karakter.rol}`)),
+      el('dt', {}, 'Durum'), icerik('dd', {}, sn.acilis),
+      el('dt', {}, 'Senin rolün'), icerik('dd', {}, sn.rolun),
+      el('dt', {}, 'Karşındaki'), icerik('dd', {}, `${sn.karakter.ad}, ${sn.karakter.rol}`)),
     sayac, sohbet, formAlani);
   sayaciCiz();
   if (o.asama === 'soru' && o.kalan > 0) soruFormu(); else tahmineGec();
@@ -456,8 +480,8 @@ function dayanakKutusu(b) {
   if (!d.length) return el('details', { class: 'dayanak' }, el('summary', {}, 'Neden bu puan?'), el('p', { class: 'kucuk soluk' }, kaynak + (b.anahtar === 'kesif' ? ' Hangi bilgilerin açıldığı aşağıdaki "Ortaya çıkardığın bilgiler" bölümünde.' : '')));
   return el('details', { class: 'dayanak' }, el('summary', {}, 'Neden bu puan? Senin sorundan dayanak'),
     el('ul', { class: 'liste duz' }, d.map((x) => el('li', {}, x.alinti
-      ? el('span', {}, 'Tahmininden: ', el('q', {}, x.alinti))
-      : el('span', {}, el('b', {}, `Soru ${x.no}`), x.etiket ? ` (${x.etiket})` : '', ': ', el('q', {}, x.soru))))),
+      ? el('span', {}, 'Tahmininden: ', icerik('q', {}, x.alinti))
+      : el('span', {}, el('b', {}, `Soru ${x.no}`), x.etiket ? [' (', el('span', {}, x.etiket), ')'] : '', ': ', icerik('q', {}, x.soru))))),
     el('p', { class: 'kucuk soluk' }, kaynak + ' Katılmıyorsan aşağıda "Soru soru" bölümündeki notlara bak; aynı soruyu yeniden deneyebilirsin.'));
 }
 
@@ -471,9 +495,9 @@ function raporEkrani(rapor, { ornek = false } = {}) {
     el('a', { class: 'geri', href: '#', onclick: (e) => { e.preventDefault(); anaSayfa(); } }, '← Senaryolar'),
     ornek && el('p', { class: 'kutu bilgi' }, 'Bu, önceden hazırlanmış örnek bir oturumun raporudur; gerçek bir kullanıcıya ait değildir ve yapay zekâ çağrısı yapmaz.'),
     el('p', { class: 'ustbaslik' + (ornek ? ' ornek-serit' : '') }, ornek ? 'Örnek rapor' : 'Oturum raporu'),
-    el('h1', { tabindex: '-1' }, rapor.senaryo.baslik),
+    icerik('h1', { tabindex: '-1' }, rapor.senaryo.baslik),
     el('div', { class: 'skor' }, skorHalkasi(rapor.toplam),
-      el('div', {}, el('h2', {}, seviye), rapor.ozet && el('p', { class: 'soluk' }, rapor.ozet))),
+      el('div', {}, el('h2', {}, seviye), rapor.ozet && icerik('p', { class: 'soluk' }, rapor.ozet))),
     tekrar && el('p', { class: 'kucuk soluk' }, 'Bu kök nedenle daha önce karşılaşmıştın; gelişim grafiğinde yalnızca ilk denemen sayılır.'),
     varyantSayisi > 1 && el('p', { class: 'kutu bilgi uyari' }, `Bu senaryonun ${varyantSayisi} farklı kök nedeni var; bu oynayışta ${rapor.senaryo.varyantNo}. kök nedenle karşılaştın. ${kalanVaryant > 0 ? 'Tekrar oynarsan oynamadığın bir kök neden gelir: aşağıdaki soru kalıpları orada da işe yarar, cevaplar yaramaz.' : 'Hepsini oynadın.'}`),
 
@@ -484,35 +508,36 @@ function raporEkrani(rapor, { ornek = false } = {}) {
         return el('li', { class: 'boyut' },
           el('div', { class: 'boyut-ust' }, b.ad, el('small', {}, `${b.puan} / 5 · ağırlık %${b.agirlik}`)),
           el('div', { class: 'cubuk' }, cubuk),
-          b.yorum && el('p', {}, b.yorum),
+          // Model yorumu içeriktir (rapor dilinde yazılır); kod yorumu arayüz kalıbıdır, çevrilir.
+          b.yorum && (b.kaynak === 'model' ? icerik : el)('p', {}, b.yorum),
           dayanakKutusu(b));
       }))),
 
     el('section', { class: 'bolum' }, el('h2', {}, 'Kök neden'),
       el('div', { class: 'karsilastir' },
-        el('div', {}, el('h3', {}, 'Senin tahminin'), el('p', {}, rapor.tahmin || 'Tahmin yazmadın.')),
-        el('div', { class: 'dogru' }, el('h3', {}, 'Senaryonun kök nedeni'), el('p', {}, rapor.kokNeden)))),
+        el('div', {}, el('h3', {}, 'Senin tahminin'), rapor.tahmin ? icerik('p', {}, rapor.tahmin) : el('p', {}, 'Tahmin yazmadın.')),
+        el('div', { class: 'dogru' }, el('h3', {}, 'Senaryonun kök nedeni'), icerik('p', {}, rapor.kokNeden)))),
 
     el('section', { class: 'bolum' }, el('h2', {}, 'Ortaya çıkardığın bilgiler'),
       rapor.acilanlar.length
-        ? el('ul', { class: 'liste acilan' }, rapor.acilanlar.map((b) => el('li', {}, el('span', {}, b.bilgi, b.onem === 'kritik' ? el('span', { class: 'etiket vurgu' }, 'Kritik') : null))))
+        ? el('ul', { class: 'liste acilan' }, rapor.acilanlar.map((b) => el('li', {}, el('span', {}, icerik('span', {}, b.bilgi), b.onem === 'kritik' ? el('span', { class: 'etiket vurgu' }, 'Kritik') : null))))
         : el('p', { class: 'soluk' }, 'Bu oturumda gizli bilgilerden hiçbiri ortaya çıkmadı.')),
     rapor.kacirilanlar.length ? el('section', { class: 'bolum' }, el('h2', {}, 'Kaçırdıkların'),
-      el('ul', { class: 'liste kacan' }, rapor.kacirilanlar.map((b) => el('li', {}, el('span', {}, b.bilgi, b.onem === 'kritik' ? el('span', { class: 'etiket uyari' }, 'Kritik') : null))))) : null,
+      el('ul', { class: 'liste kacan' }, rapor.kacirilanlar.map((b) => el('li', {}, el('span', {}, icerik('span', {}, b.bilgi), b.onem === 'kritik' ? el('span', { class: 'etiket uyari' }, 'Kritik') : null))))) : null,
 
     el('section', { class: 'bolum' }, el('h2', {}, 'Soru soru'),
       el('ol', { class: 'sorular' }, rapor.sorular.map((s) => el('li', { class: 'soru' },
         el('div', { class: 'soru-ust' }, el('b', {}, `Soru ${s.no}`),
           el('span', { class: 'etiket' + (s.tur === 'acik' ? ' vurgu' : '') }, s.tur === 'acik' ? 'Açık uçlu' : 'Kapalı'),
           s.yonlendirici && el('span', { class: 'etiket uyari' }, 'Yönlendirici')),
-        el('blockquote', {}, s.soru),
-        el('p', { class: 'cevap' }, `${rapor.senaryo.karakterAdi}: ${s.cevap}`),
-        s.not && el('p', {}, s.not),
-        s.dahaIyi && el('p', { class: 'oneri' }, el('b', {}, 'Şöyle sorabilirdin: '), s.dahaIyi),
+        icerik('blockquote', {}, s.soru),
+        icerik('p', { class: 'cevap' }, `${rapor.senaryo.karakterAdi}: ${s.cevap}`),
+        s.not && icerik('p', {}, s.not),
+        s.dahaIyi && el('p', { class: 'oneri' }, el('b', {}, 'Şöyle sorabilirdin: '), icerik('span', {}, s.dahaIyi)),
         (s.tur !== 'acik' || s.yonlendirici) && yenidenDene(s))))),
 
     el('section', { class: 'bolum' }, el('h2', {}, 'İşe yarayan soru kalıpları'),
-      el('ul', { class: 'liste duz' }, rapor.idealSorular.map((q) => el('li', {}, el('span', {}, q))))),
+      el('ul', { class: 'liste duz' }, rapor.idealSorular.map((q) => el('li', {}, icerik('span', {}, q))))),
 
     el('div', { class: 'dugmeler bolum' },
       el('button', { class: 'dugme ana', onclick: anaSayfa }, ornek ? 'Kendin dene' : 'Başka bir senaryo'),
@@ -526,7 +551,20 @@ function raporEkrani(rapor, { ornek = false } = {}) {
 // karakterin cevabını ve rapordaki puanı değiştirmez. Kurallar sahte modeldeki (src/cekirdek/model.js) ile aynı.
 const ACIK_SORU = /(^|\s)(ne|neler|nasıl|neden|niçin|hangi|kim|kimler|nerede|ne zaman)(\s|\?|$)|anlat|bahseder|açıklar/;
 const YONLENDIRICI_SORU = /değil mi|öyle değil|isteksiz|tembel|motivasyon|suç|yüzünden mi|fiyat(tan)? mı/;
+// İngilizce arayüzde (beta) aynı kontroller İngilizce kalıplarla yapılır (src/cekirdek/model.js sahte modeliyle aynı).
+const ACIK_SORU_EN = /(^|\s)(what|how|why|which|who|where|when)(\s|\?|$|')|tell me|describe|explain|walk me/;
+const YONLENDIRICI_SORU_EN = /isn't it|aren't they|don't you think|right\?|lazy|motivation|fault|because of|is it the price/;
 function soruBicimi(metin) {
+  if (DIL === 'en') {
+    const k = String(metin).toLowerCase();
+    return {
+      acik: ACIK_SORU_EN.test(k), yonlendirici: YONLENDIRICI_SORU_EN.test(k),
+      zaman: /\bwhen\b|date|week|day|month|yesterday|last (\d+|few|two|three)|before|ago|shift|hour/.test(k),
+      olcu: /how (many|much|often|long)|percent|%|rate|number|count|time it takes/.test(k),
+      ornek: /example|specific|concrete|last time|once|tell me about|walk me/.test(k),
+      coklu: (k.match(/\?/g) || []).length > 1,
+    };
+  }
   const k = String(metin).toLocaleLowerCase('tr');
   return {
     acik: ACIK_SORU.test(k), yonlendirici: YONLENDIRICI_SORU.test(k),
@@ -567,8 +605,8 @@ function yenidenDene(s) {
     if (sonra.acik && !sonra.yonlendirici) notlar.push('İyi bir soru. Gerçek oturumda bu soruyu, bir önceki cevabın ayrıntısına bağlayarak sor.');
     sonuc.append(
       el('div', { class: 'once-sonra iki' },
-        el('div', {}, el('b', {}, 'İlk soru'), el('q', {}, s.soru || ''), el('div', { class: 'etiketler' }, ...etiketler(once))),
-        el('div', {}, el('b', {}, 'İkinci soru'), el('q', {}, metin), el('div', { class: 'etiketler' }, ...etiketler(sonra)))),
+        el('div', {}, el('b', {}, 'İlk soru'), icerik('q', {}, s.soru || ''), el('div', { class: 'etiketler' }, ...etiketler(once))),
+        el('div', {}, el('b', {}, 'İkinci soru'), icerik('q', {}, metin), el('div', { class: 'etiketler' }, ...etiketler(sonra)))),
       el('p', { class: 'degisen' }, el('b', {}, 'Değişen davranış: '), degisenDavranis(once, sonra)),
       el('ul', { class: 'liste duz' }, notlar.map((n) => el('li', {}, el('span', {}, n)))),
       el('p', { class: 'soluk' }, 'Bu hızlı kontrol yalnızca sorunun biçimine bakar; karakterin cevabını ve puanını değiştirmez.'));
@@ -580,7 +618,7 @@ function yenidenDene(s) {
 
 async function ornekGoster(gecmiseYaz = true) {
   try {
-    durum.ornek ||= await istek('/ornek-oturum.json');
+    durum.ornek ||= await istek(DIL === 'en' ? '/ornek-oturum-en.json' : '/ornek-oturum.json');
     if (gecmiseYaz === true) history.pushState(null, '', '#ornek');
     raporEkrani(durum.ornek, { ornek: true });
   } catch (err) {
