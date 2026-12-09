@@ -16,16 +16,16 @@
   <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
-  <a class="atla" href="#icerik">İçeriğe geç</a>
+  <a data-i18n class="atla" href="#icerik">İçeriğe geç</a>
   <header class="ust">
     <div class="sarici ust-ic">
       <a class="marka" href="#" data-git="ana">
         <svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><path d="M5 6h16a4 4 0 0 1 4 4v7a4 4 0 0 1-4 4h-7l-6 5v-5H5z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M13 11.2a2.6 2.6 0 1 1 3.6 2.4c-.7.3-1 .8-1 1.5M15.6 17.9v.1" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
-        <span>Diyalog Atölyesi</span>
+        <span data-i18n>Diyalog Atölyesi</span>
       </a>
-      <nav aria-label="Bağlantılar">
+      <nav data-i18n-attr="aria-label" aria-label="Bağlantılar">
         <a href="https://ysfdurak.com/">ysfdurak.com</a>
-        <a href="https://github.com/ysfdurak/diyalog-atolyesi">Kaynak kod</a>
+        <a data-i18n href="https://github.com/ysfdurak/diyalog-atolyesi">Kaynak kod</a>
         <button type="button" class="dil-dugmesi" id="dil" lang="en" translate="no">English (beta)</button>
       </nav>
     </div>
@@ -33,20 +33,20 @@
 
   <main id="icerik" tabindex="-1">
     <div id="uygulama" class="sarici">
-      <p class="bekle">Yükleniyor…</p>
+      <p data-i18n class="bekle">Yükleniyor…</p>
     </div>
-    <noscript translate="no"><p class="sarici uyari">Diyalog Atölyesi'ni kullanmak için tarayıcında JavaScript açık olmalı.</p></noscript>
+    <noscript translate="no"><p data-i18n class="sarici uyari">Diyalog Atölyesi'ni kullanmak için tarayıcında JavaScript açık olmalı.</p></noscript>
   </main>
 
   <footer class="alt">
     <div class="sarici">
-      <p>Ticari olmayan bir portföy projesi · <a href="https://ysfdurak.com/">Yusuf Durak</a></p>
-      <p>Konuşmaların sunucuda saklanmaz; yalnızca anonim özet (senaryo, soru sayısı, skor) tutulur. Gelişimin bu tarayıcıda durur. Karakterler ve değerlendirme yapay zekâ ile üretilir, hata yapabilir. <a href="/gizlilik.html">Gizlilik ve veri</a></p>
+      <p><span data-i18n>Ticari olmayan bir portföy projesi ·</span> <a data-i18n href="https://ysfdurak.com/">Yusuf Durak</a></p>
+      <p><span data-i18n>Konuşmaların sunucuda saklanmaz; yalnızca anonim özet (senaryo, soru sayısı, skor) tutulur. Gelişimin bu tarayıcıda durur. Karakterler ve değerlendirme yapay zekâ ile üretilir, hata yapabilir.</span> <a data-i18n href="/gizlilik.html">Gizlilik ve veri</a></p>
     </div>
   </footer>
-  <!-- Çevirmen app.js'ten önce: dil seçimi ve sözlük (ortak araç: ysfdurak.com/araclar/ceviri) -->
-  <script src="/ceviri-en.js"></script>
-  <script src="/ceviri.js"></script>
+  <!-- Çeviri app.js'ten önce: katalog ve __() (anahtar tabanlı; ortak araç: ysfdurak.com/araclar/i18n) -->
+  <script src="/i18n-en.js"></script>
+  <script src="/i18n.js"></script>
   <script src="/app.js" type="module"></script>
   <script src="/olcum.js" defer></script>
 </body>

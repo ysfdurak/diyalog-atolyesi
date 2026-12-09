@@ -1,5 +1,5 @@
 """Diyalog İngilizce (beta) tarayıcı testi (sahte model, yapay zekâ çağrısı yok).
-?lang=en ile ana sayfa, bir oturum, rapor ve örnek rapor açılır; her ekranda ceviriEksik() boş olmalı ve görünen
+?lang=en ile ana sayfa, bir oturum, rapor ve örnek rapor açılır; her ekranda i18nEksik() boş olmalı ve görünen
 metinde Türkçe kalmamalı (kullanıcı ve sunucu içeriği translate="no" ile ayrılır; sahte model senaryo bilgisini
 Türkçe döndürebildiği için o alanlar sayılmaz). Ekran görüntüleri: docs/ekranlar/*-en.png (--ekran ile).
 Çalıştırma: python3 tests/tarayici/ingilizce_test.py [--ekran] [chrome-yolu]   (gerekenler: pip install playwright; Node.js)"""
@@ -35,7 +35,7 @@ TURKCE = re.compile(r'[çğışöüÇĞİŞÖÜ]')
 IZINLI = ('Diyalog Atölyesi', 'Türkçe')
 
 def denetle(pg, ekran):
-    eksik = pg.evaluate('window.ceviriEksik()')
+    eksik = pg.evaluate('window.i18nEksik()')
     ok(f'{ekran}: çevrilmemiş metin yok', not eksik, eksik[:5])
     kalan = [t for t in pg.evaluate(GORUNEN) if TURKCE.search(re.sub('|'.join(IZINLI), '', t))]
     ok(f'{ekran}: görünen metinde Türkçe yok', not kalan, kalan[:5])

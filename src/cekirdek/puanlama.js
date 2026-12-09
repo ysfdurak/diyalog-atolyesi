@@ -8,12 +8,13 @@
 //   Sonuç            → değerlendirici model, kök neden tahminini senaryodaki kök nedenle karşılaştırarak
 // Yani model soruları etiketler ve iki boyutu puanlar; toplamı ve diğer üç boyutu bu dosya hesaplar.
 
+import '../../server/i18n.js';
 export const BOYUTLAR = [
-  { anahtar: 'acik', ad: 'Açık uçlu soru', agirlik: 20, aciklama: 'Sorular "ne, nasıl, neler" ile mi açılıyor, yoksa evet/hayır mı?' },
-  { anahtar: 'derinlesme', ad: 'Derinleşme', agirlik: 20, aciklama: 'Alınan cevap bir sonraki soruda kullanılıyor mu?' },
-  { anahtar: 'varsayimsiz', ad: 'Varsayımsız soru', agirlik: 15, aciklama: 'Soru, cevabı ya da suçlamayı içinde taşımıyor mu?' },
-  { anahtar: 'kesif', ad: 'Bilgi keşfi', agirlik: 25, aciklama: 'Kritik bilgilerin kaçı ortaya çıktı?' },
-  { anahtar: 'sonuc', ad: 'Sonuç', agirlik: 20, aciklama: 'Kök neden tahmini doğru ve gerekçeli mi?' },
+  { anahtar: 'acik', ad: __n('Açık uçlu soru'), agirlik: 20, aciklama: __n('Sorular "ne, nasıl, neler" ile mi açılıyor, yoksa evet/hayır mı?') },
+  { anahtar: 'derinlesme', ad: __n('Derinleşme'), agirlik: 20, aciklama: __n('Alınan cevap bir sonraki soruda kullanılıyor mu?') },
+  { anahtar: 'varsayimsiz', ad: __n('Varsayımsız soru'), agirlik: 15, aciklama: __n('Soru, cevabı ya da suçlamayı içinde taşımıyor mu?') },
+  { anahtar: 'kesif', ad: __n('Bilgi keşfi'), agirlik: 25, aciklama: __n('Kritik bilgilerin kaçı ortaya çıktı?') },
+  { anahtar: 'sonuc', ad: __n('Sonuç'), agirlik: 20, aciklama: __n('Kök neden tahmini doğru ve gerekçeli mi?') },
 ];
 
 const sinirla = (n, alt, ust) => Math.min(ust, Math.max(alt, n));
@@ -68,13 +69,13 @@ export function puanla({ senaryo, acilanlar, degerlendirme, gecmis = [], tahmin 
   const kritikAcilan = kritikler.filter((b) => acilanlar.includes(b.id)).length;
 
   const puanlar = {
-    acik: { puan: n ? orandanPuana(acikSayisi / n) : 1, yorum: `${n} sorudan ${acikSayisi} tanesi açık uçluydu.` },
+    acik: { puan: n ? orandanPuana(acikSayisi / n) : 1, yorum: __('{0} sorudan {1} tanesi açık uçluydu.', [n, acikSayisi]) },
     derinlesme: degerlendirme.derinlesme,
     varsayimsiz: {
       puan: n ? orandanPuana((n - yonlendiriciSayisi) / n) : 1,
-      yorum: yonlendiriciSayisi ? `${n} sorudan ${yonlendiriciSayisi} tanesi yönlendiriciydi.` : 'Hiçbir soru cevabı içinde taşımıyordu.',
+      yorum: yonlendiriciSayisi ? __('{0} sorudan {1} tanesi yönlendiriciydi.', [n, yonlendiriciSayisi]) : __('Hiçbir soru cevabı içinde taşımıyordu.'),
     },
-    kesif: { puan: orandanPuana(kritikAcilan / kritikler.length), yorum: `${kritikler.length} kritik bilgiden ${kritikAcilan} tanesi ortaya çıktı.` },
+    kesif: { puan: orandanPuana(kritikAcilan / kritikler.length), yorum: __('{0} kritik bilgiden {1} tanesi ortaya çıktı.', [kritikler.length, kritikAcilan]) },
     sonuc: degerlendirme.sonuc,
   };
 
@@ -83,8 +84,8 @@ export function puanla({ senaryo, acilanlar, degerlendirme, gecmis = [], tahmin 
   const soru = (no, etiket) => ({ no, soru: gecmis[no - 1]?.soru ?? '', etiket });
   const sorular = degerlendirme.sorular;
   const dayanak = {
-    acik: (sorular.some((s) => s.tur !== 'acik') ? sorular.filter((s) => s.tur !== 'acik').map((s) => soru(s.no, 'kapalı')) : sorular.slice(0, 2).map((s) => soru(s.no, 'açık uçlu'))).slice(0, 3),
-    varsayimsiz: sorular.filter((s) => s.yonlendirici).map((s) => soru(s.no, 'yönlendirici')).slice(0, 3),
+    acik: (sorular.some((s) => s.tur !== 'acik') ? sorular.filter((s) => s.tur !== 'acik').map((s) => soru(s.no, __('kapalı'))) : sorular.slice(0, 2).map((s) => soru(s.no, __('açık uçlu')))).slice(0, 3),
+    varsayimsiz: sorular.filter((s) => s.yonlendirici).map((s) => soru(s.no, __('yönlendirici'))).slice(0, 3),
     kesif: [],
     derinlesme: (degerlendirme.derinlesme.dayanak || []).map((no) => soru(no, '')),
     sonuc: degerlendirme.sonuc.dayanak && String(tahmin).toLocaleLowerCase('tr').includes(degerlendirme.sonuc.dayanak.toLocaleLowerCase('tr'))
