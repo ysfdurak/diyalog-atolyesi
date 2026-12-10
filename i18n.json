@@ -1,12 +1,22 @@
 {
- "sozluk": "web/ceviri-en.js",
  "kaynaklar": [
   "web/app.js",
-  "web/index.html",
   "server/app.js",
   "src/cekirdek/oturum.js",
   "src/cekirdek/puanlama.js"
  ],
+ "sunucu_kaynaklar": [
+  "server/app.js",
+  "src/cekirdek/oturum.js",
+  "src/cekirdek/puanlama.js"
+ ],
+ "html": [
+  "web/index.html"
+ ],
+ "css": [
+  "web/*.css"
+ ],
+ "katalog": "web/i18n-en.js",
  "dokunma": [
   "Allow",
   "Anthropic API anahtarı reddedildi. Canlı oturumlar kapalı. Sunucuda ~/diyalog-atolyesi/.env içindeki ANTHROPIC_API_KEY değerini kontrol et.",
@@ -27,5 +37,17 @@
   "mesaj {0}{1}",
   "nesne değil"
  ],
- "dokunma_desen": []
+ "dokunma_desen": [],
+ "turkce_izin": [
+  "Diyalog Atölyesi",
+  "Türkçe"
+ ],
+ "harici_json": [
+  "senaryolar/*.json"
+ ],
+ "harici_json_alanlar": [
+  "alan",
+  "yetkinlik",
+  "sektor"
+ ]
 }

@@ -1,5 +1,6 @@
 // HTTP katmanı: web kapısı (/api), MCP kapısı (/mcp) ve arayüz dosyaları.
 // Kural içermez; kimliği (ziyaretçi özeti) belirler, isteği çekirdeğe iletir, hatayı HTTP'ye çevirir.
+import { dilleCalistir } from './i18n.js';
 import { createHash, timingSafeEqual } from 'node:crypto';
 import { readFileSync, readdirSync } from 'node:fs';
 import { extname, join } from 'node:path';
@@ -25,8 +26,8 @@ export const istanbulGunu = (zaman = Date.now()) => new Intl.DateTimeFormat('en-
 // Model kredi ya da yetki hatası verince canlı oturumlar kapanır; bu süre dolunca bir sonraki ziyaretçiyle yeniden denenir.
 const YENIDEN_DENEME_MS = 30 * 60_000;
 const KAPALI_MESAJI = {
-  kredi: 'Canlı oturumlar geçici olarak kapalı: yapay zekâ kullanım kredisi tükendi. Site sahibine haber verildi. Bu arada örnek oturumu inceleyebilirsin.',
-  yetki: 'Canlı oturumlar geçici olarak kapalı: yapay zekâ servisine bağlanılamıyor. Site sahibine haber verildi. Bu arada örnek oturumu inceleyebilirsin.',
+  kredi: __n('Canlı oturumlar geçici olarak kapalı: yapay zekâ kullanım kredisi tükendi. Site sahibine haber verildi. Bu arada örnek oturumu inceleyebilirsin.'),
+  yetki: __n('Canlı oturumlar geçici olarak kapalı: yapay zekâ servisine bağlanılamıyor. Site sahibine haber verildi. Bu arada örnek oturumu inceleyebilirsin.'),
 };
 
 export function createApp({ config, store, model: hamModel, bildirim = { gonder: () => false }, log = () => {}, simdi = Date.now, varyantSec }) {
@@ -123,8 +124,8 @@ export function createApp({ config, store, model: hamModel, bildirim = { gonder:
       return store.hakDus(gun, [{ anahtar: 'mcp', sinir: config.mcpGunluk, mesaj: 'Bugünkü MCP oturum hakkı doldu. Yarın tekrar dene.' }]);
     }
     const sonuc = store.hakDus(gun, [
-      { anahtar: 'z:' + ziyaretci, sinir: config.ziyaretciGunluk, mesaj: `Bugünkü ${config.ziyaretciGunluk} oturum hakkını kullandın. Yarın yeni senaryolarla devam edebilirsin.` },
-      { anahtar: 'site', sinir: config.siteGunluk, mesaj: 'Bugün için site genelindeki oturum hakkı doldu. Yarın tekrar dene; bu arada örnek oturumu inceleyebilirsin.' },
+      { anahtar: 'z:' + ziyaretci, sinir: config.ziyaretciGunluk, mesaj: __('Bugünkü {0} oturum hakkını kullandın. Yarın yeni senaryolarla devam edebilirsin.', [config.ziyaretciGunluk]) },
+      { anahtar: 'site', sinir: config.siteGunluk, mesaj: __('Bugün için site genelindeki oturum hakkı doldu. Yarın tekrar dene; bu arada örnek oturumu inceleyebilirsin.') },
     ]);
     if (sonuc.anahtar === 'site') bildirim.gonder('site-tavani', `Bugünkü site tavanı (${config.siteGunluk} oturum) doldu; yeni ziyaretçiler yarına kadar oturum açamıyor. Sık oluyorsa .env içinde SITE_GUNLUK_OTURUM değerini yükselt.`);
     return sonuc;
@@ -174,7 +175,7 @@ export function createApp({ config, store, model: hamModel, bildirim = { gonder:
 
   function readJson(req) {
     return new Promise((resolve, reject) => {
-      const buyuk = () => new KuralHatasi('İstek çok büyük.', { durum: 413 });
+      const buyuk = () => new KuralHatasi(__('İstek çok büyük.'), { durum: 413 });
       // Beyan edilen boyut sınırı aşıyorsa gövde hiç okunmaz: yanıt 413 olur, bağlantı yanıttan sonra kapanır.
       if (Number(req.headers['content-length']) > GOVDE_SINIRI) {
         req.resume();
@@ -204,7 +205,7 @@ export function createApp({ config, store, model: hamModel, bildirim = { gonder:
           if (!veri || typeof veri !== 'object') throw new Error('nesne değil');
           resolve(veri);
         } catch {
-          reject(new KuralHatasi('İstek gövdesi geçerli JSON olmalı.'));
+          reject(new KuralHatasi(__('İstek gövdesi geçerli JSON olmalı.')));
         }
       });
       req.on('error', reject);
@@ -228,18 +229,18 @@ export function createApp({ config, store, model: hamModel, bildirim = { gonder:
   async function api(req, res, path) {
     const yuk = yukTestiMi(req);
     const kim = yuk ? YUK : ziyaretci(req);
-    if (!yuk && !hizSiniri(kim)) return json(res, 429, { hata: 'Çok hızlı istek gönderiyorsun. Bir dakika sonra tekrar dene.' });
+    if (!yuk && !hizSiniri(kim)) return json(res, 429, { hata: __('Çok hızlı istek gönderiyorsun. Bir dakika sonra tekrar dene.') });
     // Arayüz dili: "?dil=en" (durum) ya da gövdede "dil" (oturum). Başka her değer Türkçe sayılır.
     if (path === '/api/durum' && req.method === 'GET') return json(res, 200, durum(kim, new URL(req.url, 'http://x').searchParams.get('dil')));
-    if (req.method !== 'POST') return json(res, 405, { hata: 'Yöntem desteklenmiyor.' });
+    if (req.method !== 'POST') return json(res, 405, { hata: __('Yöntem desteklenmiyor.') });
     // Yazma istekleri yalnızca uygulamanın kendi sayfasından kabul edilir (başka sitelerin ziyaretçi adına oturum açmasını önler).
     const origin = req.headers.origin;
-    if (origin && origin !== new URL(config.appUrl).origin) return json(res, 403, { hata: 'İstek kaynağı reddedildi.' });
+    if (origin && origin !== new URL(config.appUrl).origin) return json(res, 403, { hata: __('İstek kaynağı reddedildi.') });
     const govde = await readJson(req);
     if (path === '/api/oturum') return json(res, 200, servis.baslat({ senaryoId: govde.senaryoId, kanal: 'web', ziyaretci: kim, oynananlar: govde.oynananVaryantlar, dil: govde.dil }));
     if (path === '/api/oturum/soru') return json(res, 200, await servis.soruSor({ oturumId: govde.oturumId, soru: govde.soru }));
     if (path === '/api/oturum/degerlendir') return json(res, 200, await servis.degerlendir({ oturumId: govde.oturumId, tahmin: govde.tahmin }));
-    return json(res, 404, { hata: 'Bulunamadı.' });
+    return json(res, 404, { hata: __('Bulunamadı.') });
   }
 
   /** /mcp kimliği: "Authorization: Bearer <anahtar>" ya da adresin sonunda /mcp/<anahtar>. */
@@ -259,7 +260,7 @@ export function createApp({ config, store, model: hamModel, bildirim = { gonder:
       path = decodeURIComponent(adres.pathname);
       surum = adres.searchParams.get('v');
     } catch {
-      return json(res, 400, { hata: 'Geçersiz adres.' });
+      return json(res, 400, { hata: __('Geçersiz adres.') });
     }
     try {
       if (path === '/healthz') return json(res, 200, { ok: true });
@@ -270,16 +271,16 @@ export function createApp({ config, store, model: hamModel, bildirim = { gonder:
         // Durumsuz (stateless) çalışır: yalnızca POST.
         if (req.method !== 'POST') {
           res.setHeader('Allow', 'POST');
-          return json(res, 405, { hata: 'Yöntem desteklenmiyor.' });
+          return json(res, 405, { hata: __('Yöntem desteklenmiyor.') });
         }
         return await mcp.handle(req, res, await readJson(req));
       }
 
       if (path.startsWith('/api/')) return await api(req, res, path);
 
-      if (req.method !== 'GET' && req.method !== 'HEAD') return json(res, 405, { hata: 'Yöntem desteklenmiyor.' });
+      if (req.method !== 'GET' && req.method !== 'HEAD') return json(res, 405, { hata: __('Yöntem desteklenmiyor.') });
       const dosya = dosyalar.get(path === '/' ? '/index.html' : path);
-      if (!dosya) return json(res, 404, { hata: 'Bulunamadı.' });
+      if (!dosya) return json(res, 404, { hata: __('Bulunamadı.') });
       res.statusCode = 200;
       res.setHeader('Content-Type', dosya.tur);
       // HTML her seferinde doğrulanır; parmak izi tutan istek bir yıl, izsiz istek 5 dakika önbellekte kalır.
@@ -295,10 +296,10 @@ export function createApp({ config, store, model: hamModel, bildirim = { gonder:
       if (err instanceof ModelHatasi && KAPALI_MESAJI[err.kod]) return json(res, 503, { hata: err.message, kod: 'kapali' });
       if (err instanceof ModelHatasi) {
         log(`Model hatası: ${err.message}`);
-        return json(res, 502, { hata: 'Yapay zekâ servisi şu an cevap vermiyor. Birkaç saniye sonra tekrar dene; soru hakkın düşmedi.', kod: 'model' });
+        return json(res, 502, { hata: __('Yapay zekâ servisi şu an cevap vermiyor. Birkaç saniye sonra tekrar dene; soru hakkın düşmedi.'), kod: 'model' });
       }
       log(`Beklenmeyen hata: ${err?.stack || err}`);
-      return json(res, 500, { hata: 'İstek işlenemedi.' });
+      return json(res, 500, { hata: __('İstek işlenemedi.') });
     }
   }
 
@@ -309,5 +310,7 @@ export function createApp({ config, store, model: hamModel, bildirim = { gonder:
     for (const [kim, k] of istekler) if (simdi() - k.baslangic > 60_000) istekler.delete(kim);
   }
 
-  return { handle, bakim, servis, krediKontrol };
+  // İstek dili: arayüz İngilizcede X-Dil: en gönderir; yazma isteği Türkçe çalışır, ileti ekranda __d() ile çevrilir.
+  // Oturum yanıtının senaryo ve yapay zekâ dili ayrıca gövdedeki "dil" alanıyla seçilir (değişmedi).
+  return { handle: (req, res) => dilleCalistir(req, () => handle(req, res)), bakim, servis, krediKontrol };
 }

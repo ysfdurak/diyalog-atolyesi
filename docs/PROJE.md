@@ -129,6 +129,21 @@ Ortak altyapı (VPS, Docker, ortak Caddy, Cloudflare) site deposunda anlatılır
 - Aynı anda en çok 500 açık oturum (`AZAMI_ACIK_OTURUM`); canlı demoda günlük 30 oturum hakkı yüzünden bu sınıra hiç gelinmez. Kurum kurulumunda yükseltilirse bellek de yükseltilmeli (SUNUCU_KURULUMU.md → Kapasite).
 - Sonraki büyük adım: zor konuşma modu (geri bildirim, görev devri, çatışma, davranışsal liderlik), o da varyantlı. Ardından vaka sayfası ve Aday Atölyesi köprüsü.
 
+## 8c. İngilizce sürüm: anahtar tabanlı çeviri (Aralık 2026)
+
+Arayüz metni `__('Türkçe metin', [değer])`; İngilizcesi `web/i18n-en.js` (gerekçe ve araçlar: ysfdurak.com
+`araclar/i18n/README.md`). Diyalog'da iki ayrı dil yolu var ve ikisi de korunur:
+
+| Ne | Dil nereden |
+|---|---|
+| Arayüz metni, sunucu iletisi | `__()`; sunucuda istek dili `X-Dil` başlığı (`AsyncLocalStorage`), yazma isteği Türkçe, ekranda `__d()` |
+| Senaryo içeriği ve yapay zekâ cevabı | oturum gövdesindeki `dil` alanı; `senaryolar-en/ozet.json`, İngilizce istem (değişmedi) |
+| Senaryonun alan, yetkinlik, sektör adı | veri değeri: `i18n.json` `harici_json` + `harici_json_alanlar`; katalogda karşılığı zorunlu |
+| Site sahibine bildirim, MCP iletisi | bilerek Türkçe (`__()` ile sarılmaz) |
+
+**Ders:** Sunucu ve kullanıcı içeriği zaten `icerik()` (translate="no") ile ayrıldığı için geçiş en kolay olan proje bu
+oldu: içerik ile arayüz metnini baştan ayırmak çeviri yöntemini değiştirmeyi ucuzlatır.
+
 ## 9. Mülakat soruları
 
 Ayrıntılı kart: [MULAKAT.md](MULAKAT.md). Bu oturumdan eklenenler:
@@ -211,3 +226,4 @@ Aynı kök nedeni ikinci kez bulmak beceri değil hatırlamadır; sayılırsa sk
 | 2026-11-17 | Varyant sistemi; üç yeni senaryo; PolyForm Shield lisansı; canlı yayın |
 | 2026-11-16 | Kredi biterse kapanma ve ntfy bildirimi; tek komutla sunucu kurulumu |
 | 2026-11-15 | V1: soru modu, 3 senaryo, web + MCP |
+| 9 Aralık 2026 | İngilizce sürüm anahtar tabanlı çeviriye geçti (`__()` + katalog, sunucuda istek dili); İngilizce tarayıcı testi CI'a girdi; bkz. 8c |

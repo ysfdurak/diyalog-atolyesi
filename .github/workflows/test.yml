@@ -24,7 +24,7 @@ jobs:
       - name: Testler (yapay zekâ çağrısı yok, sahte model)
         run: npm test
       - name: İngilizce arayüz çevirisi tam mı (ortak çevirmen denetimi)
-        run: python3 tools/ceviri/ceviri_kontrol.py
+        run: python3 tools/i18n/i18n_kontrol.py
       - uses: actions/setup-python@v7
         with:
           python-version: '3.12'
@@ -32,3 +32,5 @@ jobs:
         run: pip install playwright==1.*
       - name: Tarayıcı duman testi (sahte model, Chrome)
         run: python3 tests/tarayici/duman_test.py "$(which google-chrome)"
+      - name: İngilizce tarayıcı testi (sahte model; i18nEksik ve görünen metinde Türkçe)
+        run: python3 tests/tarayici/ingilizce_test.py "$(which google-chrome)"

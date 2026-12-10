@@ -47,9 +47,10 @@ The English interface is in **beta**: use the **English (beta)** button at the t
 
 Nasıl çalışır:
 
-- **Arayüz metinleri** kaynakta Türkçe yazılıdır. Ekrana gelirken `web/ceviri-en.js` sözlüğüyle çevrilirler. Çevirmen ortak bir araçtır: `ysfdurak.com/araclar/ceviri`. Projedeki kopyayı elle değiştirme; `esitle.sh` ile güncelle.
-- **Eksik çeviri denetimi:** `python3 tools/ceviri/ceviri_kontrol.py`. CI de çalıştırır.
-  - Yalnız site sahibine giden bildirimler ve MCP iletileri bilerek Türkçe kalır; `ceviri.json` → `dokunma` listesinde durur.
+- **Arayüz metinleri** anahtar tabanlı çeviriyle: kodda `__('Türkçe metin', [değer])`, İngilizcesi `web/i18n-en.js`. Ortak araç `ysfdurak.com/araclar/i18n`; `web/i18n.js` ve `server/i18n-sunucu.mjs` kopyalarını elle değiştirme, `esitle.sh` ile güncelle.
+- **Sunucu iletileri:** `server/i18n.js` aynı kataloğu kullanır; istek dili `X-Dil` başlığından (`AsyncLocalStorage`). Yazma istekleri Türkçe çalışır, ileti ekranda `__d()` ile çevrilir. Senaryo alan, yetkinlik ve sektör adları veri değeridir (`i18n.json` `harici_json`).
+- **Eksik çeviri denetimi:** `python3 tools/i18n/i18n_kontrol.py`. CI de çalıştırır.
+  - Yalnız site sahibine giden bildirimler ve MCP iletileri bilerek Türkçe kalır (`__()` ile sarılmaz).
 - **Senaryolar:** 163 senaryonun başlık, açılış, rol, karakter rolü ve ilk sözü `senaryolar-en/ozet.json` dosyasındadır. Senaryo dosyaları değişmez. Yeni senaryo eklenince İngilizcesi de bu dosyaya yazılır; yazılmazsa `npm test` kırmızıya düşer.
 - **Yapay zekâ:** İngilizce oturumda karakter İngilizce konuşur.
   - Değerlendirici raporu İngilizce yazar.

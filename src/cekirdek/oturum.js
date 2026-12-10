@@ -4,6 +4,7 @@
 //
 // Oturumlar bellekte tutulur ve kısa ömürlüdür. Konuşma metni hiçbir yere kaydedilmez;
 // oturum bitince yalnızca anonim özet (senaryo, soru sayısı, skor) istatistik için yazılır.
+import '../../server/i18n.js';
 import { randomBytes, randomInt } from 'node:crypto';
 import { degerlendirmeyiDuzelt, puanla } from './puanlama.js';
 import { herkeseAcik, varyantCozumle } from './senaryolar.js';
@@ -75,14 +76,14 @@ export function oturumServisi({ senaryolar, ingilizce = {}, model, limit, kaydet
   function bul(id) {
     const o = oturumlar.get(String(id || ''));
     if (!o || o.sonIslem < simdi() - OTURUM_OMRU_MS) {
-      throw new KuralHatasi('Oturum bulunamadı ya da süresi doldu. Yeni bir oturum başlat.', { durum: 404, kod: 'oturum-yok' });
+      throw new KuralHatasi(__('Oturum bulunamadı ya da süresi doldu. Yeni bir oturum başlat.'), { durum: 404, kod: 'oturum-yok' });
     }
     return o;
   }
 
   /** Aynı oturumda iki istek aynı anda işlenmez (çift tıklama, yinelenen istek). */
   async function kilitle(o, is) {
-    if (o.mesgul) throw new KuralHatasi('Önceki istek hâlâ işleniyor.', { durum: 409, kod: 'mesgul' });
+    if (o.mesgul) throw new KuralHatasi(__('Önceki istek hâlâ işleniyor.'), { durum: 409, kod: 'mesgul' });
     o.mesgul = true;
     try {
       return await is();
@@ -106,10 +107,10 @@ export function oturumServisi({ senaryolar, ingilizce = {}, model, limit, kaydet
      */
     baslat({ senaryoId, kanal = 'web', ziyaretci = '', oynananlar = [], dil }) {
       const senaryo = senaryolar.get(String(senaryoId || ''));
-      if (!senaryo) throw new KuralHatasi('Böyle bir senaryo yok.', { durum: 404, kod: 'senaryo-yok' });
+      if (!senaryo) throw new KuralHatasi(__('Böyle bir senaryo yok.'), { durum: 404, kod: 'senaryo-yok' });
       supur();
       if (acikSayisi() >= azamiAcik) {
-        throw new KuralHatasi('Şu an çok fazla açık oturum var. Birkaç dakika sonra tekrar dene.', { durum: 503, kod: 'yogun' });
+        throw new KuralHatasi(__('Şu an çok fazla açık oturum var. Birkaç dakika sonra tekrar dene.'), { durum: 503, kod: 'yogun' });
       }
       const hak = limit(kanal, ziyaretci);
       if (!hak.izin) throw new KuralHatasi(hak.mesaj, { durum: 429, kod: 'limit' });
@@ -130,11 +131,11 @@ export function oturumServisi({ senaryolar, ingilizce = {}, model, limit, kaydet
     soruSor({ oturumId, soru }) {
       const o = bul(oturumId);
       return kilitle(o, async () => {
-        if (o.durum !== 'soru') throw new KuralHatasi('Bu oturumda soru aşaması bitti.', { kod: 'asama' });
+        if (o.durum !== 'soru') throw new KuralHatasi(__('Bu oturumda soru aşaması bitti.'), { kod: 'asama' });
         const metin = temizle(soru, SORU_UZUNLUGU);
-        if (!metin) throw new KuralHatasi('Soru boş olamaz.');
-        if (metin.length > SORU_UZUNLUGU) throw new KuralHatasi(`Soru en fazla ${SORU_UZUNLUGU} karakter olabilir.`);
-        if (o.gecmis.length >= o.senaryo.soru_hakki) throw new KuralHatasi('Soru hakkın bitti. Kök neden tahminini yaz.', { kod: 'hak-bitti' });
+        if (!metin) throw new KuralHatasi(__('Soru boş olamaz.'));
+        if (metin.length > SORU_UZUNLUGU) throw new KuralHatasi(__('Soru en fazla {0} karakter olabilir.', [SORU_UZUNLUGU]));
+        if (o.gecmis.length >= o.senaryo.soru_hakki) throw new KuralHatasi(__('Soru hakkın bitti. Kök neden tahminini yaz.'), { kod: 'hak-bitti' });
 
         const yanit = await model.karakter({ senaryo: o.senaryo, gecmis: o.gecmis, soru: metin, acilanlar: o.acilanlar, dil: o.dil });
         const cevap = temizle(yanit?.cevap, 800) || '…';
@@ -154,9 +155,9 @@ export function oturumServisi({ senaryolar, ingilizce = {}, model, limit, kaydet
       const o = bul(oturumId);
       return kilitle(o, async () => {
         if (o.rapor) return o.rapor;
-        if (!o.gecmis.length) throw new KuralHatasi('Değerlendirme için en az bir soru sormalısın.');
+        if (!o.gecmis.length) throw new KuralHatasi(__('Değerlendirme için en az bir soru sormalısın.'));
         const metin = temizle(tahmin, TAHMIN_UZUNLUGU);
-        if (metin.length > TAHMIN_UZUNLUGU) throw new KuralHatasi(`Tahmin en fazla ${TAHMIN_UZUNLUGU} karakter olabilir.`);
+        if (metin.length > TAHMIN_UZUNLUGU) throw new KuralHatasi(__('Tahmin en fazla {0} karakter olabilir.', [TAHMIN_UZUNLUGU]));
 
         const ham = await model.degerlendir({ senaryo: o.senaryo, gecmis: o.gecmis, acilanlar: o.acilanlar, tahmin: metin, dil: o.dil });
         const degerlendirme = degerlendirmeyiDuzelt(ham, o.gecmis.length);
