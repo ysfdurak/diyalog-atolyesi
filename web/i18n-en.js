@@ -123,6 +123,7 @@ window.I18N_EN = {
  "Soru hakkın bitti. Şimdi öğrendiklerini birleştir.": "You're out of questions. Now put together what you learned.",
  "Soru hâlâ bir varsayım taşıyor (ör. \"değil mi\", \"motivasyon\", \"suç\"). Nedeni sen söyleme, ona sor.": "The question still carries an assumption (e.g. \"isn't it\", \"motivation\", \"fault\"). Don't supply the reason yourself; ask them.",
  "Soru soru": "Question by question",
+ "Soru {0} / {1}": "Question {0} / {1}",
  "Soru {0}": "Question {0}",
  "Soru {0} için yeni soru": "New question for question {0}",
  "Soru, cevabı ya da suçlamayı içinde taşımıyor mu?": "Is the question free of a built-in answer or blame?",

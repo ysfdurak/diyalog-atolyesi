@@ -358,7 +358,7 @@ function oturumEkrani() {
   const formAlani = el('div');
   const sayaciCiz = () => {
     const sorulan = sn.soruHakki - o.kalan;
-    sayacMetni.textContent = o.asama === 'soru' ? `Soru ${Math.min(sorulan + 1, sn.soruHakki)} / ${sn.soruHakki}` : __('{0} soru sordun', [sorulan]);
+    sayacMetni.textContent = o.asama === 'soru' ? __('Soru {0} / {1}', [Math.min(sorulan + 1, sn.soruHakki), sn.soruHakki]) : __('{0} soru sordun', [sorulan]);
     haklar.replaceChildren(...Array.from({ length: sn.soruHakki }, (_, i) => el('i', { class: i < sorulan ? 'kullanildi' : '' })));
   };
 
