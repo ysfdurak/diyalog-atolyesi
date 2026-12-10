@@ -32,6 +32,8 @@ GORUNEN = """() => {
   return out;
 }"""
 TURKCE = re.compile(r'[çğışöüÇĞİŞÖÜ]')
+# Türkçe harfsiz Türkçe kelime de aranır ("gece", "oturum"): ortak yardımcı, katalogdaki Türkçe kelime kümesiyle karşılaştırır
+GORUNEN_TR = open(os.path.join(REPO, 'tools', 'i18n', 'gorunen_turkce.js'), encoding='utf-8').read()
 IZINLI = ('Diyalog Atölyesi', 'Türkçe')
 
 def denetle(pg, ekran):
@@ -39,6 +41,8 @@ def denetle(pg, ekran):
     ok(f'{ekran}: çevrilmemiş metin yok', not eksik, eksik[:5])
     kalan = [t for t in pg.evaluate(GORUNEN) if TURKCE.search(re.sub('|'.join(IZINLI), '', t))]
     ok(f'{ekran}: görünen metinde Türkçe yok', not kalan, kalan[:5])
+    kelime = pg.evaluate(GORUNEN_TR, {'izin': list(IZINLI)})
+    ok(f'{ekran}: Türkçe harfsiz Türkçe kelime yok', not kelime, kelime[:8])
     # Nitelikler: metin kutusu ipucu ve erişilebilirlik etiketleri de İngilizce olmalı (çevirmen hatası, Aralık 2026)
     nit = pg.evaluate("""() => [...document.querySelectorAll('[placeholder],[aria-label],[title]')]
       .filter((e) => !e.closest('[translate="no"]')).flatMap((e) => ['placeholder', 'aria-label', 'title'].map((n) => e.getAttribute(n)).filter(Boolean))""")
