@@ -1,7 +1,7 @@
 // Model katmanı: çekirdeğin geri kalanı yalnızca iki fonksiyon görür.
 //   model.karakter({ senaryo, gecmis, soru, acilanlar, dil })   → { cevap, acilan: [kimlik] }
 //   model.degerlendir({ senaryo, gecmis, acilanlar, tahmin, dil }) → ham değerlendirme (puanlama.js düzeltir)
-// dil: 'tr' (varsayılan) ya da 'en' (İngilizce beta: karakter İngilizce konuşur, rapor İngilizce yazılır).
+// dil: 'tr' (varsayılan) ya da 'en' (İngilizce: karakter İngilizce konuşur, rapor İngilizce yazılır).
 // İki uygulama var: Anthropic API (yayın) ve sahte model (testler ve anahtarsız yerel deneme).
 import { DEGERLENDIRICI_ARACI, DEGERLENDIRICI_ARACI_EN, DEGERLENDIRICI_ARACI_EN_TAM, DEGERLENDIRICI_ISTEMI, DEGERLENDIRICI_ISTEMI_EN, DEGERLENDIRICI_ISTEMI_EN_TAM, degerlendirmeMesaji, karakterAraci, karakterIstemi } from './istemler.js';
 

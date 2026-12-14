@@ -11,7 +11,7 @@ const ozet = (v) => createHash('sha256').update(typeof v === 'string' ? v : JSON
 /** İstem + araç + rubrik özeti (modelden bağımsız). */
 export const ICERIK_OZETI = ozet([DEGERLENDIRICI_ISTEMI, DEGERLENDIRICI_ARACI, BOYUTLAR.map((b) => [b.anahtar, b.agirlik])]);
 
-/** İngilizce değerlendiricinin özeti (beta; uzman setiyle doğrulanmadı, surum.json'a bağlı değil). */
+/** İngilizce değerlendiricinin özeti (uzman setiyle doğrulanmadı, surum.json'a bağlı değil). */
 export const ICERIK_OZETI_EN = ozet([DEGERLENDIRICI_ISTEMI_EN, DEGERLENDIRICI_ARACI_EN, BOYUTLAR.map((b) => [b.anahtar, b.agirlik])]);
 
 /** Tam İngilizce senaryonun değerlendirici özeti (çeviri istemeyen istem). */

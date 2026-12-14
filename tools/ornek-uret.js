@@ -22,7 +22,7 @@ const ADIMLAR = [
 ];
 const TAHMIN = 'Yeni adresleme düzeni gece ekibine eğitim verilmeden devreye girmiş; geçici personel sürekli değiştiği için öğrenen de kalmıyor.';
 
-// İngilizce örnek (beta): aynı oturumun çevirisi. Kök neden, bilgiler ve ideal sorular değerlendiricinin "cevir"
+// İngilizce örnek: aynı oturumun çevirisi. Kök neden, bilgiler ve ideal sorular değerlendiricinin "cevir"
 // alanından gelir (gerçek İngilizce oturumda olduğu gibi).
 const ADIMLAR_EN = [
   { soru: 'Has the team been working half-heartedly lately?', cevap: "There's some tiredness, of course; night work isn't easy.",

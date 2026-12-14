@@ -82,7 +82,7 @@ test('web: arayüz dosyaları parmak iziyle bağlanır ve uzun önbelleğe alın
   assert.equal((await fetch(`${taban}/styles.css`)).headers.get('cache-control'), 'public, max-age=300');
 });
 
-test('web: İngilizce (beta) durum ve oturum İngilizce senaryo alanlarını verir', async () => {
+test('web: İngilizce durum ve oturum İngilizce senaryo alanlarını verir', async () => {
   const { taban, post } = await baslat();
   const tr = (await (await fetch(taban + '/api/durum')).json()).senaryolar.find((x) => x.id === 'musteri-sozlesme');
   const en = (await (await fetch(taban + '/api/durum?dil=en')).json()).senaryolar.find((x) => x.id === 'musteri-sozlesme');

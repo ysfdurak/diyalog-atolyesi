@@ -29,10 +29,10 @@ const icerik = (etiket, ozellikler, ...cocuklar) => el(etiket, { ...ozellikler, 
 
 const durum = { sunucu: null, oturum: null, rapor: null, ornek: null };
 
-// Dil düğmesi: Türkçedeyken İngilizceye (beta), İngilizcedeyken Türkçeye geçer. Yarım oturum varsa önce sorar.
+// Dil düğmesi: Türkçedeyken İngilizceye, İngilizcedeyken Türkçeye geçer. Yarım oturum varsa önce sorar.
 const dilDugmesi = document.getElementById('dil');
 if (dilDugmesi) {
-  dilDugmesi.textContent = DIL === 'en' ? 'Türkçe' : 'English (beta)';
+  dilDugmesi.textContent = DIL === 'en' ? 'Türkçe' : 'English';
   dilDugmesi.lang = DIL === 'en' ? 'tr' : 'en';
   dilDugmesi.addEventListener('click', () => {
     if (durum.oturum?.mesajlar.length && !confirm(__('Oturumdan çıkarsan bu oturum hakkın geri gelmez. Çıkılsın mı?'))) return;
@@ -578,7 +578,7 @@ function yaklasimBolumu(rapor) {
 // karakterin cevabını ve rapordaki puanı değiştirmez. Kurallar sahte modeldeki (src/cekirdek/model.js) ile aynı.
 const ACIK_SORU = /(^|\s)(ne|neler|nasıl|neden|niçin|hangi|kim|kimler|nerede|ne zaman)(\s|\?|$)|anlat|bahseder|açıklar/;
 const YONLENDIRICI_SORU = /değil mi|öyle değil|isteksiz|tembel|motivasyon|suç|yüzünden mi|fiyat(tan)? mı/;
-// İngilizce arayüzde (beta) aynı kontroller İngilizce kalıplarla yapılır (src/cekirdek/model.js sahte modeliyle aynı).
+// İngilizce arayüzde aynı kontroller İngilizce kalıplarla yapılır (src/cekirdek/model.js sahte modeliyle aynı).
 const ACIK_SORU_EN = /(^|\s)(what|how|why|which|who|where|when)(\s|\?|$|')|tell me|describe|explain|walk me/;
 const YONLENDIRICI_SORU_EN = /isn't it|aren't they|don't you think|right\?|lazy|motivation|fault|because of|is it the price/;
 function soruBicimi(metin) {
