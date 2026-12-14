@@ -1,0 +1,211 @@
+{
+  "id": "ayrilmayi-dusunen",
+  "baslik": "İyi anlaştığın çalışan neden ayrılmayı düşünüyor?",
+  "yetkinlik": "soru-sorma",
+  "mod": "soru",
+  "zorluk": 2,
+  "alan": "Ekip yönetimi",
+  "sure_dk": 7,
+  "acilis": "Ekibin en deneyimli toplayıcısı Selin, İK'ya ayrılmayı düşündüğünü söylemiş. Seninle arasının iyi olduğunu, sorunun sen olmadığını da eklemiş. Bu hafta onunla baş başa konuşuyorsun.",
+  "rolun": "Vardiya amirisin. Amacın onu kalmaya ikna etmek değil, ayrılma düşüncesinin gerçek nedenini anlamak.",
+  "karakter": {
+    "ad": "Selin",
+    "rol": "Kıdemli toplayıcı",
+    "tavir": "Kibar ve mesafeli; \"sizinle bir sorunum yok\" diyerek konuşmayı kısa kesmek istiyor. Günlük işi somut sorulunca açılıyor.",
+    "ilk_soz": "Sizinle bir derdim yok, gerçekten. Sadece artık başka bir yer düşünüyorum."
+  },
+  "yaniltici_ipuclari": [
+    "Daha yüksek maaş teklifi almıştır.",
+    "Amirle ilişkisi iyiyse sorun yoktur."
+  ],
+  "soru_hakki": 5,
+  "ideal_sorular": [
+    "Son aylarda bir iş günün nasıl geçiyor?",
+    "Ayrılmayı ilk ne zaman düşündün, o gün ne olmuştu?",
+    "Burada kalman için neyin değişmesi gerekir?",
+    "Benimle ilişkinin dışında, işte seni en çok ne yoruyor?"
+  ],
+  "varyantlar": [
+    {
+      "id": "v1",
+      "not": "İş yükü: ayrılanların işi ona kaldı, hedef aynı",
+      "gizli_bilgiler": [
+        {
+          "id": "b1",
+          "onem": "kritik",
+          "bilgi": "İki ay önce ayrılan iki kişinin bölgesi ona da verildi; hedef satır sayısı değişmedi, molaları çoğu gün yarıya iniyor.",
+          "acilma_kosulu": "Bir iş gününün nasıl geçtiği sorulursa",
+          "ipucu_kelimeler": [
+            "iş günün",
+            "bölge",
+            "mola",
+            "hedef"
+          ]
+        },
+        {
+          "id": "b2",
+          "onem": "kritik",
+          "bilgi": "Ay sonunda üç gün üst üste 11 saat çalıştı; eve gidince çocuğunu uyurken buldu ve o gece iş aramaya başladı.",
+          "acilma_kosulu": "Ayrılmayı ilk düşündüğü an sorulursa",
+          "ipucu_kelimeler": [
+            "ilk ne zaman",
+            "11 saat",
+            "ay sonu"
+          ]
+        },
+        {
+          "id": "b3",
+          "onem": "kritik",
+          "bilgi": "Ekibe bir kişi eklenir ya da hedef ekip sayısına göre düşürülürse kalmayı düşünür.",
+          "acilma_kosulu": "Kalması için neyin değişmesi gerektiği sorulursa",
+          "ipucu_kelimeler": [
+            "kalman için",
+            "değişmesi",
+            "bir kişi",
+            "hedef düş"
+          ]
+        },
+        {
+          "id": "b4",
+          "onem": "destek",
+          "bilgi": "Amiriyle ilişkisi gerçekten iyi; sorunu ona anlatmamasının nedeni \"zaten herkes yoğun\" düşüncesi.",
+          "acilma_kosulu": "Amirle ilişkisi sorulursa",
+          "ipucu_kelimeler": [
+            "ilişki",
+            "yoruyor",
+            "herkes yoğun"
+          ]
+        }
+      ],
+      "kok_neden": "Ayrılma düşüncesi amirden değil iş yükünden: ayrılan iki kişinin bölgesi ona kaldı, hedef değişmedi, molalar kayboluyor ve ay sonu uzun günler ailesini etkiledi; ek kişi ya da ekip sayısına göre hedef kalmasını sağlar.",
+      "kok_neden_kelimeler": [
+        "iş yükü",
+        "ayrılan",
+        "hedef",
+        "mola",
+        "ek kişi"
+      ]
+    },
+    {
+      "id": "v2",
+      "not": "Dönen vardiya: gece-gündüz rotasyonu",
+      "gizli_bilgiler": [
+        {
+          "id": "b1",
+          "onem": "kritik",
+          "bilgi": "Vardiya her hafta dönüyor; bir hafta gece, bir hafta gündüz. Uykusu düzene girmeden yeni hafta başlıyor.",
+          "acilma_kosulu": "Bir iş gününün nasıl geçtiği sorulursa",
+          "ipucu_kelimeler": [
+            "iş günün",
+            "gece",
+            "vardiya",
+            "uyku"
+          ]
+        },
+        {
+          "id": "b2",
+          "onem": "kritik",
+          "bilgi": "Gece haftasında iki kez forkliftin önüne dalgın çıktı; o gün \"bir kaza yapmadan gitmeliyim\" dedi.",
+          "acilma_kosulu": "Ayrılmayı ilk düşündüğü an sorulursa",
+          "ipucu_kelimeler": [
+            "ilk ne zaman",
+            "gece haftası",
+            "dalgın",
+            "kaza"
+          ]
+        },
+        {
+          "id": "b3",
+          "onem": "kritik",
+          "bilgi": "Sabit gündüz vardiyası ya da en az iki haftalık dönüş olursa kalır; komşu depo sabit vardiya teklif etti.",
+          "acilma_kosulu": "Kalması için neyin değişmesi gerektiği sorulursa",
+          "ipucu_kelimeler": [
+            "kalman için",
+            "sabit",
+            "iki hafta",
+            "teklif"
+          ]
+        },
+        {
+          "id": "b4",
+          "onem": "destek",
+          "bilgi": "Amiriyle sorun yok; vardiya düzeninin amirin elinde olmadığını düşündüğü için söylemedi.",
+          "acilma_kosulu": "Amirle ilişkisi sorulursa",
+          "ipucu_kelimeler": [
+            "ilişki",
+            "yoruyor",
+            "elinde değil"
+          ]
+        }
+      ],
+      "kok_neden": "Ayrılma düşüncesi haftalık dönen gece-gündüz vardiyasından: uyku düzeni bozuluyor, yorgunluk güvenlik riskine dönüştü; sabit ya da daha seyrek dönen vardiya kalmasını sağlar.",
+      "kok_neden_kelimeler": [
+        "vardiya",
+        "dönen",
+        "gece",
+        "uyku",
+        "sabit"
+      ]
+    },
+    {
+      "id": "v3",
+      "not": "Gelişim: dört yıldır aynı iş, başvurusu cevapsız",
+      "gizli_bilgiler": [
+        {
+          "id": "b1",
+          "onem": "kritik",
+          "bilgi": "Dört yıldır aynı bölgede toplama yapıyor; yeni gelenlere işi o öğretiyor ama bu hiçbir yerde görünmüyor.",
+          "acilma_kosulu": "Bir iş gününün nasıl geçtiği sorulursa",
+          "ipucu_kelimeler": [
+            "iş günün",
+            "dört yıl",
+            "öğretiyor"
+          ]
+        },
+        {
+          "id": "b2",
+          "onem": "kritik",
+          "bilgi": "Altı ay önce ekip lideri ilanına başvurdu, kimse dönmedi; geçen ay ilanın dışarıdan doldurulduğunu panodan öğrendi.",
+          "acilma_kosulu": "Ayrılmayı ilk düşündüğü an sorulursa",
+          "ipucu_kelimeler": [
+            "ilk ne zaman",
+            "ekip lideri",
+            "başvur",
+            "dışarıdan"
+          ]
+        },
+        {
+          "id": "b3",
+          "onem": "kritik",
+          "bilgi": "Önünde bir gelişim yolu (eğitmen toplayıcı, ekip lideri adaylığı) açıkça konuşulursa kalır; başka depo ekip lideri teklif etti.",
+          "acilma_kosulu": "Kalması için neyin değişmesi gerektiği sorulursa",
+          "ipucu_kelimeler": [
+            "kalman için",
+            "gelişim",
+            "eğitmen",
+            "aday"
+          ]
+        },
+        {
+          "id": "b4",
+          "onem": "destek",
+          "bilgi": "Amiriyle ilişkisi iyi; başvuruyu İK'ya doğrudan yaptığı için amirin haberi yok sanıyor.",
+          "acilma_kosulu": "Amirle ilişkisi sorulursa",
+          "ipucu_kelimeler": [
+            "ilişki",
+            "yoruyor",
+            "haberi yok"
+          ]
+        }
+      ],
+      "kok_neden": "Ayrılma düşüncesi gelişim yolunun kapalı görünmesinden: dört yıldır aynı işte, yeni gelenleri yetiştirmesi görünmüyor ve ekip lideri başvurusu cevapsız kalıp dışarıdan dolduruldu; açık bir gelişim yolu kalmasını sağlar.",
+      "kok_neden_kelimeler": [
+        "gelişim",
+        "ekip lideri",
+        "başvuru",
+        "görünmüyor",
+        "dışarıdan"
+      ]
+    }
+  ]
+}

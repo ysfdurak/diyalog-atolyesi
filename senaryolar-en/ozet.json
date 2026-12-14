@@ -48,6 +48,13 @@
   "karakter_rol": "HR specialist",
   "ilk_soz": "We send the report to the managers on time every year. What happens after that is out of our hands."
  },
+ "ayrilmayi-dusunen": {
+  "baslik": "Why is an employee you get on well with thinking of leaving?",
+  "acilis": "Selin, the most experienced picker on the team, told HR she is thinking of leaving. She added that she gets on well with you and that you are not the problem. This week you are talking with her one to one.",
+  "rolun": "You are the shift supervisor. Your goal is not to persuade her to stay but to understand the real reason she is thinking of leaving.",
+  "karakter_rol": "Senior picker",
+  "ilk_soz": "I really have no problem with you. I'm just thinking about somewhere else now."
+ },
  "bilinen-risk": {
   "baslik": "Why did a known risk happen again?",
   "acilis": "In the goods-receiving dock renovation project, the risk of slipping into the campaign period was written into the risk register at the start. The project slipped, and in campaign week receiving locked up with two docks closed. You are talking to the project specialist who keeps the project's risk register.",
@@ -173,6 +180,13 @@
   "rolun": "You are the manager responsible for risk analytics. Your goal is not to blame the analysts but to understand why the system misses cases.",
   "karakter_rol": "Fraud monitoring analyst",
   "ilk_soz": "Most alerts turn out to be nothing. Finding the real one in that pile is hard."
+ },
+ "dusuk-performans-uyarisi": {
+  "baslik": "Why is the system flagging this employee for low performance?",
+  "acilis": "The warehouse management system measures pickers' lines per hour. For three weeks Murat has been 25% below the team average and the system has produced an automatic \"low performance\" warning. HR wants a meeting to have the warning signed. You are talking to Murat first.",
+  "rolun": "You are the shift supervisor. Your goal is not to deliver the warning but to understand, without blaming, what lies behind the number.",
+  "karakter_rol": "Picker",
+  "ilk_soz": "I saw the warning. I'm doing my best, but if the system says so, what can I say."
  },
  "egitim-sahaya": {
   "baslik": "Why isn't the training showing up on the floor?",
@@ -1097,6 +1111,13 @@
   "rolun": "You are the business development manager who brought in the customer. Your goal is not to extract a date but to understand why onboarding is delayed.",
   "karakter_rol": "Operations specialist",
   "ilk_soz": "We're getting ready, but every week a new request comes in. At this pace it's hard to give a date."
+ },
+ "yeni-sisteme-kaygi": {
+  "baslik": "Why is an experienced employee anxious about the new system?",
+  "acilis": "A voice picking system arrives at the warehouse in two weeks. Hasan, the most senior person on the team, missed both training sessions, and people say he said at break \"this will finish us\". You are leading the transition and talking to Hasan.",
+  "rolun": "You are the process manager leading the change. Your goal is not to defend the system but to understand the source of the anxiety and find where you can offer Hasan a choice.",
+  "karakter_rol": "Senior picker",
+  "ilk_soz": "I couldn't make the training, it was busy. Whatever you think is right."
  },
  "yerel-tedarikci": {
   "baslik": "Why did the switch to a local supplier stall halfway?",

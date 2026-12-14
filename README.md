@@ -51,7 +51,7 @@ Nasıl çalışır:
 - **Sunucu iletileri:** `server/i18n.js` aynı kataloğu kullanır; istek dili `X-Dil` başlığından (`AsyncLocalStorage`). Yazma istekleri Türkçe çalışır, ileti ekranda `__d()` ile çevrilir. Senaryo alan, yetkinlik ve sektör adları veri değeridir (`i18n.json` `harici_json`).
 - **Eksik çeviri denetimi:** `python3 tools/i18n/i18n_kontrol.py`. CI de çalıştırır.
   - Yalnız site sahibine giden bildirimler ve MCP iletileri bilerek Türkçe kalır (`__()` ile sarılmaz).
-- **Senaryolar:** 163 senaryonun başlık, açılış, rol, karakter rolü ve ilk sözü `senaryolar-en/ozet.json` dosyasındadır. Senaryo dosyaları değişmez. Yeni senaryo eklenince İngilizcesi de bu dosyaya yazılır; yazılmazsa `npm test` kırmızıya düşer.
+- **Senaryolar:** 166 senaryonun başlık, açılış, rol, karakter rolü ve ilk sözü `senaryolar-en/ozet.json` dosyasındadır. Senaryo dosyaları değişmez. Yeni senaryo eklenince İngilizcesi de bu dosyaya yazılır; yazılmazsa `npm test` kırmızıya düşer.
 - **Yapay zekâ:** İngilizce oturumda karakter İngilizce konuşur.
   - Değerlendirici raporu İngilizce yazar.
   - Senaryodan gelen kök neden, gizli bilgiler ve ideal soruların İngilizcesini aynı araç çağrısında (`cevir` alanı) verir. Ek API çağrısı yapılmaz.
