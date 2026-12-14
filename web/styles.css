@@ -47,8 +47,9 @@ p { margin: 0; }
 a { color: var(--vurgu); text-underline-offset: 3px; }
 :focus-visible { outline: 3px solid var(--vurgu); outline-offset: 2px; border-radius: 4px; }
 .sarici { width: 100%; max-width: 760px; margin: 0 auto; padding: 0 1.1rem; }
-.atla { position: absolute; left: -999px; }
-.atla:focus { left: 1rem; top: 1rem; background: var(--zemin); padding: 0.5rem 0.8rem; z-index: 10; }
+/* Dokunma alanları en az 32 px (ortak ajanın telefon personası, Aralık 2026); dolgu odak öncesi de ölçülür. */
+.atla { position: absolute; left: -999px; padding: 0.5rem 0.8rem; }
+.atla:focus { left: 1rem; top: 1rem; background: var(--zemin); z-index: 10; }
 .soluk { color: var(--soluk); }
 .kucuk { font-size: 0.9rem; }
 .bekle { padding: 3rem 0; color: var(--soluk); text-align: center; }
@@ -56,9 +57,9 @@ a { color: var(--vurgu); text-underline-offset: 3px; }
 /* Üst ve alt */
 .ust { border-bottom: 1px solid var(--cizgi); }
 .ust-ic { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 56px; }
-.marka { display: inline-flex; align-items: center; gap: 0.5rem; font-weight: 700; color: var(--marka); text-decoration: none; }
+.marka { display: inline-flex; align-items: center; gap: 0.5rem; min-height: 44px; font-weight: 700; color: var(--marka); text-decoration: none; }
 .ust nav { display: flex; gap: 1rem; font-size: 0.9rem; }
-.ust nav a { color: var(--soluk); text-decoration: none; }
+.ust nav a { display: inline-flex; align-items: center; min-height: 44px; color: var(--soluk); text-decoration: none; }
 .ust nav a:hover { color: var(--murekkep); }
 .ust nav { align-items: center; }
 .dil-dugmesi { font: inherit; font-size: 0.82rem; min-height: 32px; padding: 0 0.7rem; border: 1px solid currentColor; border-radius: 999px; background: transparent; color: var(--soluk); cursor: pointer; white-space: nowrap; }
@@ -73,7 +74,7 @@ a { color: var(--vurgu); text-underline-offset: 3px; }
 .dugme.ana { background: var(--vurgu); border-color: var(--vurgu); color: #fff; }
 @media (prefers-color-scheme: dark) { .dugme.ana { color: #06201e; } }
 .dugme[disabled] { opacity: 0.55; cursor: not-allowed; }
-.dugme.baglanti { border: 0; background: none; padding: 0.3rem 0; min-height: 0; color: var(--vurgu); font-weight: 600; }
+.dugme.baglanti { border: 0; background: none; padding: 0.3rem 0; min-height: 32px; color: var(--vurgu); font-weight: 600; }
 .dugmeler { display: flex; flex-wrap: wrap; gap: 0.7rem; }
 
 /* Ana sayfa */
@@ -115,7 +116,7 @@ a { color: var(--vurgu); text-underline-offset: 3px; }
 .cubuk i { display: block; height: 100%; background: var(--vurgu); border-radius: 999px; }
 .boyut p { color: var(--soluk); font-size: 0.93rem; }
 .dayanak { margin-top: .35rem; font-size: .93rem; }
-.dayanak summary { cursor: pointer; color: var(--vurgu, #2a5d8f); font-weight: 600; }
+.dayanak summary { padding: 0.35rem 0; cursor: pointer; color: var(--vurgu, #2a5d8f); font-weight: 600; }
 .dayanak q { font-style: italic; }
 
 /* Gelişim grafiği */
@@ -126,7 +127,7 @@ a { color: var(--vurgu); text-underline-offset: 3px; }
 .grafik .deger { fill: var(--murekkep); font-weight: 600; }
 
 /* Oturum */
-.geri { display: inline-block; margin: 1.2rem 0 0.8rem; font-size: 0.92rem; }
+.geri { display: inline-flex; align-items: center; min-height: 44px; margin: 0.6rem 0 0.4rem; font-size: 0.92rem; }
 .brifing { border: 1px solid var(--cizgi); background: var(--zemin-yumusak); border-radius: var(--yaricap); padding: 1rem 1.1rem; margin-top: 0.9rem; }
 .brifing dt { font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--soluk); }
 .brifing dd { margin: 0.15rem 0 0.75rem; }
@@ -219,7 +220,7 @@ h1[tabindex]:focus { outline: none; }
 .veri-notu { margin: 8px 0 0; }
 .metin{max-width:760px;padding-top:24px;padding-bottom:40px;line-height:1.65}.metin h2{margin-top:1.6em}.metin li{margin:.35em 0}
 
-.filtre-kutusu > summary { cursor: pointer; font-size: 0.9rem; font-weight: 600; color: var(--soluk, #555); padding: 0.2rem 0; width: fit-content; }
+.filtre-kutusu > summary { cursor: pointer; font-size: 0.9rem; font-weight: 600; color: var(--soluk, #555); padding: 0.45rem 0; width: fit-content; }
 .filtre-kutusu > summary:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; border-radius: 4px; }
 .filtre-kutusu[open] > summary { margin-bottom: 0.5rem; }
 

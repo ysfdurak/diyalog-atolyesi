@@ -34,3 +34,5 @@ jobs:
         run: python3 tests/tarayici/duman_test.py "$(which google-chrome)"
       - name: İngilizce tarayıcı testi (sahte model; i18nEksik ve görünen metinde Türkçe)
         run: python3 tests/tarayici/ingilizce_test.py "$(which google-chrome)"
+      - name: Telefon testi (360 px + %125 yazı, 390, 414 px; TR ve EN; yatay taşma yok, dokunma alanı >= 32 px)
+        run: python3 tests/tarayici/telefon_test.py "$(which google-chrome)"

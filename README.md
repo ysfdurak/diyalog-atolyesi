@@ -59,6 +59,7 @@ Nasıl çalışır:
   - Türkçe istem ve araç değişmedi (sürüm özeti aynı). İngilizce raporun sürüm etiketi `en-` ile başlar.
 - **Denemeler:**
   - `python3 tests/tarayici/ingilizce_test.py --ekran` ana sayfayı, oturumu ve raporu açar. Her ekranda çevrilmemiş metin kalmadığını denetler ve `docs/ekranlar/*-en.png` görüntülerini üretir.
+  - `python3 tests/tarayici/telefon_test.py` aynı ekranları Türkçe ve İngilizce, 360 px (%125 yazı), 390 ve 414 px telefonda açar: sayfa yana taşmamalı, her düğme ve bağlantı en az 32 px olmalı.
 
 Bilinen sınırlar:
 
