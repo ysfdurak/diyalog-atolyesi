@@ -11,8 +11,12 @@
     "ornek": "node tools/ornek-uret.js",
     "istatistik": "node --disable-warning=ExperimentalWarning server/istatistik.js"
   },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "^2.5.0"
+  },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@modelcontextprotocol/node": "^2.1.2",
+    "@modelcontextprotocol/server": "^2.5.0",
     "zod": "^4.6.7"
   },
   "engines": {
