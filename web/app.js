@@ -514,6 +514,8 @@ function raporEkrani(rapor, { ornek = false } = {}) {
           dayanakKutusu(b));
       }))),
 
+    yaklasimBolumu(rapor),
+
     el('section', { class: 'bolum' }, el('h2', {}, __('Kök neden')),
       el('div', { class: 'karsilastir' },
         el('div', {}, el('h3', {}, __('Senin tahminin')), rapor.tahmin ? icerik('p', {}, rapor.tahmin) : el('p', {}, __('Tahmin yazmadın.'))),
@@ -546,6 +548,30 @@ function raporEkrani(rapor, { ornek = false } = {}) {
   );
 }
 
+
+// Ö-026: Ekip yönetimi senaryolarında çalışana yaklaşım notu. Puana girmez; sunucu soru metninden kurallarla
+// bulur (src/cekirdek/yaklasim.js). Soru metni oturum kaydından gelir.
+function yaklasimBolumu(rapor) {
+  const y = rapor.yaklasim;
+  if (!y) return null;
+  const soruMetni = (no) => rapor.sorular.find((s) => s.no === no)?.soru || '';
+  const satirlar = [
+    { anahtar: 'gerekce', ad: __('Gerekçe verme'), ornek: __('Örnek: "Vardiya planını değiştirmeyi düşünüyoruz çünkü kampanya haftası yaklaşıyor; bu senin işini nasıl etkiler?"') },
+    { anahtar: 'davet', ad: __('Soru sormaya davet'), ornek: __('Örnek: "Bu konuda bana neler sormak istersin?"') },
+    { anahtar: 'secenek', ad: __('Seçenek sunma'), ornek: __('Örnek: "Eğitime bu hafta mı başlamak istersin, yoksa gelecek hafta mı?"') },
+  ];
+  return el('section', { class: 'bolum yaklasim' },
+    el('h2', {}, __('Çalışana yaklaşım'), ' ', el('span', { class: 'etiket' }, __('Puana girmez'))),
+    el('p', { class: 'soluk' }, __('Çalışanın direnci; kararın gerekçesini anlattığında, onu soru sormaya davet ettiğinde ve ona seçenek sunduğunda azalır. Soruların bu üç davranışa göre tarandı.')),
+    el('ul', { class: 'yaklasim-listesi' }, satirlar.map((r) => {
+      const nolar = y[r.anahtar] || [];
+      return el('li', {},
+        el('div', { class: 'yaklasim-ust' }, el('b', {}, r.ad),
+          el('span', { class: nolar.length ? 'etiket vurgu' : 'etiket' }, __('{0} sorudan {1} tanesinde', [y.soruSayisi, nolar.length]))),
+        nolar.length ? icerik('blockquote', {}, soruMetni(nolar[0])) : el('p', { class: 'kucuk soluk' }, r.ornek));
+    })),
+    el('p', { class: 'kucuk soluk' }, __('Bu not soru metnindeki kalıplardan çıkarılır; yaklaşık bir hatırlatmadır, ölçüm değildir.')));
+}
 
 // --- Bu soruyu yeniden dene: tüm oturumu baştan oynamadan zayıf bir soruyu düzeltip farkı görmek ---
 // Hızlı kontrol soru biçimine bakar (açık uçlu mu, varsayım ya da suçlama taşıyor mu). Yapay zekâ çağrısı yok;

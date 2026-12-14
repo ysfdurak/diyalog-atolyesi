@@ -228,3 +228,9 @@ h1[tabindex]:focus { outline: none; }
 @media (max-width: 599px) { body { padding-bottom: 72px; } }
 .daha-fazla { margin-top: 0.9rem; width: 100%; }
 .daha-fazla[hidden] { display: none; }
+
+/* Ö-026 çalışana yaklaşım notu (puana girmez) */
+.yaklasim-listesi { margin: 0.75rem 0; padding: 0; list-style: none; display: grid; gap: 0.9rem; }
+.yaklasim-ust { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem 0.6rem; }
+.yaklasim-listesi blockquote { margin: 0.35rem 0 0; padding-left: 0.75rem; border-left: 3px solid var(--vurgu); overflow-wrap: anywhere; }
+.yaklasim-listesi p { margin: 0.35rem 0 0; }

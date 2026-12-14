@@ -434,3 +434,32 @@ test('senaryo doğrulama: geçersiz sektör hata mesajı verir (çökmez)', () =
   const h = senaryoDogrula({ ...JSON.parse(readFileSync(join(kok, 'senaryolar', 'depo-verim-dususu.json'), 'utf8')), sektor: '' });
   assert.ok(h.some((x) => x.includes('sektor')), h.join(' '));
 });
+
+test('Ö-026 çalışana yaklaşım: yalnız Ekip yönetimi, üç davranış soru numarasıyla, puana ve sürüme girmez', async () => {
+  const { yaklasimNotu } = await import('../src/cekirdek/yaklasim.js');
+  const ekip = varyantCozumle(senaryolar.get('yeni-sisteme-kaygi'), 'v1');
+  const gecmis = [
+    { soru: 'Yeni sistem hakkında neler duydun?' },
+    { soru: 'Eğitimi bu hafta mı almak istersin yoksa gelecek hafta mı?' },
+    { soru: 'Sistemi değiştiriyoruz çünkü eski terminaller bozuluyor; bu senin işini nasıl etkiler?' },
+    { soru: 'Bu konuda bana neler sormak istersin?' },
+  ];
+  assert.deepEqual(yaklasimNotu({ senaryo: ekip, gecmis }), { gerekce: [3], davet: [4], secenek: [2], soruSayisi: 4 });
+  assert.equal(yaklasimNotu({ senaryo: depo, gecmis }), null, 'ekip yönetimi dışında not yok');
+  assert.equal(yaklasimNotu({ senaryo: ekip, gecmis: [] }), null);
+  assert.deepEqual(
+    yaklasimNotu({ senaryo: ekip, dil: 'en', gecmis: [{ soru: 'We are changing it because the scanners fail. What questions do you have for me?' }, { soru: 'Would you rather start this week or next?' }] }),
+    { gerekce: [1], davet: [1], secenek: [2], soruSayisi: 2 });
+
+  // Oturum: rapor notu taşır, toplam puan ve sürüm etiketi not yokmuş gibi kalır.
+  const servis = oturumServisi({ varyantSec: ilkVaryant, senaryolar, model: sahteModel(), limit: serbest });
+  const { oturumId } = servis.baslat({ senaryoId: 'yeni-sisteme-kaygi' });
+  for (const t of gecmis) await servis.soruSor({ oturumId, soru: t.soru });
+  const rapor = await servis.degerlendir({ oturumId, tahmin: 'İş güvencesi kaygısı' });
+  assert.deepEqual(rapor.yaklasim, { gerekce: [3], davet: [4], secenek: [2], soruSayisi: 4 });
+  assert.equal(rapor.boyutlar.length, BOYUTLAR.length, 'boyut sayısı değişmedi');
+  assert.equal(rapor.surum.icerik, ICERIK_OZETI, 'değerlendirme sürümü değişmedi');
+  const d = servis.baslat({ senaryoId: 'depo-verim-dususu' });
+  await servis.soruSor({ oturumId: d.oturumId, soru: 'Ne değişti?' });
+  assert.equal((await servis.degerlendir({ oturumId: d.oturumId, tahmin: 'x' })).yaklasim, null);
+});

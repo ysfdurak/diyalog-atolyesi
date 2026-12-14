@@ -9,6 +9,7 @@ import { randomBytes, randomInt } from 'node:crypto';
 import { degerlendirmeyiDuzelt, puanla } from './puanlama.js';
 import { herkeseAcik, varyantCozumle } from './senaryolar.js';
 import { degerlendirmeSurumu } from './surum.js';
+import { yaklasimNotu } from './yaklasim.js';
 
 /** Kullanıcıya olduğu gibi gösterilebilen iş kuralı hatası. */
 export class KuralHatasi extends Error {
@@ -178,6 +179,8 @@ export function oturumServisi({ senaryolar, ingilizce = {}, model, limit, kaydet
           acilanlar: o.senaryo.gizli_bilgiler.filter((b) => o.acilanlar.includes(b.id)).map(bilgi),
           kacirilanlar: o.senaryo.gizli_bilgiler.filter((b) => !o.acilanlar.includes(b.id)).map(bilgi),
           idealSorular: cv?.idealSorular || o.senaryo.ideal_sorular,
+          // Ö-026: Ekip yönetimi senaryolarında gerekçe / soru davet / seçenek notu; puana girmez (yaklasim.js).
+          yaklasim: yaklasimNotu({ senaryo: o.senaryo, gecmis: o.gecmis, dil: o.dil }),
           // GH-035: hangi model + istem + rubrikle puanlandı (sahte modelde model 'sahte').
           surum: degerlendirmeSurumu(model.degerlendiriciModeli || model.ad, o.dil),
         };

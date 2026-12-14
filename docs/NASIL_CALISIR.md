@@ -71,6 +71,14 @@ Model bozuk ya da eksik bir cevap dönerse (`puanlama.js → degerlendirmeyiDuze
 - **Uzman puanlı örnek set:** `degerlendirme/uzman-seti.json` altı senaryodan 8 konuşma, 30 soru içerir: soru soru açık/kapalı ve yönlendirici etiketleri, derinleşme ve sonuç puanları. **Şu an taslak:** etiketleri Claude hazırladı; bir eğitmen ya da İK uzmanı gözden geçirip `"durum": "onaylandi"` yapmalı. Yeni konuşma eklemek için `tools/uzman-seti-uret.js` (sorular el yazısı, cevaplar sahte karakterle sabitlenir).
 - **Karşılaştırma:** `node tools/uzman-karsilastir.js` (sahte değerlendirici, aracın çalıştığını gösterir) ya da `ANTHROPIC_API_KEY=… node tools/uzman-karsilastir.js --gercek` (gerçek değerlendirici). Çıktı `degerlendirme/son-karsilastirma.md`: soru türü ve yönlendirici etiketinde uyum ve Cohen κ, derinleşme ve sonuçta aynı/±1 uyum ve ortalama fark, toplam skorda fark ve her uyuşmazlık (soru metni, model notu). Önerilen kabul: κ ≥ 0,6; ±1 uyum ≥ %80; toplam skorda ortalama fark ≤ 10.
 
+## Çalışana yaklaşım notu (Aralık 2026, Ö-026)
+
+Yalnız **Ekip yönetimi** alanındaki senaryoların raporunda, beş boyutun altında "Çalışana yaklaşım · Puana girmez" bölümü çıkar. Çalışanın direnci; yönetici kararın gerekçesini anlattığında, çalışanı soru sormaya davet ettiğinde ve ona seçenek sunduğunda azalır. Bölüm, kullanıcının sorularında bu üç davranışın kaç kez geçtiğini ve ilk geçtiği soruyu gösterir; hiç geçmediyse örnek bir soru önerir.
+
+- **Nasıl bulunur:** `src/cekirdek/yaklasim.js` soru metnini Türkçe/İngilizce kalıplarla tarar ("çünkü", "bana neler sormak istersin", "… mı yoksa … mı"). Değerlendirici modele sorulmaz.
+- **Neden puana girmez:** Bu davranış bir tedarik ya da veri senaryosunda beklenmez; rubriğe girerse bütün oturumların ağırlıkları ve aşağıdaki değerlendirme sürümü değişir, uzman setiyle karşılaştırma yeniden gerekir. Not ayrı tutulduğu için `degerlendirme/surum.json` aynı kalır.
+- **Sınırı:** Kalıp eşleştirmesi kabadır (gerekçe olmayan bir "çünkü"yü de sayar). Raporda bunun yaklaşık bir hatırlatma olduğu yazar.
+
 ## Değerlendirme sürümü (Aralık 2026, denetim GH-035)
 
 Modelin puanladığı iki boyut (derinleşme, sonuç) model adına ve değerlendirici istemine bağlıdır: aynı konuşma farklı tarihte farklı puan alabilir. Bu yüzden:
