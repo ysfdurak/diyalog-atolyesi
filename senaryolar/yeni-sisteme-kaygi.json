@@ -1,0 +1,212 @@
+{
+  "id": "yeni-sisteme-kaygi",
+  "baslik": "Yeni sistem gelirken deneyimli çalışan neden kaygılı?",
+  "yetkinlik": "soru-sorma",
+  "mod": "soru",
+  "zorluk": 3,
+  "alan": "Ekip yönetimi",
+  "sure_dk": 8,
+  "acilis": "Depoya iki hafta sonra sesli toplama sistemi geliyor. Ekibin en kıdemlisi Hasan iki eğitime de gelmedi, molada \"bu iş bizi bitirecek\" dediği konuşuluyor. Geçişi sen yürütüyorsun ve Hasan'la konuşuyorsun.",
+  "rolun": "Değişimi yürüten süreç yöneticisisin. Amacın sistemi savunmak değil, kaygının kaynağını anlamak ve Hasan'a hangi konuda seçenek sunabileceğini bulmak.",
+  "karakter": {
+    "ad": "Hasan",
+    "rol": "Kıdemli toplayıcı",
+    "tavir": "Temkinli ve az konuşan; resmî sorulara \"bilmem, siz bilirsiniz\" diyor. Fikri sorulduğunda ve soru sorması istendiğinde açılıyor.",
+    "ilk_soz": "Eğitime gelemedim, işler yoğundu. Siz nasıl uygun görürseniz öyle olur."
+  },
+  "yaniltici_ipuclari": [
+    "Yaşlı çalışanlar teknolojiye direnir.",
+    "Eğitimi ciddiye almıyor."
+  ],
+  "soru_hakki": 5,
+  "ideal_sorular": [
+    "Yeni sistem hakkında şimdiye kadar neler duydun?",
+    "Senin günlük işinde en çok ne değişecek?",
+    "Geçişte hangi konuyu kendin seçebilmek isterdin?",
+    "Bu geçişle ilgili bana neler sormak istersin?"
+  ],
+  "varyantlar": [
+    {
+      "id": "v1",
+      "not": "İş güvencesi: kadro söylentisi",
+      "gizli_bilgiler": [
+        {
+          "id": "b1",
+          "onem": "kritik",
+          "bilgi": "Ekipte sistemin altı kişiyi gereksiz kılacağı konuşuluyor; kimse kadro hakkında bir şey açıklamadı.",
+          "acilma_kosulu": "Yeni sistem hakkında ne duyduğu sorulursa",
+          "ipucu_kelimeler": [
+            "duydun",
+            "altı kişi",
+            "gereksiz",
+            "kadro"
+          ]
+        },
+        {
+          "id": "b2",
+          "onem": "kritik",
+          "bilgi": "Bir soru sorduğunda \"üst yönetim karar verdi\" cevabı aldı; o günden beri sormaya çekiniyor ve eğitime gitmeyi işten çıkarılmaya hazırlık sayıyor.",
+          "acilma_kosulu": "Geçişle ilgili ne sormak istediği sorulursa",
+          "ipucu_kelimeler": [
+            "sormak ister",
+            "üst yönetim",
+            "çekin"
+          ]
+        },
+        {
+          "id": "b3",
+          "onem": "kritik",
+          "bilgi": "Kadro planı ve kimsenin işten çıkarılmayacağı yazılı ve yüz yüze anlatılırsa eğitime gelir.",
+          "acilma_kosulu": "Geçişte neyi kendisinin seçmek isteyeceği sorulursa",
+          "ipucu_kelimeler": [
+            "seçebilmek",
+            "kadro planı",
+            "yazılı",
+            "yüz yüze"
+          ]
+        },
+        {
+          "id": "b4",
+          "onem": "destek",
+          "bilgi": "Günlük işte rota ve okutma değişecek, bunu öğrenebileceğini düşünüyor.",
+          "acilma_kosulu": "Günlük işinde neyin değişeceği sorulursa",
+          "ipucu_kelimeler": [
+            "ne değişecek",
+            "rota",
+            "okutma"
+          ]
+        }
+      ],
+      "kok_neden": "Kaygı iş güvencesinden: sistemin altı kişiyi gereksiz kılacağı söylentisi açıklanmadı, soru sorunca \"üst yönetim karar verdi\" cevabı alındı; kadro planı açıkça anlatılır ve soru sormaya alan açılırsa eğitime gelir.",
+      "kok_neden_kelimeler": [
+        "iş güvencesi",
+        "kadro",
+        "söylenti",
+        "açıklanmadı",
+        "soru"
+      ]
+    },
+    {
+      "id": "v2",
+      "not": "Öğrenme biçimi: hızlı grup eğitimi",
+      "gizli_bilgiler": [
+        {
+          "id": "b1",
+          "onem": "kritik",
+          "bilgi": "İlk eğitimde 20 kişilik grupta sesli komutlar hızlı geçildi; gençler kulaklıkla rahat uyum sağladı, o geride kaldı.",
+          "acilma_kosulu": "Yeni sistem hakkında ne duyduğu sorulursa",
+          "ipucu_kelimeler": [
+            "duydun",
+            "grup",
+            "hızlı",
+            "kulaklık"
+          ]
+        },
+        {
+          "id": "b2",
+          "onem": "kritik",
+          "bilgi": "Gürültülü bölgede sesli komutu her zaman duyamayacağından, yanlış ürünü toplayıp herkesin önünde mahcup olmaktan korkuyor.",
+          "acilma_kosulu": "Günlük işinde neyin değişeceği sorulursa",
+          "ipucu_kelimeler": [
+            "ne değişecek",
+            "gürültü",
+            "duyamay",
+            "mahcup"
+          ]
+        },
+        {
+          "id": "b3",
+          "onem": "kritik",
+          "bilgi": "Kendi hızında, bir eşle ya da sakin saatte birebir deneme seçeneği olursa öğrenmek istiyor.",
+          "acilma_kosulu": "Geçişte neyi kendisinin seçmek isteyeceği sorulursa",
+          "ipucu_kelimeler": [
+            "seçebilmek",
+            "kendi hızında",
+            "birebir",
+            "eş"
+          ]
+        },
+        {
+          "id": "b4",
+          "onem": "destek",
+          "bilgi": "Eğitimde soru sormadı çünkü grubun önünde \"anlamadım\" demek istemedi.",
+          "acilma_kosulu": "Geçişle ilgili ne sormak istediği sorulursa",
+          "ipucu_kelimeler": [
+            "sormak ister",
+            "anlamadım",
+            "grup"
+          ]
+        }
+      ],
+      "kok_neden": "Kaygı öğrenme biçiminden: kalabalık ve hızlı grup eğitiminde geride kaldı, gürültüde komutu kaçırıp mahcup olmaktan korkuyor; kendi hızında, birebir ya da eşle deneme seçeneği sunulursa öğrenir.",
+      "kok_neden_kelimeler": [
+        "eğitim",
+        "hızlı",
+        "grup",
+        "birebir",
+        "kendi hızında"
+      ]
+    },
+    {
+      "id": "v3",
+      "not": "Kontrol kaybı: deneyimi değersizleşiyor",
+      "gizli_bilgiler": [
+        {
+          "id": "b1",
+          "onem": "kritik",
+          "bilgi": "Sistemin hangi ürünün sırayla toplanacağını dikte edeceğini duydu; kendi bildiği yolların kullanılmayacağını düşünüyor.",
+          "acilma_kosulu": "Yeni sistem hakkında ne duyduğu sorulursa",
+          "ipucu_kelimeler": [
+            "duydun",
+            "sıra",
+            "dikte",
+            "yol"
+          ]
+        },
+        {
+          "id": "b2",
+          "onem": "kritik",
+          "bilgi": "15 yılda öğrendiği kestirmeler, ağır ürünü alta alma alışkanlığı gibi bilgilerin \"çöpe gideceğini\" söylüyor.",
+          "acilma_kosulu": "Günlük işinde neyin değişeceği sorulursa",
+          "ipucu_kelimeler": [
+            "ne değişecek",
+            "15 yıl",
+            "kestirme",
+            "ağır"
+          ]
+        },
+        {
+          "id": "b3",
+          "onem": "kritik",
+          "bilgi": "Rota kurallarını belirleyen pilot grupta ya da anahtar kullanıcı olarak yer alırsa geçişi kendisi savunur.",
+          "acilma_kosulu": "Geçişte neyi kendisinin seçmek isteyeceği sorulursa",
+          "ipucu_kelimeler": [
+            "seçebilmek",
+            "pilot",
+            "anahtar kullanıcı",
+            "kural"
+          ]
+        },
+        {
+          "id": "b4",
+          "onem": "destek",
+          "bilgi": "Kimsenin ona sistemin rota mantığını nasıl kurduğunu sormadığını söylüyor.",
+          "acilma_kosulu": "Geçişle ilgili ne sormak istediği sorulursa",
+          "ipucu_kelimeler": [
+            "sormak ister",
+            "rota mantığı",
+            "sorma"
+          ]
+        }
+      ],
+      "kok_neden": "Kaygı kontrol kaybından: sistem toplama sırasını dikte edecek ve 15 yıllık saha bilgisi (kestirmeler, ağır ürünü alta alma) kullanılmayacak sanıyor; rota kurallarına katkı veren pilot ya da anahtar kullanıcı rolü kaygıyı sahipliğe çevirir.",
+      "kok_neden_kelimeler": [
+        "kontrol",
+        "deneyim",
+        "rota",
+        "pilot",
+        "anahtar kullanıcı"
+      ]
+    }
+  ]
+}

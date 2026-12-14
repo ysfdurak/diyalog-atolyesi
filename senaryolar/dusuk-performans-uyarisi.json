@@ -1,0 +1,209 @@
+{
+  "id": "dusuk-performans-uyarisi",
+  "baslik": "Sistem bu çalışan için neden düşük performans uyarısı veriyor?",
+  "yetkinlik": "soru-sorma",
+  "mod": "soru",
+  "zorluk": 2,
+  "alan": "Ekip yönetimi",
+  "sure_dk": 7,
+  "acilis": "Depo yönetim sistemi toplayıcıların saatlik satır sayısını ölçüyor. Murat üç haftadır ekip ortalamasının %25 altında ve sistem otomatik \"düşük performans\" uyarısı üretti. İK, uyarıyı imzalatmak için görüşme istiyor. Önce sen Murat'la konuşuyorsun.",
+  "rolun": "Vardiya amirisin. Amacın uyarıyı tebliğ etmek değil, sayının arkasında ne olduğunu suçlamadan anlamak.",
+  "karakter": {
+    "ad": "Murat",
+    "rol": "Toplayıcı",
+    "tavir": "Savunmada ve gergin; \"yine mi ben\" diye başlıyor. Suçlayıcı soruda kısa cevap veriyor, merak edilince ayrıntı anlatıyor.",
+    "ilk_soz": "Uyarıyı gördüm. Elimden geleni yapıyorum ama sistem öyle diyorsa ne diyeyim."
+  },
+  "yaniltici_ipuclari": [
+    "Motivasyonu düşmüş.",
+    "Telefonla oyalanıyor."
+  ],
+  "soru_hakki": 5,
+  "ideal_sorular": [
+    "Son üç haftada işinde neler değişti?",
+    "Bir turda zaman en çok nerede gidiyor?",
+    "Sistemin ölçmediği hangi işleri yapıyorsun?",
+    "Hangi destek işini kolaylaştırır?"
+  ],
+  "varyantlar": [
+    {
+      "id": "v1",
+      "not": "Görev: hacimli ürün bölgesine kaydırıldı",
+      "gizli_bilgiler": [
+        {
+          "id": "b1",
+          "onem": "kritik",
+          "bilgi": "Üç hafta önce beyaz eşya ve hacimli ürün bölgesine kaydırıldı; satır başına iş eskisinin üç katı.",
+          "acilma_kosulu": "Son haftalarda işinde neyin değiştiği sorulursa",
+          "ipucu_kelimeler": [
+            "neler değişti",
+            "beyaz eşya",
+            "hacimli",
+            "bölge"
+          ]
+        },
+        {
+          "id": "b2",
+          "onem": "kritik",
+          "bilgi": "Zaman en çok transpaleti bulmakta ve ağır ürünü tek başına indirmekte gidiyor; iki kişilik iş tek kişiye kalıyor.",
+          "acilma_kosulu": "Zamanın nerede gittiği sorulursa",
+          "ipucu_kelimeler": [
+            "nerede gidiyor",
+            "transpalet",
+            "ağır",
+            "tek başına"
+          ]
+        },
+        {
+          "id": "b3",
+          "onem": "kritik",
+          "bilgi": "Sistem bütün bölgeleri aynı satır/saat hedefiyle kıyaslıyor; hacimli bölgenin hedefi ayrı değil.",
+          "acilma_kosulu": "Sistemin ölçmediği işler sorulursa",
+          "ipucu_kelimeler": [
+            "ölçmediği",
+            "aynı hedef",
+            "bölge",
+            "kıyas"
+          ]
+        },
+        {
+          "id": "b4",
+          "onem": "destek",
+          "bilgi": "Ağır ürünlerde ikinci kişi ya da sabit bir transpalet olsa hızı yükselir.",
+          "acilma_kosulu": "Hangi desteğin işini kolaylaştıracağı sorulursa",
+          "ipucu_kelimeler": [
+            "destek",
+            "ikinci kişi",
+            "transpalet"
+          ]
+        }
+      ],
+      "kok_neden": "Düşük sayı kişiden değil görevden: Murat hacimli ürün bölgesine kaydırıldı, satır başına iş üç kat ve ekipman yetersiz; sistem her bölgeyi aynı satır/saat hedefiyle kıyasladığı için uyarı yanlış kişiyi işaret ediyor.",
+      "kok_neden_kelimeler": [
+        "bölge",
+        "hacimli",
+        "hedef",
+        "ekipman",
+        "kıyas"
+      ]
+    },
+    {
+      "id": "v2",
+      "not": "Ekipman: el terminali okumuyor",
+      "gizli_bilgiler": [
+        {
+          "id": "b1",
+          "onem": "kritik",
+          "bilgi": "Üç hafta önce el terminali düştü; o günden beri barkodu çoğu zaman ikinci, üçüncü denemede okuyor.",
+          "acilma_kosulu": "Son haftalarda işinde neyin değiştiği sorulursa",
+          "ipucu_kelimeler": [
+            "neler değişti",
+            "terminal",
+            "düştü",
+            "okumuyor"
+          ]
+        },
+        {
+          "id": "b2",
+          "onem": "kritik",
+          "bilgi": "Her durakta tekrar okutma ve elle kod girme bir turda 10-12 dakika yiyor.",
+          "acilma_kosulu": "Zamanın nerede gittiği sorulursa",
+          "ipucu_kelimeler": [
+            "nerede gidiyor",
+            "tekrar okut",
+            "elle kod"
+          ]
+        },
+        {
+          "id": "b3",
+          "onem": "kritik",
+          "bilgi": "Arıza kaydı açtı ama yedek terminal yok denildi; sistem okuma hatalarını değil yalnız satır sayısını görüyor.",
+          "acilma_kosulu": "Sistemin ölçmediği işler sorulursa",
+          "ipucu_kelimeler": [
+            "ölçmediği",
+            "arıza kaydı",
+            "yedek",
+            "okuma hatası"
+          ]
+        },
+        {
+          "id": "b4",
+          "onem": "destek",
+          "bilgi": "Çalışan bir terminal verilirse bir hafta içinde ortalamaya döneceğini düşünüyor.",
+          "acilma_kosulu": "Hangi desteğin işini kolaylaştıracağı sorulursa",
+          "ipucu_kelimeler": [
+            "destek",
+            "çalışan terminal"
+          ]
+        }
+      ],
+      "kok_neden": "Düşük sayı ekipmandan: düşen el terminali barkodu zor okuyor, tekrar okutma her turda dakikalar yiyor ve arıza kaydına rağmen değiştirilmedi; sistem okuma hatasını görmeden kişiyi uyarıyor.",
+      "kok_neden_kelimeler": [
+        "terminal",
+        "okuma",
+        "arıza",
+        "ekipman",
+        "tekrar"
+      ]
+    },
+    {
+      "id": "v3",
+      "not": "Görünmeyen iş: yeni gelenleri yetiştiriyor",
+      "gizli_bilgiler": [
+        {
+          "id": "b1",
+          "onem": "kritik",
+          "bilgi": "Üç haftadır iki yeni çalışan onun yanında öğreniyor; bunu önceki amir sözlü istemişti.",
+          "acilma_kosulu": "Son haftalarda işinde neyin değiştiği sorulursa",
+          "ipucu_kelimeler": [
+            "neler değişti",
+            "yeni çalışan",
+            "yanında",
+            "öğren"
+          ]
+        },
+        {
+          "id": "b2",
+          "onem": "kritik",
+          "bilgi": "Zaman, her durakta yeni gelene adresi, okutmayı ve hata durumunu göstermekte gidiyor.",
+          "acilma_kosulu": "Zamanın nerede gittiği sorulursa",
+          "ipucu_kelimeler": [
+            "nerede gidiyor",
+            "göster",
+            "yeni gelen"
+          ]
+        },
+        {
+          "id": "b3",
+          "onem": "kritik",
+          "bilgi": "Eğitim görevi sistemde kayıtlı değil; sistem onu yalnız kendi satır sayısıyla ölçüyor ve yetiştirdiklerinin sayısı ona yazılmıyor.",
+          "acilma_kosulu": "Sistemin ölçmediği işler sorulursa",
+          "ipucu_kelimeler": [
+            "ölçmediği",
+            "kayıtlı değil",
+            "eğitim"
+          ]
+        },
+        {
+          "id": "b4",
+          "onem": "destek",
+          "bilgi": "Eğitim günleri sistemde işaretlenir ya da hedef o günlerde düşürülürse sorun kalmaz.",
+          "acilma_kosulu": "Hangi desteğin işini kolaylaştıracağı sorulursa",
+          "ipucu_kelimeler": [
+            "destek",
+            "işaret",
+            "hedef"
+          ]
+        }
+      ],
+      "kok_neden": "Düşük sayı görünmeyen bir görevden: Murat üç haftadır yeni gelenleri yanında yetiştiriyor, bu iş sistemde kayıtlı değil ve hedefi düşürülmedi; uyarı aslında ekibe katkısını cezalandırıyor.",
+      "kok_neden_kelimeler": [
+        "eğitim",
+        "yetiştir",
+        "yeni",
+        "kayıtlı değil",
+        "görünmeyen"
+      ]
+    }
+  ]
+}
