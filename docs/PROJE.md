@@ -103,7 +103,7 @@ Ortak altyapı (VPS, Docker, ortak Caddy, Cloudflare) site deposunda anlatılır
 
 ## 7. Testler
 
-- **Otomatik:** `npm test` (42 test, yapay zekâ çağrısı yok) ve tarayıcı duman testi. İkisi de her pull request'te GitHub Actions'ta çalışır.
+- **Otomatik:** `npm test` (48 test, yapay zekâ çağrısı yok) ve tarayıcı testleri (duman, İngilizce, telefon: 360 px + %125 yazı, 390, 414 px'te yatay taşma yok ve dokunma alanı ≥ 32 px). Hepsi her pull request'te GitHub Actions'ta çalışır.
 - **Her varyant testi:** Her senaryonun her kök nedeninde, sahte modelle ideal sorular en az iki kritik bilgiyi açmalı ve suçlayıcı ilk soru "yönlendirici" sayılmalı. Yeni senaryo eklerken en çok bu test yakalar.
 - **Uzman karşılaştırması:** `degerlendirme/son-karsilastirma.md`. Set **taslak** (etiketleri Claude hazırladı) ve yalnız ilk altı senaryodan.
 
