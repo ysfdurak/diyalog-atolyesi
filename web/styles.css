@@ -198,9 +198,10 @@ textarea:focus-visible { outline-offset: 0; border-radius: 10px; }
 h1[tabindex]:focus { outline: none; }
 .marka, .ust nav a { white-space: nowrap; }
 .liste .etiket { margin-left: 0.4rem; }
-/* Telefonda üst çubuk taşmasın (390 px'de dil düğmesi ekran dışına taşıyordu, görsel fark izleme 10-13 Aralık 2026):
-   bağlantılar gizlenir; ysfdurak.com ve kaynak kod bağlantıları alt bilgide de var */
-@media (max-width: 420px) { .ust nav a { display: none; } .ust nav { gap: 0.5rem; } .ust-ic { gap: 0.5rem; } }
+@media (max-width: 420px) { .ust nav a:first-child { display: none; } }
+/* Dar telefonda (390 px) marka + Kaynak kod + "English (beta)" tek satıra sığmıyordu (görsel fark testi, Aralık 2026: 429 px).
+   Üst çubuk gerekirse iki satıra iner; yatay kaydırma olmaz. */
+@media (max-width: 480px) { .ust-ic { flex-wrap: wrap; row-gap: 0.25rem; padding-block: 0.35rem; } .ust nav { flex-wrap: wrap; gap: 0.75rem; } }
 
 /* Bu soruyu yeniden dene */
 .yeniden-dene { margin-top: 10px; }

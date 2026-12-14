@@ -5,8 +5,8 @@
 //                └─ MCP kapısı: /mcp      (Claude ve diğer MCP istemcileri)
 // Bu dosya kural İÇERMEZ: aracı doğru komuta bağlar ve sonucu MCP biçimine çevirir.
 // Karakteri sunucu oynar; MCP istemcisi (Claude) gizli bilgileri ve kök nedeni rapordan önce göremez.
-import { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js';
-import { StreamableHTTPServerTransport } from '@modelcontextprotocol/sdk/server/streamableHttp.js';
+import { McpServer } from '@modelcontextprotocol/server';
+import { NodeStreamableHTTPServerTransport } from '@modelcontextprotocol/node';
 import { z } from 'zod';
 import { KuralHatasi, SORU_UZUNLUGU, TAHMIN_UZUNLUGU } from '../src/cekirdek/oturum.js';
 import { ModelHatasi } from '../src/cekirdek/model.js';
@@ -45,9 +45,9 @@ export function createMcpHandler({ servis, log = () => {} }) {
 
   /** Her istek için yeni sunucu: istekler arasında MCP durumu tutulmaz (stateless). Oturum, çekirdekte oturumId ile yaşar. */
   function buildServer() {
-    const server = new McpServer({ name: 'diyalog-atolyesi', version: '0.1.1' }, { instructions: TALIMAT });
+    const server = new McpServer({ name: 'diyalog-atolyesi', version: '0.1.2' }, { instructions: TALIMAT });
     for (const [name, description, inputSchema, annotations, calistir] of ARACLAR) {
-      server.registerTool(name, { description, inputSchema, annotations }, async (args) => {
+      server.registerTool(name, { description, inputSchema: z.object(inputSchema), annotations }, async (args) => {
         try {
           const sonuc = await calistir(args);
           return { content: [{ type: 'text', text: JSON.stringify(sonuc, null, 2) }] };
@@ -64,7 +64,7 @@ export function createMcpHandler({ servis, log = () => {} }) {
 
   async function handle(req, res, body) {
     const server = buildServer();
-    const transport = new StreamableHTTPServerTransport({ sessionIdGenerator: undefined, enableJsonResponse: true });
+    const transport = new NodeStreamableHTTPServerTransport({ sessionIdGenerator: undefined, enableJsonResponse: true });
     res.on('close', () => {
       transport.close();
       server.close();
