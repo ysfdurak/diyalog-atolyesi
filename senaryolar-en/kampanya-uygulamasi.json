@@ -1,0 +1,174 @@
+{
+ "tavir": "Defends the stores and is tired; says \"the information comes late\". Open with someone who asks about the flow.",
+ "yaniltici_ipuclari": [
+  "Store managers don't read the instructions.",
+  "The stores don't care about the campaign."
+ ],
+ "ideal_sorular": [
+  "When and how does the campaign instruction reach the store?",
+  "When do the campaign products arrive at the store?",
+  "How does the instruction fit the store's real layout?",
+  "Who in the store makes time for campaign preparation?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "The instruction is late and scattered: email, PDF, phone",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The instruction arrives by email the evening before the campaign, as a 40-page PDF; the price list is in a separate file.",
+     "acilma_kosulu": "If asked how the instruction reaches the store",
+     "ipucu_kelimeler": [
+      "reach the store",
+      "evening before",
+      "the day before",
+      "40-page"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The store team can only make time for preparation for an hour before opening on the morning of the campaign.",
+     "acilma_kosulu": "If asked about the store's preparation capacity",
+     "ipucu_kelimeler": [
+      "make time",
+      "campaign morning",
+      "an hour"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The instruction is based on a generic store plan; stores don't find time to adapt it to their own layout.",
+     "acilma_kosulu": "If asked how the instruction fits the store layout",
+     "ipucu_kelimeler": [
+      "real layout",
+      "generic",
+      "adapt"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Campaign products arrive two days before.",
+     "acilma_kosulu": "If asked when campaign products arrive",
+     "ipucu_kelimeler": [
+      "campaign products",
+      "two days before"
+     ]
+    }
+   ],
+   "kok_neden": "The campaign is implemented wrongly because the instruction comes too late and scattered: a 40-page PDF and a separate price file arrive the evening before, the team can only spend an hour on the morning of the campaign, and they can't adapt the instruction to their own layout.",
+   "kok_neden_kelimeler": [
+    "instruction",
+    "late",
+    "pdf",
+    "preparation",
+    "adapt"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "The products arrive late: the campaign starts, the products are on the road",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Campaign products are sent from the central warehouse with the normal delivery; for half the stores they arrive in the afternoon of the campaign's first day.",
+     "acilma_kosulu": "If asked when campaign products arrive",
+     "ipucu_kelimeler": [
+      "campaign products",
+      "normal delivery",
+      "first day"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "When the products arrive, receiving, shelf setup and labelling are done the same day, during trading hours.",
+     "acilma_kosulu": "If asked about the store's preparation capacity",
+     "ipucu_kelimeler": [
+      "make time",
+      "same day",
+      "trading hours"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The instruction arrives a week before and is clear.",
+     "acilma_kosulu": "If asked how the instruction reaches the store",
+     "ipucu_kelimeler": [
+      "reach the store",
+      "a week before"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The instruction is prepared separately for each store type.",
+     "acilma_kosulu": "If asked how the instruction fits the store layout",
+     "ipucu_kelimeler": [
+      "real layout",
+      "store type"
+     ]
+    }
+   ],
+   "kok_neden": "The campaign is implemented wrongly because the products arrive late: the instruction is on time, but campaign products are sent with the normal delivery, half the stores get them on the afternoon of the first day, and setup is rushed during trading hours.",
+   "kok_neden_kelimeler": [
+    "product",
+    "delivery",
+    "late",
+    "first day",
+    "setup"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "One-size plan: the instruction doesn't fit small stores",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The instruction is based on a large store layout: four island stands and an entrance table; small stores don't have that much space.",
+     "acilma_kosulu": "If asked how the instruction fits the store layout",
+     "ipucu_kelimeler": [
+      "real layout",
+      "island stand",
+      "small store"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "To fit the instruction into their space, small stores split the products and some products stay in the stockroom.",
+     "acilma_kosulu": "If asked about the store's preparation capacity",
+     "ipucu_kelimeler": [
+      "make time",
+      "fit",
+      "stockroom"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The instruction arrives on time and one-size; there are no options by store size.",
+     "acilma_kosulu": "If asked how the instruction reaches the store",
+     "ipucu_kelimeler": [
+      "reach the store",
+      "one-size",
+      "no option"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The products arrive before the campaign.",
+     "acilma_kosulu": "If asked when campaign products arrive",
+     "ipucu_kelimeler": [
+      "campaign products",
+      "before the campaign"
+     ]
+    }
+   ],
+   "kok_neden": "The campaign is implemented wrongly because the plan is one-size: the instruction is built for a large store layout, small stores don't have that space, and teams split the products and leave some in the stockroom; there's no option by store size.",
+   "kok_neden_kelimeler": [
+    "one-size",
+    "large store",
+    "small store",
+    "space",
+    "option"
+   ]
+  }
+ ]
+}

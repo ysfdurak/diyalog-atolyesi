@@ -1,0 +1,174 @@
+{
+ "tavir": "Polite but uninterested; brushes it off with \"I can't find the time\". Opens up to someone who asks how he runs his work.",
+ "yaniltici_ipuclari": [
+  "Managers are far from technology.",
+  "Everyone is very busy."
+ ],
+ "ideal_sorular": [
+  "When you arrive at the warehouse in the morning, how do you find out where the work stands?",
+  "What did you see when you first opened the dashboard?",
+  "What decisions do you make most during the day?",
+  "What were you asked for when the dashboard was being built?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "It can't keep up with the pace of decisions: the data is a day behind",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Most of his decisions during the day depend on the current workload: which aisle to move people to, which truck to load first.",
+     "acilma_kosulu": "If asked what decisions he makes during the day",
+     "ipucu_kelimeler": [
+      "decisions",
+      "during the day",
+      "move people"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The dashboard shows the previous day's data; it's updated overnight and doesn't change during the day.",
+     "acilma_kosulu": "If asked what he saw when he first opened the dashboard",
+     "ipucu_kelimeler": [
+      "first opened",
+      "previous day",
+      "updated"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "In the morning he finds out the situation from the shift supervisors' WhatsApp group and by walking the floor; the real-time information is there.",
+     "acilma_kosulu": "If asked how he finds out where the work stands in the morning",
+     "ipucu_kelimeler": [
+      "in the morning",
+      "whatsapp",
+      "walking the floor"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "He was met once during development.",
+     "acilma_kosulu": "If asked what he was asked for during development",
+     "ipucu_kelimeler": [
+      "being built",
+      "met once"
+     ]
+    }
+   ],
+   "kok_neden": "The dashboard isn't used because it can't keep up with the pace of decisions: the manager's decisions are made in real time during the day, while the dashboard shows the previous day's data; the real-time information comes from the WhatsApp group and the floor.",
+   "kok_neden_kelimeler": [
+    "previous day",
+    "real time",
+    "during the day",
+    "up to date",
+    "whatsapp"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "It doesn't answer the question: forty charts, not one decision",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "When he first opened it he saw nearly forty charts on four pages; he didn't know which one to look at.",
+     "acilma_kosulu": "If asked what he saw when he first opened the dashboard",
+     "ipucu_kelimeler": [
+      "first opened",
+      "chart",
+      "page"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "He wasn't asked for anything during development; the content was made by visualising all the available data.",
+     "acilma_kosulu": "If asked what he was asked for during development",
+     "ipucu_kelimeler": [
+      "being built",
+      "wasn't asked",
+      "available data"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "What he really wants to know is which orders won't make it by the end of the day; there's no indicator on the dashboard that answers this.",
+     "acilma_kosulu": "If asked what decisions he makes during the day",
+     "ipucu_kelimeler": [
+      "decisions",
+      "during the day",
+      "won't make it"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "In the morning he finds out the situation from the shift supervisors.",
+     "acilma_kosulu": "If asked how he finds out where the work stands in the morning",
+     "ipucu_kelimeler": [
+      "in the morning",
+      "from the supervisors"
+     ]
+    }
+   ],
+   "kok_neden": "The dashboard isn't used because it doesn't answer the manager's question: all the available data was turned into forty charts, the manager was never asked what he wants to know, and the most important question, which orders won't make it, isn't on the dashboard.",
+   "kok_neden_kelimeler": [
+    "question",
+    "chart",
+    "wasn't asked",
+    "won't make it",
+    "available data"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "No trust: the number didn't match what he knew, the definition wasn't explained",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "When he first opened the dashboard, yesterday's shipment count was 300 lower than what he knew; he hasn't trusted the numbers since.",
+     "acilma_kosulu": "If asked what he saw when he first opened the dashboard",
+     "ipucu_kelimeler": [
+      "first opened",
+      "lower",
+      "trust"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "In the morning he follows the situation from his own Excel file; he checks the numbers there.",
+     "acilma_kosulu": "If asked how he finds out where the work stands in the morning",
+     "ipucu_kelimeler": [
+      "in the morning",
+      "excel"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The difference was because the dashboard counted orders that were cancelled and reopened only once; nobody explained this to him and the definitions aren't written on the dashboard.",
+     "acilma_kosulu": "If asked what he was asked for during development",
+     "ipucu_kelimeler": [
+      "being built",
+      "definition",
+      "explain"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "He mostly makes his decisions by looking at the daily shipment count.",
+     "acilma_kosulu": "If asked what decisions he makes during the day",
+     "ipucu_kelimeler": [
+      "decisions",
+      "during the day",
+      "shipment count"
+     ]
+    }
+   ],
+   "kok_neden": "The dashboard isn't used because the manager doesn't trust the numbers: when he first opened it the shipment count differed from what he knew, the definition behind the difference was neither explained nor written on the dashboard, and he went back to his own Excel.",
+   "kok_neden_kelimeler": [
+    "trust",
+    "definition",
+    "difference",
+    "excel",
+    "explain"
+   ]
+  }
+ ]
+}

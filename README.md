@@ -51,12 +51,15 @@ Nasıl çalışır:
 - **Sunucu iletileri:** `server/i18n.js` aynı kataloğu kullanır; istek dili `X-Dil` başlığından (`AsyncLocalStorage`). Yazma istekleri Türkçe çalışır, ileti ekranda `__d()` ile çevrilir. Senaryo alan, yetkinlik ve sektör adları veri değeridir (`i18n.json` `harici_json`).
 - **Eksik çeviri denetimi:** `python3 tools/i18n/i18n_kontrol.py`. CI de çalıştırır.
   - Yalnız site sahibine giden bildirimler ve MCP iletileri bilerek Türkçe kalır (`__()` ile sarılmaz).
-- **Senaryolar:** 166 senaryonun başlık, açılış, rol, karakter rolü ve ilk sözü `senaryolar-en/ozet.json` dosyasındadır. Senaryo dosyaları değişmez. Yeni senaryo eklenince İngilizcesi de bu dosyaya yazılır; yazılmazsa `npm test` kırmızıya düşer.
-- **Yapay zekâ:** İngilizce oturumda karakter İngilizce konuşur.
-  - Değerlendirici raporu İngilizce yazar.
-  - Senaryodan gelen kök neden, gizli bilgiler ve ideal soruların İngilizcesini aynı araç çağrısında (`cevir` alanı) verir. Ek API çağrısı yapılmaz.
-  - Çeviri eksik gelirse o alan Türkçe gösterilir.
-  - Türkçe istem ve araç değişmedi (sürüm özeti aynı). İngilizce raporun sürüm etiketi `en-` ile başlar.
+- **Senaryolar:** 166 senaryonun tamamı İngilizcede birebir var.
+  - Başlık, açılış, rol, karakter rolü ve ilk söz `senaryolar-en/ozet.json` dosyasında.
+  - Karakter tavrı, yanıltıcı ipuçları, ideal sorular ve her varyantın gizli bilgileri, açılma koşulları, ipucu kelimeleri ve kök nedeni `senaryolar-en/<id>.json` dosyasında.
+  - İngilizce dosya yalnız metin taşır; kimlikler, önem, zorluk ve soru hakkı Türkçe dosyadan gelir. Açılışta ikisi birleşir ve aynı doğrulamadan geçer; kimliği ya da sayısı tutmayan dosyayla sunucu başlamaz.
+  - Yeni senaryo eklenince iki İngilizce dosya da yazılır; yazılmazsa `npm test` kırmızıya düşer (eksik dosya, sayı farkı, Türkçe kalmış metin).
+- **Yapay zekâ:** İngilizce oturumda karakter İngilizce senaryoyu oynar ve İngilizce konuşur.
+  - Değerlendirici raporu İngilizce yazar; senaryo metinleri zaten İngilizce olduğu için çeviri istenmez. İngilizce raporun sürüm etiketi `en-tam-` ile başlar.
+  - İngilizce dosyası olmayan bir senaryo olursa eski yol çalışır: değerlendirici kök neden, gizli bilgi ve ideal soruların İngilizcesini aynı araç çağrısında (`cevir` alanı) verir, sürüm etiketi `en-` ile başlar.
+  - Türkçe istem ve araç değişmedi (sürüm özeti aynı).
 - **Denemeler:**
   - `python3 tests/tarayici/ingilizce_test.py --ekran` ana sayfayı, oturumu ve raporu açar. Her ekranda çevrilmemiş metin kalmadığını denetler ve `docs/ekranlar/*-en.png` görüntülerini üretir.
   - `python3 tests/tarayici/telefon_test.py` aynı ekranları Türkçe ve İngilizce, 360 px (%125 yazı), 390 ve 414 px telefonda açar: sayfa yana taşmamalı, her düğme ve bağlantı en az 32 px olmalı.
@@ -64,10 +67,8 @@ Nasıl çalışır:
 Bilinen sınırlar:
 
 - **İngilizce değerlendirme uzman setiyle doğrulanmadı.** Türkçe değerlendirmenin uzman puanlarıyla karşılaştırması (`degerlendirme/`) İngilizce için yapılmadı; puanlar yön gösterir.
-- Gizli bilgiler, karakter tavrı ve yanıltıcı ipuçları Türkçe yazılı. Karakter bunları İngilizceye kendisi aktarır.
-- Yapay zekâsız deneme modunda (`MODEL_MODE=mock`):
-  - sahte karakter İngilizce soruya bilgi açmaz (ipucu kelimeleri Türkçe);
-  - rapordaki senaryo metinleri Türkçe kalır.
+- İngilizce senaryolar çeviridir; işin sahadaki karşılığı Türkiye'deki depo düzenine göre yazıldı (tutarlar TL olarak korunur).
+- Yapay zekâsız deneme modunda (`MODEL_MODE=mock`) sahte karakter İngilizce soruda İngilizce ipucu kelimelerine bakar; basit eşleştirmedir.
 - API alan adları (`baslik`, `kokNeden`…), MCP aracı ve gizlilik sayfası Türkçe.
 
 ## Belgeler

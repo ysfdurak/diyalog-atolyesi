@@ -1,0 +1,172 @@
+{
+ "tavir": "Defensive, talks about \"the morning lot\". Calms down and explains when he feels nobody is taking sides.",
+ "yaniltici_ipuclari": [
+  "The morning team looks down on us.",
+  "These are personal issues."
+ ],
+ "ideal_sorular": [
+  "How is the shift handover done?",
+  "What topics do the arguments come up over most?",
+  "How is each shift's performance measured?",
+  "When did the tension first start, and what changed at that time?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Measurement: half-finished work is credited to the shift that finishes it",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Shifts are measured by the number of orders closed during the shift; a half-finished order is credited to the shift that finishes it.",
+     "acilma_kosulu": "If asked how shifts are measured",
+     "ipucu_kelimeler": [
+      "performance measured",
+      "number of orders"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Arguments come up most over orders left half-finished in the last hour before handover; the morning shift doesn't start new orders in the last hour.",
+     "acilma_kosulu": "If asked what topics arguments come up over",
+     "ipucu_kelimeler": [
+      "what topics",
+      "half-finished",
+      "last hour"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The tension started when the shift-based bonus system began.",
+     "acilma_kosulu": "If asked when the tension started and what changed then",
+     "ipucu_kelimeler": [
+      "first start",
+      "bonus"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "A handover note is left in writing.",
+     "acilma_kosulu": "If asked how shift handover is done",
+     "ipucu_kelimeler": [
+      "shift handover",
+      "handover note"
+     ]
+    }
+   ],
+   "kok_neden": "The tension isn't personal but comes from measurement: the bonus was tied to orders closed in the shift, half-finished work is credited to whoever finishes it, and teams avoid starting work in the last hour and leave the load to each other.",
+   "kok_neden_kelimeler": [
+    "bonus",
+    "measur",
+    "half-finished",
+    "order",
+    "shift-based"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "No handover: the overlap was removed, information goes in a single message",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "There's no overlap between shifts; the morning team leaves before the evening team arrives, and the handover is just a phone message.",
+     "acilma_kosulu": "If asked how shift handover is done",
+     "ipucu_kelimeler": [
+      "shift handover",
+      "overlap",
+      "message"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Arguments come up most over faulty equipment and missing materials; the evening team only finds out once they start work.",
+     "acilma_kosulu": "If asked what topics arguments come up over",
+     "ipucu_kelimeler": [
+      "what topics",
+      "fault",
+      "material"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The tension started when the half-hour overlap between shifts was removed to cut costs.",
+     "acilma_kosulu": "If asked when the tension started and what changed then",
+     "ipucu_kelimeler": [
+      "first start",
+      "cost",
+      "removed"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Both shifts are measured against the same targets.",
+     "acilma_kosulu": "If asked how shifts are measured",
+     "ipucu_kelimeler": [
+      "performance measured",
+      "target"
+     ]
+    }
+   ],
+   "kok_neden": "The tension comes from the handover: the overlap between shifts was removed, the handover is a single message, and information about faulty equipment and missing materials only reaches the evening team when they start work.",
+   "kok_neden_kelimeler": [
+    "handover",
+    "overlap",
+    "message",
+    "fault",
+    "information"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Resource allocation: experienced people and reliable forklifts are on mornings",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Arguments come up most over forklifts; the fully charged, reliable ones stay with the morning shift.",
+     "acilma_kosulu": "If asked what topics arguments come up over",
+     "ipucu_kelimeler": [
+      "what topics",
+      "forklift",
+      "charge"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The tension started when two experienced operators were moved to mornings; the evening shift was left mostly with new starters.",
+     "acilma_kosulu": "If asked when the tension started and what changed then",
+     "ipucu_kelimeler": [
+      "first start",
+      "experienced",
+      "operator"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The evening shift is measured against the same target but works with a less experienced team and weaker equipment; when they miss the target they're called \"lazy\".",
+     "acilma_kosulu": "If asked how shifts are measured",
+     "ipucu_kelimeler": [
+      "performance measured",
+      "target",
+      "equipment"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "A handover meeting is held regularly.",
+     "acilma_kosulu": "If asked how shift handover is done",
+     "ipucu_kelimeler": [
+      "shift handover",
+      "meeting"
+     ]
+    }
+   ],
+   "kok_neden": "The tension comes from resource allocation: experienced operators and reliable forklifts were concentrated on the morning shift, the evening team is measured against the same target with weaker resources, and gets blamed when it misses the target.",
+   "kok_neden_kelimeler": [
+    "resource",
+    "experienced",
+    "forklift",
+    "target",
+    "allocation"
+   ]
+  }
+ ]
+}

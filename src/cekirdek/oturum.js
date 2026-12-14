@@ -50,13 +50,15 @@ const temizle = (v, uzunluk) => (typeof v === 'string' ? v.replace(/\s+/g, ' ').
  * @param {object} o
  * @param {Map<string, object>} o.senaryolar
  * @param {Record<string, object>} [o.ingilizce]   senaryoların İngilizce özetleri (senaryolar-en/ozet.json)
+ * @param {Map<string, object>} [o.ingilizceTam]   tam İngilizce senaryolar (ingilizceSenaryolariYukle); varsa İngilizce
+ *   oturum bunu oynar ve değerlendirici çeviri yapmaz. Yoksa Türkçe içerik + "cevir" yoluna düşer.
  * @param {{karakter: Function, degerlendir: Function}} o.model
  * @param {(kanal: string, ziyaretci: string) => {izin: boolean, mesaj?: string}} o.limit   oturum hakkı varsa düşer
  * @param {(ozet: object) => void} [o.kaydet]   biten oturumun anonim özeti
  * @param {() => number} [o.simdi]
  * @param {(adaylar: string[]) => string} [o.varyantSec]   testlerde ve örnek üretiminde sabit seçim için
  */
-export function oturumServisi({ senaryolar, ingilizce = {}, model, limit, kaydet = () => {}, simdi = Date.now, log = () => {}, varyantSec = (a) => a[randomInt(a.length)], azamiAcik = AZAMI_ACIK_OTURUM }) {
+export function oturumServisi({ senaryolar, ingilizce = {}, ingilizceTam = new Map(), model, limit, kaydet = () => {}, simdi = Date.now, log = () => {}, varyantSec = (a) => a[randomInt(a.length)], azamiAcik = AZAMI_ACIK_OTURUM }) {
   /** @type {Map<string, any>} */
   const oturumlar = new Map();
 
@@ -119,9 +121,11 @@ export function oturumServisi({ senaryolar, ingilizce = {}, model, limit, kaydet
       const oynanan = new Set(Array.isArray(oynananlar) ? oynananlar.slice(0, 50).map(String) : []);
       const adaylar = tumu.filter((id) => !oynanan.has(id));
       const secilen = varyantSec(adaylar.length ? adaylar : tumu);
+      const d = dilSec(dil);
+      const kaynak = (d === 'en' && ingilizceTam.get(senaryo.id)) || senaryo;
       const o = {
         id: randomBytes(18).toString('base64url'),
-        senaryo: varyantCozumle(senaryo, secilen), kanal, dil: dilSec(dil), gecmis: [], acilanlar: [], durum: 'soru', rapor: null, mesgul: false,
+        senaryo: varyantCozumle(kaynak, secilen), kanal, dil: d, gecmis: [], acilanlar: [], durum: 'soru', rapor: null, mesgul: false,
         baslangic: simdi(), sonIslem: simdi(),
       };
       oturumlar.set(o.id, o);
@@ -163,9 +167,9 @@ export function oturumServisi({ senaryolar, ingilizce = {}, model, limit, kaydet
         const ham = await model.degerlendir({ senaryo: o.senaryo, gecmis: o.gecmis, acilanlar: o.acilanlar, tahmin: metin, dil: o.dil });
         const degerlendirme = degerlendirmeyiDuzelt(ham, o.gecmis.length);
         const skor = puanla({ senaryo: o.senaryo, acilanlar: o.acilanlar, degerlendirme, gecmis: o.gecmis, tahmin: metin });
-        // İngilizce oturum: senaryodan gelen metinlerin İngilizcesi değerlendiricinin "cevir" alanından gelir;
-        // eksik olan her alan Türkçe kalır (rapor yine tutarlı çıkar).
-        const cv = o.dil === 'en' ? cevirDuzelt(ham?.cevir, o.senaryo) : null;
+        // Tam İngilizce senaryoda metinler zaten İngilizce. Yalnız İngilizce dosyası olmayan senaryoda
+        // senaryodan gelen metinlerin İngilizcesi değerlendiricinin "cevir" alanından gelir; eksik alan Türkçe kalır.
+        const cv = o.dil === 'en' && o.senaryo.icerik_dili !== 'en' ? cevirDuzelt(ham?.cevir, o.senaryo) : null;
         const bilgi = (b) => ({ bilgi: cv?.bilgiler[b.id] || b.bilgi, onem: b.onem });
         o.rapor = {
           dil: o.dil,
@@ -182,7 +186,7 @@ export function oturumServisi({ senaryolar, ingilizce = {}, model, limit, kaydet
           // Ö-026: Ekip yönetimi senaryolarında gerekçe / soru davet / seçenek notu; puana girmez (yaklasim.js).
           yaklasim: yaklasimNotu({ senaryo: o.senaryo, gecmis: o.gecmis, dil: o.dil }),
           // GH-035: hangi model + istem + rubrikle puanlandı (sahte modelde model 'sahte').
-          surum: degerlendirmeSurumu(model.degerlendiriciModeli || model.ad, o.dil),
+          surum: degerlendirmeSurumu(model.degerlendiriciModeli || model.ad, o.dil, o.senaryo.icerik_dili === 'en'),
         };
         o.durum = 'bitti';
         try {

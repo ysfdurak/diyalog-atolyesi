@@ -1,0 +1,175 @@
+{
+ "tavir": "Wants her effort valued; says \"everything is written down\". Speaks openly to someone who asks how the documents are used.",
+ "yaniltici_ipuclari": [
+  "Employees don't like reading.",
+  "Everyone finds it easier to ask."
+ ],
+ "ideal_sorular": [
+  "When an employee has a problem on the floor, how do they get to the document?",
+  "In what language and format are the documents written?",
+  "When were the documents last updated?",
+  "Who from the floor took part when the documents were prepared?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Hard to access: documents are on a computer, in folders",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The documents are in the quality system's folders; you need to log in from a company computer and know the document number.",
+     "acilma_kosulu": "If asked about access to the documents",
+     "ipucu_kelimeler": [
+      "get to the document",
+      "folder",
+      "document number"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The documents are well written but can't be opened on the floor when needed; they don't display on a phone.",
+     "acilma_kosulu": "If asked about the documents' language and format",
+     "ipucu_kelimeler": [
+      "language and format",
+      "phone",
+      "when needed"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "People from the floor took part in preparing them, but nobody asked how the documents would be reached from the floor.",
+     "acilma_kosulu": "If asked who took part in preparing them",
+     "ipucu_kelimeler": [
+      "prepared",
+      "from the floor",
+      "how they would be reached"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The documents are reviewed annually.",
+     "acilma_kosulu": "If asked about updates",
+     "ipucu_kelimeler": [
+      "last updated",
+      "annual"
+     ]
+    }
+   ],
+   "kok_neden": "The documents aren't read because they can't be reached on the floor: they're in the quality system's folders, you need a computer and the document number to get in, and they don't open on a phone; asking someone is the only option when needed.",
+   "kok_neden_kelimeler": [
+    "access",
+    "folder",
+    "computer",
+    "phone",
+    "when needed"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Language and format: written for the auditor, not the user",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The documents are in audit format: purpose, scope, responsibilities, definitions; the actual steps are on page five and have no pictures.",
+     "acilma_kosulu": "If asked about the documents' language and format",
+     "ipucu_kelimeler": [
+      "language and format",
+      "audit format",
+      "page five"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The quality team wrote the documents; nobody from the floor took part, and the terms used differ from the language spoken on the floor.",
+     "acilma_kosulu": "If asked who took part in preparing them",
+     "ipucu_kelimeler": [
+      "prepared",
+      "from the floor",
+      "terms",
+      "nobody took part"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Getting to the documents is easy; they can be opened from a tablet.",
+     "acilma_kosulu": "If asked about access to the documents",
+     "ipucu_kelimeler": [
+      "get to the document",
+      "tablet"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The documents are updated regularly.",
+     "acilma_kosulu": "If asked about updates",
+     "ipucu_kelimeler": [
+      "last updated",
+      "regularly"
+     ]
+    }
+   ],
+   "kok_neden": "The documents aren't read because they were written for the auditor: they're in audit format, the actual steps are at the end with no pictures, and since nobody from the floor took part, the terms differ from the language spoken on the floor.",
+   "kok_neden_kelimeler": [
+    "audit",
+    "format",
+    "language",
+    "no pictures",
+    "took part"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Out of date: the document lags behind reality on the floor",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Most documents were written three years ago; since then the WMS screens and layout have changed, and the documents haven't been updated.",
+     "acilma_kosulu": "If asked about updates",
+     "ipucu_kelimeler": [
+      "last updated",
+      "three years ago",
+      "wms screen"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The documents can be reached from tablets on the floor, but a few times employees who followed a wrong step made mistakes.",
+     "acilma_kosulu": "If asked about access to the documents",
+     "ipucu_kelimeler": [
+      "get to the document",
+      "wrong step",
+      "made mistakes"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "There was participation from the floor when preparing them, but there's no owner or trigger to reflect changes in the documents.",
+     "acilma_kosulu": "If asked who took part in preparing them",
+     "ipucu_kelimeler": [
+      "prepared",
+      "from the floor",
+      "trigger",
+      "reflect"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The documents are short and illustrated.",
+     "acilma_kosulu": "If asked about the documents' language and format",
+     "ipucu_kelimeler": [
+      "language and format",
+      "short and illustrated"
+     ]
+    }
+   ],
+   "kok_neden": "The documents aren't read because they've become unreliable: they were written three years ago and not updated even though the WMS screens and layout changed, employees following old steps made mistakes, and nobody owns reflecting changes in the documents.",
+   "kok_neden_kelimeler": [
+    "up to date",
+    "old",
+    "unreliable",
+    "owner",
+    "changed"
+   ]
+  }
+ ]
+}

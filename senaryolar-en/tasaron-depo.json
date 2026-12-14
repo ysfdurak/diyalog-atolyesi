@@ -1,0 +1,175 @@
+{
+ "tavir": "Detail-oriented and a bit embarrassed; says \"the invoices match the contract\". Speaks openly to someone who goes through it line by line.",
+ "yaniltici_ipuclari": [
+  "The third-party warehouse is being opportunistic.",
+  "The season ran long."
+ ],
+ "ideal_sorular": [
+  "What are the biggest items on the invoice, and how did they appear in the quote?",
+  "What assumptions was the budget calculated with?",
+  "How do products travel to and from the third-party warehouse?",
+  "Who prepared the contract, and how?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Handling fees: storage is cheap, in and out is expensive",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The biggest items on the invoice are pallet in, out and picking fees; in the quote they appeared in a small appendix table.",
+     "acilma_kosulu": "If asked about the invoice items",
+     "ipucu_kelimeler": [
+      "on the invoice",
+      "in",
+      "out",
+      "appendix table"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The budget was calculated only on the monthly storage fee per pallet; it was assumed pallets would sit untouched in the warehouse for three months.",
+     "acilma_kosulu": "If asked about the budget assumptions",
+     "ipucu_kelimeler": [
+      "assumptions",
+      "storage fee",
+      "untouched"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Products are frequently called back to the main warehouse; a pallet travels back and forth four times on average in three months.",
+     "acilma_kosulu": "If asked how products travel to the third-party warehouse",
+     "ipucu_kelimeler": [
+      "travel to and from",
+      "called back",
+      "four times"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The contract was prepared with purchasing.",
+     "acilma_kosulu": "If asked how the contract was prepared",
+     "ipucu_kelimeler": [
+      "prepared the contract",
+      "purchasing"
+     ]
+    }
+   ],
+   "kok_neden": "The cost overran on handling: the budget was calculated only on storage fees, assuming pallets would sit untouched for three months, but products are frequently called back, and the in/out fees in a small table in the quote became the invoice's biggest item.",
+   "kok_neden_kelimeler": [
+    "handling",
+    "in and out",
+    "storage fee",
+    "called back",
+    "assum"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "The wrong products were chosen: fast movers are outside",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Receiving decides which products go to the third-party warehouse; the big products that free up space, which are the season's best sellers, are sent.",
+     "acilma_kosulu": "If asked how products travel to the third-party warehouse",
+     "ipucu_kelimeler": [
+      "travel to and from",
+      "receiving decides",
+      "best seller"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The biggest item is transport: the best-selling products are moved back to the main warehouse every day.",
+     "acilma_kosulu": "If asked about the invoice items",
+     "ipucu_kelimeler": [
+      "on the invoice",
+      "transport",
+      "every day"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The budget was calculated assuming slow-selling off-season products would be sent.",
+     "acilma_kosulu": "If asked about the budget assumptions",
+     "ipucu_kelimeler": [
+      "assumptions",
+      "slow-selling",
+      "off-season"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Logistics and purchasing prepared the contract together.",
+     "acilma_kosulu": "If asked how the contract was prepared",
+     "ipucu_kelimeler": [
+      "prepared the contract",
+      "together"
+     ]
+    }
+   ],
+   "kok_neden": "The cost comes from choosing the wrong products: the budget assumed slow sellers would be kept outside, but receiving sent the season's best sellers to free up space, and these products are moved back to the main warehouse every day.",
+   "kok_neden_kelimeler": [
+    "product choice",
+    "best seller",
+    "transport",
+    "slow-selling",
+    "receiving"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Contract gaps: minimum volume and extension fees",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The contract was prepared in a hurry from the quote form; legal and finance didn't see it.",
+     "acilma_kosulu": "If asked how the contract was prepared",
+     "ipucu_kelimeler": [
+      "prepared the contract",
+      "legal",
+      "hurry"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The invoice has \"minimum volume commitment difference\" and \"term extension\" items; the contract states a minimum commitment of 2,000 pallets, while 1,200 pallets were used on average.",
+     "acilma_kosulu": "If asked about the invoice items",
+     "ipucu_kelimeler": [
+      "on the invoice",
+      "minimum volume",
+      "term extension"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The budget was calculated on the number of pallets used; the minimum commitment and extension fees weren't taken into account.",
+     "acilma_kosulu": "If asked about the budget assumptions",
+     "ipucu_kelimeler": [
+      "assumptions",
+      "pallets used",
+      "commitment"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Products usually go once and come back at the end of the season.",
+     "acilma_kosulu": "If asked how products travel to the third-party warehouse",
+     "ipucu_kelimeler": [
+      "travel to and from",
+      "go once"
+     ]
+    }
+   ],
+   "kok_neden": "The cost overran because of the contract: it was prepared in a hurry without legal and finance seeing it, it had a 2,000-pallet minimum volume commitment and term extension fees, but the budget was calculated only on pallets used.",
+   "kok_neden_kelimeler": [
+    "contract",
+    "minimum",
+    "commitment",
+    "extension",
+    "legal"
+   ]
+  }
+ ]
+}

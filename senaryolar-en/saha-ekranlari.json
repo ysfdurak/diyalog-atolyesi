@@ -1,0 +1,173 @@
+{
+ "tavir": "Friendly and practical; starts with \"there's no time to look\". Says what she thinks to someone who is genuinely curious.",
+ "yaniltici_ipuclari": [
+  "Employees aren't interested in numbers.",
+  "The screens are new, people aren't used to them."
+ ],
+ "ideal_sorular": [
+  "How are the numbers you see on the screen connected to your work?",
+  "Where are the screens in the warehouse, and where are you during the day?",
+  "What happens after a number looks bad?",
+  "What information about your work do you need during the day?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "The wrong information: the overall total, not the person's work",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The screen shows the whole warehouse's total productivity and the daily target; it doesn't show her own work or her team's status.",
+     "acilma_kosulu": "If asked how the numbers connect to her work",
+     "ipucu_kelimeler": [
+      "connected to your work",
+      "total productivity",
+      "own team"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "What she really needs during the day is to know the next urgent orders and which truck leaves when.",
+     "acilma_kosulu": "If asked what information she needs during the day",
+     "ipucu_kelimeler": [
+      "what information",
+      "urgent order",
+      "truck"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Nothing changes when a number looks bad; nobody comes to say what to do.",
+     "acilma_kosulu": "If asked what happens after a bad number",
+     "ipucu_kelimeler": [
+      "looks bad",
+      "nothing changes"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The screens hang in the main aisles.",
+     "acilma_kosulu": "If asked where the screens are",
+     "ipucu_kelimeler": [
+      "where are the screens",
+      "main aisle"
+     ]
+    }
+   ],
+   "kok_neden": "Nobody looks at the screens because they don't show the information employees need: the screens show the warehouse's total productivity, while employees want to know the next urgent order and the truck times; and a bad number leads to no action.",
+   "kok_neden_kelimeler": [
+    "information",
+    "total productivity",
+    "urgent order",
+    "need",
+    "action"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "The wrong place: the screens aren't where the work is",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The screens were hung in the office corridor and the break area; pickers are in the rack aisles all day, where the screens can't be seen.",
+     "acilma_kosulu": "If asked where the screens are",
+     "ipucu_kelimeler": [
+      "where are the screens",
+      "office corridor",
+      "break area"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The numbers relate to the team, but a picker only sees the screen when passing by on a break.",
+     "acilma_kosulu": "If asked how the numbers connect to her work",
+     "ipucu_kelimeler": [
+      "connected to your work",
+      "passing",
+      "break"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The information they really need is already on their terminal; looking at the screen means walking over specially.",
+     "acilma_kosulu": "If asked what information she needs during the day",
+     "ipucu_kelimeler": [
+      "what information",
+      "terminal",
+      "walk"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "When numbers are bad, the shift supervisor talks to the team.",
+     "acilma_kosulu": "If asked what happens after a bad number",
+     "ipucu_kelimeler": [
+      "looks bad",
+      "supervisor talks"
+     ]
+    }
+   ],
+   "kok_neden": "Nobody looks at the screens because they're in the wrong place: they were hung in the office corridor and break area, pickers are in the rack aisles all day, and the information they need is already on their terminals.",
+   "kok_neden_kelimeler": [
+    "place",
+    "office corridor",
+    "break",
+    "terminal",
+    "aisle"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "It became a punishment tool: the screen brought rankings and telling-offs",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "When a number looks bad, the supervisor gathers the team in front of the screen and names the lowest performers.",
+     "acilma_kosulu": "If asked what happens after a bad number",
+     "ipucu_kelimeler": [
+      "looks bad",
+      "names",
+      "lowest"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The screen has an individual ranking; those at the bottom of the list feel exposed.",
+     "acilma_kosulu": "If asked how the numbers connect to her work",
+     "ipucu_kelimeler": [
+      "connected to your work",
+      "ranking",
+      "exposed"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "What they really need is to see how far the team is from the target, not an individual ranking.",
+     "acilma_kosulu": "If asked what information she needs during the day",
+     "ipucu_kelimeler": [
+      "what information",
+      "as a team",
+      "how far from the target"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The screens are at the start of the picking aisles.",
+     "acilma_kosulu": "If asked where the screens are",
+     "ipucu_kelimeler": [
+      "where are the screens",
+      "start of the aisles"
+     ]
+    }
+   ],
+   "kok_neden": "People avoid the screens on purpose because they've turned into a punishment tool: they show an individual ranking, and when numbers are bad the supervisor gathers the team in front of the screen and names the lowest; employees want to see the team's progress to target.",
+   "kok_neden_kelimeler": [
+    "ranking",
+    "punish",
+    "exposed",
+    "name",
+    "as a team"
+   ]
+  }
+ ]
+}

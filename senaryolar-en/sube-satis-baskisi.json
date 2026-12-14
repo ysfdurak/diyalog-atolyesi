@@ -1,0 +1,174 @@
+{
+ "tavir": "Defends her team and is tense; says \"the targets come down to us from above\". Honest with someone who asks where the pressure comes from.",
+ "yaniltici_ipuclari": [
+  "Some employees aren't ethical.",
+  "Customers regret it afterwards."
+ ],
+ "ideal_sorular": [
+  "How are the team's sales targets set and tracked?",
+  "What do the sales that lead to complaints have in common?",
+  "What happens when an employee falls behind target?",
+  "How do employees learn about the products?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Daily pressure: rankings on screen and morning phone calls",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Targets are tracked daily; every morning the regional manager shares the sales screen and phones the lowest performers.",
+     "acilma_kosulu": "If asked how targets are set and tracked",
+     "ipucu_kelimeler": [
+      "how are the team's sales targets",
+      "every morning",
+      "lowest"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "An employee who falls behind target is named in the weekly meeting and loses their bonus.",
+     "acilma_kosulu": "If asked what happens when falling behind target",
+     "ipucu_kelimeler": [
+      "falls behind",
+      "named",
+      "loses their bonus"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Most sales that lead to complaints are insurance sold near the end of the month as a package together with a loan.",
+     "acilma_kosulu": "If asked what the complained-about sales have in common",
+     "ipucu_kelimeler": [
+      "lead to complaints",
+      "end of the month",
+      "package"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Product training is given online.",
+     "acilma_kosulu": "If asked about product training",
+     "ipucu_kelimeler": [
+      "learn about the products",
+      "online"
+     ]
+    }
+   ],
+   "kok_neden": "The complaints come from target pressure: targets are tracked daily with rankings, employees who fall behind are named and lose bonuses, and at month end employees sell insurance as a package with loans as if it were mandatory.",
+   "kok_neden_kelimeler": [
+    "pressure",
+    "target",
+    "ranking",
+    "bonus",
+    "package"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Missing product knowledge: employees sell without understanding the product",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Investment products are taught in a two-hour online module; most employees don't know the product's risks well enough to explain them to customers.",
+     "acilma_kosulu": "If asked about product training",
+     "ipucu_kelimeler": [
+      "learn about the products",
+      "two-hour",
+      "risk"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Most complaints come from investment product buyers who say \"I didn't know the risk\" and \"I thought the interest was guaranteed\".",
+     "acilma_kosulu": "If asked what the complained-about sales have in common",
+     "ipucu_kelimeler": [
+      "lead to complaints",
+      "didn't know the risk",
+      "guaranteed"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Targets are set monthly and are reasonable, but new products are added to targets before the training.",
+     "acilma_kosulu": "If asked how targets are set and tracked",
+     "ipucu_kelimeler": [
+      "how are the team's sales targets",
+      "before the training",
+      "new product"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "An employee who falls behind gets coaching.",
+     "acilma_kosulu": "If asked what happens when falling behind target",
+     "ipucu_kelimeler": [
+      "falls behind",
+      "coaching"
+     ]
+    }
+   ],
+   "kok_neden": "The complaints come from missing knowledge: new investment products are added to targets before the training, employees don't know the risks well enough to explain them, and customers buy risky products thinking they're guaranteed.",
+   "kok_neden_kelimeler": [
+    "training",
+    "risk",
+    "knowledge",
+    "new product",
+    "explain"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "The wrong incentive: the bonus is on sales, the complaint belongs to nobody",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The bonus is paid by number of sales; whether the product sold is cancelled or complained about doesn't affect the bonus.",
+     "acilma_kosulu": "If asked how targets are set and tracked",
+     "ipucu_kelimeler": [
+      "how are the team's sales targets",
+      "number of sales",
+      "cancel"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Most sales that lead to complaints are products cancelled within three months; the bonus for a cancelled product isn't clawed back.",
+     "acilma_kosulu": "If asked what the complained-about sales have in common",
+     "ipucu_kelimeler": [
+      "lead to complaints",
+      "within three months",
+      "clawed back"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "There's no sanction for an employee who falls behind target, but the top sellers win a reward holiday and a race develops.",
+     "acilma_kosulu": "If asked what happens when falling behind target",
+     "ipucu_kelimeler": [
+      "falls behind",
+      "reward holiday",
+      "race"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Product training is face to face and detailed.",
+     "acilma_kosulu": "If asked about product training",
+     "ipucu_kelimeler": [
+      "learn about the products",
+      "face to face"
+     ]
+    }
+   ],
+   "kok_neden": "The complaints come from the incentive structure: the bonus is paid by number of sales, cancellations and complaints don't affect it, and the reward for top sellers creates a race; selling a product that doesn't suit the customer costs the employee nothing.",
+   "kok_neden_kelimeler": [
+    "incentive",
+    "bonus",
+    "cancel",
+    "reward",
+    "number of sales"
+   ]
+  }
+ ]
+}

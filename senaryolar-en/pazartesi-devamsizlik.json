@@ -1,0 +1,177 @@
+{
+ "tavir": "Rule-bound; says \"we run the disciplinary process\". Speaks openly to someone curious about the data.",
+ "yaniltici_ipuclari": [
+  "They party at the weekend and don't come in on Monday.",
+  "Discipline is lax."
+ ],
+ "ideal_sorular": [
+  "Who are the people who don't come in on Monday, and do they have anything in common?",
+  "How does the warehouse work on Saturdays and Sundays?",
+  "What reason do absentees usually give?",
+  "How does the shift start on Monday morning?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Fatigue: mandatory overtime on Saturdays",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "For three months there has been mandatory overtime on Saturdays; most employees work six days in a row.",
+     "acilma_kosulu": "If asked how the weekend is worked",
+     "ipucu_kelimeler": [
+      "saturday",
+      "sunday",
+      "mandatory",
+      "six days"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Most Monday absentees are employees who stayed for Saturday overtime.",
+     "acilma_kosulu": "If asked who the Monday absentees are",
+     "ipucu_kelimeler": [
+      "don't come in on monday",
+      "monday absent",
+      "overtime"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The reason given is usually \"I was unwell\", but most absentees use Monday to get a day of rest.",
+     "acilma_kosulu": "If asked about absentees' reasons",
+     "ipucu_kelimeler": [
+      "reason",
+      "rest",
+      "unwell"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "A shift meeting is held on Monday morning.",
+     "acilma_kosulu": "If asked how the shift starts on Monday morning",
+     "ipucu_kelimeler": [
+      "monday morning",
+      "meeting"
+     ]
+    }
+   ],
+   "kok_neden": "Monday absence comes from fatigue: for three months there has been mandatory overtime on Saturdays, employees work six days in a row, and they skip Monday to rest.",
+   "kok_neden_kelimeler": [
+    "saturday",
+    "overtime",
+    "tired",
+    "rest",
+    "six days"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Monday is the heaviest day: the weekend backlog",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Because of orders and returns that pile up over the weekend, Monday morning is the heaviest shift of the week; everyone is put on the heaviest work.",
+     "acilma_kosulu": "If asked how the shift starts on Monday morning",
+     "ipucu_kelimeler": [
+      "monday morning",
+      "heaviest",
+      "pile up"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The warehouse is closed on Saturday and Sunday; orders and returns pile up until Monday.",
+     "acilma_kosulu": "If asked how the weekend is worked",
+     "ipucu_kelimeler": [
+      "saturday",
+      "sunday",
+      "closed"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Monday absentees are mostly in returns sorting and the heavy cases section.",
+     "acilma_kosulu": "If asked who the Monday absentees are",
+     "ipucu_kelimeler": [
+      "don't come in on monday",
+      "monday absent",
+      "returns sorting",
+      "heavy case"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The reasons are mostly given as health problems.",
+     "acilma_kosulu": "If asked about absentees' reasons",
+     "ipucu_kelimeler": [
+      "reason",
+      "health"
+     ]
+    }
+   ],
+   "kok_neden": "People avoid Monday because it's the heaviest day: the warehouse is closed at the weekend, orders and returns pile up until Monday, and employees in the heaviest jobs avoid that day.",
+   "kok_neden_kelimeler": [
+    "pile up",
+    "heavy",
+    "closed",
+    "return",
+    "weekend"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Transport: the first Monday shuttle is late",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "On Monday the shift starts at 06:00; because the shuttle runs on the Sunday timetable on Mondays, the first run is at 06:30.",
+     "acilma_kosulu": "If asked how the shift starts on Monday morning",
+     "ipucu_kelimeler": [
+      "monday morning",
+      "shuttle",
+      "first run"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Most Monday absentees are employees who live in the same part of the city and come by shuttle.",
+     "acilma_kosulu": "If asked who the Monday absentees are",
+     "ipucu_kelimeler": [
+      "don't come in on monday",
+      "monday absent",
+      "same part of the city"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Most give \"the commute\" as the reason; since being late requires a written warning, they prefer not to come at all.",
+     "acilma_kosulu": "If asked about absentees' reasons",
+     "ipucu_kelimeler": [
+      "reason",
+      "commute",
+      "being late"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The warehouse is closed at weekends.",
+     "acilma_kosulu": "If asked how the weekend is worked",
+     "ipucu_kelimeler": [
+      "saturday",
+      "sunday",
+      "closed"
+     ]
+    }
+   ],
+   "kok_neden": "Monday absence comes from transport: the first Monday shuttle arrives after the shift starts, people who come by shuttle are late, and since being late means a written warning, they choose not to come at all.",
+   "kok_neden_kelimeler": [
+    "shuttle",
+    "transport",
+    "late",
+    "written warning",
+    "first run"
+   ]
+  }
+ ]
+}

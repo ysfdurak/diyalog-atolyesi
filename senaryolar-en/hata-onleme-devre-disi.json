@@ -1,0 +1,183 @@
+{
+ "tavir": "Protective of his team and honest; says \"that device doesn't work\". Speaks openly to someone who asks about the experience on the floor.",
+ "yaniltici_ipuclari": [
+  "Employees dodge the check.",
+  "The device is expensive and unnecessary."
+ ],
+ "ideal_sorular": [
+  "In which situations does the device stop the belt most?",
+  "What does it take to restart the belt once it stops?",
+  "How was the packing team involved when the device was installed?",
+  "How did the packing team's targets change after the device?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "False alarms: unreadable barcodes stop the belt",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The belt mostly stops not because of a wrong product but because it can't read a barcode on crumpled or reflective packaging.",
+     "acilma_kosulu": "If asked in which situations the device stops the belt",
+     "ipucu_kelimeler": [
+      "stop the belt",
+      "situations",
+      "crumpled",
+      "reflective"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Restarting the belt after a stop needs the supervisor's password; if the supervisor is elsewhere, the station waits for minutes.",
+     "acilma_kosulu": "If asked about the process of restarting the belt",
+     "ipucu_kelimeler": [
+      "restart",
+      "supervisor's password",
+      "password",
+      "minutes"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The device was installed after a one-week trial; only flat-boxed products were used in the trial.",
+     "acilma_kosulu": "If asked about the team's role in the installation",
+     "ipucu_kelimeler": [
+      "installed",
+      "packing team",
+      "one-week trial",
+      "flat box"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The targets didn't change.",
+     "acilma_kosulu": "If asked about targets after the device",
+     "ipucu_kelimeler": [
+      "targets",
+      "after the device",
+      "didn't change"
+     ]
+    }
+   ],
+   "kok_neden": "The device was disabled because it mostly gives false alarms: it stops the belt more for unreadable barcodes than for wrong products, restarting needs the supervisor's password, and the trial used only flat-boxed products.",
+   "kok_neden_kelimeler": [
+    "false alarm",
+    "barcode",
+    "supervisor password",
+    "trial",
+    "unreadable"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "The target didn't change: the device slowed things down, the target stayed the same",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "After the device, the hourly cases target per station stayed the same; the device added a few seconds to every case.",
+     "acilma_kosulu": "If asked about targets after the device",
+     "ipucu_kelimeler": [
+      "targets",
+      "after the device",
+      "hourly",
+      "few seconds"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "When the belt stops, finding and replacing the wrong product and rescanning takes two minutes; this time counts against the station's productivity.",
+     "acilma_kosulu": "If asked about the process of restarting the belt",
+     "ipucu_kelimeler": [
+      "restart",
+      "two minutes",
+      "productivity"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The belt mostly stops for real errors.",
+     "acilma_kosulu": "If asked in which situations the device stops the belt",
+     "ipucu_kelimeler": [
+      "stop the belt",
+      "situations",
+      "real error"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "A few meetings were held with the packing team during installation.",
+     "acilma_kosulu": "If asked about the team's role in the installation",
+     "ipucu_kelimeler": [
+      "installed",
+      "packing team",
+      "a few meetings"
+     ]
+    }
+   ],
+   "kok_neden": "The device was disabled because the target didn't change: the device added seconds to every case and every stop takes two minutes, but the hourly cases target stayed the same and the stop time counts against the station's productivity.",
+   "kok_neden_kelimeler": [
+    "target",
+    "productivity",
+    "stop",
+    "stayed the same",
+    "second"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "The team wasn't involved: the purpose wasn't explained, stops feel like punishment",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The device was installed over a weekend; its purpose wasn't explained to the packing team, and on Monday the belts started stopping \"by themselves\".",
+     "acilma_kosulu": "If asked about the team's role in the installation",
+     "ipucu_kelimeler": [
+      "installed",
+      "packing team",
+      "weekend",
+      "purpose"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The belt stops for real errors, but every stop lights up red on the screen and the station's name appears on the supervisor's screen.",
+     "acilma_kosulu": "If asked in which situations the device stops the belt",
+     "ipucu_kelimeler": [
+      "stop the belt",
+      "situations",
+      "red",
+      "station name"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Restarting the belt is easy, but the number of stops is read out station by station in the weekly meeting.",
+     "acilma_kosulu": "If asked about the process of restarting the belt",
+     "ipucu_kelimeler": [
+      "restart",
+      "number of stops",
+      "read out"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The targets were lowered to account for the device's time.",
+     "acilma_kosulu": "If asked about targets after the device",
+     "ipucu_kelimeler": [
+      "targets",
+      "after the device",
+      "lowered"
+     ]
+    }
+   ],
+   "kok_neden": "The device was disabled because the team saw it as a punishment tool: it was installed without explaining its purpose, every stop lands on the supervisor's screen with the station's name, and stop counts are read out one by one in the meeting; catching an error means being blamed instead of praised.",
+   "kok_neden_kelimeler": [
+    "punish",
+    "without explaining",
+    "stop count",
+    "purpose",
+    "blame"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,186 @@
+{
+ "tavir": "Knowledgeable and cautious; reluctant to describe what happens inside meetings. Opens up to sincere, non-accusing questions.",
+ "yaniltici_ipuclari": [
+  "Management is closed to new ideas.",
+  "Meetings always run long."
+ ],
+ "ideal_sorular": [
+  "What was on the director's mind when the proposal was presented in the meeting?",
+  "Who was the proposal discussed with before the meeting?",
+  "What was said about the proposal after the meeting?",
+  "What is taking up most of management's time in this period?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "A different priority: management is dealing with losing a customer, not cost",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "All of management's time is going to complaints from the biggest customer, who is at risk of being lost.",
+     "acilma_kosulu": "If asked about management's agenda",
+     "ipucu_kelimeler": [
+      "management's time",
+      "taking up",
+      "biggest customer",
+      "complaint"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The director has service quality and on-time delivery on her mind; labour savings aren't on her agenda right now.",
+     "acilma_kosulu": "If asked about the director's priority at the time",
+     "ipucu_kelimeler": [
+      "director's mind",
+      "on her mind",
+      "service quality",
+      "on-time delivery"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "After the meeting the director said \"bring it back if this proposal also shortens delivery time\"; this never reached you.",
+     "acilma_kosulu": "If asked what was said after the meeting",
+     "ipucu_kelimeler": [
+      "after the meeting",
+      "said",
+      "delivery time",
+      "never reached"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The proposal hadn't been discussed with anyone before the meeting.",
+     "acilma_kosulu": "If asked who the proposal was discussed with beforehand",
+     "ipucu_kelimeler": [
+      "before the meeting",
+      "discussed with",
+      "anyone"
+     ]
+    }
+   ],
+   "kok_neden": "The proposal was pitched in the wrong language: management's whole agenda is the big customer's complaints and on-time delivery, while the proposal was presented as labour savings; the director's \"bring it back if it shortens delivery time\" never reached the person who proposed it.",
+   "kok_neden_kelimeler": [
+    "priority",
+    "customer",
+    "delivery",
+    "saving",
+    "language"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Not discussed beforehand: the affected manager objected in the meeting",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The proposal hadn't been discussed before the meeting with the shipping manager, to whom the stations to be merged report.",
+     "acilma_kosulu": "If asked who the proposal was discussed with beforehand",
+     "ipucu_kelimeler": [
+      "before the meeting",
+      "discussed with",
+      "shipping manager"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "After the meeting the shipping manager told the director that the merger meant losing two people from his team and that he hadn't known about it.",
+     "acilma_kosulu": "If asked what was said after the meeting",
+     "ipucu_kelimeler": [
+      "after the meeting",
+      "said",
+      "losing two people",
+      "hadn't known"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The director doesn't want to approve, in a meeting, a change that lacks the affected manager's support.",
+     "acilma_kosulu": "If asked about the director's priority at the time",
+     "ipucu_kelimeler": [
+      "director's mind",
+      "on her mind",
+      "support",
+      "approve"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Management's time mostly goes to budget preparation.",
+     "acilma_kosulu": "If asked about management's agenda",
+     "ipucu_kelimeler": [
+      "management's time",
+      "taking up",
+      "budget"
+     ]
+    }
+   ],
+   "kok_neden": "The proposal gets no support because the affected person wasn't asked first: the merger shrinks the shipping manager's team, he heard about the proposal in the meeting, and the director won't approve without the affected manager's support.",
+   "kok_neden_kelimeler": [
+    "beforehand",
+    "shipping manager",
+    "support",
+    "didn't know",
+    "affected"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Trust: a past proposal didn't deliver on its promise",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "After the meeting the director recalled a layout change from the same team two years ago that didn't deliver the promised gain.",
+     "acilma_kosulu": "If asked what was said after the meeting",
+     "ipucu_kelimeler": [
+      "after the meeting",
+      "said",
+      "two years ago",
+      "promised"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The question on the director's mind is whether the 40-hour gain is real; the calculation is based only on estimates, no trial was done.",
+     "acilma_kosulu": "If asked about the director's priority at the time",
+     "ipucu_kelimeler": [
+      "director's mind",
+      "on her mind",
+      "trial",
+      "estimate"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The proposal was prepared only within the business development team; there's no trial on the floor or input from team leaders.",
+     "acilma_kosulu": "If asked who the proposal was discussed with beforehand",
+     "ipucu_kelimeler": [
+      "before the meeting",
+      "discussed with",
+      "team leader",
+      "business development team"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Management's agenda is relatively calm in this period.",
+     "acilma_kosulu": "If asked about management's agenda",
+     "ipucu_kelimeler": [
+      "management's time",
+      "taking up",
+      "calm"
+     ]
+    }
+   ],
+   "kok_neden": "The proposal gets no support because trust is missing: an earlier proposal from the same team didn't deliver its promised gain, and this one too was prepared from estimates alone without a trial on the floor; without a small pilot result, the director doesn't want to decide.",
+   "kok_neden_kelimeler": [
+    "trust",
+    "trial",
+    "pilot",
+    "estimate",
+    "previous proposal",
+    "evidence"
+   ]
+  }
+ ]
+}

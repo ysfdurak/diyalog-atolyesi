@@ -1,0 +1,179 @@
+{
+ "tavir": "Hurt and defensive; says \"the auditor was very strict\". Honest with someone who asks for details.",
+ "yaniltici_ipuclari": [
+  "The new auditor is very strict.",
+  "The customer keeps the score low to negotiate on price."
+ ],
+ "ideal_sorular": [
+  "In which sections did the score drop most?",
+  "How did the customer's audit criteria change from last year to this year?",
+  "How are these sections scored in the internal audit?",
+  "How was preparation for the audit done, and who was involved?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "The criteria changed, nobody read them",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "This year the customer added traceability and batch tracking items; the new criteria list came by email three months ago.",
+     "acilma_kosulu": "If asked how the audit criteria changed",
+     "ipucu_kelimeler": [
+      "criteria",
+      "change",
+      "traceab",
+      "batch tracking"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Preparation was done with last year's checklist; nobody had read the new criteria list.",
+     "acilma_kosulu": "If asked how they prepared for the audit",
+     "ipucu_kelimeler": [
+      "preparation",
+      "last year's",
+      "nobody had read"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The score dropped most in the traceability section; batch numbers aren't recorded at shipping.",
+     "acilma_kosulu": "If asked where the score dropped most",
+     "ipucu_kelimeler": [
+      "score dropped",
+      "which sections",
+      "batch number"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The internal audit uses our own checklist.",
+     "acilma_kosulu": "If asked how the internal audit scores",
+     "ipucu_kelimeler": [
+      "internal audit",
+      "own checklist"
+     ]
+    }
+   ],
+   "kok_neden": "The score dropped because of a change in criteria: the customer added traceability and batch tracking items this year, the new list came by email but nobody read it, and preparation was done with last year's list.",
+   "kok_neden_kelimeler": [
+    "criteri",
+    "traceab",
+    "batch",
+    "nobody read",
+    "last year"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "The internal audit is on paper only: practice isn't checked",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The internal audit checks whether procedures are written down; it doesn't check whether they're applied on the floor.",
+     "acilma_kosulu": "If asked how the internal audit scores",
+     "ipucu_kelimeler": [
+      "internal audit",
+      "written",
+      "procedure"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The score dropped most in items about practice on the floor; the auditor asked employees about the procedure and most didn't know it.",
+     "acilma_kosulu": "If asked where the score dropped most",
+     "ipucu_kelimeler": [
+      "score dropped",
+      "which sections",
+      "practice",
+      "asked employees"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Preparation was done by updating documents; there was no preparation aimed at the floor or the employees.",
+     "acilma_kosulu": "If asked how they prepared for the audit",
+     "ipucu_kelimeler": [
+      "preparation",
+      "document",
+      "updat"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The customer's criteria are the same as last year.",
+     "acilma_kosulu": "If asked how the audit criteria changed",
+     "ipucu_kelimeler": [
+      "criteria",
+      "change",
+      "same as last year"
+     ]
+    }
+   ],
+   "kok_neden": "The score dropped because the internal audit stays on paper: it checks whether procedures are written, not whether they're applied; the new auditor asked employees on the floor, and the preparation was only in the documents.",
+   "kok_neden_kelimeler": [
+    "paper",
+    "written",
+    "applied",
+    "floor",
+    "document"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Last year's actions were left half-done: repeat findings count double",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The score dropped most on repeat findings; the customer deducted points a second time on items it asked to be closed last year.",
+     "acilma_kosulu": "If asked where the score dropped most",
+     "ipucu_kelimeler": [
+      "score dropped",
+      "which sections",
+      "repeat",
+      "second time"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Last year's corrective action plan was never reviewed during preparation; half the items were left unfinished because their owner left.",
+     "acilma_kosulu": "If asked how they prepared for the audit",
+     "ipucu_kelimeler": [
+      "preparation",
+      "corrective",
+      "owner left"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "This year the customer introduced a rule deducting double points for repeat findings.",
+     "acilma_kosulu": "If asked how the audit criteria changed",
+     "ipucu_kelimeler": [
+      "criteria",
+      "change",
+      "double",
+      "rule"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The internal audit is done twice a year.",
+     "acilma_kosulu": "If asked how the internal audit scores",
+     "ipucu_kelimeler": [
+      "internal audit",
+      "twice a year"
+     ]
+    }
+   ],
+   "kok_neden": "The score dropped because of last year's unfinished actions: half the corrective actions stalled when their owner left, they were never reviewed during preparation, and the customer deducted double points for repeat findings.",
+   "kok_neden_kelimeler": [
+    "corrective",
+    "repeat",
+    "owner",
+    "unfinished",
+    "double"
+   ]
+  }
+ ]
+}

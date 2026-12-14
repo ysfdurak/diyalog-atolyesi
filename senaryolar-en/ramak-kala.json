@@ -1,0 +1,181 @@
+{
+ "tavir": "Worried and a bit fed up; says \"nobody follows the rules\". Gives concrete information to someone curious about the floor.",
+ "yaniltici_ipuclari": [
+  "Employees don't follow the rules.",
+  "Forklift drivers are always in a hurry."
+ ],
+ "ideal_sorular": [
+  "Where and at what times do near misses happen most?",
+  "What changed in the warehouse before the reports started to rise?",
+  "Which route does a pedestrian take at that point, and why?",
+  "What is done when a report comes in?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Layout: the pedestrian walkway moved to a blind corner",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Three months ago a new rack row was added; the pedestrian walkway moved to a blind corner.",
+     "acilma_kosulu": "If asked what changed in the warehouse before the increase",
+     "ipucu_kelimeler": [
+      "before the reports",
+      "changed",
+      "rack",
+      "layout"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Most incidents happen at the same blind corner and at shift change.",
+     "acilma_kosulu": "If asked where and when the incidents happen",
+     "ipucu_kelimeler": [
+      "where",
+      "what times",
+      "corner",
+      "shift change"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Because the walkway draws the longest route from the changing room, employees take a shortcut between the racks.",
+     "acilma_kosulu": "If asked about the route pedestrians take",
+     "ipucu_kelimeler": [
+      "pedestrian",
+      "route",
+      "shortcut",
+      "changing room"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Reports are logged and added to the monthly report.",
+     "acilma_kosulu": "If asked what is done when a report comes in",
+     "ipucu_kelimeler": [
+      "report comes in",
+      "monthly report"
+     ]
+    }
+   ],
+   "kok_neden": "The risk comes from the layout, not carelessness: the new rack row moved the walkway to a blind corner, employees take a shortcut between racks because the walkway is longer, and incidents cluster at that corner at shift change.",
+   "kok_neden_kelimeler": [
+    "layout",
+    "corner",
+    "walkway",
+    "shortcut",
+    "rack"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Temporary staff: operators who weren't trained in this warehouse",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Six of the temporary staff hired for the season drive forklifts; they have operator licences but were never trained in this warehouse.",
+     "acilma_kosulu": "If asked what changed in the warehouse before the increase",
+     "ipucu_kelimeler": [
+      "before the reports",
+      "changed",
+      "temporary",
+      "training"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Most incidents happen on the afternoon shift, when the temporary operators work.",
+     "acilma_kosulu": "If asked where and when the incidents happen",
+     "ipucu_kelimeler": [
+      "where",
+      "what times",
+      "afternoon"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Reports don't include the operator's name, so it isn't visible which operators the incidents cluster around.",
+     "acilma_kosulu": "If asked what is done when a report comes in",
+     "ipucu_kelimeler": [
+      "report comes in",
+      "name",
+      "cluster"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Pedestrian walkways are marked and mostly used.",
+     "acilma_kosulu": "If asked about the route pedestrians take",
+     "ipucu_kelimeler": [
+      "pedestrian",
+      "route",
+      "marked"
+     ]
+    }
+   ],
+   "kok_neden": "The risk comes from temporary staff: operators hired for the season drive forklifts without being trained in this warehouse, incidents cluster on their shift, and since reports don't include the operator's name, nobody sees this.",
+   "kok_neden_kelimeler": [
+    "temporary",
+    "training",
+    "operator",
+    "season",
+    "shift"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Speed pressure: an hourly pallet target with a bonus",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Three months ago an hourly pallet target was introduced for forklift operators; those who hit it get a bonus.",
+     "acilma_kosulu": "If asked what changed in the warehouse before the increase",
+     "ipucu_kelimeler": [
+      "before the reports",
+      "changed",
+      "target",
+      "bonus"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "When a report comes in, only the pedestrian or operator is warned; nobody looked at the link between the target and the incidents.",
+     "acilma_kosulu": "If asked what is done when a report comes in",
+     "ipucu_kelimeler": [
+      "report comes in",
+      "warn"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Incidents happen most in the last hour of the shift; operators speed up then to hit the target.",
+     "acilma_kosulu": "If asked where and when the incidents happen",
+     "ipucu_kelimeler": [
+      "where",
+      "what times",
+      "end of the shift",
+      "last hour"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Pedestrians generally use the marked walkways.",
+     "acilma_kosulu": "If asked about the route pedestrians take",
+     "ipucu_kelimeler": [
+      "pedestrian",
+      "route",
+      "marked"
+     ]
+    }
+   ],
+   "kok_neden": "The risk comes from speed pressure: an hourly pallet target with a bonus was introduced for forklift operators, they speed up at the end of the shift to hit it, and since reports are closed with just a warning, no link to the target was made.",
+   "kok_neden_kelimeler": [
+    "target",
+    "bonus",
+    "speed",
+    "end of shift",
+    "warn"
+   ]
+  }
+ ]
+}

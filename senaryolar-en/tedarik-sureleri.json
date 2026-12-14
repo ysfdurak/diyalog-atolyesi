@@ -1,0 +1,174 @@
+{
+ "tavir": "Analytical and calm; says \"market conditions\". Speaks openly to someone who asks about the lead time piece by piece.",
+ "yaniltici_ipuclari": [
+  "Market conditions have worsened.",
+  "Suppliers have capacity problems."
+ ],
+ "ideal_sorular": [
+  "Of the 16 days, how much is spent at the supplier, how much in transit and how much with us?",
+  "When and how does an order go to the supplier?",
+  "After the goods arrive, what happens until they're entered in the system?",
+  "For which suppliers did lead times lengthen most?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "The time lengthens with us: orders go out in a weekly batch",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Orders used to go out daily; a year ago, to reduce workload, they switched to a weekly batch.",
+     "acilma_kosulu": "If asked how orders go to the supplier",
+     "ipucu_kelimeler": [
+      "order go to the supplier",
+      "weekly",
+      "batch"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "On average four of the 16 days are spent with us, from the need arising to the order being sent.",
+     "acilma_kosulu": "If asked about the parts of the lead time",
+     "ipucu_kelimeler": [
+      "at the supplier",
+      "four days",
+      "with us"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Lead times lengthened by a similar proportion for all suppliers; the suppliers' own times didn't change.",
+     "acilma_kosulu": "If asked which suppliers' times lengthened",
+     "ipucu_kelimeler": [
+      "which suppliers",
+      "all suppliers",
+      "own times"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "After receiving, goods are entered into the system the same day.",
+     "acilma_kosulu": "If asked about the process after goods arrive",
+     "ipucu_kelimeler": [
+      "entered in the system",
+      "same day"
+     ]
+    }
+   ],
+   "kok_neden": "The time lengthened with us, not at the supplier: orders switched from daily to a weekly batch, an average of four days is lost between need and order, and the suppliers' own times actually didn't change.",
+   "kok_neden_kelimeler": [
+    "weekly",
+    "batch",
+    "with us",
+    "order",
+    "four days"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Waiting after receiving: system entry is delayed",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Goods arrive at the warehouse, but quality control and system entry take five days on average; the product can't be used in that time.",
+     "acilma_kosulu": "If asked about the process after goods arrive",
+     "ipucu_kelimeler": [
+      "entered in the system",
+      "five days",
+      "quality control"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "On average five of the 16 days are goods waiting for quality control in the warehouse.",
+     "acilma_kosulu": "If asked about the parts of the lead time",
+     "ipucu_kelimeler": [
+      "at the supplier",
+      "quality control",
+      "waiting"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Times lengthened most for suppliers subject to quality control; one of the two inspectors left and nobody was hired to replace them.",
+     "acilma_kosulu": "If asked which suppliers' times lengthened",
+     "ipucu_kelimeler": [
+      "which suppliers",
+      "subject to",
+      "replace"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Orders go out daily.",
+     "acilma_kosulu": "If asked how orders go to the supplier",
+     "ipucu_kelimeler": [
+      "order go to the supplier",
+      "daily"
+     ]
+    }
+   ],
+   "kok_neden": "The time lengthened after receiving: goods arrive on time but quality control and system entry take five days; one of the two inspectors left and nobody replaced them.",
+   "kok_neden_kelimeler": [
+    "quality control",
+    "five days",
+    "system entry",
+    "left",
+    "receiving"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Transit got longer: freight consolidation",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Seven of the 16 days are spent in transit; it used to be two.",
+     "acilma_kosulu": "If asked about the parts of the lead time",
+     "ipucu_kelimeler": [
+      "at the supplier",
+      "seven days",
+      "in transit"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Times lengthened most for suppliers in distant regions; their goods are now gathered at a cross-dock hub and brought in once a week.",
+     "acilma_kosulu": "If asked which suppliers' times lengthened",
+     "ipucu_kelimeler": [
+      "which suppliers",
+      "cross-dock",
+      "distant region"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Orders go out on time; last year, to cut freight costs, supplier goods switched to consolidated transport.",
+     "acilma_kosulu": "If asked how orders go to the supplier",
+     "ipucu_kelimeler": [
+      "order go to the supplier",
+      "consolidat",
+      "freight cost"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Goods are entered into the system the day they arrive.",
+     "acilma_kosulu": "If asked about the process after goods arrive",
+     "ipucu_kelimeler": [
+      "entered in the system",
+      "day they arrive"
+     ]
+    }
+   ],
+   "kok_neden": "The time lengthened in transit: to cut freight costs, distant suppliers' goods started being gathered at a cross-dock hub and brought in once a week, and transit time went from two days to seven.",
+   "kok_neden_kelimeler": [
+    "transit",
+    "consolidat",
+    "cross-dock",
+    "freight cost",
+    "once a week"
+   ]
+  }
+ ]
+}

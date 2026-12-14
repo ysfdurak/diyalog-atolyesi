@@ -1,0 +1,187 @@
+{
+ "tavir": "Knows her job, a little fed up; starts with \"everyone says make it automatic, but...\". Speaks openly to someone who asks for details.",
+ "yaniltici_ipuclari": [
+  "Our tools are old.",
+  "Nobody has time for this kind of work."
+ ],
+ "ideal_sorular": [
+  "Which part of the two days goes most into preparing the report?",
+  "Which sources do the figures in the report come from?",
+  "How does the report change from month to month?",
+  "Where is the automation project stuck right now?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "The data isn't clean: the correction rules are in the analyst's head",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Most of the two days goes into manually fixing mismatches between WMS and payroll data; the correction rules aren't written down, they're in the analyst's head.",
+     "acilma_kosulu": "If asked what most of the two days goes into",
+     "ipucu_kelimeler": [
+      "two days",
+      "most of",
+      "fix",
+      "correct",
+      "mismatch"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The figures come from three sources: the WMS, payroll and shift lists kept in Excel; the shift lists are in a different format at each warehouse.",
+     "acilma_kosulu": "If asked which sources the figures come from",
+     "ipucu_kelimeler": [
+      "sources",
+      "come from",
+      "excel",
+      "format"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The automation team assumed the data would arrive clean; the correction rules were never handed over to them, so the report they produce doesn't match.",
+     "acilma_kosulu": "If asked where the automation project is stuck",
+     "ipucu_kelimeler": [
+      "automation project",
+      "stuck",
+      "assum",
+      "handed over"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The report's format has been the same for a year.",
+     "acilma_kosulu": "If asked how the report changes each month",
+     "ipucu_kelimeler": [
+      "month to month",
+      "change",
+      "same format"
+     ]
+    }
+   ],
+   "kok_neden": "The report can't be automated because of the data: the sources don't match and come in different formats, the manual correction rules live unwritten in the analyst's head, and the automation team assumed the data would arrive clean.",
+   "kok_neden_kelimeler": [
+    "correct",
+    "rule",
+    "source",
+    "mismatch",
+    "in her head"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "The scope isn't fixed: a new breakdown is requested every month",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Every month management asks for 3-4 new breakdowns or charts; the report's format is never the same two months running.",
+     "acilma_kosulu": "If asked how the report changes each month",
+     "ipucu_kelimeler": [
+      "month to month",
+      "change",
+      "breakdown",
+      "chart"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The automation team reopens the design for every new request; a fixed core of the report was never defined.",
+     "acilma_kosulu": "If asked where the automation project is stuck",
+     "ipucu_kelimeler": [
+      "automation project",
+      "stuck",
+      "design",
+      "core"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Half of the two days goes into manually rearranging the data for the newly requested breakdowns.",
+     "acilma_kosulu": "If asked what most of the two days goes into",
+     "ipucu_kelimeler": [
+      "two days",
+      "most of",
+      "rearrang"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The data comes largely from the WMS and is clean.",
+     "acilma_kosulu": "If asked which sources the figures come from",
+     "ipucu_kelimeler": [
+      "sources",
+      "come from",
+      "wms"
+     ]
+    }
+   ],
+   "kok_neden": "The report can't be automated because it isn't fixed: management asks for new breakdowns and charts every month, no fixed core of the report was defined, and the automation is reopened for every request.",
+   "kok_neden_kelimeler": [
+    "fixed",
+    "core",
+    "breakdown",
+    "request",
+    "every month"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "No owner and the wrong target: a side job, the real load is in the presentation",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The automation project was given to the analyst as a side job; when reporting time comes, the project stops for two weeks every month.",
+     "acilma_kosulu": "If asked where the automation project is stuck",
+     "ipucu_kelimeler": [
+      "automation project",
+      "stuck",
+      "side job",
+      "stops"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Most of the two days goes into moving the report into a presentation for senior management and writing commentary; the actual calculation takes half a day.",
+     "acilma_kosulu": "If asked what most of the two days goes into",
+     "ipucu_kelimeler": [
+      "two days",
+      "most of",
+      "presentation",
+      "commentary",
+      "comment"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The calculation part of the report is the same every month, but the project plan has no presentation or commentary steps at all, so most of the work will remain even after automation.",
+     "acilma_kosulu": "If asked how the report changes each month",
+     "ipucu_kelimeler": [
+      "month to month",
+      "change",
+      "presentation",
+      "plan"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The data comes from two sources and is consistent.",
+     "acilma_kosulu": "If asked which sources the figures come from",
+     "ipucu_kelimeler": [
+      "sources",
+      "come from",
+      "consistent"
+     ]
+    }
+   ],
+   "kok_neden": "The project has no owner and the wrong target: the automation is the analyst's side job so it stops during reporting time, and the presentation and commentary step, which is the real bulk of the two days, isn't in the project plan at all.",
+   "kok_neden_kelimeler": [
+    "side job",
+    "owner",
+    "presentation",
+    "commentary",
+    "plan"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,176 @@
+{
+ "tavir": "Trusts his method; says \"the measurement was right\". Speaks openly to someone who asks how the measurement was done.",
+ "yaniltici_ipuclari": [
+  "Employees have slowed down.",
+  "Supervisors don't follow the plan."
+ ],
+ "ideal_sorular": [
+  "How, and under what conditions, was the time study done?",
+  "What has changed in the process and products since the study?",
+  "In which jobs does the deviation occur most?",
+  "How often are the standard times updated?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "The observed conditions were special: the best team, a quiet period",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The study was done in a quiet period, observing the most experienced pickers; the employees knew they were being watched.",
+     "acilma_kosulu": "If asked under what conditions the study was done",
+     "ipucu_kelimeler": [
+      "time study done",
+      "quiet period",
+      "being watched"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The deviation is highest on shifts with many new employees and in peak periods.",
+     "acilma_kosulu": "If asked in which jobs the deviation is concentrated",
+     "ipucu_kelimeler": [
+      "deviation",
+      "new employee",
+      "peak period"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The times were never updated; the learning curve and fatigue allowance weren't taken into account.",
+     "acilma_kosulu": "If asked how often the times are updated",
+     "ipucu_kelimeler": [
+      "how often",
+      "updated",
+      "learning curve",
+      "fatigue allowance"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The process has stayed largely the same since the study.",
+     "acilma_kosulu": "If asked what has changed since the study",
+     "ipucu_kelimeler": [
+      "since the study",
+      "largely the same"
+     ]
+    }
+   ],
+   "kok_neden": "The times don't hold because they were measured under special conditions: the study was done in a quiet period with the most experienced pickers, who knew they were being watched; new employees, peaks, learning and fatigue allowance weren't accounted for, and the times were never updated.",
+   "kok_neden_kelimeler": [
+    "condition",
+    "experienced",
+    "quiet",
+    "fatigue",
+    "learning"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "The work changed, the times didn't: e-commerce orders",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Since the study, e-commerce orders have increased; in single-item orders, time per item is three times that of a multi-line order.",
+     "acilma_kosulu": "If asked what has changed since the study",
+     "ipucu_kelimeler": [
+      "since the study",
+      "e-commerce",
+      "three times"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The deviation is highest in picking and packing single-item orders.",
+     "acilma_kosulu": "If asked in which jobs the deviation is concentrated",
+     "ipucu_kelimeler": [
+      "deviation",
+      "single-item"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The standard times were never updated; the study didn't set separate times by order type, and a single average time is used.",
+     "acilma_kosulu": "If asked how often the times are updated",
+     "ipucu_kelimeler": [
+      "how often",
+      "updated",
+      "single average",
+      "order type"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The study was done across different shifts.",
+     "acilma_kosulu": "If asked under what conditions the study was done",
+     "ipucu_kelimeler": [
+      "time study done",
+      "different shifts"
+     ]
+    }
+   ],
+   "kok_neden": "The times don't hold because the work changed: the study gave a single average time, but in the single-item e-commerce orders that increased later, time per item is three times higher, and separate times by order type were never set.",
+   "kok_neden_kelimeler": [
+    "order type",
+    "e-commerce",
+    "average",
+    "updat",
+    "single-item"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Invisible work: waiting and indirect work weren't included in the times",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The study only measured direct picking movements; time spent searching for products, waiting for equipment and waiting for replenishment wasn't measured.",
+     "acilma_kosulu": "If asked under what conditions the study was done",
+     "ipucu_kelimeler": [
+      "time study done",
+      "searching",
+      "waiting for equipment"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The deviation is highest in jobs where the product can't be found on the shelf and where a forklift has to be waited for.",
+     "acilma_kosulu": "If asked in which jobs the deviation is concentrated",
+     "ipucu_kelimeler": [
+      "deviation",
+      "can't be found",
+      "forklift"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The times are updated once a year, but again only direct movement is measured.",
+     "acilma_kosulu": "If asked how often the times are updated",
+     "ipucu_kelimeler": [
+      "how often",
+      "updated",
+      "once a year",
+      "direct movement"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The product mix hasn't changed much since the study.",
+     "acilma_kosulu": "If asked what has changed since the study",
+     "ipucu_kelimeler": [
+      "since the study",
+      "product mix"
+     ]
+    }
+   ],
+   "kok_neden": "The times don't hold because they leave out invisible work: the study only measured direct picking movement, time spent searching for products and waiting for equipment and replenishment was never measured, and updates use the same method.",
+   "kok_neden_kelimeler": [
+    "waiting",
+    "search",
+    "direct",
+    "not measured",
+    "invisible"
+   ]
+  }
+ ]
+}

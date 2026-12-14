@@ -1,0 +1,173 @@
+{
+ "tavir": "Trusts his model; says \"the market is very volatile\". Speaks openly to someone who asks about the assumptions.",
+ "yaniltici_ipuclari": [
+  "The market is very volatile.",
+  "Customer behaviour has changed."
+ ],
+ "ideal_sorular": [
+  "What data is the forecast prepared with?",
+  "On which days or for which products does the deviation occur most?",
+  "How do plans from sales or marketing feed into the forecast?",
+  "How is the difference between forecast and actuals reviewed afterwards?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Campaigns don't feed into the forecast",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Marketing doesn't share its campaign calendar with the forecasting team; campaigns are learned about after the forecast has been prepared.",
+     "acilma_kosulu": "If asked how sales and marketing plans feed into the forecast",
+     "ipucu_kelimeler": [
+      "marketing",
+      "campaign",
+      "calendar"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The deviation occurs most in campaign weeks and on products that go on discount.",
+     "acilma_kosulu": "If asked where the deviation is concentrated",
+     "ipucu_kelimeler": [
+      "deviation",
+      "discount"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The forecast is prepared only from past sales; last year's campaigns also sit in the data as \"normal sales\".",
+     "acilma_kosulu": "If asked what data the forecast is prepared with",
+     "ipucu_kelimeler": [
+      "what data",
+      "past sales",
+      "normal"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The difference is discussed in the monthly meeting.",
+     "acilma_kosulu": "If asked how the difference is reviewed afterwards",
+     "ipucu_kelimeler": [
+      "reviewed afterwards",
+      "monthly meeting"
+     ]
+    }
+   ],
+   "kok_neden": "The forecast doesn't see campaigns: marketing doesn't share its campaign calendar, the model works only from past sales, and because past campaigns sit in the data as normal sales, the deviation piles up in campaign weeks.",
+   "kok_neden_kelimeler": [
+    "campaign",
+    "calendar",
+    "past",
+    "marketing",
+    "share"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Not the forecast but the conversion is wrong: the lines-per-order factor is out of date",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The forecast gives the number of orders; the staffing plan converts it into workload using the average number of lines per order.",
+     "acilma_kosulu": "If asked what data the forecast is prepared with",
+     "ipucu_kelimeler": [
+      "what data",
+      "number of orders",
+      "lines"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The order count forecast actually holds; the deviation comes from the number of lines per order falling with the shift to e-commerce.",
+     "acilma_kosulu": "If asked where the deviation is concentrated",
+     "ipucu_kelimeler": [
+      "deviation",
+      "e-commerce",
+      "number of lines"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The difference is only reviewed on order count; the factor for converting to workload hasn't been updated for two years.",
+     "acilma_kosulu": "If asked how the difference is reviewed afterwards",
+     "ipucu_kelimeler": [
+      "reviewed afterwards",
+      "factor",
+      "updated"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Sales plans come to the forecasting team monthly.",
+     "acilma_kosulu": "If asked how sales and marketing plans feed into the forecast",
+     "ipucu_kelimeler": [
+      "marketing",
+      "monthly"
+     ]
+    }
+   ],
+   "kok_neden": "Not the forecast but the conversion is wrong: the order count forecast holds, but the lines-per-order factor used to convert it into workload hasn't been updated for two years; the shift to e-commerce changed the order structure.",
+   "kok_neden_kelimeler": [
+    "factor",
+    "lines",
+    "workload",
+    "updat",
+    "e-commerce"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Known information doesn't flow: big orders stay in the CRM",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The deviation occurs most at month end and on the products of a few large corporate customers.",
+     "acilma_kosulu": "If asked where the deviation is concentrated",
+     "ipucu_kelimeler": [
+      "deviation",
+      "month end",
+      "corporate"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The sales team knows about large customers' bulk orders weeks in advance, but this information stays in sales' own CRM and doesn't flow into the forecast.",
+     "acilma_kosulu": "If asked how sales and marketing plans feed into the forecast",
+     "ipucu_kelimeler": [
+      "marketing",
+      "crm",
+      "sales team"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The difference isn't reviewed; the forecast is rerun with the same model every week and the error isn't measured.",
+     "acilma_kosulu": "If asked how the difference is reviewed afterwards",
+     "ipucu_kelimeler": [
+      "reviewed afterwards",
+      "isn't reviewed",
+      "not measured"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The forecast is prepared from the last two years' daily sales data.",
+     "acilma_kosulu": "If asked what data the forecast is prepared with",
+     "ipucu_kelimeler": [
+      "what data",
+      "two years"
+     ]
+    }
+   ],
+   "kok_neden": "The forecast doesn't use known information: large customers' bulk orders are known weeks in advance in the sales team's CRM but don't flow into the forecast, and because the forecast error is never measured or reviewed, it doesn't get corrected.",
+   "kok_neden_kelimeler": [
+    "crm",
+    "sales team",
+    "large customer",
+    "measur",
+    "bulk order"
+   ]
+  }
+ ]
+}

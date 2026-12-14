@@ -1,0 +1,178 @@
+{
+ "tavir": "Sceptical and experienced; says \"theft has gone up\". Speaks openly to someone who asks about the data.",
+ "yaniltici_ipuclari": [
+  "Theft has gone up.",
+  "Staff might be taking products."
+ ],
+ "ideal_sorular": [
+  "In which product groups is shrinkage highest, and what kind of loss is it?",
+  "How are damaged and returned products handled in the store?",
+  "How are incoming goods counted at receiving?",
+  "What changed in how the store operates over a year?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "A recording error: damaged products aren't written off in the system",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Damaged products are collected in a corner and thrown away, but writing them off in the system is done in bulk once a month and is often forgotten.",
+     "acilma_kosulu": "If asked about the damaged and returned product process",
+     "ipucu_kelimeler": [
+      "damaged",
+      "returned",
+      "once a month",
+      "forgotten"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Most shrinkage is broken glass and ceramic products; theft-prone small items show little increase.",
+     "acilma_kosulu": "If asked which products shrinkage is concentrated in",
+     "ipucu_kelimeler": [
+      "product group",
+      "glass",
+      "ceramic",
+      "small items"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "A year ago the employee who kept the damage records left; the task wasn't given to anyone.",
+     "acilma_kosulu": "If asked about changes in operations",
+     "ipucu_kelimeler": [
+      "how the store operates",
+      "damage record",
+      "wasn't given"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The number of cases is checked at receiving.",
+     "acilma_kosulu": "If asked about counting at receiving",
+     "ipucu_kelimeler": [
+      "receiving",
+      "number of cases"
+     ]
+    }
+   ],
+   "kok_neden": "Most shrinkage isn't theft but a recording error: damaged products are thrown away but not written off in the system, the task wasn't given to anyone when the person keeping damage records left, and the loss only shows up as shrinkage at the year-end count.",
+   "kok_neden_kelimeler": [
+    "record",
+    "damage",
+    "written off",
+    "task",
+    "count"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Receiving isn't counted: short deliveries are booked as shrinkage",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "At receiving only the number of cases is checked; the units inside the cases aren't counted and the quantity on the delivery note is entered into the system.",
+     "acilma_kosulu": "If asked about counting at receiving",
+     "ipucu_kelimeler": [
+      "receiving",
+      "units inside",
+      "delivery note"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Most shrinkage is in products from two particular suppliers and always shows as \"missing\"; the products aren't disappearing from the shelves, they never arrived.",
+     "acilma_kosulu": "If asked which products shrinkage is concentrated in",
+     "ipucu_kelimeler": [
+      "product group",
+      "two suppliers",
+      "never arrived"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "A year ago, because of workload, counting at receiving was dropped for \"trusted suppliers\".",
+     "acilma_kosulu": "If asked about changes in operations",
+     "ipucu_kelimeler": [
+      "how the store operates",
+      "trusted supplier",
+      "dropped"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Damaged products are written off the same day.",
+     "acilma_kosulu": "If asked about the damaged and returned product process",
+     "ipucu_kelimeler": [
+      "damaged",
+      "returned",
+      "same day"
+     ]
+    }
+   ],
+   "kok_neden": "Most shrinkage comes from receiving: counting inside cases was dropped for some suppliers, the delivery note quantity goes straight into the system, and short-delivered products show up as shrinkage at year end without ever having entered the store.",
+   "kok_neden_kelimeler": [
+    "receiving",
+    "count",
+    "short",
+    "supplier",
+    "delivery note"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "The returns process leaks: returned products don't go back into stock",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Customer returns are closed at the till with a refund; the product goes into the returns cabinet but isn't booked back into stock, and the cabinet isn't counted for weeks.",
+     "acilma_kosulu": "If asked about the damaged and returned product process",
+     "ipucu_kelimeler": [
+      "damaged",
+      "returned",
+      "returns cabinet",
+      "booked back"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "A year ago the return period was extended from 14 to 30 days; returns doubled.",
+     "acilma_kosulu": "If asked about changes in operations",
+     "ipucu_kelimeler": [
+      "how the store operates",
+      "30 days",
+      "doubled"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Shrinkage is highest in textiles and small electronics, which have high return rates.",
+     "acilma_kosulu": "If asked which products shrinkage is concentrated in",
+     "ipucu_kelimeler": [
+      "product group",
+      "textile",
+      "small electronics"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Units inside cases are counted at receiving.",
+     "acilma_kosulu": "If asked about counting at receiving",
+     "ipucu_kelimeler": [
+      "receiving",
+      "units inside"
+     ]
+    }
+   ],
+   "kok_neden": "The shrinkage comes from the returns process: when the return period was extended, returns doubled, products refunded at the till aren't booked back into stock, and since the returns cabinet isn't counted for weeks, the products show as lost.",
+   "kok_neden_kelimeler": [
+    "return",
+    "back into stock",
+    "cabinet",
+    "system",
+    "period"
+   ]
+  }
+ ]
+}

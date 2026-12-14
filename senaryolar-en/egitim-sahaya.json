@@ -1,0 +1,186 @@
+{
+ "tavir": "Honest but careful; doesn't want to criticise her manager. Speaks openly to someone who asks how the work actually goes.",
+ "yaniltici_ipuclari": [
+  "Habits don't change easily.",
+  "Some of them probably weren't listening."
+ ],
+ "ideal_sorular": [
+  "What happened when you tried the new method on the floor?",
+  "Where and how was the training done?",
+  "What becomes easier on the shift when you work the old way?",
+  "After the training, who supported you on the floor, and how?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Explained in a classroom, never shown on the floor",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The training was a half-hour presentation in a meeting room at the end of the shift, when everyone was tired; the new method was never shown on the floor.",
+     "acilma_kosulu": "If asked where and how the training was done",
+     "ipucu_kelimeler": [
+      "where and how",
+      "training",
+      "presentation",
+      "meeting room",
+      "classroom"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "When she tried it on the floor she couldn't remember the steps on the terminal and the order was delayed; when her speed dropped she went back to the old way.",
+     "acilma_kosulu": "If asked what happened when she tried the new method on the floor",
+     "ipucu_kelimeler": [
+      "when you tried",
+      "tried",
+      "terminal",
+      "remember"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "After the training there was nobody on the floor to ask; the trainer moved to another warehouse.",
+     "acilma_kosulu": "If asked who supported her on the floor after the training",
+     "ipucu_kelimeler": [
+      "who supported",
+      "support",
+      "nobody to ask"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "She can do the old method with her eyes closed.",
+     "acilma_kosulu": "If asked what the old method makes easier",
+     "ipucu_kelimeler": [
+      "old way",
+      "old method",
+      "habit"
+     ]
+    }
+   ],
+   "kok_neden": "The training didn't reach the floor because it wasn't given on the floor: it was a classroom presentation at the end of a tiring shift, never shown on the floor, and with nobody to ask afterwards, everyone went back to the old method at the first snag.",
+   "kok_neden_kelimeler": [
+    "on the floor",
+    "classroom",
+    "presentation",
+    "show",
+    "nobody to ask"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "The target fits the old method: speed drops while learning, warnings follow",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "With the old method she meets the hourly pick target; while learning the new one her speed drops and anyone below target gets a warning.",
+     "acilma_kosulu": "If asked what the old method makes easier",
+     "ipucu_kelimeler": [
+      "old way",
+      "old method",
+      "target",
+      "speed"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "In the first week she tried the new method she fell below target and the shift supervisor warned her.",
+     "acilma_kosulu": "If asked what happened when she tried the new method on the floor",
+     "ipucu_kelimeler": [
+      "when you tried",
+      "tried",
+      "warn",
+      "supervisor"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "No leeway was given on the target for the learning period; nobody talked about a transition period.",
+     "acilma_kosulu": "If asked who supported her on the floor after the training",
+     "ipucu_kelimeler": [
+      "who supported",
+      "support",
+      "leeway",
+      "transition"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The training was hands-on, on the floor, in the picking area.",
+     "acilma_kosulu": "If asked where and how the training was done",
+     "ipucu_kelimeler": [
+      "where and how",
+      "training",
+      "hands-on"
+     ]
+    }
+   ],
+   "kok_neden": "The training didn't reach the floor because the target fits the old method: speed drops while learning the new one, anyone below target gets a warning, and no leeway was given on the target for the transition period.",
+   "kok_neden_kelimeler": [
+    "target",
+    "speed",
+    "warning",
+    "leeway",
+    "transition"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "The instruction doesn't fit the floor: mixed orders need two tours",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The new method works well for single-item orders; for mixed orders the products don't fit on the cart and two tours are needed.",
+     "acilma_kosulu": "If asked what happened when she tried the new method on the floor",
+     "ipucu_kelimeler": [
+      "when you tried",
+      "tried",
+      "mixed",
+      "cart",
+      "trolley"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "With the old method she can pick mixed orders in one tour; that's why the team goes back to the old way for mixed orders.",
+     "acilma_kosulu": "If asked what the old method makes easier",
+     "ipucu_kelimeler": [
+      "old way",
+      "old method",
+      "one tour"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The instruction was prepared in the office by looking at one week of sample orders; that week had few mixed orders, and pickers weren't consulted.",
+     "acilma_kosulu": "If asked where and how the training was done or how the instruction was prepared",
+     "ipucu_kelimeler": [
+      "where and how",
+      "training",
+      "instruction",
+      "consult"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The shift supervisor stands on the floor to enforce the new method.",
+     "acilma_kosulu": "If asked who supported her on the floor after the training",
+     "ipucu_kelimeler": [
+      "who supported",
+      "support",
+      "supervisor"
+     ]
+    }
+   ],
+   "kok_neden": "The problem is the instruction, not the training: the new method doesn't fit mixed orders on the cart and needs two tours; the instruction was based on a week with few mixed orders and prepared without consulting pickers.",
+   "kok_neden_kelimeler": [
+    "instruction",
+    "mixed",
+    "tour",
+    "consult",
+    "doesn't fit"
+   ]
+  }
+ ]
+}

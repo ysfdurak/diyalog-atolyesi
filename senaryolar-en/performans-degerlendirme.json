@@ -1,0 +1,173 @@
+{
+ "tavir": "Well-meaning and protective; says \"I won't be unfair to my team\". Honest with someone who asks how the process works.",
+ "yaniltici_ipuclari": [
+  "Everyone really does work well.",
+  "The form is very complicated."
+ ],
+ "ideal_sorular": [
+  "What do you base the evaluation on, and what information do you have?",
+  "What happens after you give a low rating?",
+  "How does the evaluation result affect the employee's pay or development?",
+  "How does an evaluation conversation with an employee go?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "No data: ratings come from memory",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "He does the evaluation from memory at year end; he has no individual productivity or error data and remembers the last few weeks.",
+     "acilma_kosulu": "If asked what the evaluation is based on",
+     "ipucu_kelimeler": [
+      "base the evaluation",
+      "memory",
+      "individual"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "In the conversation he can't give concrete examples, so he can't defend a low rating; when the employee objects, he raises it.",
+     "acilma_kosulu": "If asked how the evaluation conversation goes",
+     "ipucu_kelimeler": [
+      "evaluation conversation",
+      "concrete example",
+      "object"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Last year he gave an employee a low rating; the employee complained to HR and the supervisor was asked for evidence, which he couldn't provide.",
+     "acilma_kosulu": "If asked what happens after a low rating",
+     "ipucu_kelimeler": [
+      "low rating",
+      "evidence",
+      "complain"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The rating slightly affects the annual raise.",
+     "acilma_kosulu": "If asked how the result affects pay and development",
+     "ipucu_kelimeler": [
+      "pay",
+      "raise"
+     ]
+    }
+   ],
+   "kok_neden": "The evaluation isn't based on data: the supervisor rates from memory at year end, there's no individual productivity or error data, and since he can't give concrete examples or evidence, a low rating gets raised when the employee objects.",
+   "kok_neden_kelimeler": [
+    "data",
+    "memory",
+    "evidence",
+    "concrete",
+    "object"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "The rating changes nothing: everyone gets the same raise",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Everyone gets the same raise; the evaluation rating has no effect on pay or promotion.",
+     "acilma_kosulu": "If asked how the result affects pay and development",
+     "ipucu_kelimeler": [
+      "pay",
+      "same raise",
+      "promotion"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The employee he gave a low rating lost motivation and tension arose in the team; nothing was gained in return.",
+     "acilma_kosulu": "If asked what happens after a low rating",
+     "ipucu_kelimeler": [
+      "low rating",
+      "tension",
+      "gained"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The conversations amount to getting the form signed; no development plan or goals are discussed.",
+     "acilma_kosulu": "If asked how the evaluation conversation goes",
+     "ipucu_kelimeler": [
+      "evaluation conversation",
+      "sign",
+      "development plan"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "He looks at productivity reports for the evaluation.",
+     "acilma_kosulu": "If asked what the evaluation is based on",
+     "ipucu_kelimeler": [
+      "base the evaluation",
+      "productivity report"
+     ]
+    }
+   ],
+   "kok_neden": "The evaluation doesn't differentiate because the rating changes nothing: raises and promotions aren't linked to it, a low rating only creates tension, and the conversations have turned into getting the form signed without discussing development.",
+   "kok_neden_kelimeler": [
+    "raise",
+    "promotion",
+    "link",
+    "tension",
+    "development"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "A low rating burdens the supervisor: paperwork, an ill-fitting form, a five-minute talk",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "For every employee given a low rating, HR requires a detailed development plan and a three-month follow-up form; the supervisor can't find time to do this for a team of 30.",
+     "acilma_kosulu": "If asked what happens after a low rating",
+     "ipucu_kelimeler": [
+      "low rating",
+      "follow-up form"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The evaluation form has 12 competencies, all generic phrases that don't fit warehouse work; the supervisor isn't quite sure what he's rating.",
+     "acilma_kosulu": "If asked what the evaluation is based on",
+     "ipucu_kelimeler": [
+      "base the evaluation",
+      "competenc",
+      "generic"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The conversations are held in five minutes each between shifts; the employee's own view isn't asked.",
+     "acilma_kosulu": "If asked how the evaluation conversation goes",
+     "ipucu_kelimeler": [
+      "evaluation conversation",
+      "five minutes",
+      "own view"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The rating has a small effect on bonus distribution.",
+     "acilma_kosulu": "If asked how the result affects pay and development",
+     "ipucu_kelimeler": [
+      "pay",
+      "bonus"
+     ]
+    }
+   ],
+   "kok_neden": "The evaluation is broken by workload and the form: a low rating brings heavy paperwork for the supervisor, the form is full of generic competencies that don't fit warehouse work, and the conversations take five minutes; the easiest path is to give everyone an above-average rating.",
+   "kok_neden_kelimeler": [
+    "paperwork",
+    "burden",
+    "form",
+    "competenc",
+    "five minutes"
+   ]
+  }
+ ]
+}

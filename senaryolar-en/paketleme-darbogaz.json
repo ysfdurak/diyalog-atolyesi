@@ -1,0 +1,177 @@
+{
+ "tavir": "Tired and clear; says \"the number of tables is fixed\". Gives concrete examples to someone who asks about the workflow.",
+ "yaniltici_ipuclari": [
+  "The packing team is slow.",
+  "Orders have gone up a lot."
+ ],
+ "ideal_sorular": [
+  "What happens after an order reaches the packing table?",
+  "At what times of day, and how, does the queue build up?",
+  "What do people at the stations wait for most?",
+  "How is the work balanced between picking and packing?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Physical capacity: the number of tables and printers is fixed",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "There are six tables and each has one label printer; the two people added are waiting for printers.",
+     "acilma_kosulu": "If asked about the flow at the packing table",
+     "ipucu_kelimeler": [
+      "reaches the packing table",
+      "table",
+      "printer"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "People at the stations wait mostly for the label printer; it prints a label in 20 seconds.",
+     "acilma_kosulu": "If asked what stations wait for most",
+     "ipucu_kelimeler": [
+      "wait for",
+      "label printer",
+      "20 seconds"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Picking targets were raised without looking at packing capacity; the two departments' capacities are calculated separately.",
+     "acilma_kosulu": "If asked how picking and packing are balanced",
+     "ipucu_kelimeler": [
+      "balanced",
+      "picking target",
+      "separately"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The queue grows in the afternoon.",
+     "acilma_kosulu": "If asked how the queue builds up",
+     "ipucu_kelimeler": [
+      "time of day",
+      "queue",
+      "afternoon"
+     ]
+    }
+   ],
+   "kok_neden": "The bottleneck is in the stations, not the people: there are six tables and six slow printers, the added people wait for printers, and picking targets were raised without looking at packing capacity.",
+   "kok_neden_kelimeler": [
+    "table",
+    "printer",
+    "station",
+    "capacity",
+    "picking target"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Picking waves: orders pile up at the same time",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The queue suddenly grows around 10:00 in the morning and 15:00 in the afternoon; the picking waves finish at the same time at these hours.",
+     "acilma_kosulu": "If asked how the queue builds up",
+     "ipucu_kelimeler": [
+      "time of day",
+      "queue",
+      "10:00",
+      "wave"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Picking and packing are planned separately; picking waves aren't released according to packing's current capacity.",
+     "acilma_kosulu": "If asked how picking and packing are balanced",
+     "ipucu_kelimeler": [
+      "balanced",
+      "planned separately",
+      "current capacity"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The stations sit idle for the first hour of the morning and after lunch; when work comes, it all comes at once.",
+     "acilma_kosulu": "If asked what stations wait for most",
+     "ipucu_kelimeler": [
+      "wait for",
+      "idle",
+      "all at once"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The packing steps are standard and short.",
+     "acilma_kosulu": "If asked about the flow at the packing table",
+     "ipucu_kelimeler": [
+      "reaches the packing table",
+      "standard"
+     ]
+    }
+   ],
+   "kok_neden": "The bottleneck comes from the flow: picking waves finish at the same time and pile onto packing, stations sit idle in between, and because the two departments are planned separately, waves aren't released according to packing capacity.",
+   "kok_neden_kelimeler": [
+    "wave",
+    "flow",
+    "planned separately",
+    "pile",
+    "idle"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Short-picked orders: packing is checking and completing",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "A fifth of orders reaching the table have a missing line; the packer goes to the shelf to fetch the missing item.",
+     "acilma_kosulu": "If asked about the flow at the packing table",
+     "ipucu_kelimeler": [
+      "reaches the packing table",
+      "missing line",
+      "shelf"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "People at the stations mostly wait for the missing item to arrive; the table stays occupied in the meantime.",
+     "acilma_kosulu": "If asked what stations wait for most",
+     "ipucu_kelimeler": [
+      "wait for",
+      "missing item",
+      "occupied"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Picking is measured on speed, and a short-picked order isn't recorded as a picking error.",
+     "acilma_kosulu": "If asked how picking and packing are balanced",
+     "ipucu_kelimeler": [
+      "balanced",
+      "measured on speed",
+      "not recorded"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The queue grows slowly throughout the day.",
+     "acilma_kosulu": "If asked how the queue builds up",
+     "ipucu_kelimeler": [
+      "time of day",
+      "queue",
+      "slowly"
+     ]
+    }
+   ],
+   "kok_neden": "The bottleneck shows up in packing but starts in picking: a fifth of orders are short-picked, the packer goes to the shelf to complete them, and because picking is measured on speed, short picks don't count as picking errors.",
+   "kok_neden_kelimeler": [
+    "missing",
+    "picking",
+    "speed",
+    "complet",
+    "not recorded"
+   ]
+  }
+ ]
+}

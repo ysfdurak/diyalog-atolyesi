@@ -1,0 +1,186 @@
+{
+ "tavir": "Knows his trade, a little touchy; says \"the machines are fine, the usage is bad\". Explains to someone curious about the technical details.",
+ "yaniltici_ipuclari": [
+  "Operators don't take care of the machines.",
+  "The new fleet turned out to be poor quality."
+ ],
+ "ideal_sorular": [
+  "Which parts and which machines do the breakdowns happen on most?",
+  "What changed in how the machines are used before the breakdowns increased?",
+  "How is maintenance of the machines planned?",
+  "What does an operator do when they notice a problem?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Charging pattern: batteries are used on half a charge",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Most breakdowns are in the battery and charging system; they recur on the same six machines.",
+     "acilma_kosulu": "If asked where the breakdowns are concentrated",
+     "ipucu_kelimeler": [
+      "which parts",
+      "which machines",
+      "battery",
+      "charging"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Since moving to a two-shift pattern, there is no time set aside for charging; batteries are put in half-charged and run until empty.",
+     "acilma_kosulu": "If asked what changed in usage",
+     "ipucu_kelimeler": [
+      "changed",
+      "usage",
+      "two shifts",
+      "two-shift",
+      "half charge",
+      "half-charged"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The maintenance schedule was built for single-shift use; with two shifts the running hours doubled, but the schedule didn't change.",
+     "acilma_kosulu": "If asked how maintenance is planned",
+     "ipucu_kelimeler": [
+      "maintenance planned",
+      "maintenance schedule",
+      "running hours"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Operators write problems in a logbook.",
+     "acilma_kosulu": "If asked what an operator does on noticing a problem",
+     "ipucu_kelimeler": [
+      "notice a problem",
+      "operator",
+      "logbook"
+     ]
+    }
+   ],
+   "kok_neden": "The breakdowns come from the usage pattern: after moving to two shifts there is no charging time left, batteries run to empty on half a charge, and the maintenance schedule wasn't updated for the doubled running hours.",
+   "kok_neden_kelimeler": [
+    "charg",
+    "battery",
+    "two shift",
+    "maintenance schedule",
+    "running hours"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "The floor: the bad floor in the new area is eating the wheels",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Most breakdowns are in the wheels, bearings and steering system.",
+     "acilma_kosulu": "If asked where the breakdowns are concentrated",
+     "ipucu_kelimeler": [
+      "which parts",
+      "which machines",
+      "wheel",
+      "bearing"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The floor of the extra storage area opened six months ago has joints and potholes; forklifts drive through this area all day.",
+     "acilma_kosulu": "If asked what changed in usage",
+     "ipucu_kelimeler": [
+      "changed",
+      "usage",
+      "floor",
+      "new area",
+      "extra area"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Operators reported the potholes in the floor to their supervisors; the report was never passed on to facilities maintenance.",
+     "acilma_kosulu": "If asked what an operator does on noticing a problem",
+     "ipucu_kelimeler": [
+      "notice a problem",
+      "operator",
+      "pothole",
+      "facilities"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Maintenance follows the manufacturer's schedule.",
+     "acilma_kosulu": "If asked how maintenance is planned",
+     "ipucu_kelimeler": [
+      "maintenance planned",
+      "manufacturer"
+     ]
+    }
+   ],
+   "kok_neden": "The breakdowns come from the floor: the newly opened area has a bad floor, forklifts drive through it all day and the wheels, bearings and steering fail; the operators' reports never reached facilities maintenance.",
+   "kok_neden_kelimeler": [
+    "floor",
+    "wheel",
+    "new area",
+    "report",
+    "facilities"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "No reporting: small problems become big breakdowns",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Operators don't report small problems (noises, leaks, brake play); whoever reports has their machine pulled for maintenance, and the day's target isn't lowered.",
+     "acilma_kosulu": "If asked what an operator does on noticing a problem",
+     "ipucu_kelimeler": [
+      "notice a problem",
+      "operator",
+      "don't report",
+      "target"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Maintenance is done only when something breaks; there is a start-of-shift check form, but nobody fills it in.",
+     "acilma_kosulu": "If asked how maintenance is planned",
+     "ipucu_kelimeler": [
+      "maintenance planned",
+      "when something breaks",
+      "check form"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Most breakdowns are small problems that grew and now need expensive part replacements.",
+     "acilma_kosulu": "If asked where the breakdowns are concentrated",
+     "ipucu_kelimeler": [
+      "which parts",
+      "which machines",
+      "grew",
+      "expensive"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Usage hours didn't change.",
+     "acilma_kosulu": "If asked what changed in usage",
+     "ipucu_kelimeler": [
+      "changed",
+      "usage",
+      "hours"
+     ]
+    }
+   ],
+   "kok_neden": "The breakdowns come from unreported small problems: whoever reports a small problem has their machine pulled for maintenance without a lower target, the start-of-shift check form isn't filled in, and the problems grow into expensive breakdowns.",
+   "kok_neden_kelimeler": [
+    "report",
+    "small problem",
+    "target",
+    "check form",
+    "grow"
+   ]
+  }
+ ]
+}

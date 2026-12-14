@@ -1,0 +1,181 @@
+{
+ "tavir": "Protective of her team and overwhelmed; says \"everyone is doing their best\". Speaks concretely to someone who asks for details.",
+ "yaniltici_ipuclari": [
+  "The team has slowed down.",
+  "Customers are very impatient."
+ ],
+ "ideal_sorular": [
+  "How many chats does an agent have at once, and how long does a chat last?",
+  "Can you see which topics most chats are opened about?",
+  "What does an agent do when they don't know the answer?",
+  "What changed in the team or the system in the last three months?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "A repeated question: \"where is my order\" chats exploded",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Half of the chats are the question \"where is my order\"; the order tracking page has not shown courier information for three months.",
+     "acilma_kosulu": "If asked about chat topics",
+     "ipucu_kelimeler": [
+      "which topics",
+      "topics",
+      "where is my order",
+      "tracking page"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Three months ago the connection with the courier company changed; tracking information doesn't reach the website, so agents check the courier's site separately.",
+     "acilma_kosulu": "If asked what changed in the last three months",
+     "ipucu_kelimeler": [
+      "last three months",
+      "what changed",
+      "connection",
+      "courier site"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "A chat went from 3 minutes to 7 minutes on average; the agent looks up every order in a separate system.",
+     "acilma_kosulu": "If asked about concurrent chats and duration",
+     "ipucu_kelimeler": [
+      "at once",
+      "how long",
+      "7 minutes",
+      "separate system"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "They pass questions they don't know to the team leader.",
+     "acilma_kosulu": "If asked how unknown questions are handled",
+     "ipucu_kelimeler": [
+      "don't know the answer",
+      "team leader"
+     ]
+    }
+   ],
+   "kok_neden": "Response time grew because of a repeated question: the order tracking page has not shown courier information for three months, half the chats are \"where is my order\", and in each one the agent checks the courier's site separately.",
+   "kok_neden_kelimeler": [
+    "where is my order",
+    "tracking",
+    "courier",
+    "repeat",
+    "connection"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "No knowledge base: every question goes to the team leader",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "When an agent doesn't know the answer, they message the team leader and wait; there is no written knowledge base or ready answers.",
+     "acilma_kosulu": "If asked how unknown questions are handled",
+     "ipucu_kelimeler": [
+      "don't know the answer",
+      "knowledge base",
+      "ready answer"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "In three months half the team was replaced; new agents don't know the campaign and return rules.",
+     "acilma_kosulu": "If asked what changed in the last three months",
+     "ipucu_kelimeler": [
+      "last three months",
+      "what changed",
+      "half",
+      "new agent"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "New agents' chats take twice as long as experienced agents'.",
+     "acilma_kosulu": "If asked about concurrent chats and duration",
+     "ipucu_kelimeler": [
+      "at once",
+      "how long",
+      "twice as long"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The chats are spread across different topics.",
+     "acilma_kosulu": "If asked about chat topics",
+     "ipucu_kelimeler": [
+      "which topics",
+      "topics",
+      "different"
+     ]
+    }
+   ],
+   "kok_neden": "Response time grew because of a lack of knowledge: half the team was replaced, there is no written knowledge base or ready answers, and new agents ask the team leader every question they don't know and then wait.",
+   "kok_neden_kelimeler": [
+    "knowledge base",
+    "new agent",
+    "team leader",
+    "wait",
+    "replaced"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "The concurrent chat limit was raised: quality and time suffered",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Three months ago the concurrent chat limit per agent was raised from three to five.",
+     "acilma_kosulu": "If asked about concurrent chats and duration",
+     "ipucu_kelimeler": [
+      "at once",
+      "how many chats",
+      "three to five",
+      "concurrent"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The change was made to cut costs; agents switching between five chats give wrong answers and chats get reopened.",
+     "acilma_kosulu": "If asked what changed in the last three months",
+     "ipucu_kelimeler": [
+      "last three months",
+      "what changed",
+      "wrong answer",
+      "reopen"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "A third of the chats are the same customer coming back a second time with the same problem.",
+     "acilma_kosulu": "If asked about chat topics",
+     "ipucu_kelimeler": [
+      "which topics",
+      "topics",
+      "second time"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "There is a guide for unknown questions.",
+     "acilma_kosulu": "If asked how unknown questions are handled",
+     "ipucu_kelimeler": [
+      "don't know the answer",
+      "guide"
+     ]
+    }
+   ],
+   "kok_neden": "Response time grew because of the concurrent chat limit: to save costs the limit per agent was raised to five, agents make mistakes while switching between chats, and the same customer comes back a second time with the same problem, growing the queue.",
+   "kok_neden_kelimeler": [
+    "concurrent",
+    "five",
+    "repeat",
+    "mistake",
+    "limit"
+   ]
+  }
+ ]
+}

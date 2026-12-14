@@ -3,7 +3,7 @@
 //   model.degerlendir({ senaryo, gecmis, acilanlar, tahmin, dil }) → ham değerlendirme (puanlama.js düzeltir)
 // dil: 'tr' (varsayılan) ya da 'en' (İngilizce beta: karakter İngilizce konuşur, rapor İngilizce yazılır).
 // İki uygulama var: Anthropic API (yayın) ve sahte model (testler ve anahtarsız yerel deneme).
-import { DEGERLENDIRICI_ARACI, DEGERLENDIRICI_ARACI_EN, DEGERLENDIRICI_ISTEMI, DEGERLENDIRICI_ISTEMI_EN, degerlendirmeMesaji, karakterAraci, karakterIstemi } from './istemler.js';
+import { DEGERLENDIRICI_ARACI, DEGERLENDIRICI_ARACI_EN, DEGERLENDIRICI_ARACI_EN_TAM, DEGERLENDIRICI_ISTEMI, DEGERLENDIRICI_ISTEMI_EN, DEGERLENDIRICI_ISTEMI_EN_TAM, degerlendirmeMesaji, karakterAraci, karakterIstemi } from './istemler.js';
 
 /**
  * Model çağrısı hatası. `kod` nedeni söyler:
@@ -100,17 +100,22 @@ export function anthropicModel({ apiKey, karakterModeli, degerlendiriciModeli, f
     },
     degerlendir({ senaryo, gecmis, acilanlar, tahmin, dil = 'tr' }) {
       const en = dil === 'en';
+      const tam = en && senaryo.icerik_dili === 'en'; // tam İngilizce senaryo: çeviri yok
+      const [system, arac] = !en ? [DEGERLENDIRICI_ISTEMI, DEGERLENDIRICI_ARACI]
+        : tam ? [DEGERLENDIRICI_ISTEMI_EN_TAM, DEGERLENDIRICI_ARACI_EN_TAM] : [DEGERLENDIRICI_ISTEMI_EN, DEGERLENDIRICI_ARACI_EN];
       return cagir({
-        model: degerlendiriciModeli, system: en ? DEGERLENDIRICI_ISTEMI_EN : DEGERLENDIRICI_ISTEMI,
+        model: degerlendiriciModeli, system,
         messages: [{ role: 'user', content: degerlendirmeMesaji({ senaryo, gecmis, acilanlar, tahmin, dil }) }],
-        // İngilizcede çeviri alanları da dolduğu için çıktı payı daha geniş.
-        arac: en ? DEGERLENDIRICI_ARACI_EN : DEGERLENDIRICI_ARACI, maxTokens: en ? 3200 : 1800, tur: 'degerlendirme',
+        // Çeviri alanları da dolduğunda çıktı payı daha geniş.
+        arac, maxTokens: en && !tam ? 3200 : 1800, tur: 'degerlendirme',
       });
     },
   };
 }
 
 const kucuk = (s) => String(s).toLocaleLowerCase('tr');
+// İngilizce metinde Türkçe küçük harf kuralı "I"yı "ı" yapar; İngilizce eşleştirme kendi kuralıyla.
+const kucukEn = (s) => String(s).toLocaleLowerCase('en');
 
 /**
  * Sahte model: API anahtarı olmadan çalışır. Kural tabanlıdır, yapay zekâ değildir.
@@ -120,8 +125,8 @@ const kucuk = (s) => String(s).toLocaleLowerCase('tr');
 export function sahteModel() {
   const ACIK = /(^|\s)(ne|neler|nasıl|neden|niçin|hangi|kim|kimler|nerede|ne zaman)(\s|\?|$)|anlat|bahseder|açıklar/;
   const YONLENDIRICI = /değil mi|öyle değil|isteksiz|tembel|motivasyon|suç|yüzünden mi|fiyat(tan)? mı/;
-  // İngilizce oturum için aynı kurallar (beta). Gizli bilgilerin ipucu kelimeleri Türkçe olduğundan
-  // İngilizce soruda sahte karakter bilgi açmaz; amaç arayüzün İngilizce akışını anahtarsız denemek.
+  // İngilizce oturum için aynı kurallar. Tam İngilizce senaryoda ipucu kelimeleri İngilizce olduğundan sahte karakter
+  // İngilizce soruya bilgi açar; İngilizce dosyası olmayan senaryoda (Türkçe ipuçları) açmaz.
   const ACIK_EN = /(^|\s)(what|how|why|which|who|where|when)(\s|\?|$|')|tell me|describe|explain|walk me/;
   const YONLENDIRICI_EN = /isn't it|aren't they|don't you think|right\?|lazy|motivation|fault|because of|is it the price/;
   const EN = {
@@ -134,13 +139,14 @@ export function sahteModel() {
   return {
     ad: 'sahte',
     async karakter({ senaryo, soru, acilanlar, dil = 'tr' }) {
-      const s = kucuk(soru);
       if (dil === 'en') {
+        const s = kucukEn(soru);
         const acik = ACIK_EN.test(s) && !YONLENDIRICI_EN.test(s);
-        const aday = senaryo.gizli_bilgiler.find((b) => !acilanlar.includes(b.id) && (b.ipucu_kelimeler || []).some((k) => s.includes(kucuk(k))));
+        const aday = senaryo.gizli_bilgiler.find((b) => !acilanlar.includes(b.id) && (b.ipucu_kelimeler || []).some((k) => s.includes(kucukEn(k))));
         if (aday && acik) return { cevap: aday.bilgi, acilan: [aday.id] };
         return { cevap: aday ? EN.belirsiz : EN.bilmiyorum, acilan: [] };
       }
+      const s = kucuk(soru);
       const acik = ACIK.test(s) && !YONLENDIRICI.test(s);
       const aday = senaryo.gizli_bilgiler.find(
         (b) => !acilanlar.includes(b.id) && (b.ipucu_kelimeler || []).some((k) => s.includes(kucuk(k))),
@@ -151,8 +157,9 @@ export function sahteModel() {
     },
     async degerlendir({ senaryo, gecmis, tahmin, dil = 'tr' }) {
       const en = dil === 'en';
+      const kk = en ? kucukEn : kucuk;
       const sorular = gecmis.map((t, i) => {
-        const s = kucuk(t.soru);
+        const s = kk(t.soru);
         const yonlendirici = (en ? YONLENDIRICI_EN : YONLENDIRICI).test(s);
         const acik = (en ? ACIK_EN : ACIK).test(s);
         return {
@@ -163,24 +170,25 @@ export function sahteModel() {
           daha_iyi: acik && !yonlendirici ? '' : senaryo.ideal_sorular[i % senaryo.ideal_sorular.length],
         };
       });
-      const t = kucuk(tahmin || '');
-      const isabet = (senaryo.kok_neden_kelimeler || []).filter((k) => t.includes(kucuk(k))).length;
+      const t = kk(tahmin || '');
+      const isabet = (senaryo.kok_neden_kelimeler || []).filter((k) => t.includes(kk(k))).length;
       const ham = {
         sorular,
         derinlesme: {
           puan: gecmis.length > 1 ? 3 : 2, yorum: 'Bazı cevapların peşine düştün, bazıları havada kaldı.',
           // Önceki cevaptan en az bir kelimeyi (5+ harf) kullanan sorular derinleşme dayanağıdır.
-          dayanak_sorular: gecmis.map((t, i) => (i && kucuk(gecmis[i - 1].cevap).split(/[^\p{L}]+/u).filter((w) => w.length >= 5).some((w) => kucuk(t.soru).includes(w)) ? i + 1 : 0)).filter(Boolean).slice(0, 3),
+          dayanak_sorular: gecmis.map((t, i) => (i && kk(gecmis[i - 1].cevap).split(/[^\p{L}]+/u).filter((w) => w.length >= 5).some((w) => kk(t.soru).includes(w)) ? i + 1 : 0)).filter(Boolean).slice(0, 3),
         },
         sonuc: {
-          dayanak: (senaryo.kok_neden_kelimeler || []).find((k) => t.includes(kucuk(k))) || '',
+          dayanak: (senaryo.kok_neden_kelimeler || []).find((k) => t.includes(kk(k))) || '',
           puan: isabet >= 2 ? 5 : isabet === 1 ? 3 : 1,
           yorum: isabet >= 2 ? 'Tahminin kök nedenle örtüşüyor.' : isabet === 1 ? 'Ana nedenlerden birini yakaladın.' : 'Tahminin yüzeyde kaldı.',
         },
         ozet: 'Bu rapor yapay zekâsız deneme modunda, basit kurallarla üretildi.',
       };
       if (!en) return ham;
-      // İngilizce: sabit metinler İngilizce; "cevir" verilmez (sahte model çeviremez), arayüz Türkçe metne düşer.
+      // İngilizce: sabit metinler İngilizce; "cevir" verilmez (sahte model çeviremez). Tam İngilizce senaryoda
+      // gerek de yok; İngilizce dosyası olmayan senaryoda rapor Türkçe senaryo metnine düşer.
       ham.derinlesme.yorum = EN.derinlesme;
       ham.sonuc.yorum = { 5: EN.sonuc5, 3: EN.sonuc3, 1: EN.sonuc1 }[ham.sonuc.puan];
       ham.ozet = EN.ozet;

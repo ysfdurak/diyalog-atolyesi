@@ -1,0 +1,172 @@
+{
+ "tavir": "Under pressure and defensive; says \"we took action every time\". Speaks openly to someone curious about the process.",
+ "yaniltici_ipuclari": [
+  "The customer is very demanding.",
+  "The store teams don't know how to open cases."
+ ],
+ "ideal_sorular": [
+  "When the customer says \"mixed cases\", what do they experience in the store?",
+  "What actions were taken after each complaint?",
+  "How is a store order split into cases?",
+  "How was it checked whether the actions worked?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "The expectation was never defined: the store wants cases by department",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The store wants cases split by department; when kitchen and bathroom products come in the same case, they have to carry each product to a different department.",
+     "acilma_kosulu": "If asked what the customer experiences in the store",
+     "ipucu_kelimeler": [
+      "mixed cases",
+      "department"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The order is split into cases by volume; the system has no department information, and the picker just looks at whether the case is full.",
+     "acilma_kosulu": "If asked how the order is split into cases",
+     "ipucu_kelimeler": [
+      "split into cases",
+      "volume",
+      "department information"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "After each complaint pickers were given \"be careful\" training; the customer's department expectation isn't written down anywhere.",
+     "acilma_kosulu": "If asked about the actions taken",
+     "ipucu_kelimeler": [
+      "what actions",
+      "training",
+      "careful"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The actions were closed on the form and reported to the customer.",
+     "acilma_kosulu": "If asked how the actions were checked",
+     "ipucu_kelimeler": [
+      "actions worked",
+      "reported"
+     ]
+    }
+   ],
+   "kok_neden": "The complaint repeats because the customer's expectation was never defined: the store wants cases split by department, the system has no department information and cases are split by volume; every time the action was \"be careful\" training.",
+   "kok_neden_kelimeler": [
+    "department",
+    "expectation",
+    "volume",
+    "defin",
+    "training"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "The action didn't stick: no check, the form closed itself",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "As an action it was agreed to write the department code on the case label; it was applied only in the first week.",
+     "acilma_kosulu": "If asked about the actions taken",
+     "ipucu_kelimeler": [
+      "what actions",
+      "department code",
+      "first week"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Whether the action continued was never checked; the form closed itself when the action date passed.",
+     "acilma_kosulu": "If asked how the actions were checked",
+     "ipucu_kelimeler": [
+      "actions worked",
+      "never checked",
+      "closed itself"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "When labels started arriving again without the department code, the store had to open and sort every case again.",
+     "acilma_kosulu": "If asked what the customer experiences in the store",
+     "ipucu_kelimeler": [
+      "mixed cases",
+      "label",
+      "open"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The order is split into cases by product group order.",
+     "acilma_kosulu": "If asked how the order is split into cases",
+     "ipucu_kelimeler": [
+      "split into cases",
+      "product group"
+     ]
+    }
+   ],
+   "kok_neden": "The complaint repeats because the action didn't stick: department-coded labels were used in the first week, then dropped; nobody ever checked that the action continued, and the form closed itself when the date passed.",
+   "kok_neden_kelimeler": [
+    "check",
+    "stick",
+    "closed itself",
+    "label",
+    "department code"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "The root is in consolidation: orders were merged into one shipment",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Two months ago the same store's orders during the day started being merged into a single shipment; orders for different departments are packed into the same cases.",
+     "acilma_kosulu": "If asked how the order is split into cases",
+     "ipucu_kelimeler": [
+      "split into cases",
+      "merg",
+      "single shipment"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The mixed cases arriving at the store are the merged version of department orders that used to come separately.",
+     "acilma_kosulu": "If asked what the customer experiences in the store",
+     "ipucu_kelimeler": [
+      "mixed cases",
+      "used to come separately"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The actions targeted the picking team; the transport planning team that decided to merge orders was never told about the complaint.",
+     "acilma_kosulu": "If asked about the actions taken",
+     "ipucu_kelimeler": [
+      "what actions",
+      "transport planning",
+      "told"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "After each action the customer was asked about satisfaction.",
+     "acilma_kosulu": "If asked how the actions were checked",
+     "ipucu_kelimeler": [
+      "actions worked",
+      "satisfaction"
+     ]
+    }
+   ],
+   "kok_neden": "The root of the complaint is consolidation, not picking: to save costs the store's orders were merged into one shipment, so different department orders went into the same cases; the actions targeted the picking team, and transport planning, which made the decision, was never told about the complaint.",
+   "kok_neden_kelimeler": [
+    "merg",
+    "transport planning",
+    "department",
+    "told",
+    "single shipment"
+   ]
+  }
+ ]
+}

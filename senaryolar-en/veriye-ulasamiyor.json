@@ -1,0 +1,174 @@
+{
+ "tavir": "Shy; puts himself down with \"I'm not good with computers\". Opens up when he feels he isn't being judged.",
+ "yaniltici_ipuclari": [
+  "I'm not good with computers.",
+  "The young ones use it better."
+ ],
+ "ideal_sorular": [
+  "What happened the last time you tried to open the reporting system?",
+  "What information do you need day to day?",
+  "How did you learn to use the system?",
+  "Where and how do you use the report you get from the data team?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Device and access: doesn't open on the phone, the password locks",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The last time he tried to open it, his account was locked because his password had expired; renewing the password requires opening a ticket with IT.",
+     "acilma_kosulu": "If asked what happened when he last tried to open the system",
+     "ipucu_kelimeler": [
+      "last time you tried",
+      "password",
+      "lock"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "He reads the report on his phone on the floor during the shift; the reporting system doesn't open on a phone and there's no computer for supervisors in the warehouse.",
+     "acilma_kosulu": "If asked where and how he uses the report he gets",
+     "ipucu_kelimeler": [
+      "from the data team",
+      "phone",
+      "computer"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Every day he wants to know how many lines his team picked the day before and who fell behind.",
+     "acilma_kosulu": "If asked what information he needs day to day",
+     "ipucu_kelimeler": [
+      "day to day",
+      "lines",
+      "fell behind"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "He had training on the system once.",
+     "acilma_kosulu": "If asked how he learned the system",
+     "ipucu_kelimeler": [
+      "learn to use",
+      "training"
+     ]
+    }
+   ],
+   "kok_neden": "Supervisors can't reach data because of devices and access: the reporting system doesn't open on a phone, there's no computer for supervisors in the warehouse, and an expired password needs an IT ticket, so the easiest route is to message the data team.",
+   "kok_neden_kelimeler": [
+    "phone",
+    "computer",
+    "password",
+    "access",
+    "device"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "The system isn't built for his question: no person-level view",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Every day he wants to see yesterday's performance for the people in his team; the system shows data by warehouse and department, not by person.",
+     "acilma_kosulu": "If asked what information he needs day to day",
+     "ipucu_kelimeler": [
+      "day to day",
+      "by person",
+      "department"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The last time he opened it he saw dozens of filters and tabs; he didn't know which filter to choose to find his own team.",
+     "acilma_kosulu": "If asked what happened when he last tried to open the system",
+     "ipucu_kelimeler": [
+      "last time you tried",
+      "filter",
+      "tab"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The system was introduced to managers; there was no view or training prepared for supervisors' own work.",
+     "acilma_kosulu": "If asked how he learned the system",
+     "ipucu_kelimeler": [
+      "learn to use",
+      "introduced",
+      "view"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "He shares the report from the data team with the team in the morning meeting.",
+     "acilma_kosulu": "If asked where and how he uses the report he gets",
+     "ipucu_kelimeler": [
+      "from the data team",
+      "morning meeting"
+     ]
+    }
+   ],
+   "kok_neden": "The system wasn't built for the supervisor's question: he wants to see yesterday's performance by person, but the system is by warehouse and department, full of filters, and there's no view or training prepared for supervisors.",
+   "kok_neden_kelimeler": [
+    "by person",
+    "view",
+    "filter",
+    "supervisor",
+    "training"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Trust and approval: only the data team's report counts as official",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "He also forwards the report from the data team to his manager; the manager only accepts reports sent by the data team as \"official\".",
+     "acilma_kosulu": "If asked where and how he uses the report he gets",
+     "ipucu_kelimeler": [
+      "from the data team",
+      "manager",
+      "official"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Once, a figure he pulled from the system himself differed from the data team's report and he had to explain himself to his manager.",
+     "acilma_kosulu": "If asked what happened when he last tried to open the system",
+     "ipucu_kelimeler": [
+      "last time you tried",
+      "differed",
+      "explain"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The information he needs is in the system, but he isn't sure the figure he looks up himself will be accepted as correct.",
+     "acilma_kosulu": "If asked what information he needs day to day",
+     "ipucu_kelimeler": [
+      "day to day",
+      "not sure",
+      "accepted as correct"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "He learned to use the system from a colleague.",
+     "acilma_kosulu": "If asked how he learned the system",
+     "ipucu_kelimeler": [
+      "learn to use",
+      "colleague"
+     ]
+    }
+   ],
+   "kok_neden": "Supervisors want the data team's approval, not the system: the manager only counts the data team's report as official, the one time a supervisor's own figure differed he had to explain himself, and since then he doesn't trust what he looks up.",
+   "kok_neden_kelimeler": [
+    "official",
+    "trust",
+    "manager",
+    "differ",
+    "approval"
+   ]
+  }
+ ]
+}

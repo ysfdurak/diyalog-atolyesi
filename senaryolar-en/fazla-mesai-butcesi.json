@@ -1,0 +1,177 @@
+{
+ "tavir": "On top of the numbers but defensive; bristles at any hint that \"everyone wants overtime\". Speaks openly to someone who asks how planning is done.",
+ "yaniltici_ipuclari": [
+  "Employees see overtime as extra income.",
+  "Overtime is normal in this industry."
+ ],
+ "ideal_sorular": [
+  "On which days and for which work is overtime mostly booked?",
+  "How were the overtime hours in the budget calculated?",
+  "How do you plan the staffing needs for a day?",
+  "Who decides on overtime, and when?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Inbound goods aren't planned: suppliers arrive without appointments and pile up on Monday",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Most overtime is booked on Mondays and Tuesdays at goods receiving; suppliers bring the trucks that built up over the weekend on Monday morning without appointments.",
+     "acilma_kosulu": "If asked on which days and for which work overtime is booked",
+     "ipucu_kelimeler": [
+      "which days",
+      "monday",
+      "receiving"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The daily staffing plan is based only on outbound orders; inbound volume isn't in the plan because the appointment system isn't used.",
+     "acilma_kosulu": "If asked how daily staffing needs are planned or how inbound goods are planned",
+     "ipucu_kelimeler": [
+      "staffing needs",
+      "plan",
+      "appointment",
+      "inbound"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The receiving supervisor books overtime at the end of the day, when the trucks reach the gate; the need isn't known before the trucks arrive.",
+     "acilma_kosulu": "If asked who decides on overtime and when",
+     "ipucu_kelimeler": [
+      "who decides",
+      "supervisor"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The budget was calculated from last year's monthly average.",
+     "acilma_kosulu": "If asked how the budget was calculated",
+     "ipucu_kelimeler": [
+      "budget",
+      "calculated",
+      "last year"
+     ]
+    }
+   ],
+   "kok_neden": "The overtime comes from inbound goods not being planned: suppliers arrive without appointments and pile up on Monday, the staffing plan is based only on outbound, and overtime is booked when the trucks reach the gate.",
+   "kok_neden_kelimeler": [
+    "appointment",
+    "inbound",
+    "monday",
+    "plan",
+    "receiving"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "The budget isn't realistic: volume went up, headcount went down, the budget wasn't updated",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The overtime hours in the budget were calculated from last year; volume went up 20% this year, but the budget wasn't updated.",
+     "acilma_kosulu": "If asked how the budget was calculated",
+     "ipucu_kelimeler": [
+      "budget",
+      "calculated",
+      "volume"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Headcount was cut by two people this year; the gap between planned need and current headcount is closed with overtime every day.",
+     "acilma_kosulu": "If asked how daily staffing needs are planned or about headcount",
+     "ipucu_kelimeler": [
+      "staffing needs",
+      "plan",
+      "headcount"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Overtime is spread evenly over all days and tasks of the week; there's no particular pile-up.",
+     "acilma_kosulu": "If asked on which days and for which work overtime is booked",
+     "ipucu_kelimeler": [
+      "which days",
+      "spread",
+      "evenly"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Shift supervisors book overtime, and the manager approves it at month end.",
+     "acilma_kosulu": "If asked who decides on overtime and when",
+     "ipucu_kelimeler": [
+      "who decides",
+      "approv"
+     ]
+    }
+   ],
+   "kok_neden": "The overrun comes from the budget, not the overtime: the budget was based on last year's volume, volume went up and headcount was cut, so the gap is closed with overtime every day.",
+   "kok_neden_kelimeler": [
+    "budget",
+    "volume",
+    "headcount",
+    "last year",
+    "updat"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Absenteeism: no leave allowance, no authority to move standby staff",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Overtime is booked mostly on Fridays and Saturdays; absenteeism rises to 12% on those days.",
+     "acilma_kosulu": "If asked on which days and for which work overtime is booked",
+     "ipucu_kelimeler": [
+      "which days",
+      "friday",
+      "absen"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The plan has no allowance for leave and absence; anyone who doesn't come in is covered with overtime by people on the same shift.",
+     "acilma_kosulu": "If asked how daily staffing needs are planned or about leave and absence",
+     "ipucu_kelimeler": [
+      "staffing needs",
+      "plan",
+      "leave",
+      "allowance"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "They can only book overtime from their own team; they have no authority to move people from another shift or a standby pool.",
+     "acilma_kosulu": "If asked who decides on overtime and when",
+     "ipucu_kelimeler": [
+      "who decides",
+      "authority",
+      "standby"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The budget was calculated assuming full headcount.",
+     "acilma_kosulu": "If asked how the budget was calculated",
+     "ipucu_kelimeler": [
+      "budget",
+      "calculated",
+      "assum"
+     ]
+    }
+   ],
+   "kok_neden": "The overtime is booked to cover absenteeism: absence rises on Fridays and Saturdays, the plan has no leave allowance, and with no authority to move people from standby or another shift, the gap is filled with overtime.",
+   "kok_neden_kelimeler": [
+    "absen",
+    "leave",
+    "standby",
+    "plan",
+    "friday"
+   ]
+  }
+ ]
+}

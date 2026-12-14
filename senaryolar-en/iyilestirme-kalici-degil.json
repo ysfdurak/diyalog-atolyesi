@@ -1,0 +1,178 @@
+{
+ "tavir": "Disappointed and defending herself; says \"we did our job\" when she feels questioned. Gives details to someone who is curious.",
+ "yaniltici_ipuclari": [
+  "The floor team went back to its old habits.",
+  "This is what happens without discipline."
+ ],
+ "ideal_sorular": [
+  "After the project closed, who was keeping track of the area?",
+  "When did the gain first start to drop, and what changed at that time?",
+  "How was the new layout kept up in daily work?",
+  "Who from the floor team took part in the work?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "A gain with no owner: no follow-up, audits dropped, no standard",
+   "gizli_bilgiler": [
+    {
+     "id": "sahip-yok",
+     "bilgi": "When the project closed, no owner was defined for the area; the improvement team moved on to another project and nobody was left keeping track of the area.",
+     "acilma_kosulu": "If asked who kept track of the area after the project closed",
+     "ipucu_kelimeler": [
+      "after the project closed",
+      "who was keeping track",
+      "owner"
+     ]
+    },
+    {
+     "id": "denetim",
+     "bilgi": "Weekly 5S audits stopped after two months; the drop started exactly then.",
+     "acilma_kosulu": "If asked when the gain started to drop or what changed at that time",
+     "ipucu_kelimeler": [
+      "when",
+      "start to drop",
+      "what changed"
+     ]
+    },
+    {
+     "id": "standart",
+     "bilgi": "The new layout was kept up only by photos posted during the project; it wasn't added to the daily shift check or to a standard work instruction.",
+     "acilma_kosulu": "If asked how the new layout was kept up in daily work",
+     "ipucu_kelimeler": [
+      "kept up",
+      "daily",
+      "standard"
+     ]
+    },
+    {
+     "id": "iki-kisi",
+     "bilgi": "Only two people from the floor team took part in the work.",
+     "acilma_kosulu": "If asked who from the floor team took part",
+     "ipucu_kelimeler": [
+      "who took part",
+      "floor team",
+      "took part"
+     ]
+    }
+   ],
+   "kok_neden": "The gain disappeared because it had no owner: when the project closed no owner was defined for the area, the audits stopped, and the new layout was never tied to daily checks or a standard instruction.",
+   "kok_neden_kelimeler": [
+    "owner",
+    "audit",
+    "standard",
+    "follow",
+    "daily"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Done in spite of the floor: pickers weren't involved, the layout made their work harder",
+   "gizli_bilgiler": [
+    {
+     "id": "hafta-sonu",
+     "bilgi": "The improvement team did the work itself over a weekend; nobody from the floor team took part, and on Monday the pickers found a changed area.",
+     "acilma_kosulu": "If asked who from the floor team took part",
+     "ipucu_kelimeler": [
+      "who took part",
+      "floor team",
+      "took part"
+     ]
+    },
+    {
+     "id": "agir-ust",
+     "bilgi": "In the new layout, frequently picked heavy products went to the top shelves; because this made the work harder, pickers moved them back to their old places.",
+     "acilma_kosulu": "If asked when the gain started to drop or what changed at that time",
+     "ipucu_kelimeler": [
+      "when",
+      "start to drop",
+      "what changed"
+     ]
+    },
+    {
+     "id": "itiraz-yolu",
+     "bilgi": "The pickers had no way to raise their objections; they quietly went back to their own arrangement.",
+     "acilma_kosulu": "If asked how the new layout was kept up in daily work or how objections were raised",
+     "ipucu_kelimeler": [
+      "kept up",
+      "daily",
+      "objection"
+     ]
+    },
+    {
+     "id": "ilk-ay-yardim",
+     "bilgi": "The productivity gain in the first month came partly from the project team helping on the floor.",
+     "acilma_kosulu": "If asked who kept track of the area after the project closed, or about the first month",
+     "ipucu_kelimeler": [
+      "after the project closed",
+      "who was keeping track",
+      "first month"
+     ]
+    }
+   ],
+   "kok_neden": "The gain didn't last because the change was made in spite of the floor team: pickers weren't involved, the new layout made their work harder by putting heavy products on top shelves, and with no way to raise objections, they went back to the old layout.",
+   "kok_neden_kelimeler": [
+    "involv",
+    "floor team",
+    "layout",
+    "heavy",
+    "objection"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "The layout is kept up but it's outdated: the season changed, the ABC wasn't redone",
+   "gizli_bilgiler": [
+    {
+     "id": "sezon",
+     "bilgi": "The drop started with the change of season; bulky products increased in the winter season and the order mix changed.",
+     "acilma_kosulu": "If asked when the gain started to drop or what changed at that time",
+     "ipucu_kelimeler": [
+      "when",
+      "start to drop",
+      "what changed"
+     ]
+    },
+    {
+     "id": "abc",
+     "bilgi": "The layout was based on the summer season's fast sellers; the products' velocity classification (ABC) wasn't redone when the season changed.",
+     "acilma_kosulu": "If asked how the new layout was kept up in daily work or how it is updated",
+     "ipucu_kelimeler": [
+      "kept up",
+      "daily",
+      "updat",
+      "classif"
+     ]
+    },
+    {
+     "id": "uzak-raf",
+     "bilgi": "The area's layout is kept up, but the new season's fast sellers ended up on the farthest shelves, and pickers walk more.",
+     "acilma_kosulu": "If asked about the state of the area after the project closed or who keeps track of it",
+     "ipucu_kelimeler": [
+      "after the project closed",
+      "who was keeping track",
+      "area"
+     ]
+    },
+    {
+     "id": "sahipleniyor",
+     "bilgi": "The floor team took an active part in the work and owns the layout.",
+     "acilma_kosulu": "If asked who from the floor team took part",
+     "ipucu_kelimeler": [
+      "who took part",
+      "floor team",
+      "took part"
+     ]
+    }
+   ],
+   "kok_neden": "It isn't discipline, the layout got outdated: the layout is kept up but was based on summer products, the product mix changed with the season, and since the velocity classification wasn't redone, the fast sellers ended up on far shelves.",
+   "kok_neden_kelimeler": [
+    "season",
+    "layout",
+    "abc",
+    "classif",
+    "product mix"
+   ]
+  }
+ ]
+}

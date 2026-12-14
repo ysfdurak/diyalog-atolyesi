@@ -1,0 +1,173 @@
+{
+ "tavir": "Meticulous and puzzled; says \"the scales are calibrated\". Gives details to someone who asks about the weighing setup.",
+ "yaniltici_ipuclari": [
+  "Customers weigh it wrong.",
+  "There's loss during transport."
+ ],
+ "ideal_sorular": [
+  "How, and how often, is check weighing done?",
+  "What do the complained-about products have in common?",
+  "When and how is the scales' accuracy checked?",
+  "What happens to the product after weighing?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "A tare error: the new packaging's weight wasn't entered in the system",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "All the complained-about products are ones whose packaging became thicker two months ago.",
+     "acilma_kosulu": "If asked what the complained-about products have in common",
+     "ipucu_kelimeler": [
+      "complained-about",
+      "packaging",
+      "thicker"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "In check weighing, the tare in the system is subtracted from the gross weight; the tare is defined for the old packaging.",
+     "acilma_kosulu": "If asked how check weighing is done",
+     "ipucu_kelimeler": [
+      "check weighing",
+      "tare",
+      "gross"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The scales are calibrated regularly; the problem isn't the scale but the tare value being subtracted.",
+     "acilma_kosulu": "If asked about checking the scales",
+     "ipucu_kelimeler": [
+      "scales' accuracy",
+      "calibrat",
+      "tare value"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "After weighing, the product goes straight to the shelf.",
+     "acilma_kosulu": "If asked about the process after weighing",
+     "ipucu_kelimeler": [
+      "after weighing",
+      "straight to the shelf"
+     ]
+    }
+   ],
+   "kok_neden": "The differences aren't caught because the tare is wrong: the packaging got thicker but the tare in the system is defined for the old packaging, check weighing subtracts the old tare from the gross, and the product passes even when the contents are short.",
+   "kok_neden_kelimeler": [
+    "tare",
+    "packaging",
+    "system",
+    "gross",
+    "old"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Insufficient sampling: one case a day is weighed",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Check weighing is done once a day, choosing just one case from each batch.",
+     "acilma_kosulu": "If asked how check weighing is done",
+     "ipucu_kelimeler": [
+      "check weighing",
+      "one case",
+      "once a day"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "All the complained-about products come from the same filling line; that line's filling machine drifts during the day.",
+     "acilma_kosulu": "If asked what the complained-about products have in common",
+     "ipucu_kelimeler": [
+      "complained-about",
+      "filling line",
+      "drift"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "After weighing, products are shipped without a second check; the filling machine's morning setting isn't checked during the day.",
+     "acilma_kosulu": "If asked about the process after weighing",
+     "ipucu_kelimeler": [
+      "after weighing",
+      "morning setting",
+      "second check"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The scales are calibrated every month.",
+     "acilma_kosulu": "If asked about checking the scales",
+     "ipucu_kelimeler": [
+      "scales' accuracy",
+      "every month"
+     ]
+    }
+   ],
+   "kok_neden": "The differences aren't caught because sampling is insufficient: only one case per batch is weighed a day, the filling machine drifts during the day, and since the morning setting isn't checked again, underfilled products are shipped.",
+   "kok_neden_kelimeler": [
+    "sampling",
+    "one case",
+    "filling",
+    "drift",
+    "during the day"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "The scale is faulty: calibration exists only on paper",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "There are calibration records, but the last calibration was a year ago; the calibration label was renewed but the device wasn't checked.",
+     "acilma_kosulu": "If asked about checking the scales",
+     "ipucu_kelimeler": [
+      "scales' accuracy",
+      "a year ago",
+      "label"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Check weighing is done on the station's single scale; the scale is next to the forklift route and exposed to vibration.",
+     "acilma_kosulu": "If asked how check weighing is done",
+     "ipucu_kelimeler": [
+      "check weighing",
+      "single scale",
+      "vibration"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Complaints are across all products, especially light packs.",
+     "acilma_kosulu": "If asked what the complained-about products have in common",
+     "ipucu_kelimeler": [
+      "complained-about",
+      "light pack"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "After weighing, products are labelled and shipped.",
+     "acilma_kosulu": "If asked about the process after weighing",
+     "ipucu_kelimeler": [
+      "after weighing",
+      "labelled"
+     ]
+    }
+   ],
+   "kok_neden": "The differences aren't caught because the scale can't be trusted: it hasn't been calibrated for a year but its label was renewed, checks are done on a single scale, and that scale sits next to the forklift route exposed to vibration; the error grows on light packs.",
+   "kok_neden_kelimeler": [
+    "calibration",
+    "scale",
+    "vibration",
+    "label",
+    "single scale"
+   ]
+  }
+ ]
+}

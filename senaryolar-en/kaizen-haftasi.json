@@ -1,0 +1,174 @@
+{
+ "tavir": "Energetic and defensive; says \"everyone saw it that week\". Honest with someone who asks what happened after the event.",
+ "yaniltici_ipuclari": [
+  "The team went back to its old habits.",
+  "Goods receiving is a very variable area."
+ ],
+ "ideal_sorular": [
+  "Who was on the team during kaizen week?",
+  "What happened to the actions left open after the event?",
+  "How were the conditions at goods receiving that week different from a normal week?",
+  "How was the new method built into daily work?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Open actions weren't closed: permanent fixes weren't made",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The event produced 18 actions; 12 were left \"for after the event\" and none was assigned an owner.",
+     "acilma_kosulu": "If asked about the open actions",
+     "ipucu_kelimeler": [
+      "left open",
+      "18 actions",
+      "owner"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Temporary fixes were used that week: areas marked with tape, handwritten labels; they weren't made permanent.",
+     "acilma_kosulu": "If asked how the new method was built in",
+     "ipucu_kelimeler": [
+      "built into daily work",
+      "temporary fix",
+      "permanent"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The team had goods receiving staff and a facilitator; after the event the facilitator moved to another area.",
+     "acilma_kosulu": "If asked about the team during the event",
+     "ipucu_kelimeler": [
+      "during kaizen week",
+      "team",
+      "moved to another area"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Volume was normal that week.",
+     "acilma_kosulu": "If asked about the conditions of the event week",
+     "ipucu_kelimeler": [
+      "normal week",
+      "volume normal"
+     ]
+    }
+   ],
+   "kok_neden": "The results disappeared because the work was considered done when the event ended: most actions were left \"for after the event\" with no owner, that week's temporary fixes weren't made permanent, and the facilitator moved to another area.",
+   "kok_neden_kelimeler": [
+    "action",
+    "owner",
+    "temporary fix",
+    "permanent",
+    "after the event"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Special conditions: low volume and extra people that week",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The event week was the quietest week of the season; inbound trucks were half the normal number.",
+     "acilma_kosulu": "If asked about the conditions of the event week",
+     "ipucu_kelimeler": [
+      "normal week",
+      "quietest",
+      "half"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "During the event, besides the goods receiving team, a four-person improvement team was on the floor and actually helped with receiving.",
+     "acilma_kosulu": "If asked about the team during the event",
+     "ipucu_kelimeler": [
+      "during kaizen week",
+      "team",
+      "four-person",
+      "helped"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The actions were closed, but the 35% gain was never measured at normal volume with normal staffing.",
+     "acilma_kosulu": "If asked about the open actions",
+     "ipucu_kelimeler": [
+      "left open",
+      "normal volume",
+      "never measured"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The new method was written into a standard instruction.",
+     "acilma_kosulu": "If asked how the new method was built in",
+     "ipucu_kelimeler": [
+      "built into daily work",
+      "standard instruction"
+     ]
+    }
+   ],
+   "kok_neden": "The results didn't disappear, they were never real: the event was held in the quietest week, the improvement team actually helped with receiving, and the 35% gain was never measured at normal volume and staffing.",
+   "kok_neden_kelimeler": [
+    "quiet",
+    "volume",
+    "never measured",
+    "extra",
+    "special conditions"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "People not on the floor were left out: the other shift doesn't know the method",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The kaizen team only had three people from the morning shift; the evening shift and forklift operators didn't take part.",
+     "acilma_kosulu": "If asked about the team during the event",
+     "ipucu_kelimeler": [
+      "during kaizen week",
+      "team",
+      "morning shift",
+      "evening shift"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The new method was only explained with photos on a board; nobody showed it to the evening shift.",
+     "acilma_kosulu": "If asked how the new method was built in",
+     "ipucu_kelimeler": [
+      "built into daily work",
+      "board",
+      "nobody showed"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The actions were closed, but the times went back to the old level mostly on the evening shift.",
+     "acilma_kosulu": "If asked about the open actions",
+     "ipucu_kelimeler": [
+      "left open",
+      "mostly on the evening"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "That week was a normal week.",
+     "acilma_kosulu": "If asked about the conditions of the event week",
+     "ipucu_kelimeler": [
+      "normal week"
+     ]
+    }
+   ],
+   "kok_neden": "The results disappeared because the change stayed with one shift: the kaizen team only had the morning shift, the new method was never shown to the evening shift and operators, and the times went back to the old level mostly on the evening shift.",
+   "kok_neden_kelimeler": [
+    "shift",
+    "didn't take part",
+    "never shown",
+    "evening",
+    "spread"
+   ]
+  }
+ ]
+}

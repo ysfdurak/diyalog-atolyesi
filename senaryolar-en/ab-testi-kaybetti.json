@@ -1,0 +1,189 @@
+{
+ "tavir": "Calm and meticulous; says \"whatever the numbers say\". Speaks openly to someone who asks how the test was set up.",
+ "yaniltici_ipuclari": [
+  "Customers don't like change.",
+  "The new design was bad."
+ ],
+ "ideal_sorular": [
+  "How long did the test run and in what period?",
+  "How were visitors split between the two pages?",
+  "On which devices or for which customers did the loss happen?",
+  "What had changed on the new page compared with the old one?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Slow on mobile: the new page is heavy",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The whole loss is on mobile; on desktop the new page is 3% better.",
+     "acilma_kosulu": "If asked where the loss is concentrated",
+     "ipucu_kelimeler": [
+      "which devices",
+      "mobile",
+      "desktop",
+      "where",
+      "which customers"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The new page has large product videos and a 360-degree view; on mobile the page load time went from 1.8 to 4.5 seconds.",
+     "acilma_kosulu": "If asked about the differences between the two pages",
+     "ipucu_kelimeler": [
+      "what had changed",
+      "what changed",
+      "differen",
+      "video",
+      "4.5 seconds",
+      "load"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The test ran for two weeks in a normal period.",
+     "acilma_kosulu": "If asked about the length and period of the test",
+     "ipucu_kelimeler": [
+      "how long",
+      "two weeks",
+      "normal period",
+      "period"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Visitors were split randomly and evenly.",
+     "acilma_kosulu": "If asked how visitors were split",
+     "ipucu_kelimeler": [
+      "how were visitors",
+      "split",
+      "random"
+     ]
+    }
+   ],
+   "kok_neden": "The new page lost because of speed, not design: the loss is entirely on mobile, where the videos and 360-degree view more than doubled the load time; on desktop the new page is actually better.",
+   "kok_neden_kelimeler": [
+    "mobile",
+    "speed",
+    "slow",
+    "video",
+    "desktop"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Broken test setup: it fell in a campaign week",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The test ran for only four days and fell in the big discount week.",
+     "acilma_kosulu": "If asked about the length and period of the test",
+     "ipucu_kelimeler": [
+      "how long",
+      "four days",
+      "discount week",
+      "period"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Campaign links went only to the old page; customers looking for the discounted product mostly landed on the old page.",
+     "acilma_kosulu": "If asked how visitors were split",
+     "ipucu_kelimeler": [
+      "how were visitors",
+      "split",
+      "campaign link",
+      "only the old"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The loss is mostly among customers who came directly, not new visitors from the campaign; the two groups were not split evenly across the pages.",
+     "acilma_kosulu": "If asked where the loss is concentrated",
+     "ipucu_kelimeler": [
+      "which devices",
+      "which customers",
+      "came directly",
+      "not split evenly"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Product information had been rearranged on the new page.",
+     "acilma_kosulu": "If asked about the differences between the two pages",
+     "ipucu_kelimeler": [
+      "what had changed",
+      "what changed",
+      "rearrang"
+     ]
+    }
+   ],
+   "kok_neden": "The result comes from the test setup: the test ran for four days and fell in the discount week, campaign links went only to the old page so high-intent customers piled onto it, and the groups were not comparable.",
+   "kok_neden_kelimeler": [
+    "test",
+    "campaign",
+    "four days",
+    "even",
+    "split"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Key information disappeared: shipping and returns moved down",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "On the new page, delivery time, shipping cost and return terms were moved to a collapsible section at the very bottom of the page.",
+     "acilma_kosulu": "If asked about the differences between the two pages",
+     "ipucu_kelimeler": [
+      "what had changed",
+      "what changed",
+      "bottom",
+      "collaps"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The loss is mostly among first-time shoppers; there is no difference among returning customers.",
+     "acilma_kosulu": "If asked where the loss is concentrated",
+     "ipucu_kelimeler": [
+      "which devices",
+      "which customers",
+      "first-time",
+      "first time",
+      "returning"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The test ran for three weeks in a normal period with enough visitors.",
+     "acilma_kosulu": "If asked about the length and period of the test",
+     "ipucu_kelimeler": [
+      "how long",
+      "three weeks",
+      "enough"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The split was random.",
+     "acilma_kosulu": "If asked how visitors were split",
+     "ipucu_kelimeler": [
+      "how were visitors",
+      "split",
+      "random"
+     ]
+    }
+   ],
+   "kok_neden": "The new page lost because it hid trust information: delivery, shipping cost and return terms were moved to a collapsible section at the bottom, and first-time customers who needed that information left without adding to the basket.",
+   "kok_neden_kelimeler": [
+    "shipping",
+    "return",
+    "information",
+    "first-time",
+    "trust"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,182 @@
+{
+ "tavir": "Curious and careful; starts with \"customers return everything these days\". Answers with data to someone who asks for details.",
+ "yaniltici_ipuclari": [
+  "Customers use it like a fitting room.",
+  "When returns are free, everyone returns things."
+ ],
+ "ideal_sorular": [
+  "Which reason is chosen most on the return form?",
+  "What do the returned products have in common?",
+  "What changed on the product pages or in sourcing within a year?",
+  "What path do customers follow when they buy the same product in two sizes and return one?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "The size chart is wrong: the new brands use different cuts",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "60% of return reasons are \"too small\" or \"too big\".",
+     "acilma_kosulu": "If asked about the most chosen return reason",
+     "ipucu_kelimeler": [
+      "return form",
+      "reason",
+      "too small",
+      "too big"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Most returns are from three brands added in the last year; these brands have different cuts, but the site has one shared size chart.",
+     "acilma_kosulu": "If asked what returned products have in common",
+     "ipucu_kelimeler": [
+      "in common",
+      "returned products",
+      "three brands",
+      "size chart"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Customers who aren't sure buy two sizes and return one; this is more common with the new brands.",
+     "acilma_kosulu": "If asked about buying two sizes",
+     "ipucu_kelimeler": [
+      "two sizes",
+      "not sure",
+      "return one"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Product photos are taken in the same studio.",
+     "acilma_kosulu": "If asked about changes within the year",
+     "ipucu_kelimeler": [
+      "within a year",
+      "what changed",
+      "studio"
+     ]
+    }
+   ],
+   "kok_neden": "The returns come from size mismatch: the newly added brands use different cuts, but the site has one shared size chart; customers who aren't sure buy two sizes and return one.",
+   "kok_neden_kelimeler": [
+    "size",
+    "cut",
+    "chart",
+    "two sizes",
+    "brand"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "The picture and the real thing differ: colour and fabric",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The most chosen reason is \"the product is different from the picture\".",
+     "acilma_kosulu": "If asked about the most chosen return reason",
+     "ipucu_kelimeler": [
+      "return form",
+      "reason",
+      "different from the picture"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "A year ago, to save money, studio photos were replaced with images sent by suppliers; the colours are edited and fabric information is missing.",
+     "acilma_kosulu": "If asked about changes within the year",
+     "ipucu_kelimeler": [
+      "within a year",
+      "what changed",
+      "supplier",
+      "fabric information"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Most returned products have thin fabric or a colour that looks different on screen.",
+     "acilma_kosulu": "If asked what returned products have in common",
+     "ipucu_kelimeler": [
+      "in common",
+      "returned products",
+      "thin fabric",
+      "colour"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Buying two sizes isn't very common.",
+     "acilma_kosulu": "If asked about buying two sizes",
+     "ipucu_kelimeler": [
+      "two sizes",
+      "not very common"
+     ]
+    }
+   ],
+   "kok_neden": "The returns come from the gap between expectation and reality: to save money, studio shoots were dropped in favour of suppliers' edited images, colours look different on screen, and fabric information is missing.",
+   "kok_neden_kelimeler": [
+    "picture",
+    "image",
+    "colour",
+    "fabric",
+    "supplier",
+    "expectation"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Delivery delay: items bought for a special day arrive late",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The most chosen reason is \"I no longer need it\".",
+     "acilma_kosulu": "If asked about the most chosen return reason",
+     "ipucu_kelimeler": [
+      "return form",
+      "reason",
+      "no longer need"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "A year ago the warehouse moved out of the city; delivery time went from two days to five.",
+     "acilma_kosulu": "If asked about changes within the year",
+     "ipucu_kelimeler": [
+      "within a year",
+      "what changed",
+      "out of the city",
+      "five days"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Most returned products are bought for a specific date, such as evening dresses and wedding or holiday outfits.",
+     "acilma_kosulu": "If asked what returned products have in common",
+     "ipucu_kelimeler": [
+      "in common",
+      "returned products",
+      "evening dress",
+      "specific date"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "People buying two sizes are a minority.",
+     "acilma_kosulu": "If asked about buying two sizes",
+     "ipucu_kelimeler": [
+      "two sizes",
+      "minority"
+     ]
+    }
+   ],
+   "kok_neden": "The returns come from delay: after the warehouse moved, delivery went up to five days, outfits bought for a specific day don't arrive in time, and customers return them saying \"I no longer need it\".",
+   "kok_neden_kelimeler": [
+    "delivery",
+    "late",
+    "date",
+    "no longer need",
+    "five days"
+   ]
+  }
+ ]
+}

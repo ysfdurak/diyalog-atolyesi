@@ -1,0 +1,184 @@
+{
+ "tavir": "Tired and honest; says \"most of the alerts are empty\". Speaks openly to someone who asks about the daily work.",
+ "yaniltici_ipuclari": [
+  "Fraudsters change very quickly.",
+  "There aren't enough analysts."
+ ],
+ "ideal_sorular": [
+  "How many alerts can an analyst look at in a day, and how do they choose?",
+  "What do the missed cases have in common?",
+  "When and how were the alert rules last updated?",
+  "When an alert turns out to be a false alarm, how is that information used?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "A flood of false alarms: the real case gets lost in the crowd",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "An analyst can look at 250 alerts a day; 97% of the alerts are false alarms, and alerts are reviewed in order of arrival.",
+     "acilma_kosulu": "If asked about the daily alert review",
+     "ipucu_kelimeler": [
+      "how many alerts",
+      "250",
+      "order of arrival",
+      "choose"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Most missed cases did generate an alert, but the customer complained before it was reached in the queue.",
+     "acilma_kosulu": "If asked what the missed cases have in common",
+     "ipucu_kelimeler": [
+      "missed cases",
+      "in common",
+      "before it was reached",
+      "queue"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "False alarm information goes nowhere; the alert is closed and the rules are never fed with this information.",
+     "acilma_kosulu": "If asked about false alarm feedback",
+     "ipucu_kelimeler": [
+      "false alarm",
+      "goes nowhere",
+      "fed",
+      "feedback"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The rules are reviewed once a year.",
+     "acilma_kosulu": "If asked how the rules are updated",
+     "ipucu_kelimeler": [
+      "alert rules",
+      "last updated",
+      "once a year"
+     ]
+    }
+   ],
+   "kok_neden": "The system misses cases because of the flood of alerts: almost all alerts are false alarms, analysts review them in order of arrival, the customer notices real cases before they are reached, and false alarm information never feeds back into the rules.",
+   "kok_neden_kelimeler": [
+    "false alarm",
+    "queue",
+    "priorit",
+    "feedback",
+    "rule"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Outdated rules: they don't see the new methods",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The rules were written three years ago for card skimming cases and haven't been updated since.",
+     "acilma_kosulu": "If asked how the rules are updated",
+     "ipucu_kelimeler": [
+      "alert rules",
+      "last updated",
+      "three years",
+      "skimming"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Most missed cases are small online transactions that the customer made themselves after being tricked on the phone.",
+     "acilma_kosulu": "If asked what the missed cases have in common",
+     "ipucu_kelimeler": [
+      "missed cases",
+      "in common",
+      "tricked",
+      "phone",
+      "themselves"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Analysts review alerts by risk score, but these cases get low scores and never become alerts.",
+     "acilma_kosulu": "If asked about the daily alert review",
+     "ipucu_kelimeler": [
+      "how many alerts",
+      "risk score",
+      "low score"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "False alarms are reported to the rules team.",
+     "acilma_kosulu": "If asked about false alarm feedback",
+     "ipucu_kelimeler": [
+      "false alarm",
+      "rules team"
+     ]
+    }
+   ],
+   "kok_neden": "The system misses cases because the rules are outdated: they were written three years ago for card skimming, today's cases are small transactions made by customers tricked on the phone, and these get low risk scores so they never generate an alert.",
+   "kok_neden_kelimeler": [
+    "rule",
+    "outdated",
+    "updat",
+    "new method",
+    "risk score"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Disconnected data: customer complaints don't reach the monitoring team",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "False alarms are recorded, but fraud complaints to the call centre don't reach the monitoring team; they stay in a separate system.",
+     "acilma_kosulu": "If asked about false alarm feedback",
+     "ipucu_kelimeler": [
+      "false alarm",
+      "call centre",
+      "separate system"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Most missed cases come from the same few fake online shops; these sites come up again and again in complaints.",
+     "acilma_kosulu": "If asked what the missed cases have in common",
+     "ipucu_kelimeler": [
+      "missed cases",
+      "in common",
+      "fake online shop",
+      "fake site",
+      "again and again"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The rules can only be updated months after a loss is confirmed and recorded.",
+     "acilma_kosulu": "If asked how the rules are updated",
+     "ipucu_kelimeler": [
+      "alert rules",
+      "last updated",
+      "months",
+      "confirmed"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Analysts prioritise alerts by risk score.",
+     "acilma_kosulu": "If asked about the daily alert review",
+     "ipucu_kelimeler": [
+      "how many alerts",
+      "prioritis"
+     ]
+    }
+   ],
+   "kok_neden": "The system misses cases because the data is disconnected: fraud complaints to the call centre don't reach the monitoring team, and even though the same fake sites keep coming up in complaints, they only reach the rules months later.",
+   "kok_neden_kelimeler": [
+    "complaint",
+    "disconnect",
+    "call centre",
+    "don't reach",
+    "fake site"
+   ]
+  }
+ ]
+}

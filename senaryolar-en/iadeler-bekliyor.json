@@ -1,0 +1,183 @@
+{
+ "tavir": "Overwhelmed and scattered; says \"more comes in every day\". Explains to someone who asks how the work runs.",
+ "yaniltici_ipuclari": [
+  "Returns have just gone up a lot, that's all.",
+  "The returns team works slowly."
+ ],
+ "ideal_sorular": [
+  "What steps does a returns parcel go through when it arrives?",
+  "At which step can you see most pending returns getting stuck?",
+  "How is it decided that a product can be resold?",
+  "When and how is the returns team measured?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "No decision rule: approval is awaited for every product",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "There's no written rule on whether a product can be resold; for every doubtful product they wait for the category manager's approval.",
+     "acilma_kosulu": "If asked how the resellability decision is made",
+     "ipucu_kelimeler": [
+      "resold",
+      "resell",
+      "written rule",
+      "category manager"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Most pending returns are on the \"awaiting decision\" shelf; category managers look at these approvals once a week.",
+     "acilma_kosulu": "If asked where returns get stuck most",
+     "ipucu_kelimeler": [
+      "stuck",
+      "which step",
+      "awaiting decision",
+      "once a week"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The parcel is opened, the product is checked, and before it's classified a photo is sent to the category manager.",
+     "acilma_kosulu": "If asked about the steps a return goes through",
+     "ipucu_kelimeler": [
+      "what steps",
+      "arrives",
+      "photo",
+      "classif"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The team is measured on the number of parcels opened per day.",
+     "acilma_kosulu": "If asked how the returns team is measured",
+     "ipucu_kelimeler": [
+      "measured",
+      "parcels opened"
+     ]
+    }
+   ],
+   "kok_neden": "Returns pile up because they're waiting for a decision: there's no written rule for resellability, every doubtful product waits for the category manager's approval, and approvals are looked at once a week.",
+   "kok_neden_kelimeler": [
+    "rule",
+    "approv",
+    "decision",
+    "category manager",
+    "once a week"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "The team gets moved to other work: returns always come last",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The returns team isn't measured separately; when shipping gets busy, half the team is moved to picking every day.",
+     "acilma_kosulu": "If asked how the returns team is measured",
+     "ipucu_kelimeler": [
+      "measured",
+      "moved",
+      "picking"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Returns wait mostly at the first step, before the parcel is opened; on days when parcels can be opened, the process finishes in a day.",
+     "acilma_kosulu": "If asked where returns get stuck most",
+     "ipucu_kelimeler": [
+      "stuck",
+      "which step",
+      "before the parcel is opened",
+      "in a day"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The steps are simple: open, check, classify, shelve; but the person who should do them isn't in the returns area most days.",
+     "acilma_kosulu": "If asked about the steps a return goes through",
+     "ipucu_kelimeler": [
+      "what steps",
+      "arrives",
+      "open",
+      "check"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "There's a simple checklist for the resellability decision.",
+     "acilma_kosulu": "If asked how the resellability decision is made",
+     "ipucu_kelimeler": [
+      "resold",
+      "resell",
+      "checklist"
+     ]
+    }
+   ],
+   "kok_neden": "Returns wait because people are moved away: the returns team isn't measured separately or treated as a priority, half the team is moved to picking when shipping gets busy, and parcels pile up unopened.",
+   "kok_neden_kelimeler": [
+    "moved",
+    "priority",
+    "picking",
+    "not measured",
+    "pile up"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "No system record: nothing can be done until the return notice arrives",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Before a parcel is opened, there must be a return record in the system opened by customer service; if there's no record, the parcel is held.",
+     "acilma_kosulu": "If asked about the steps a return goes through",
+     "ipucu_kelimeler": [
+      "what steps",
+      "arrives",
+      "return record",
+      "customer service"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Most waiting parcels are ones for which customer service hasn't yet opened a return record; the courier brings them from the customer straight to the warehouse.",
+     "acilma_kosulu": "If asked where returns get stuck most",
+     "ipucu_kelimeler": [
+      "stuck",
+      "which step",
+      "record",
+      "courier"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The returns team is measured on the number of returns processed; parcels without a record don't count, so they're nobody's priority.",
+     "acilma_kosulu": "If asked how the returns team is measured",
+     "ipucu_kelimeler": [
+      "measured",
+      "processed",
+      "count"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Most products are clearly resellable.",
+     "acilma_kosulu": "If asked how the resellability decision is made",
+     "ipucu_kelimeler": [
+      "resold",
+      "resell",
+      "clearly"
+     ]
+    }
+   ],
+   "kok_neden": "Returns wait because of the record: customer service has to open a return record before a parcel can be processed, the courier brings parcels to the warehouse before the record exists, and parcels without a record don't count in the measures, so they're nobody's priority.",
+   "kok_neden_kelimeler": [
+    "record",
+    "customer service",
+    "courier",
+    "measure",
+    "priority"
+   ]
+  }
+ ]
+}

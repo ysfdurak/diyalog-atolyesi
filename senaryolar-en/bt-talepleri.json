@@ -1,0 +1,187 @@
+{
+ "tavir": "Defends her work; bristles at any hint that \"IT is slow\". Speaks openly to someone curious about how the process works.",
+ "yaniltici_ipuclari": [
+  "IT is always short of resources.",
+  "Everyone thinks their own request is urgent."
+ ],
+ "ideal_sorular": [
+  "What steps does a request go through once it reaches you?",
+  "Where do pending requests get stuck most?",
+  "Which requests get ahead, and how is that decided?",
+  "How are the requests you receive usually written?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Requests are waiting in operations: written incompletely, questions unanswered",
+   "gizli_bilgiler": [
+    {
+     "id": "bilgi-bekleniyor",
+     "bilgi": "Of the 60 pending requests, 35 are not actually with IT; they are waiting for an answer from operations and sit in \"awaiting information\" status.",
+     "acilma_kosulu": "If asked where pending requests get stuck most",
+     "ipucu_kelimeler": [
+      "stuck",
+      "where do",
+      "pending",
+      "most",
+      "waiting"
+     ]
+    },
+    {
+     "id": "tek-cumle",
+     "bilgi": "Requests are usually one sentence, like \"make the report faster\". No business rule, example or expected result is written.",
+     "acilma_kosulu": "If asked how incoming requests are written or what is missing",
+     "ipucu_kelimeler": [
+      "how are",
+      "written",
+      "incoming request",
+      "missing"
+     ]
+    },
+    {
+     "id": "analiz",
+     "bilgi": "Every request first goes into analysis; the analyst asks the requester questions, and the request cannot move to the next step until an answer arrives.",
+     "acilma_kosulu": "If asked about the steps or the process a request goes through",
+     "ipucu_kelimeler": [
+      "steps",
+      "reaches you",
+      "process"
+     ]
+    },
+    {
+     "id": "oylama",
+     "bilgi": "Priority is decided by a vote of department managers in a monthly meeting.",
+     "acilma_kosulu": "If asked how request priority is decided",
+     "ipucu_kelimeler": [
+      "get ahead",
+      "how is that decided",
+      "priorit"
+     ]
+    }
+   ],
+   "kok_neden": "The requests are waiting in operations, not in IT: they are written without business rules or examples, and because the questions asked in analysis go unanswered, they stay in \"awaiting information\" status.",
+   "kok_neden_kelimeler": [
+    "missing",
+    "answer",
+    "awaiting information",
+    "business rule",
+    "written"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Prioritisation: no criteria, urgent jobs break the order",
+   "gizli_bilgiler": [
+    {
+     "id": "oy",
+     "bilgi": "Priority is decided by a vote of department managers in a monthly meeting; there is no measurable criterion such as benefit, risk or effort.",
+     "acilma_kosulu": "If asked how request priority is decided",
+     "ipucu_kelimeler": [
+      "get ahead",
+      "how is that decided",
+      "priorit"
+     ]
+    },
+    {
+     "id": "acil",
+     "bilgi": "Every month 3-4 \"urgent\" requests from senior management break the order; planned work slips to the next month.",
+     "acilma_kosulu": "If asked where pending requests get stuck most",
+     "ipucu_kelimeler": [
+      "stuck",
+      "where do",
+      "pending",
+      "most"
+     ]
+    },
+    {
+     "id": "paketsiz",
+     "bilgi": "Operations requests are small but many; voted one by one, they fall behind big projects, and they are not combined and presented as a package.",
+     "acilma_kosulu": "If asked about the steps a request goes through or how requests are presented",
+     "ipucu_kelimeler": [
+      "steps",
+      "reaches you",
+      "process",
+      "package"
+     ]
+    },
+    {
+     "id": "acik-yazilmis",
+     "bilgi": "Most requests are written clearly enough.",
+     "acilma_kosulu": "If asked how incoming requests are written",
+     "ipucu_kelimeler": [
+      "how are",
+      "written",
+      "incoming request"
+     ]
+    }
+   ],
+   "kok_neden": "The requests are waiting because of prioritisation: the order is decided by vote without measurable criteria, urgent jobs from senior management break the plan, and small operations requests always fall behind because they are not packaged.",
+   "kok_neden_kelimeler": [
+    "priorit",
+    "criteri",
+    "vote",
+    "urgent",
+    "package"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Capacity: WMS changes sit with an external vendor, the hours ran out",
+   "gizli_bilgiler": [
+    {
+     "id": "wms",
+     "bilgi": "Most pending operations requests touch the WMS; only the external vendor can make changes to the WMS.",
+     "acilma_kosulu": "If asked where pending requests get stuck most",
+     "ipucu_kelimeler": [
+      "stuck",
+      "where do",
+      "pending",
+      "most"
+     ]
+    },
+    {
+     "id": "saat-bitti",
+     "bilgi": "The annual contract with the vendor includes 200 development hours, and those ran out in March; the new contract starts at the new year.",
+     "acilma_kosulu": "If asked about the steps a request goes through or the process with the external vendor",
+     "ipucu_kelimeler": [
+      "steps",
+      "reaches you",
+      "process",
+      "contract",
+      "vendor"
+     ]
+    },
+    {
+     "id": "sessiz",
+     "bilgi": "When the hours ran out, WMS requests were quietly put on hold; nobody informed the requesters, and their status still shows \"in queue\".",
+     "acilma_kosulu": "If asked how request priority or status is decided and communicated",
+     "ipucu_kelimeler": [
+      "get ahead",
+      "how is that decided",
+      "inform",
+      "status"
+     ]
+    },
+    {
+     "id": "rapor-hizli",
+     "bilgi": "Reporting requests that don't touch the WMS are delivered in a few weeks.",
+     "acilma_kosulu": "If asked about the type of incoming requests or how they are written",
+     "ipucu_kelimeler": [
+      "how are",
+      "written",
+      "incoming request",
+      "report"
+     ]
+    }
+   ],
+   "kok_neden": "The requests are waiting because of capacity, not unwillingness: most operations requests touch the WMS, only the external vendor can change the WMS, the contract hours ran out, and the requesters were never told.",
+   "kok_neden_kelimeler": [
+    "wms",
+    "vendor",
+    "contract",
+    "hours",
+    "capacity"
+   ]
+  }
+ ]
+}

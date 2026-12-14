@@ -1,0 +1,190 @@
+{
+ "tavir": "Defensive and tense; starts with \"me again?\". Gives short answers to accusing questions, explains details when someone is curious.",
+ "yaniltici_ipuclari": [
+  "His motivation has dropped.",
+  "He wastes time on his phone."
+ ],
+ "ideal_sorular": [
+  "What has changed in your work in the last three weeks?",
+  "Where does most of the time go on a pick tour?",
+  "What work do you do that the system doesn't measure?",
+  "What support would make your work easier?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "The task: he was moved to the bulky goods zone",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Three weeks ago he was moved to the white goods and bulky products zone; the work per line is three times what it was.",
+     "acilma_kosulu": "If asked what has changed in his work in recent weeks",
+     "ipucu_kelimeler": [
+      "what has changed",
+      "changed",
+      "white goods",
+      "bulky",
+      "zone"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Most time goes into finding a pallet jack and lowering heavy products on his own; a two-person job is left to one person.",
+     "acilma_kosulu": "If asked where the time goes",
+     "ipucu_kelimeler": [
+      "where does",
+      "time go",
+      "pallet jack",
+      "heavy",
+      "on his own",
+      "alone"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The system compares all zones against the same lines-per-hour target; the bulky zone doesn't have its own target.",
+     "acilma_kosulu": "If asked about work the system doesn't measure",
+     "ipucu_kelimeler": [
+      "doesn't measure",
+      "same target",
+      "zone",
+      "compar"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "A second person or a dedicated pallet jack for heavy products would raise his speed.",
+     "acilma_kosulu": "If asked what support would make his work easier",
+     "ipucu_kelimeler": [
+      "support",
+      "second person",
+      "pallet jack"
+     ]
+    }
+   ],
+   "kok_neden": "The low number comes from the task, not the person: Murat was moved to the bulky goods zone, the work per line is three times higher and the equipment is lacking; because the system compares every zone against the same lines-per-hour target, the alert points at the wrong person.",
+   "kok_neden_kelimeler": [
+    "zone",
+    "bulky",
+    "target",
+    "equipment",
+    "compar"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Equipment: the handheld terminal doesn't scan",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Three weeks ago his handheld terminal was dropped; since then it often reads the barcode only on the second or third try.",
+     "acilma_kosulu": "If asked what has changed in his work in recent weeks",
+     "ipucu_kelimeler": [
+      "what has changed",
+      "changed",
+      "terminal",
+      "dropped",
+      "scan"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Rescanning and typing codes by hand at every stop eats 10-12 minutes per tour.",
+     "acilma_kosulu": "If asked where the time goes",
+     "ipucu_kelimeler": [
+      "where does",
+      "time go",
+      "rescan",
+      "by hand",
+      "manual"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "He opened a fault ticket but was told there is no spare terminal; the system sees only line counts, not scanning errors.",
+     "acilma_kosulu": "If asked about work the system doesn't measure",
+     "ipucu_kelimeler": [
+      "doesn't measure",
+      "fault ticket",
+      "spare",
+      "scanning error"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "He thinks he would be back to average within a week if given a working terminal.",
+     "acilma_kosulu": "If asked what support would make his work easier",
+     "ipucu_kelimeler": [
+      "support",
+      "working terminal"
+     ]
+    }
+   ],
+   "kok_neden": "The low number comes from the equipment: the dropped terminal struggles to read barcodes, rescanning eats minutes on every tour, and it wasn't replaced despite the fault ticket; the system warns about the person without seeing the scanning errors.",
+   "kok_neden_kelimeler": [
+    "terminal",
+    "scan",
+    "fault",
+    "equipment",
+    "rescan"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Invisible work: he is training newcomers",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "For three weeks two new employees have been learning alongside him; the previous supervisor asked him to do this verbally.",
+     "acilma_kosulu": "If asked what has changed in his work in recent weeks",
+     "ipucu_kelimeler": [
+      "what has changed",
+      "changed",
+      "new employee",
+      "alongside",
+      "learning"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The time goes into showing the newcomer the location, scanning and what to do with errors at every stop.",
+     "acilma_kosulu": "If asked where the time goes",
+     "ipucu_kelimeler": [
+      "where does",
+      "time go",
+      "showing",
+      "newcomer"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The training task isn't recorded in the system; the system measures him only on his own line count, and the newcomers he trains don't count for him.",
+     "acilma_kosulu": "If asked about work the system doesn't measure",
+     "ipucu_kelimeler": [
+      "doesn't measure",
+      "not recorded",
+      "training"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "There would be no problem if training days were flagged in the system or his target lowered on those days.",
+     "acilma_kosulu": "If asked what support would make his work easier",
+     "ipucu_kelimeler": [
+      "support",
+      "flag",
+      "target"
+     ]
+    }
+   ],
+   "kok_neden": "The low number comes from an invisible task: Murat has been training newcomers alongside him for three weeks, this work isn't recorded in the system and his target wasn't lowered; the alert actually punishes his contribution to the team.",
+   "kok_neden_kelimeler": [
+    "training",
+    "train",
+    "new",
+    "not recorded",
+    "invisible"
+   ]
+  }
+ ]
+}

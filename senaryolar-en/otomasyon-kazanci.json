@@ -1,0 +1,174 @@
+{
+ "tavir": "Experienced and impatient; says \"the line works, the problem is the calculation\". Speaks concretely to someone curious about the floor.",
+ "yaniltici_ipuclari": [
+  "The machine is slower than expected.",
+  "The team couldn't get used to the machine."
+ ],
+ "ideal_sorular": [
+  "At what hours of the day, and at what fill level, does the line run?",
+  "How many people work before and after the line, and what changed?",
+  "How were the assumptions in the investment calculation set?",
+  "Which products or orders cause the most problems on the line?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "The volume didn't come: the calculation assumed three full shifts",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The line runs only one shift a day, at about 45% fill.",
+     "acilma_kosulu": "If asked about the line's utilisation",
+     "ipucu_kelimeler": [
+      "fill level",
+      "45%",
+      "one shift"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The investment calculation assumed the line would run three full shifts on the volume sales forecast for that year; the volume growth didn't happen.",
+     "acilma_kosulu": "If asked how the calculation's assumptions were set",
+     "ipucu_kelimeler": [
+      "assumption",
+      "three shifts",
+      "volume growth"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The line itself reduced headcount, but because it runs one shift, the old manual sorting continues on the other shifts.",
+     "acilma_kosulu": "If asked about labour before and after the line",
+     "ipucu_kelimeler": [
+      "before and after",
+      "manual sorting",
+      "other shift"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Some large cases jam on the line.",
+     "acilma_kosulu": "If asked which products cause problems on the line",
+     "ipucu_kelimeler": [
+      "problems",
+      "large case"
+     ]
+    }
+   ],
+   "kok_neden": "There's no gain because the volume didn't come: the investment calculation assumed three full shifts, the forecast volume growth didn't arrive, the line runs one half-full shift, and manual sorting continues on the other shifts.",
+   "kok_neden_kelimeler": [
+    "volume",
+    "assumption",
+    "three shifts",
+    "fill",
+    "manual"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Unsuitable products: a third of orders can't go on the line",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Heavy, round or bagged products can't go on the line; a third of orders are still sorted by hand.",
+     "acilma_kosulu": "If asked which products cause problems on the line",
+     "ipucu_kelimeler": [
+      "problems",
+      "heavy",
+      "bagged"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The calculation assumed every order would pass through the line; product dimensions and packaging types weren't taken into account.",
+     "acilma_kosulu": "If asked how the calculation's assumptions were set",
+     "ipucu_kelimeler": [
+      "assumption",
+      "every order",
+      "packaging type"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The manual sorting team shrank but didn't close; on top of that, two new people were needed to feed the line.",
+     "acilma_kosulu": "If asked about labour before and after the line",
+     "ipucu_kelimeler": [
+      "before and after",
+      "feed",
+      "two new people"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The line runs two shifts.",
+     "acilma_kosulu": "If asked about the line's utilisation",
+     "ipucu_kelimeler": [
+      "fill level",
+      "two shifts"
+     ]
+    }
+   ],
+   "kok_neden": "The gain didn't come because some products aren't suitable for the line: the calculation assumed every order would go through, heavy, round and bagged products can't go on it, manual sorting continues, and new people were needed to feed the line.",
+   "kok_neden_kelimeler": [
+    "suitab",
+    "product",
+    "manual",
+    "feed",
+    "assum"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Downtime: no maintenance contract and no spare parts",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The line is down for breakdowns 20% of its running time; during stoppages the team goes back to manual sorting.",
+     "acilma_kosulu": "If asked about the line's utilisation",
+     "ipucu_kelimeler": [
+      "fill level",
+      "20%",
+      "down"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The investment calculation assumed 98% uptime; the maintenance contract and spare parts budget had been taken out of the cost.",
+     "acilma_kosulu": "If asked how the calculation's assumptions were set",
+     "ipucu_kelimeler": [
+      "assumption",
+      "98%",
+      "maintenance contract"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Most problems are in two sorting arms whose sensors get dusty; parts come from the supplier in three weeks.",
+     "acilma_kosulu": "If asked which products cause problems on the line",
+     "ipucu_kelimeler": [
+      "problems",
+      "sensor",
+      "three weeks"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The number of people working around the line is as planned.",
+     "acilma_kosulu": "If asked about labour before and after the line",
+     "ipucu_kelimeler": [
+      "before and after",
+      "as planned"
+     ]
+    }
+   ],
+   "kok_neden": "The gain is lost to downtime: the calculation assumed 98% uptime and took the maintenance contract and spare parts budget out of the cost; the line is broken down a fifth of the time, parts take weeks to arrive, and the team goes back to manual sorting.",
+   "kok_neden_kelimeler": [
+    "downtime",
+    "maintenance",
+    "spare part",
+    "uptime",
+    "breakdown"
+   ]
+  }
+ ]
+}

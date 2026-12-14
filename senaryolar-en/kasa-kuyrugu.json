@@ -1,0 +1,184 @@
+{
+ "tavir": "Practical and tired; says \"everyone comes at the same time at the weekend\". Speaks concretely to someone who asks how the tills work.",
+ "yaniltici_ipuclari": [
+  "Customer traffic has grown a lot.",
+  "The cashiers are slow."
+ ],
+ "ideal_sorular": [
+  "How long does a customer's transaction at the till take, and what takes the most time?",
+  "How many tills are open at the weekend, and how are cashiers planned?",
+  "What has changed recently in what is done at the till?",
+  "What do people waiting in the queue complain about most?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "New tasks were loaded onto the till: membership and campaigns",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Recently the till has also started handling loyalty programme sign-ups, campaign coupon checks and taking delivery orders.",
+     "acilma_kosulu": "If asked what changed in till transactions",
+     "ipucu_kelimeler": [
+      "changed",
+      "at the till",
+      "membership",
+      "sign-up",
+      "coupon"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "A customer's transaction went from 1.5 to 4 minutes; most time goes into sign-ups and coupon validation.",
+     "acilma_kosulu": "If asked how long a till transaction takes",
+     "ipucu_kelimeler": [
+      "how long",
+      "transaction",
+      "4 minutes",
+      "coupon"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "People waiting complain \"the people in front are signing up\" and \"the coupon doesn't work\".",
+     "acilma_kosulu": "If asked about complaints in the queue",
+     "ipucu_kelimeler": [
+      "complain",
+      "queue",
+      "signing up",
+      "coupon doesn't work"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "All tills are open at the weekend.",
+     "acilma_kosulu": "If asked about the till and cashier plan",
+     "ipucu_kelimeler": [
+      "how many tills",
+      "all tills"
+     ]
+    }
+   ],
+   "kok_neden": "The queue grew because new tasks were loaded onto the till: sign-ups, coupon checks and delivery orders are done at the till, the transaction time per customer more than doubled, and the number of tills didn't change.",
+   "kok_neden_kelimeler": [
+    "till",
+    "membership",
+    "coupon",
+    "transaction time",
+    "new task"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Wrong planning: cashiers go on lunch break at the same time",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "At the weekend only four of six tills are open; cashiers' breaks fall between 12:00 and 14:00, the busiest time.",
+     "acilma_kosulu": "If asked about the till and cashier plan",
+     "ipucu_kelimeler": [
+      "how many tills",
+      "12:00",
+      "break",
+      "lunch"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "People waiting say \"the tills are standing empty but there's nobody there\".",
+     "acilma_kosulu": "If asked about complaints in the queue",
+     "ipucu_kelimeler": [
+      "complain",
+      "queue",
+      "empty tills",
+      "nobody"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The transaction time at the till hasn't changed.",
+     "acilma_kosulu": "If asked how long a till transaction takes",
+     "ipucu_kelimeler": [
+      "how long",
+      "transaction",
+      "hasn't changed"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "There has been no change in till transactions.",
+     "acilma_kosulu": "If asked what changed in till transactions",
+     "ipucu_kelimeler": [
+      "changed",
+      "at the till",
+      "no change"
+     ]
+    }
+   ],
+   "kok_neden": "The queue grew because the cashier plan doesn't match demand: breaks fall in the busiest lunch hours, only four of six tills are open at the weekend, and customers wait while looking at empty tills.",
+   "kok_neden_kelimeler": [
+    "break",
+    "plan",
+    "peak",
+    "cashier",
+    "open till"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Price mismatches: the shelf and till prices differ",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The biggest complaint from people waiting is the till stopping because of price disputes by the customers in front.",
+     "acilma_kosulu": "If asked about complaints in the queue",
+     "ipucu_kelimeler": [
+      "complain",
+      "queue",
+      "price dispute",
+      "stop"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The longest part of a transaction is asking the department for a price check when the shelf label and the till price differ; each takes a few minutes.",
+     "acilma_kosulu": "If asked how long a till transaction takes",
+     "ipucu_kelimeler": [
+      "how long",
+      "transaction",
+      "shelf label",
+      "price check"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Recently campaigns change twice a week, but shelf labels are changed by hand and late.",
+     "acilma_kosulu": "If asked what changed in till transactions",
+     "ipucu_kelimeler": [
+      "changed",
+      "at the till",
+      "twice a week",
+      "by hand"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The till plan is based on demand.",
+     "acilma_kosulu": "If asked about the till and cashier plan",
+     "ipucu_kelimeler": [
+      "how many tills",
+      "based on demand"
+     ]
+    }
+   ],
+   "kok_neden": "The queue grew because prices don't match: campaigns change twice a week, shelf labels are updated by hand and late, and every price difference at the till leads to a price check from the department and the till stopping.",
+   "kok_neden_kelimeler": [
+    "price",
+    "label",
+    "campaign",
+    "mismatch",
+    "check"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,174 @@
+{
+ "tavir": "Experienced and cautious; says \"it's planned like this every year\". Speaks openly to someone who asks about the planning logic.",
+ "yaniltici_ipuclari": [
+  "These channels are essential for the brand.",
+  "Digital measures everything but doesn't bring sales."
+ ],
+ "ideal_sorular": [
+  "How is the budget split across channels, and what information is it based on?",
+  "What commitments are the unmeasurable channels tied to?",
+  "What has been tried to measure the channels' effect?",
+  "Who is most decisive in budget decisions?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Habit: last year's split is copied",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Each year the budget is prepared by adding inflation to last year's split; return per channel isn't calculated.",
+     "acilma_kosulu": "If asked what the budget split is based on",
+     "ipucu_kelimeler": [
+      "split across channels",
+      "last year's split",
+      "return"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Nothing was tried to measure the effect; no campaign codes or regional comparisons were used.",
+     "acilma_kosulu": "If asked about measurement attempts",
+     "ipucu_kelimeler": [
+      "what has been tried",
+      "campaign code",
+      "regional"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "In decisions, the senior managers who have run these channels for years have the most say.",
+     "acilma_kosulu": "If asked who has the most say in decisions",
+     "ipucu_kelimeler": [
+      "most decisive",
+      "senior manager",
+      "for years"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Some sponsorships are tied to annual contracts.",
+     "acilma_kosulu": "If asked what the channels are tied to",
+     "ipucu_kelimeler": [
+      "commitments",
+      "annual contract"
+     ]
+    }
+   ],
+   "kok_neden": "The budget is allocated out of habit: last year's split is copied every year, nothing has been tried to measure the channels' effect, and the senior managers who run these channels have the most say in decisions.",
+   "kok_neden_kelimeler": [
+    "habit",
+    "last year",
+    "measure",
+    "trial",
+    "senior"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Long commitments: sponsorships were tied up for several years",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Most of the budget is tied up in advance by a three-year sports sponsorship and a trade fair space rental agreement.",
+     "acilma_kosulu": "If asked what the channels are tied to",
+     "ipucu_kelimeler": [
+      "commitments",
+      "three-year",
+      "trade fair space"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The general manager made the sponsorship decision; marketing planning wasn't consulted.",
+     "acilma_kosulu": "If asked who has the most say in decisions",
+     "ipucu_kelimeler": [
+      "most decisive",
+      "general manager",
+      "not consulted"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The sponsorship contract has no data-sharing or target clauses to measure its effect.",
+     "acilma_kosulu": "If asked about measurement attempts",
+     "ipucu_kelimeler": [
+      "what has been tried",
+      "data-sharing",
+      "target clause"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The remaining budget is split according to the annual plan.",
+     "acilma_kosulu": "If asked what the budget split is based on",
+     "ipucu_kelimeler": [
+      "split across channels",
+      "annual plan"
+     ]
+    }
+   ],
+   "kok_neden": "The budget is in unmeasurable channels because it was tied up in advance: the general manager made three-year sponsorship and trade fair deals without consulting marketing, the contracts have no measurement or data clauses, and most of the budget lost its flexibility.",
+   "kok_neden_kelimeler": [
+    "commitment",
+    "sponsorship",
+    "contract",
+    "not consulted",
+    "measure"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "No measurement infrastructure: non-digital sales can't be tracked",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Business cards collected at events stay in Excel; because they aren't entered into the CRM, they can't be matched with later sales.",
+     "acilma_kosulu": "If asked about measurement attempts",
+     "ipucu_kelimeler": [
+      "what has been tried",
+      "business card",
+      "match"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The aim is to split the budget by calculating each channel's return, but since half of sales come through dealers, there's no sales data by channel.",
+     "acilma_kosulu": "If asked what the budget split is based on",
+     "ipucu_kelimeler": [
+      "split across channels",
+      "dealer",
+      "by channel"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Finance has the most say in decisions and prefers measurable channels, but not being able to measure doesn't mean a channel is ineffective.",
+     "acilma_kosulu": "If asked who has the most say in decisions",
+     "ipucu_kelimeler": [
+      "most decisive",
+      "finance",
+      "measurable"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Most commitments are annual and flexible.",
+     "acilma_kosulu": "If asked what the channels are tied to",
+     "ipucu_kelimeler": [
+      "commitments",
+      "annual and flexible"
+     ]
+    }
+   ],
+   "kok_neden": "The channels can't be measured because there's no measurement infrastructure: event contacts aren't entered into the CRM, half of sales come through dealers and the channel information is lost; nobody knows the effect, and the debate goes on without numbers.",
+   "kok_neden_kelimeler": [
+    "measure",
+    "crm",
+    "dealer",
+    "infrastructure",
+    "data"
+   ]
+  }
+ ]
+}

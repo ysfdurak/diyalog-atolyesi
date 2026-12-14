@@ -1,0 +1,176 @@
+{
+ "tavir": "Pragmatic; says \"the report was requested, we prepare it\". Honest with someone who asks how the meeting goes.",
+ "yaniltici_ipuclari": [
+  "Management doesn't read the report.",
+  "The report is just too long, that's all."
+ ],
+ "ideal_sorular": [
+  "What happens when the report is discussed in the Monday meeting?",
+  "Who decided on the report's content, and how?",
+  "What information were management's recent decisions based on?",
+  "What happens after a problem is spotted in the report?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "It describes the past, it doesn't offer decision options",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "In the meeting the charts in the report are read out one by one; they talk about what happened last week, not what to do.",
+     "acilma_kosulu": "If asked what happens when the report is discussed in the meeting",
+     "ipucu_kelimeler": [
+      "monday meeting",
+      "discussed",
+      "last week",
+      "chart"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "When a problem is spotted in the report, people say \"let's keep an eye on it\"; the report has no recommendations or decision options section.",
+     "acilma_kosulu": "If asked what happens when a problem is spotted in the report",
+     "ipucu_kelimeler": [
+      "problem is spotted",
+      "keep an eye",
+      "recommend"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The content was set two years ago at the request of the general manager at the time; it has never been reviewed since.",
+     "acilma_kosulu": "If asked who decided on the report's content and how",
+     "ipucu_kelimeler": [
+      "content",
+      "general manager",
+      "review"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Decisions are mostly made in corridor conversations.",
+     "acilma_kosulu": "If asked what management's decisions are based on",
+     "ipucu_kelimeler": [
+      "recent decisions",
+      "corridor"
+     ]
+    }
+   ],
+   "kok_neden": "The report describes the past and doesn't call for a decision: charts are read in the meeting, but the report has no recommendations or decision options, and its content was set by a request two years ago and never reviewed.",
+   "kok_neden_kelimeler": [
+    "recommend",
+    "decision option",
+    "past",
+    "review",
+    "chart"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Decisions are made with other information: the report has no costs",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Management's recent decisions were based on finance's monthly cost table; the operations report has no cost information.",
+     "acilma_kosulu": "If asked what management's decisions are based on",
+     "ipucu_kelimeler": [
+      "recent decisions",
+      "cost",
+      "finance"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "In the Monday meeting the report is at the end of the agenda, discussed in the last ten minutes.",
+     "acilma_kosulu": "If asked what happens when the report is discussed in the meeting",
+     "ipucu_kelimeler": [
+      "monday meeting",
+      "discussed",
+      "agenda",
+      "last ten"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The operations team chose the content from the indicators it tracks itself; management was never asked what decisions it makes.",
+     "acilma_kosulu": "If asked who decided on the report's content and how",
+     "ipucu_kelimeler": [
+      "content",
+      "never asked",
+      "indicators"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Problems are usually passed on separately by email.",
+     "acilma_kosulu": "If asked what happens when a problem is spotted in the report",
+     "ipucu_kelimeler": [
+      "problem is spotted",
+      "email"
+     ]
+    }
+   ],
+   "kok_neden": "The report is disconnected from management's decisions: management decides with cost information but the report has no costs, the content was chosen from operations' own indicators without asking management, and the report is left to the end of the agenda.",
+   "kok_neden_kelimeler": [
+    "cost",
+    "never asked",
+    "agenda",
+    "decision",
+    "disconnect"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Problems have no owner: red items stay for weeks",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "No owner or date is assigned for an indicator showing red in the report; the same red stays in the report for weeks.",
+     "acilma_kosulu": "If asked what happens when a problem is spotted in the report",
+     "ipucu_kelimeler": [
+      "problem is spotted",
+      "owner",
+      "red"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Red indicators are discussed in the meeting, but the question \"who takes this on?\" is never asked.",
+     "acilma_kosulu": "If asked what happens when the report is discussed in the meeting",
+     "ipucu_kelimeler": [
+      "monday meeting",
+      "discussed",
+      "takes this on"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Recent decisions were made only after red indicators turned into customer complaints.",
+     "acilma_kosulu": "If asked what management's decisions are based on",
+     "ipucu_kelimeler": [
+      "recent decisions",
+      "complaint",
+      "turned into"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The content was decided together with the management team.",
+     "acilma_kosulu": "If asked who decided on the report's content and how",
+     "ipucu_kelimeler": [
+      "content",
+      "together"
+     ]
+    }
+   ],
+   "kok_neden": "The report shows the problem but doesn't assign it: red indicators get no owner or date, nobody asks in the meeting who will take them on, and decisions are only made once the problem turns into a customer complaint.",
+   "kok_neden_kelimeler": [
+    "owner",
+    "responsib",
+    "red",
+    "date",
+    "complaint"
+   ]
+  }
+ ]
+}

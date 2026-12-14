@@ -1,0 +1,178 @@
+{
+ "tavir": "Sure of her own report; says \"our number comes from the system\". Gives details to someone who asks how the calculation is done.",
+ "yaniltici_ipuclari": [
+  "Customer service inflates the number.",
+  "There must be an error in the Excel."
+ ],
+ "ideal_sorular": [
+  "How do you define on-time delivery?",
+  "Which orders go into the calculation, and which are left out?",
+  "Which date range do you look at to calculate the number?",
+  "Have the two teams ever discussed this metric together, and how did it go?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "A definition difference: leaving the warehouse or arriving at the customer",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Operations counts \"on time\" as the order leaving the warehouse on the planned day; customer service counts it as arriving at the customer on the promised day.",
+     "acilma_kosulu": "If asked how on-time delivery is defined",
+     "ipucu_kelimeler": [
+      "how do you define",
+      "on-time",
+      "leaving the warehouse",
+      "arriv"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Operations' number looks at the dispatch date; courier delays don't show in this calculation at all.",
+     "acilma_kosulu": "If asked which period and date the calculation looks at",
+     "ipucu_kelimeler": [
+      "date range",
+      "dispatch date",
+      "courier"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The two teams have never discussed the metric's definition together; both use the same name.",
+     "acilma_kosulu": "If asked whether the two teams discussed the metric together",
+     "ipucu_kelimeler": [
+      "discussed",
+      "together",
+      "same name"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "All orders go into the calculation.",
+     "acilma_kosulu": "If asked which orders go into the calculation",
+     "ipucu_kelimeler": [
+      "which orders",
+      "all orders"
+     ]
+    }
+   ],
+   "kok_neden": "The difference comes from the definition: operations measures on time by leaving the warehouse, customer service by arriving at the customer; courier delays only show in the second, and the two teams never discussed these two different metrics with the same name.",
+   "kok_neden_kelimeler": [
+    "definition",
+    "dispatch",
+    "arrival",
+    "courier",
+    "same name"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "A scope difference: partial and cancelled orders",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "In operations' calculation, partially shipped orders count as \"on time\"; even if the missing line goes later, the first dispatch date is used.",
+     "acilma_kosulu": "If asked which orders go into the calculation",
+     "ipucu_kelimeler": [
+      "which orders",
+      "partial",
+      "missing line"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "For customer service an order counts as complete when all its lines are delivered.",
+     "acilma_kosulu": "If asked how on-time delivery is defined",
+     "ipucu_kelimeler": [
+      "how do you define",
+      "on-time",
+      "all lines",
+      "complete"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "For orders the customer cancelled and placed again, operations' calculation uses the new order date as the start, so the delay is reset.",
+     "acilma_kosulu": "If asked which period and date the calculation looks at",
+     "ipucu_kelimeler": [
+      "date range",
+      "cancel",
+      "start"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The two teams met once, but the outcome wasn't written down.",
+     "acilma_kosulu": "If asked whether the two teams discussed the metric together",
+     "ipucu_kelimeler": [
+      "discussed",
+      "together",
+      "written down"
+     ]
+    }
+   ],
+   "kok_neden": "The difference comes from scope: operations counts a partially shipped order as on time at first dispatch and resets the clock for cancelled and re-placed orders, while customer service counts an order complete only when all lines are delivered.",
+   "kok_neden_kelimeler": [
+    "partial",
+    "cancel",
+    "scope",
+    "all lines",
+    "reset"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Period and source differences: the metric has no owner",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Operations' report is calculated by calendar month, customer service's by fiscal month; there's a campaign week's difference between the two periods.",
+     "acilma_kosulu": "If asked which period and date the calculation looks at",
+     "ipucu_kelimeler": [
+      "date range",
+      "calendar month",
+      "fiscal month"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Customer service derives the number from complaint records, not the WMS: an order with no complaint counts as on time, one with a complaint as late.",
+     "acilma_kosulu": "If asked which orders go into the calculation",
+     "ipucu_kelimeler": [
+      "which orders",
+      "complaint"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The two teams have talked before, but there's no metric owner to decide which number is official.",
+     "acilma_kosulu": "If asked whether the two teams discussed the metric together",
+     "ipucu_kelimeler": [
+      "discussed",
+      "together",
+      "owner",
+      "official"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The two teams' written definitions are the same.",
+     "acilma_kosulu": "If asked how on-time delivery is defined",
+     "ipucu_kelimeler": [
+      "how do you define",
+      "on-time",
+      "written"
+     ]
+    }
+   ],
+   "kok_neden": "The difference comes from period and source: the reports look at different periods, one is derived from the WMS and the other from complaint records, and there's no metric owner to decide which is the official number.",
+   "kok_neden_kelimeler": [
+    "period",
+    "source",
+    "complaint",
+    "metric owner",
+    "official"
+   ]
+  }
+ ]
+}

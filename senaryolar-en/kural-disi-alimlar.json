@@ -1,0 +1,174 @@
+{
+ "tavir": "Practical and impatient; says \"so the work doesn't stop\". Speaks openly to someone who asks about her experience.",
+ "yaniltici_ipuclari": [
+  "Departments don't respect the rules.",
+  "Purchasing is just slow, that's all."
+ ],
+ "ideal_sorular": [
+  "The last time you bought outside the rules, what had happened?",
+  "When you try to buy the same item through the system, how does the process go?",
+  "For which kinds of items do people go outside the system?",
+  "Can you find the item you're looking for in the system, and how?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "The catalogue is incomplete: the item isn't in the system",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Most items she looks for aren't in the purchasing catalogue; getting a new item added to the catalogue needs a separate request and three weeks.",
+     "acilma_kosulu": "If asked about finding items in the catalogue",
+     "ipucu_kelimeler": [
+      "find the item",
+      "catalogue",
+      "three weeks"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Most off-system purchases are small technical parts and custom-size materials that aren't in the catalogue.",
+     "acilma_kosulu": "If asked which items people buy outside the system",
+     "ipucu_kelimeler": [
+      "kinds of items",
+      "technical part",
+      "custom-size"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Last time she needed a fire door hinge; it wasn't in the catalogue, so she bought it with a card from the nearby hardware shop.",
+     "acilma_kosulu": "If asked why the last off-system purchase happened",
+     "ipucu_kelimeler": [
+      "last time",
+      "hinge",
+      "hardware"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Catalogue items arrive through the system in two days.",
+     "acilma_kosulu": "If asked how buying through the system works",
+     "ipucu_kelimeler": [
+      "through the system",
+      "two days"
+     ]
+    }
+   ],
+   "kok_neden": "The off-system purchases come from an incomplete catalogue: most technical parts and custom-size materials aren't in it, getting an item added takes three weeks, and when the need is urgent the lead buys it with a card from the nearest shop.",
+   "kok_neden_kelimeler": [
+    "catalogue",
+    "missing",
+    "three weeks",
+    "technical part",
+    "add"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "The system is slow: even a small purchase needs five approvals",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Through the system, even a 300 TL part goes through five approvals and takes two weeks.",
+     "acilma_kosulu": "If asked how buying through the system works",
+     "ipucu_kelimeler": [
+      "through the system",
+      "five approvals",
+      "300 tl"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Last time she needed a forklift fuse; she opened a request in the system, and because the machine stopped while she waited two days, she bought it with a card.",
+     "acilma_kosulu": "If asked why the last off-system purchase happened",
+     "ipucu_kelimeler": [
+      "last time",
+      "fuse",
+      "machine stopped"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Most off-system purchases are low-value, urgent needs.",
+     "acilma_kosulu": "If asked which items people buy outside the system",
+     "ipucu_kelimeler": [
+      "kinds of items",
+      "low-value",
+      "urgent"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Most items are in the catalogue.",
+     "acilma_kosulu": "If asked about finding items in the catalogue",
+     "ipucu_kelimeler": [
+      "find the item",
+      "in the catalogue"
+     ]
+    }
+   ],
+   "kok_neden": "The off-system purchases come from the system's slowness: even a low-value, urgent part goes through five approvals and takes two weeks, when the work stops the lead has to buy with a card, and there's no fast route for small urgent purchases.",
+   "kok_neden_kelimeler": [
+    "approval",
+    "slow",
+    "urgent",
+    "low value",
+    "fast route"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "The contracted supplier is a problem: the contracted firm can't deliver",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Most off-system purchases are items supplied by the single contracted supplier: cleaning and safety supplies.",
+     "acilma_kosulu": "If asked which items people buy outside the system",
+     "ipucu_kelimeler": [
+      "kinds of items",
+      "cleaning",
+      "safety"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Orders through the system go to the contracted supplier; in the last six months the supplier delivered a third of orders short or late.",
+     "acilma_kosulu": "If asked how buying through the system works",
+     "ipucu_kelimeler": [
+      "through the system",
+      "short or late",
+      "contracted supplier"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Last time she ordered safety gloves; they didn't arrive for two weeks, so she bought them with a card before an audit.",
+     "acilma_kosulu": "If asked why the last off-system purchase happened",
+     "ipucu_kelimeler": [
+      "last time",
+      "glove",
+      "before an audit"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The items she looks for are in the catalogue.",
+     "acilma_kosulu": "If asked about finding items in the catalogue",
+     "ipucu_kelimeler": [
+      "find the item",
+      "in the catalogue"
+     ]
+    }
+   ],
+   "kok_neden": "The off-system purchases come from the contracted supplier failing to deliver: the single contracted supplier delivers a third of orders short or late, departments go outside the system when the need is urgent, and the supplier's performance isn't tracked.",
+   "kok_neden_kelimeler": [
+    "contracted supplier",
+    "deliver",
+    "short",
+    "late",
+    "performance"
+   ]
+  }
+ ]
+}

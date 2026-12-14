@@ -1,0 +1,173 @@
+{
+ "tavir": "Distant and a bit hurt; says \"it's nothing, I'll pull myself together\". Opens up to someone genuinely interested.",
+ "yaniltici_ipuclari": [
+  "There must be a problem in her private life.",
+  "She's lost her enthusiasm."
+ ],
+ "ideal_sorular": [
+  "What has changed in your work over the last three months?",
+  "Which part of your day tires you most right now?",
+  "How is your effort seen in the team?",
+  "Where do you see yourself in the coming period?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "The best person carries the load: training and hard jobs always go to her",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "For three months she's been given the training of new starters; her target has stayed the same.",
+     "acilma_kosulu": "If asked what has changed in her work over the last three months",
+     "ipucu_kelimeler": [
+      "changed in your work",
+      "new starter",
+      "training"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "What tires her most is that the hardest, heaviest orders are always given to her because \"you're fast\".",
+     "acilma_kosulu": "If asked which part of her day tires her most",
+     "ipucu_kelimeler": [
+      "tires you most",
+      "heavy order",
+      "you're fast"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Her extra work doesn't show up anywhere; the productivity report only shows her pick count falling.",
+     "acilma_kosulu": "If asked how her effort is seen",
+     "ipucu_kelimeler": [
+      "your effort",
+      "productivity report",
+      "doesn't show"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "She's thinking of becoming a trainer one day.",
+     "acilma_kosulu": "If asked where she sees herself",
+     "ipucu_kelimeler": [
+      "see yourself",
+      "trainer"
+     ]
+    }
+   ],
+   "kok_neden": "Her performance didn't drop; her load grew: because she's the best, she was given new starters' training and the heaviest orders, her target stayed the same, and since her extra work doesn't show in the report, the drop looks like laziness.",
+   "kok_neden_kelimeler": [
+    "load",
+    "training",
+    "heavy order",
+    "target",
+    "doesn't show"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Burnout and not being seen: the promotion went to someone else",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "She no longer sees herself here; the team leader position that opened three months ago went to an outsider even though she applied.",
+     "acilma_kosulu": "If asked where she sees herself",
+     "ipucu_kelimeler": [
+      "see yourself",
+      "team leader",
+      "outsider"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Nobody explained why she wasn't chosen; she feels her two years of effort weren't seen.",
+     "acilma_kosulu": "If asked how her effort is seen",
+     "ipucu_kelimeler": [
+      "your effort",
+      "explained",
+      "two years"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Nothing has changed in her work; on the two days she was late she'd gone to a job interview with another company.",
+     "acilma_kosulu": "If asked what has changed in her work over the last three months",
+     "ipucu_kelimeler": [
+      "changed in your work",
+      "job interview"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "What tires her most is the long shifts.",
+     "acilma_kosulu": "If asked which part of her day tires her most",
+     "ipucu_kelimeler": [
+      "tires you most",
+      "long shift"
+     ]
+    }
+   ],
+   "kok_neden": "The drop in performance comes from disengagement: the team leader position she applied for went to an outsider, nobody explained why she wasn't chosen, and Kübra, feeling her effort wasn't seen, has started looking at other jobs.",
+   "kok_neden_kelimeler": [
+    "promot",
+    "explain",
+    "effort",
+    "not seen",
+    "team leader"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "A physical problem: a new area and heavy lifting",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Three months ago she was moved to the new section with heavy products; before that she was in the light products section.",
+     "acilma_kosulu": "If asked what has changed in her work over the last three months",
+     "ipucu_kelimeler": [
+      "changed in your work",
+      "heavy product",
+      "moved"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "What tires her most is lifting heavy cases down from the top shelf; she's started having back pain but hasn't said so, because she doesn't want to look like a \"complainer\".",
+     "acilma_kosulu": "If asked which part of her day tires her most",
+     "ipucu_kelimeler": [
+      "tires you most",
+      "back",
+      "top shelf"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "She thinks she'd be back to her old speed if she went back to her old section or if heavy work were rotated.",
+     "acilma_kosulu": "If asked where she sees herself",
+     "ipucu_kelimeler": [
+      "see yourself",
+      "rotat",
+      "old section"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "She's respected in the team.",
+     "acilma_kosulu": "If asked how her effort is seen",
+     "ipucu_kelimeler": [
+      "your effort",
+      "respect"
+     ]
+    }
+   ],
+   "kok_neden": "The drop in performance is physical: she was moved to the heavy products section, lifting heavy cases from the top shelf has given her back pain, and she hasn't said so to avoid looking like a complainer; rotation or a return to her old section would bring back her old speed.",
+   "kok_neden_kelimeler": [
+    "heavy",
+    "back",
+    "moved",
+    "rotat",
+    "hasn't said"
+   ]
+  }
+ ]
+}

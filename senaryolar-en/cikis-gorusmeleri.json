@@ -1,0 +1,188 @@
+{
+ "tavir": "Orderly and a little defensive; says \"I write down whatever the employee says\". Speaks openly to someone curious about the process.",
+ "yaniltici_ipuclari": [
+  "Everyone leaves for the money.",
+  "Leavers aren't honest."
+ ],
+ "ideal_sorular": [
+  "When, where and with whom is the exit interview held?",
+  "What questions are on the form, and how are the answers recorded?",
+  "Where do the interview results go afterwards, and who sees them?",
+  "Why might someone who is leaving not speak openly in the interview?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Wrong moment, wrong person: last day, in front of the supervisor",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The interview is held on the employee's last day, while payroll papers are being signed, often in a room where the supervisor is also present.",
+     "acilma_kosulu": "If asked when, where and with whom the interview is held",
+     "ipucu_kelimeler": [
+      "when",
+      "where",
+      "with whom",
+      "last day",
+      "supervisor"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The leaver doesn't speak openly next to the supervisor, because the supervisor holds their reference and final pay.",
+     "acilma_kosulu": "If asked why a leaver might not speak openly",
+     "ipucu_kelimeler": [
+      "speak openly",
+      "open",
+      "reference",
+      "final pay"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The results only go into the HR archive; the warehouse manager never sees a summary.",
+     "acilma_kosulu": "If asked where the results go",
+     "ipucu_kelimeler": [
+      "results go",
+      "who sees",
+      "archive",
+      "summary"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The form has a multiple-choice list of reasons.",
+     "acilma_kosulu": "If asked about the form's questions and how answers are recorded",
+     "ipucu_kelimeler": [
+      "questions are on the form",
+      "form",
+      "multiple-choice"
+     ]
+    }
+   ],
+   "kok_neden": "The interview misses the real reason because it happens at the wrong moment and in front of the wrong person: on the last day, while papers are signed and with the supervisor present; an employee whose reference and final pay are in the supervisor's hands doesn't speak openly, and the results never reach the manager.",
+   "kok_neden_kelimeler": [
+    "last day",
+    "supervisor",
+    "reference",
+    "speak openly",
+    "wrong moment"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "The form hides the truth: one choice, the easiest box",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Only one reason can be chosen on the form, and the first option is \"better offer\"; there are no open questions.",
+     "acilma_kosulu": "If asked about the form's questions and how answers are recorded",
+     "ipucu_kelimeler": [
+      "questions are on the form",
+      "form",
+      "one reason",
+      "first option"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "\"Better offer\" blames nobody, so it is the easiest answer for leavers.",
+     "acilma_kosulu": "If asked why a leaver might not speak openly",
+     "ipucu_kelimeler": [
+      "speak openly",
+      "open",
+      "blame",
+      "easiest"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The results become a yearly pie chart; every year the chart is read as \"a pay problem\" and closed.",
+     "acilma_kosulu": "If asked where the results go",
+     "ipucu_kelimeler": [
+      "results go",
+      "who sees",
+      "pie chart",
+      "pay problem"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Interviews are held in the HR office.",
+     "acilma_kosulu": "If asked when, where and with whom the interview is held",
+     "ipucu_kelimeler": [
+      "when",
+      "where",
+      "with whom",
+      "office"
+     ]
+    }
+   ],
+   "kok_neden": "The form hides the truth: on a single-choice form the first and easiest option is \"better offer\", there are no open questions, and every year the results are read as \"a pay problem\" and closed.",
+   "kok_neden_kelimeler": [
+    "form",
+    "single choice",
+    "better offer",
+    "open question",
+    "pay problem"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "The interview isn't even held: the form is filled from what the supervisor says",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Half of the leavers go without waiting for their last day; no interview is held with them, and the HR specialist fills in the form from what they hear from the supervisor.",
+     "acilma_kosulu": "If asked when, where and with whom the interview is held",
+     "ipucu_kelimeler": [
+      "when",
+      "where",
+      "with whom",
+      "from the supervisor",
+      "without waiting"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Most \"better offer\" answers on the form are the supervisor's guess, not the employee's.",
+     "acilma_kosulu": "If asked about the form's questions and how answers are recorded",
+     "ipucu_kelimeler": [
+      "questions are on the form",
+      "form",
+      "guess"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The results feed into the supervisors' appraisal; explaining high turnover as \"pay\" suits the supervisor.",
+     "acilma_kosulu": "If asked where the results go",
+     "ipucu_kelimeler": [
+      "results go",
+      "who sees",
+      "appraisal",
+      "suits"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Some leavers come to the interview reluctantly.",
+     "acilma_kosulu": "If asked why a leaver might not speak openly",
+     "ipucu_kelimeler": [
+      "speak openly",
+      "open",
+      "reluctant"
+     ]
+    }
+   ],
+   "kok_neden": "The forms carry the supervisors' voice, not the leavers': half of the leavers are never interviewed, the form is filled from what the supervisor says, and since explaining turnover as \"pay\" helps the supervisors' appraisal, the real reason never gets recorded.",
+   "kok_neden_kelimeler": [
+    "not interviewed",
+    "supervisor",
+    "form",
+    "pay",
+    "appraisal"
+   ]
+  }
+ ]
+}

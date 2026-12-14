@@ -1,0 +1,172 @@
+{
+ "tavir": "Defends her decision; says \"it meets the technical specification\". Honest with someone who asks how the switch was done.",
+ "yaniltici_ipuclari": [
+  "The warehouse team couldn't get used to the new product.",
+  "Every change is painful at first."
+ ],
+ "ideal_sorular": [
+  "By what criteria was the new supplier chosen?",
+  "How was the new product tested on the floor before the switch?",
+  "In which jobs and for which customers do the problems occur most?",
+  "How was the warehouse team involved in the switch?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "The specification measured the wrong thing: no holding force for the stretch film",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The choice was made on price and the thickness value in the specification; the specification doesn't define the stretch film's tension or holding force.",
+     "acilma_kosulu": "If asked by what criteria the supplier was chosen",
+     "ipucu_kelimeler": [
+      "criteria",
+      "specification",
+      "thickness"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Pallet collapses happen most on tall, heavy pallets going on long journeys.",
+     "acilma_kosulu": "If asked where the problem occurs most",
+     "ipucu_kelimeler": [
+      "which customers",
+      "long journey",
+      "heavy pallet"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The new stretch film wasn't tested on the floor; only the sample thickness was measured.",
+     "acilma_kosulu": "If asked how the product was tested before the switch",
+     "ipucu_kelimeler": [
+      "tested on the floor",
+      "sample"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The warehouse team was told the switch date by email.",
+     "acilma_kosulu": "If asked how the warehouse team was involved",
+     "ipucu_kelimeler": [
+      "involved",
+      "email"
+     ]
+    }
+   ],
+   "kok_neden": "The specification measured the wrong thing: the choice was based on price and thickness, the film's holding force wasn't in the specification, and since the product wasn't tested on the floor, nobody saw it fall short on heavy long-haul pallets.",
+   "kok_neden_kelimeler": [
+    "specification",
+    "holding force",
+    "thickness",
+    "not tested",
+    "price"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "The machine wasn't adjusted: the warehouse team wasn't involved in the switch",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The warehouse team wasn't involved in the switch; nobody thought the stretch wrapping machine would need adjusting for the new film.",
+     "acilma_kosulu": "If asked how the warehouse team was involved",
+     "ipucu_kelimeler": [
+      "involved",
+      "wrapping machine",
+      "adjust"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The samples were tested in a lab; they were never wrapped with the machine on the floor.",
+     "acilma_kosulu": "If asked how the product was tested before the switch",
+     "ipucu_kelimeler": [
+      "tested on the floor",
+      "lab",
+      "machine"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The problem is only on machine-wrapped pallets; hand-wrapped pallets don't collapse.",
+     "acilma_kosulu": "If asked where the problem occurs most",
+     "ipucu_kelimeler": [
+      "which customers",
+      "hand-wrapped"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The supplier was chosen on price and lead time.",
+     "acilma_kosulu": "If asked by what criteria the supplier was chosen",
+     "ipucu_kelimeler": [
+      "criteria",
+      "lead time"
+     ]
+    }
+   ],
+   "kok_neden": "The problem is the machine, not the product: the warehouse team wasn't involved in the switch, the stretch wrapping machine wasn't adjusted for the new film, and since samples were only tested in a lab, the problem on machine-wrapped pallets wasn't seen beforehand.",
+   "kok_neden_kelimeler": [
+    "machine",
+    "adjust",
+    "involv",
+    "lab",
+    "on the floor"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Pallet quality: thinner boards, the report never arrived",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Most collapses are on new pallets; the pallet boards crack and the pallet flexes when the forklift forks go in.",
+     "acilma_kosulu": "If asked where the problem occurs most",
+     "ipucu_kelimeler": [
+      "which customers",
+      "board",
+      "crack"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The new pallet supplier meets the dimensions in the specification but uses thinner boards; the specification doesn't state board thickness or load capacity.",
+     "acilma_kosulu": "If asked by what criteria the supplier was chosen",
+     "ipucu_kelimeler": [
+      "criteria",
+      "thinner",
+      "load capacity"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The warehouse team reported cracking pallets in the first week, but the report never reached purchasing; it stopped with the shift supervisor.",
+     "acilma_kosulu": "If asked how the warehouse team was involved",
+     "ipucu_kelimeler": [
+      "involved",
+      "report",
+      "supervisor"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The samples were used on the floor for a few days.",
+     "acilma_kosulu": "If asked how the product was tested before the switch",
+     "ipucu_kelimeler": [
+      "tested on the floor",
+      "a few days"
+     ]
+    }
+   ],
+   "kok_neden": "The problem is the pallets: the new supplier meets the specification but uses thinner boards, load capacity isn't defined in the specification, and the warehouse team's report of cracking pallets never reached purchasing.",
+   "kok_neden_kelimeler": [
+    "pallet",
+    "thin",
+    "load capacity",
+    "specification",
+    "report"
+   ]
+  }
+ ]
+}

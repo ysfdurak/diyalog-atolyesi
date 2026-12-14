@@ -1,0 +1,177 @@
+{
+ "tavir": "Capable but worn out; says \"nobody has to listen to me\". Speaks openly when she feels supported.",
+ "yaniltici_ipuclari": [
+  "The team is undisciplined.",
+  "Nil isn't tough enough."
+ ],
+ "ideal_sorular": [
+  "How was the team members' time arranged at the start of the project?",
+  "What can you do when a task is late?",
+  "Who evaluates the team members' performance?",
+  "When did you last ask me, as sponsor, for support, and how did it go?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "A matrix structure: time wasn't secured from the managers",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The time team members would give the project was never discussed with their line managers; the managers found out about the project from an information email.",
+     "acilma_kosulu": "If asked how team time was arranged",
+     "ipucu_kelimeler": [
+      "time arranged",
+      "start of the project",
+      "line manager",
+      "information email"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Team members' performance is evaluated only by their own managers; their project contribution isn't part of the evaluation.",
+     "acilma_kosulu": "If asked who evaluates team performance",
+     "ipucu_kelimeler": [
+      "who evaluates",
+      "own managers",
+      "contribution"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "When a task is late, Nil can only send reminders; she has no authority or channel to talk to the team member's manager.",
+     "acilma_kosulu": "If asked what can be done when a task is late",
+     "ipucu_kelimeler": [
+      "task is late",
+      "remind",
+      "no channel"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "She asked the sponsor for support two months ago and a meeting was held.",
+     "acilma_kosulu": "If asked about asking the sponsor for support",
+     "ipucu_kelimeler": [
+      "last ask",
+      "meeting was held"
+     ]
+    }
+   ],
+   "kok_neden": "Nil can't get work done because project time was never secured from the managers: team members' time wasn't discussed with their line managers, only their own managers evaluate them, and Nil has no tool other than reminders.",
+   "kok_neden_kelimeler": [
+    "manager",
+    "time",
+    "evaluat",
+    "authority",
+    "matrix"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "The sponsor is invisible: her authority isn't backed",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Nil asked the sponsor for support twice; both times she was told \"you handle it\", and the sponsor never spoke to the team.",
+     "acilma_kosulu": "If asked about asking the sponsor for support",
+     "ipucu_kelimeler": [
+      "last ask",
+      "you handle it",
+      "never spoke to the team"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "At the start of the project the teams' time was arranged, but the sponsor didn't attend the kick-off meeting; the team only heard about the project's importance from Nil.",
+     "acilma_kosulu": "If asked how team time was arranged",
+     "ipucu_kelimeler": [
+      "time arranged",
+      "start of the project",
+      "kick-off",
+      "importance"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "When a task is late, Nil can pass it on to the sponsor, but the sponsor doesn't react to delays; the team knows this leads nowhere.",
+     "acilma_kosulu": "If asked what can be done when a task is late",
+     "ipucu_kelimeler": [
+      "task is late",
+      "doesn't react",
+      "leads nowhere"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Project contribution is also part of the performance evaluation.",
+     "acilma_kosulu": "If asked who evaluates team performance",
+     "ipucu_kelimeler": [
+      "who evaluates",
+      "project contribution"
+     ]
+    }
+   ],
+   "kok_neden": "Nil can't get work done because the sponsor is invisible: the sponsor didn't attend the kick-off, said \"you handle it\" when asked for support, and since he doesn't react to delays, the team thinks the project's priority isn't real.",
+   "kok_neden_kelimeler": [
+    "sponsor",
+    "invisible",
+    "support",
+    "priority",
+    "react"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Unclear tasks: no description of what's wanted or what \"done\" means",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "When a task is late, team members say \"I didn't quite understand what was wanted\"; tasks have only a title and a date.",
+     "acilma_kosulu": "If asked what can be done when a task is late",
+     "ipucu_kelimeler": [
+      "task is late",
+      "didn't understand",
+      "title and date"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Team time was arranged with the managers, but tasks are handed out verbally in meetings and who delivers what isn't written down.",
+     "acilma_kosulu": "If asked how team time was arranged",
+     "ipucu_kelimeler": [
+      "time arranged",
+      "start of the project",
+      "verbally",
+      "not written"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Project contribution is part of the evaluation, but there's no definition of when a task counts as \"done\"; everyone finishes according to their own interpretation.",
+     "acilma_kosulu": "If asked who evaluates team performance",
+     "ipucu_kelimeler": [
+      "who evaluates",
+      "counts as done",
+      "no definition"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "She asked the sponsor for support once and got it.",
+     "acilma_kosulu": "If asked about asking the sponsor for support",
+     "ipucu_kelimeler": [
+      "last ask",
+      "once"
+     ]
+    }
+   ],
+   "kok_neden": "Nil can't get work done because the tasks are unclear: they're handed out verbally with only a title and a date, what's wanted and what \"done\" means aren't defined, and the team delays each task according to its own interpretation.",
+   "kok_neden_kelimeler": [
+    "unclear",
+    "definition",
+    "verbal",
+    "done",
+    "task"
+   ]
+  }
+ ]
+}

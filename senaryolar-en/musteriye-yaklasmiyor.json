@@ -1,0 +1,181 @@
+{
+ "tavir": "Warm but cautious; says \"customers don't want to be bothered\". Speaks openly to someone who is genuinely curious.",
+ "yaniltici_ipuclari": [
+  "The advisers are unmotivated.",
+  "The new generation of customers doesn't want help."
+ ],
+ "ideal_sorular": [
+  "What do you spend most of your time on during a shift?",
+  "How are advisers assessed, and what are they rewarded for?",
+  "What happened the last time you approached a customer?",
+  "How do you learn about the products?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Task load: shelves, counts and deliveries fall to the advisers",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Half the shift goes into tidying shelves, changing price labels and preparing online orders; these tasks are on the advisers' task list.",
+     "acilma_kosulu": "If asked how time is spent during a shift",
+     "ipucu_kelimeler": [
+      "spend most",
+      "shift",
+      "task list",
+      "online order"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Advisers are assessed on completing the task list; time spent with customers doesn't show up anywhere.",
+     "acilma_kosulu": "If asked how advisers are assessed",
+     "ipucu_kelimeler": [
+      "assessed",
+      "rewarded",
+      "task list",
+      "doesn't show"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The last time she helped a customer, her shelf task was left half-done and she got a warning from the team leader.",
+     "acilma_kosulu": "If asked what happened at the last approach",
+     "ipucu_kelimeler": [
+      "last time you approached",
+      "half-done",
+      "warning"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Product information is given in a monthly meeting.",
+     "acilma_kosulu": "If asked how product information is learned",
+     "ipucu_kelimeler": [
+      "learn about the products",
+      "monthly"
+     ]
+    }
+   ],
+   "kok_neden": "Advisers don't approach customers because their tasks are elsewhere: half the shift goes into shelves, labels and online orders, assessment is based on the task list, and an adviser who helps a customer and leaves a task half-done gets a warning.",
+   "kok_neden_kelimeler": [
+    "task",
+    "assess",
+    "shelves",
+    "warning",
+    "customer time"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "No knowledge: fear of not being able to answer",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Product information is just what's written on the box; nothing is given for new products.",
+     "acilma_kosulu": "If asked how product information is learned",
+     "ipucu_kelimeler": [
+      "learn about the products",
+      "box",
+      "new product"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The last customer she approached asked a technical question; she couldn't answer, and the customer said \"then why did you come over?\".",
+     "acilma_kosulu": "If asked what happened at the last approach",
+     "ipucu_kelimeler": [
+      "last time you approached",
+      "technical question",
+      "couldn't answer"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Most of the shift is spent on the shop floor, but advisers only go to customers when called, because they're afraid of getting questions.",
+     "acilma_kosulu": "If asked how time is spent during a shift",
+     "ipucu_kelimeler": [
+      "spend most",
+      "shift",
+      "afraid",
+      "when called"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Advisers are assessed on sales turnover.",
+     "acilma_kosulu": "If asked how advisers are assessed",
+     "ipucu_kelimeler": [
+      "assessed",
+      "rewarded",
+      "sales turnover"
+     ]
+    }
+   ],
+   "kok_neden": "Advisers don't approach customers because they don't know the products: product information is limited to what's on the box, nothing is given for new products, and advisers embarrassed by questions they can't answer only go to customers when called.",
+   "kok_neden_kelimeler": [
+    "knowledge",
+    "product",
+    "couldn't answer",
+    "afraid",
+    "training"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "The bonus structure: commission at the till, competing for the code",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The bonus is paid on sales where the adviser's code is entered at the till; it's unclear whose code should be entered, and the last adviser to talk to the customer gets it.",
+     "acilma_kosulu": "If asked how advisers are assessed",
+     "ipucu_kelimeler": [
+      "assessed",
+      "rewarded",
+      "adviser code",
+      "last to talk"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The last customer she spent a long time with bought at the till under another adviser's code.",
+     "acilma_kosulu": "If asked what happened at the last approach",
+     "ipucu_kelimeler": [
+      "last time you approached",
+      "another adviser",
+      "code"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Advisers spend most of their time standing near the till; instead of spending long with a customer, they try to catch the end of the sale.",
+     "acilma_kosulu": "If asked how time is spent during a shift",
+     "ipucu_kelimeler": [
+      "spend most",
+      "shift",
+      "near the till",
+      "catch the end"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Product information is given regularly and in detail.",
+     "acilma_kosulu": "If asked how product information is learned",
+     "ipucu_kelimeler": [
+      "learn about the products",
+      "regularly",
+      "in detail"
+     ]
+    }
+   ],
+   "kok_neden": "Advisers don't approach customers because the bonus structure rewards the till, not helping: the bonus goes to the adviser code entered at the till, someone else can take the sale of an adviser who spent a long time helping, and everyone stands near the till.",
+   "kok_neden_kelimeler": [
+    "bonus",
+    "adviser code",
+    "till",
+    "reward",
+    "help"
+   ]
+  }
+ ]
+}

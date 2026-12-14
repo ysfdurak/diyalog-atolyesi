@@ -1,0 +1,174 @@
+{
+ "tavir": "Busy and tense; says \"everything is wanted at once\". Speaks openly to someone who asks about the flow of work.",
+ "yaniltici_ipuclari": [
+  "The customer is very demanding.",
+  "The operations team is slow."
+ ],
+ "ideal_sorular": [
+  "What has to be completed for go-live, and where are we now?",
+  "How were the customer's processes and rules passed on to you?",
+  "What's the status of the system integration?",
+  "What was promised to the customer during the sales process?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "What sales promised doesn't exist in the warehouse: special packaging and gift notes",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "In sales meetings the customer was promised branded boxes, gift notes and same-day shipping; none of these services exist in the warehouse.",
+     "acilma_kosulu": "If asked what was promised in sales",
+     "ipucu_kelimeler": [
+      "promised",
+      "branded box",
+      "gift note"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Most remaining work is setting up stations and sourcing materials for these services; operations learned about them after the proposal was signed.",
+     "acilma_kosulu": "If asked about the remaining work",
+     "ipucu_kelimeler": [
+      "completed",
+      "setting up stations",
+      "after the proposal was signed"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The customer's rules were passed on from the sales team's notes; operations wasn't invited to the first customer meeting.",
+     "acilma_kosulu": "If asked how the customer's rules were passed on",
+     "ipucu_kelimeler": [
+      "passed on",
+      "sales team's notes",
+      "invited"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The system integration is in testing.",
+     "acilma_kosulu": "If asked about the status of the integration",
+     "ipucu_kelimeler": [
+      "integration",
+      "testing"
+     ]
+    }
+   ],
+   "kok_neden": "The delay comes from sales: the customer was promised services the warehouse doesn't have (branded boxes, gift notes, same-day shipping), operations learned about them after the proposal was signed, and wasn't invited to the first customer meeting.",
+   "kok_neden_kelimeler": [
+    "promise",
+    "sales",
+    "service",
+    "operations",
+    "invited"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Integration: the customer's system can't send orders",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The customer's e-commerce platform can't send orders in the format the WMS requires; it hasn't been decided who will write the link between them.",
+     "acilma_kosulu": "If asked about the status of the integration",
+     "ipucu_kelimeler": [
+      "integration",
+      "format",
+      "link"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The physical preparation is done; the racks and team are ready, only orders aren't coming in.",
+     "acilma_kosulu": "If asked about the remaining work",
+     "ipucu_kelimeler": [
+      "completed",
+      "physical preparation",
+      "racks"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "In sales the integration was described as \"a standard, one-week job\"; IT wasn't asked.",
+     "acilma_kosulu": "If asked what was promised in sales",
+     "ipucu_kelimeler": [
+      "promised",
+      "one-week",
+      "it wasn't asked"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The customer's processes were passed on in a written handbook.",
+     "acilma_kosulu": "If asked how the customer's rules were passed on",
+     "ipucu_kelimeler": [
+      "passed on",
+      "handbook"
+     ]
+    }
+   ],
+   "kok_neden": "The delay comes from integration: physical preparation is done, but the customer's system can't send orders in the format the WMS needs, nobody has been assigned to write the link, and sales called it \"a one-week job\" without asking IT.",
+   "kok_neden_kelimeler": [
+    "integration",
+    "link",
+    "it",
+    "format",
+    "not asked"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "No product data: master data missing for thousands of products",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The remaining work is setting up master data (dimensions, weight, barcode) for the customer's 8,000 products in the system; half the data is missing.",
+     "acilma_kosulu": "If asked about the remaining work",
+     "ipucu_kelimeler": [
+      "completed",
+      "8",
+      "000",
+      "master data"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The product list came from the customer as an Excel file; the customer wasn't told which fields are mandatory.",
+     "acilma_kosulu": "If asked how the customer's rules were passed on",
+     "ipucu_kelimeler": [
+      "passed on",
+      "excel file",
+      "mandatory"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The system link is ready, but orders can't be accepted until products are set up.",
+     "acilma_kosulu": "If asked about the status of the integration",
+     "ipucu_kelimeler": [
+      "integration",
+      "set up"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Standard services were promised in sales.",
+     "acilma_kosulu": "If asked what was promised in sales",
+     "ipucu_kelimeler": [
+      "promised",
+      "standard service"
+     ]
+    }
+   ],
+   "kok_neden": "The delay comes from product data: half of the dimension, weight and barcode data for the customer's 8,000 products is missing, the customer wasn't told up front which fields are mandatory, and orders can't be accepted until products are set up.",
+   "kok_neden_kelimeler": [
+    "master data",
+    "product",
+    "missing",
+    "mandatory",
+    "set up"
+   ]
+  }
+ ]
+}

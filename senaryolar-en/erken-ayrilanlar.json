@@ -1,0 +1,205 @@
+{
+ "tavir": "Experienced, loves his job but is tired. Talks as if he has given up on newcomers. Pours his heart out to someone who asks about his own load.",
+ "yaniltici_ipuclari": [
+  "Young people today can't handle hard work.",
+  "Anyone who finds a little more money elsewhere leaves."
+ ],
+ "ideal_sorular": [
+  "How does a new starter's first day go from start to finish?",
+  "Who do they learn the job from, and how?",
+  "What did the leavers tell you when they left?",
+  "What do you need to be able to make time for newcomers?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "An undesigned first week: no welcome and no training",
+   "gizli_bilgiler": [
+    {
+     "id": "ilk-gun",
+     "bilgi": "On the first day the newcomer is put straight onto the busiest picking line, because that's where people are always short; nobody can be spared to show them.",
+     "acilma_kosulu": "If asked how a new starter's first day or first week goes, or where they are put",
+     "ipucu_kelimeler": [
+      "first day",
+      "first week",
+      "where are they put",
+      "how do they start",
+      "welcome",
+      "how does it go"
+     ]
+    },
+    {
+     "id": "egitim-yok",
+     "bilgi": "There is no written training plan; they learn the handheld terminal from whoever happens to be nearby, and get told off when they make mistakes in the first week.",
+     "acilma_kosulu": "If asked how the job is taught, about training, who shows them, or where newcomers struggle",
+     "ipucu_kelimeler": [
+      "learn",
+      "training",
+      "show",
+      "struggl",
+      "who explains",
+      "support",
+      "mistake"
+     ]
+    },
+    {
+     "id": "vardiya-bildirimi",
+     "bilgi": "Newcomers are told their shift the evening before; most leavers mentioned this and the shuttle times as problems.",
+     "acilma_kosulu": "If asked what leavers said when leaving, their reasons, or about working patterns and shifts",
+     "ipucu_kelimeler": [
+      "tell you",
+      "said",
+      "why they left",
+      "shift",
+      "working pattern",
+      "shuttle",
+      "reason"
+     ]
+    },
+    {
+     "id": "amir-yuku",
+     "bilgi": "He looks after 40 people at once; the time he can give a newcomer on the first day is no more than ten minutes.",
+     "acilma_kosulu": "If asked about his own workload, how much time he can give newcomers, or what he needs",
+     "ipucu_kelimeler": [
+      "your load",
+      "your workload",
+      "make time",
+      "how many people",
+      "need",
+      "you"
+     ]
+    }
+   ],
+   "kok_neden": "There is no welcome and training process: the newcomer is left alone on the hardest line on day one, learns the job by chance and finds out their shift at the last minute. The leaving isn't about unwillingness, it's that the first week isn't designed.",
+   "kok_neden_kelimeler": [
+    "training",
+    "first day",
+    "first week",
+    "welcome",
+    "onboarding",
+    "shift",
+    "process"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Wrong expectations: the agency ad makes the job look lighter than it is",
+   "gizli_bilgiler": [
+    {
+     "id": "ajans-ilani",
+     "bilgi": "Most newcomers come through a staffing agency; the ad says \"light packing work\".",
+     "acilma_kosulu": "If asked what leavers said when leaving or why they left",
+     "ipucu_kelimeler": [
+      "tell you",
+      "said",
+      "why they left",
+      "reason",
+      "ad"
+     ]
+    },
+    {
+     "id": "soguk-hava",
+     "bilgi": "On the first day they are put in the cold store; lifting heavy cases and working below zero surprises them.",
+     "acilma_kosulu": "If asked how a new starter's first day goes",
+     "ipucu_kelimeler": [
+      "first day",
+      "how does it go",
+      "where are they put",
+      "first week"
+     ]
+    },
+    {
+     "id": "tanitim-yok",
+     "bilgi": "The agency is paid per person placed, not on whether the person stays; there is no interview or warehouse tour introducing the job before they start.",
+     "acilma_kosulu": "If asked who they learn the job from and how, or how hiring is done",
+     "ipucu_kelimeler": [
+      "who do they learn",
+      "how do they learn",
+      "hiring",
+      "interview",
+      "introduc"
+     ]
+    },
+    {
+     "id": "tanidiklar",
+     "bilgi": "People who come as referrals from employees usually stay.",
+     "acilma_kosulu": "If asked about the difference between those who stay and those who leave, or about needs",
+     "ipucu_kelimeler": [
+      "stay",
+      "referral",
+      "know someone",
+      "differen",
+      "need"
+     ]
+    }
+   ],
+   "kok_neden": "The leaving comes from wrong expectations, not unwillingness: the agency ad promises light packing work, newcomers face heavy work in the cold store on day one, and there is no interview introducing the job beforehand.",
+   "kok_neden_kelimeler": [
+    "expectation",
+    "ad",
+    "agency",
+    "cold",
+    "introduc"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "The first month's money: late pay, no advance, unpaid overtime",
+   "gizli_bilgiler": [
+    {
+     "id": "gec-maas",
+     "bilgi": "Someone who starts mid-month gets their first salary after about 45 days; no advance is given.",
+     "acilma_kosulu": "If asked what leavers said when leaving or why they left",
+     "ipucu_kelimeler": [
+      "tell you",
+      "said",
+      "why they left",
+      "reason",
+      "salary",
+      "pay"
+     ]
+    },
+    {
+     "id": "ilk-ay",
+     "bilgi": "Overtime isn't paid during the probation period and the meal card starts in the second month; take-home pay in the first month is low.",
+     "acilma_kosulu": "If asked how a new starter's first days or first month go",
+     "ipucu_kelimeler": [
+      "first day",
+      "first week",
+      "first month",
+      "how does it go"
+     ]
+    },
+    {
+     "id": "anlatilmiyor",
+     "bilgi": "Nobody explains this when they start; the HR briefing only covers safety rules.",
+     "acilma_kosulu": "If asked who they learn the job and rules from, and how",
+     "ipucu_kelimeler": [
+      "who do they learn",
+      "how do they learn",
+      "briefing",
+      "explain"
+     ]
+    },
+    {
+     "id": "haftalik-odeme",
+     "bilgi": "Most leavers moved to a nearby warehouse that pays weekly.",
+     "acilma_kosulu": "If asked where leavers went or about needs",
+     "ipucu_kelimeler": [
+      "where did they go",
+      "need",
+      "another job"
+     ]
+    }
+   ],
+   "kok_neden": "The leaving isn't about the work but the first month's money: the first salary comes after 45 days, there is no advance, overtime isn't paid during probation, and nobody explains this when people start.",
+   "kok_neden_kelimeler": [
+    "salary",
+    "pay",
+    "advance",
+    "first month",
+    "overtime"
+   ]
+  }
+ ]
+}

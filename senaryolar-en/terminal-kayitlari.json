@@ -1,0 +1,174 @@
+{
+ "tavir": "Defensive but honest; says \"the team does its job\". Speaks openly to someone curious about practice on the floor.",
+ "yaniltici_ipuclari": [
+  "Pickers are gaming the system.",
+  "The terminals are faulty."
+ ],
+ "ideal_sorular": [
+  "How does a picker use the terminal on the floor?",
+  "In which jobs and zones does batch scanning happen most?",
+  "Who uses the terminal data afterwards, and how?",
+  "How much time does scanning item by item take on the floor?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "No coverage: in some aisles the terminal can't connect",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Batch scanning happens most in the back aisles; the wireless network drops there, and pickers scan the products in a batch once they reach where there's signal.",
+     "acilma_kosulu": "If asked where batch scanning is concentrated",
+     "ipucu_kelimeler": [
+      "batch scanning",
+      "back aisle",
+      "network drops"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Where there's no network, pickers take the product and scan all the items back to back at the first point with signal.",
+     "acilma_kosulu": "If asked how the terminal is used on the floor",
+     "ipucu_kelimeler": [
+      "use the terminal",
+      "first point",
+      "back to back"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The data goes into the productivity report and the time study; the analysts don't know why batch scanning happens.",
+     "acilma_kosulu": "If asked how the data is used",
+     "ipucu_kelimeler": [
+      "terminal data",
+      "time study",
+      "don't know why"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Scanning one by one takes a few seconds.",
+     "acilma_kosulu": "If asked how long scanning item by item takes",
+     "ipucu_kelimeler": [
+      "item by item",
+      "a few seconds"
+     ]
+    }
+   ],
+   "kok_neden": "The records are distorted by the network: the wireless network drops in the back aisles, pickers batch-scan products at the first point with signal, and the analysts using the reports misinterpret the times because they don't know the reason.",
+   "kok_neden_kelimeler": [
+    "network",
+    "wireless",
+    "batch scan",
+    "back aisle",
+    "drop"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Speed pressure: scanning one by one lowers performance against target",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Scanning each item separately adds 6 seconds per item because of the terminal's confirmation screen; it adds up to half an hour a day.",
+     "acilma_kosulu": "If asked how long scanning item by item takes",
+     "ipucu_kelimeler": [
+      "item by item",
+      "6 seconds",
+      "confirmation screen"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Pickers collect items on the trolley, then scan them one after another on the terminal wherever they stop.",
+     "acilma_kosulu": "If asked how the terminal is used on the floor",
+     "ipucu_kelimeler": [
+      "use the terminal",
+      "one after another",
+      "trolley"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Terminal data feeds the report where the bonus-linked hourly target is calculated; those who batch-scan look better.",
+     "acilma_kosulu": "If asked how the data is used",
+     "ipucu_kelimeler": [
+      "terminal data",
+      "bonus",
+      "hourly target"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Batch scanning is spread across all zones.",
+     "acilma_kosulu": "If asked where batch scanning is concentrated",
+     "ipucu_kelimeler": [
+      "batch scanning",
+      "spread"
+     ]
+    }
+   ],
+   "kok_neden": "The records are distorted by speed pressure: scanning one by one adds seconds to every item because of the confirmation screen, the bonus is tied to the hourly target, and since batch scanners look faster, the records show the target rather than the real flow.",
+   "kok_neden_kelimeler": [
+    "speed",
+    "bonus",
+    "target",
+    "confirmation screen",
+    "batch"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "The process changed: order consolidation isn't reflected in the records",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Batch scanning happens most in multi-order picking; a picker picks six orders at once but the terminal only supports a single-order flow.",
+     "acilma_kosulu": "If asked where batch scanning is concentrated",
+     "ipucu_kelimeler": [
+      "batch scanning",
+      "multi-order",
+      "six orders"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The picker sorts products into six totes, then scans them on the terminal separately for each order, but back to back.",
+     "acilma_kosulu": "If asked how the terminal is used on the floor",
+     "ipucu_kelimeler": [
+      "use the terminal",
+      "totes",
+      "separately"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The data is used to measure individual productivity; the process change was never communicated to the report design.",
+     "acilma_kosulu": "If asked how the data is used",
+     "ipucu_kelimeler": [
+      "terminal data",
+      "individual productivity",
+      "never communicated"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Scanning one by one doesn't take long.",
+     "acilma_kosulu": "If asked how long scanning item by item takes",
+     "ipucu_kelimeler": [
+      "item by item",
+      "doesn't take long"
+     ]
+    }
+   ],
+   "kok_neden": "The records don't match the process: the warehouse moved to multi-order picking but the terminal supports a single-order flow, pickers scan orders back to back, and this process change was never communicated to those who designed the report.",
+   "kok_neden_kelimeler": [
+    "process",
+    "multi-order",
+    "terminal",
+    "never communicated",
+    "match"
+   ]
+  }
+ ]
+}

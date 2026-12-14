@@ -1,0 +1,181 @@
+{
+ "tavir": "Practical; sums it up as \"the team isn't big enough\". Gives details to someone who asks how the work is done.",
+ "yaniltici_ipuclari": [
+  "The team isn't big enough, that's all.",
+  "Every place is like this in a busy week."
+ ],
+ "ideal_sorular": [
+  "What happens from a truck arriving at the gate to the product going into the rack?",
+  "Which task takes the most time at receiving?",
+  "How was the capacity calculated, and what do the real times turn out to be?",
+  "Why do inbound goods pile up on the same days in busy weeks?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Case quality: unlabelled and mixed cases, time goes from 30 to 45 seconds",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Most time goes into opening and counting one by one the cases that arrive from suppliers unlabelled or mixed.",
+     "acilma_kosulu": "If asked where most time goes at receiving",
+     "ipucu_kelimeler": [
+      "most time",
+      "label",
+      "mixed"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Capacity was calculated at 30 seconds per case; with unlabelled and mixed cases the real time is 45 seconds.",
+     "acilma_kosulu": "If asked about the capacity calculation or real times",
+     "ipucu_kelimeler": [
+      "capacity",
+      "calculat",
+      "seconds",
+      "real time"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Labels are printed again in the warehouse for unlabelled cases; this step isn't in any time calculation.",
+     "acilma_kosulu": "If asked what happens from the truck at the gate to the product in the rack",
+     "ipucu_kelimeler": [
+      "arriving at the gate",
+      "step",
+      "relabel",
+      "print"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Before a campaign all suppliers plan shipments for the same week.",
+     "acilma_kosulu": "If asked why inbound goods pile up on the same days",
+     "ipucu_kelimeler": [
+      "pile up",
+      "same days",
+      "campaign"
+     ]
+    }
+   ],
+   "kok_neden": "Receiving can't keep up because of the state of the cases, not a small team: suppliers send unlabelled and mixed cases, the time per case goes from 30 to 45 seconds, and the label-printing step in the warehouse isn't in the capacity calculation.",
+   "kok_neden_kelimeler": [
+    "label",
+    "mixed",
+    "seconds",
+    "capacity",
+    "supplier"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "It isn't spread over the day: appointments aren't used, trucks arrive in the morning",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "There is an appointment system but it isn't used; most suppliers are at the gate at 7 am to avoid traffic.",
+     "acilma_kosulu": "If asked why inbound goods pile up or about appointments",
+     "ipucu_kelimeler": [
+      "pile up",
+      "same days",
+      "appointment",
+      "morning"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Capacity was calculated as a daily total, but half the trucks arrive in the first two hours and the team waits idle in the afternoon.",
+     "acilma_kosulu": "If asked about the capacity calculation or real times",
+     "ipucu_kelimeler": [
+      "capacity",
+      "calculat",
+      "daily total",
+      "afternoon"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Before the truck docks, documents are checked by hand at security; in the first hours this check is the queue itself.",
+     "acilma_kosulu": "If asked what happens from the truck at the gate to the product in the rack",
+     "ipucu_kelimeler": [
+      "arriving at the gate",
+      "document",
+      "security"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The receiving itself is done within the target time.",
+     "acilma_kosulu": "If asked where most time goes at receiving",
+     "ipucu_kelimeler": [
+      "most time",
+      "target"
+     ]
+    }
+   ],
+   "kok_neden": "Receiving can't keep up because it isn't spread over the day: the appointment system isn't used, half the trucks arrive in the first two hours of the morning, and since capacity was calculated on the daily total, the morning pile-up isn't visible.",
+   "kok_neden_kelimeler": [
+    "appointment",
+    "morning",
+    "pile",
+    "daily total",
+    "spread"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Putaway is blocked: the racks are full of old stock, locations can't be assigned",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The product is received but no rack location can be assigned; because of pallets waiting on the dock, the next truck can't dock.",
+     "acilma_kosulu": "If asked what happens from the truck at the gate to the product in the rack",
+     "ipucu_kelimeler": [
+      "arriving at the gate",
+      "location",
+      "pallet"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Most time goes into searching for empty racks and moving pallets around temporary areas.",
+     "acilma_kosulu": "If asked where most time goes at receiving",
+     "ipucu_kelimeler": [
+      "most time",
+      "empty rack",
+      "temporary"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Because sales are low, old stock stays on the racks; meanwhile purchasing brings in orders for the busy week as planned.",
+     "acilma_kosulu": "If asked why inbound goods pile up on the same days",
+     "ipucu_kelimeler": [
+      "pile up",
+      "same days",
+      "stock",
+      "purchasing"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The receiving team's times are close to the calculation.",
+     "acilma_kosulu": "If asked about the capacity calculation or real times",
+     "ipucu_kelimeler": [
+      "capacity",
+      "calculat",
+      "team's times"
+     ]
+    }
+   ],
+   "kok_neden": "Receiving is blocked by putaway: the racks are full of old stock, received products can't be assigned a location, and pallets waiting on the dock stop the next truck from docking.",
+   "kok_neden_kelimeler": [
+    "rack",
+    "location",
+    "stock",
+    "full",
+    "putaway"
+   ]
+  }
+ ]
+}

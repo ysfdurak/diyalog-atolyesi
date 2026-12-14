@@ -1,0 +1,208 @@
+{
+ "tavir": "Polite but distant. Wants to tie it to price and cut it short. Tells what she went through to someone who doesn't get defensive and really listens.",
+ "yaniltici_ipuclari": [
+  "The market is very price-focused now.",
+  "Budgets are tight for everyone this year."
+ ],
+ "ideal_sorular": [
+  "Leaving price aside, what has working with us been like for you lately?",
+  "When a problem comes up, how does the process go on your side?",
+  "How did this decision take shape in your organisation?",
+  "Apart from price, what do you expect most from the new supplier?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Trust: service errors and no single point of contact",
+   "gizli_bilgiler": [
+    {
+     "id": "hatali-sevkiyat",
+     "bilgi": "In the last 2 months there were 3 short or wrong shipments; one went to the company's biggest customer.",
+     "acilma_kosulu": "If asked about satisfaction with the service, what happened recently, problems, or factors other than price",
+     "ipucu_kelimeler": [
+      "satisf",
+      "service",
+      "experienc",
+      "problem",
+      "apart from price",
+      "other",
+      "lately",
+      "recent"
+     ]
+    },
+    {
+     "id": "ust-yonetim",
+     "bilgi": "Because of these errors she had to answer to her own general manager; the decision actually came from above her.",
+     "acilma_kosulu": "If asked how and by whom the decision was made, or how this affected her personally",
+     "ipucu_kelimeler": [
+      "decision",
+      "who",
+      "take shape",
+      "affect",
+      "for you",
+      "management",
+      "process"
+     ]
+    },
+    {
+     "id": "muhatap-yok",
+     "bilgi": "When there's a problem, she has no single contact she can reach; every time she talks to someone different and explains the issue from scratch.",
+     "acilma_kosulu": "If asked what happens when a problem comes up, about communication, who she talks to, or how problems are solved",
+     "ipucu_kelimeler": [
+      "communicat",
+      "who do you",
+      "reach",
+      "solved",
+      "what happened",
+      "contact",
+      "support",
+      "how does the process"
+     ]
+    },
+    {
+     "id": "fiyat-farki",
+     "bilgi": "The competitor's offer is only 3% cheaper.",
+     "acilma_kosulu": "If asked about the details of the competitor's offer or how big the price difference is",
+     "ipucu_kelimeler": [
+      "offer",
+      "difference",
+      "how much",
+      "percent",
+      "competitor"
+     ]
+    }
+   ],
+   "kok_neden": "The loss isn't about price but trust: service errors and the lack of a single point of contact left the customer in a difficult position with her own management.",
+   "kok_neden_kelimeler": [
+    "trust",
+    "error",
+    "shipment",
+    "contact",
+    "service"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "A changing need: the customer is moving to e-commerce, nobody asked",
+   "gizli_bilgiler": [
+    {
+     "id": "e-ticaret",
+     "bilgi": "The company is moving half its sales to e-commerce within two years; your service is built on pallet distribution to stores.",
+     "acilma_kosulu": "If asked what has changed in their business recently, what working with you has been like, or what their priorities are",
+     "ipucu_kelimeler": [
+      "lately",
+      "recent",
+      "chang",
+      "your business",
+      "strateg",
+      "priorit"
+     ]
+    },
+    {
+     "id": "rakip-paket",
+     "bilgi": "The competitor offered a package that includes single-order picking and returns management; the small price difference is unimportant next to this package.",
+     "acilma_kosulu": "If asked what she expects from the new supplier apart from price, or what the competitor's offer includes",
+     "ipucu_kelimeler": [
+      "apart from price",
+      "new supplier",
+      "competitor",
+      "expect",
+      "offer"
+     ]
+    },
+    {
+     "id": "kimse-sormadi",
+     "bilgi": "The decision came from the e-commerce director's team; nobody who has met with her for four years asked about their plans, and the annual review meeting hasn't been held for two years.",
+     "acilma_kosulu": "If asked how the decision took shape in the organisation or who was involved",
+     "ipucu_kelimeler": [
+      "decision",
+      "take shape",
+      "organisation",
+      "who",
+      "meeting"
+     ]
+    },
+    {
+     "id": "operasyon-memnun",
+     "bilgi": "There are no problems with store deliveries; the operations team is happy with you.",
+     "acilma_kosulu": "If asked about problems or how the process goes when a problem comes up",
+     "ipucu_kelimeler": [
+      "problem",
+      "happy",
+      "satisf",
+      "process"
+     ]
+    }
+   ],
+   "kok_neden": "The loss isn't about price but missing the customer's changing need: the customer is moving to e-commerce, the service is built for store distribution, and nobody asked about their plans for years; the competitor offered a package for the new need.",
+   "kok_neden_kelimeler": [
+    "e-commerce",
+    "need",
+    "chang",
+    "strateg",
+    "plan"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Hidden costs: extras outside the contract and wrong invoices",
+   "gizli_bilgiler": [
+    {
+     "id": "ek-kalemler",
+     "bilgi": "Invoices include extra items not clearly written in the contract (waiting charges, pallet exchange, express shipping); the total cost is about 12% higher than the quoted price.",
+     "acilma_kosulu": "If asked what working with you has been like lately, factors other than price, or about invoices",
+     "ipucu_kelimeler": [
+      "lately",
+      "recent",
+      "apart from price",
+      "invoice",
+      "cost",
+      "working with"
+     ]
+    },
+    {
+     "id": "mutabakat",
+     "bilgi": "Every month the finance team spends days exchanging emails to correct invoices; correction requests go unanswered for weeks.",
+     "acilma_kosulu": "If asked how the process goes when a problem comes up or how problems are solved",
+     "ipucu_kelimeler": [
+      "problem",
+      "process",
+      "go",
+      "solved"
+     ]
+    },
+    {
+     "id": "finans-karari",
+     "bilgi": "The finance director, tired of the invoices, made the decision; the competitor offered an all-inclusive fixed price.",
+     "acilma_kosulu": "If asked how the decision took shape in the organisation or what is expected from the new supplier",
+     "ipucu_kelimeler": [
+      "decision",
+      "take shape",
+      "organisation",
+      "new supplier",
+      "expect"
+     ]
+    },
+    {
+     "id": "operasyon-memnun",
+     "bilgi": "The operations team is generally happy with the shipments.",
+     "acilma_kosulu": "If asked about operations or shipment quality",
+     "ipucu_kelimeler": [
+      "operations",
+      "shipment",
+      "happy",
+      "satisf"
+     ]
+    }
+   ],
+   "kok_neden": "The loss isn't about the list price but the invoices: extras outside the contract inflated the total cost and correcting wrong invoices took weeks; the competitor offered an all-inclusive fixed price.",
+   "kok_neden_kelimeler": [
+    "invoice",
+    "extra",
+    "fixed price",
+    "total cost",
+    "transparen"
+   ]
+  }
+ ]
+}

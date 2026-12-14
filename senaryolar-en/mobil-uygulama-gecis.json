@@ -1,0 +1,182 @@
+{
+ "tavir": "Technically proud; says \"the app won an award\". Honest with someone who asks about the user side.",
+ "yaniltici_ipuclari": [
+  "Older customers are far from technology.",
+  "Everyone resists change."
+ ],
+ "ideal_sorular": [
+  "What is the switch from the old app to the new one like for the customer?",
+  "What do customers who don't switch or who give up have in common?",
+  "Which transactions could be done in the old app but can't be done in the new one?",
+  "How were customers informed about the switch?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Missing transactions: the most frequent tasks aren't in the new app",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The new app doesn't yet have bill payment orders, standing orders or currency exchange; these will come \"in phase two\".",
+     "acilma_kosulu": "If asked about missing transactions",
+     "ipucu_kelimeler": [
+      "can't be done",
+      "bill payment",
+      "phase two"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Most of those who gave up are customers who pay bills and rent through the app every month; now they come to the branch for this.",
+     "acilma_kosulu": "If asked what those who gave up have in common",
+     "ipucu_kelimeler": [
+      "don't switch",
+      "give up",
+      "in common",
+      "rent",
+      "branch"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The old app was shut down the day the new one went live; there was no period with both apps running in parallel.",
+     "acilma_kosulu": "If asked about the switch from the customer's side",
+     "ipucu_kelimeler": [
+      "switch",
+      "for the customer",
+      "same day",
+      "parallel"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Customers were informed by SMS.",
+     "acilma_kosulu": "If asked how customers were informed",
+     "ipucu_kelimeler": [
+      "informed",
+      "sms"
+     ]
+    }
+   ],
+   "kok_neden": "Customers don't switch because the new app doesn't do the most frequent tasks: transactions like bill payment orders and standing orders were left to \"phase two\", the old app was shut down the day the new one opened, and customers who did these tasks went back to the branch.",
+   "kok_neden_kelimeler": [
+    "missing transaction",
+    "bill",
+    "phase two",
+    "shut down",
+    "parallel"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Logging in got harder: new security steps",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The first login to the new app requires an ID photo, face recognition and SMS verification; the old app only had a password.",
+     "acilma_kosulu": "If asked about the switch from the customer's side",
+     "ipucu_kelimeler": [
+      "switch",
+      "for the customer",
+      "face recognition",
+      "id photo"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Most of those who gave up are customers over 55 using older phones; face recognition doesn't work on these phones.",
+     "acilma_kosulu": "If asked what those who gave up have in common",
+     "ipucu_kelimeler": [
+      "don't switch",
+      "give up",
+      "in common",
+      "over 55",
+      "older phone"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The app can do all the old app's transactions.",
+     "acilma_kosulu": "If asked about missing transactions",
+     "ipucu_kelimeler": [
+      "can't be done",
+      "all transactions"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Customers were sent an email about the switch.",
+     "acilma_kosulu": "If asked how customers were informed",
+     "ipucu_kelimeler": [
+      "informed",
+      "email"
+     ]
+    }
+   ],
+   "kok_neden": "Customers don't switch because the first login got harder: the new app asks for an ID photo and face recognition, face recognition doesn't work on older phones, and older customers in particular get stuck at the first login and give up.",
+   "kok_neden_kelimeler": [
+    "login",
+    "face recognition",
+    "older phone",
+    "security",
+    "first login"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "A switch without notice: customers found out the app was closed on the day",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Customers found out about the switch from a \"this app is no longer in use\" warning when they opened the old app; there was no advance notice.",
+     "acilma_kosulu": "If asked how customers were informed",
+     "ipucu_kelimeler": [
+      "informed",
+      "no longer in use",
+      "advance"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "To find the new app in the store, customers have to search for it; there's no redirect link from the old app to the new one.",
+     "acilma_kosulu": "If asked about the switch from the customer's side",
+     "ipucu_kelimeler": [
+      "switch",
+      "for the customer",
+      "redirect",
+      "search"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Those who gave up are of all ages; most don't know the new app has a different name and think it's a fake app.",
+     "acilma_kosulu": "If asked what those who gave up have in common",
+     "ipucu_kelimeler": [
+      "don't switch",
+      "give up",
+      "in common",
+      "different name",
+      "fake"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "All transactions are available in the new app.",
+     "acilma_kosulu": "If asked about missing transactions",
+     "ipucu_kelimeler": [
+      "can't be done",
+      "available"
+     ]
+    }
+   ],
+   "kok_neden": "Customers don't switch because the switch was made without notice: customers found out on the day that the old app was closed, there's no redirect to the new one, and many customers couldn't find the new app with its different name or thought it was fake.",
+   "kok_neden_kelimeler": [
+    "without notice",
+    "inform",
+    "redirect",
+    "name",
+    "fake"
+   ]
+  }
+ ]
+}

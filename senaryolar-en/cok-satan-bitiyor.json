@@ -1,0 +1,183 @@
+{
+ "tavir": "A numbers person; says \"the system proposes, we approve\". Speaks openly to someone who asks about the parameters.",
+ "yaniltici_ipuclari": [
+  "Suppliers deliver late.",
+  "Demand is very volatile."
+ ],
+ "ideal_sorular": [
+  "How does the system calculate the order proposal?",
+  "What do the products that go out of stock have in common?",
+  "When were a product's parameters last updated?",
+  "Where is the product in the warehouse before it runs out?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Old parameters: safety stock based on demand from two years ago",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Safety stock and reorder points were set two years ago and have not been updated since.",
+     "acilma_kosulu": "If asked when the parameters were updated",
+     "ipucu_kelimeler": [
+      "parameters",
+      "last updated",
+      "safety stock",
+      "two years"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Most of the out-of-stock items are products whose sales doubled in the last two years.",
+     "acilma_kosulu": "If asked what out-of-stock products have in common",
+     "ipucu_kelimeler": [
+      "in common",
+      "out of stock",
+      "sales doubled"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Because it calculates with old parameters, the system proposes orders for best-sellers based on past demand.",
+     "acilma_kosulu": "If asked how the order proposal is calculated",
+     "ipucu_kelimeler": [
+      "order proposal",
+      "calculat",
+      "past demand"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Products mostly sit in the pick face.",
+     "acilma_kosulu": "If asked where the product is in the warehouse",
+     "ipucu_kelimeler": [
+      "before it runs out",
+      "where is the product",
+      "pick face"
+     ]
+    }
+   ],
+   "kok_neden": "Best-sellers run out because of old parameters: safety stock and reorder points were set two years ago and never updated, so for products whose sales doubled the system still proposes orders based on old demand.",
+   "kok_neden_kelimeler": [
+    "parameter",
+    "safety stock",
+    "updat",
+    "old demand",
+    "two years"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "There is stock, just not in place: replenishment once a day",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Products that look out of stock are actually in the warehouse; they sit in the high-rack reserve area and haven't been replenished to the pick face.",
+     "acilma_kosulu": "If asked where the product is in the warehouse",
+     "ipucu_kelimeler": [
+      "before it runs out",
+      "where is the product",
+      "reserve",
+      "replenish"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "What the out-of-stock products have in common is that they are fast movers that need replenishing more than once a day.",
+     "acilma_kosulu": "If asked what out-of-stock products have in common",
+     "ipucu_kelimeler": [
+      "in common",
+      "out of stock",
+      "fast mov",
+      "more than once"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The system proposal works correctly, but when the pick face empties the product shows as \"none\" and orders ship short, while replenishment is done only once, in the morning.",
+     "acilma_kosulu": "If asked how the order proposal is calculated",
+     "ipucu_kelimeler": [
+      "order proposal",
+      "calculat",
+      "pick face empt",
+      "morning"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Parameters are reviewed every six months.",
+     "acilma_kosulu": "If asked when the parameters were updated",
+     "ipucu_kelimeler": [
+      "parameters",
+      "last updated",
+      "six months"
+     ]
+    }
+   ],
+   "kok_neden": "The stock isn't running out, it just isn't in place: fast movers sit in the reserve area but are replenished only once a day in the morning, so when the pick face empties the product shows as \"none\" and orders ship short.",
+   "kok_neden_kelimeler": [
+    "replenish",
+    "reserve",
+    "pick face",
+    "morning",
+    "in place"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Full-truck rule: best-sellers wait for slow movers",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The system proposes products in bulk per supplier; a supplier's order is approved once enough product has built up to fill a truck.",
+     "acilma_kosulu": "If asked how the order proposal is calculated",
+     "ipucu_kelimeler": [
+      "order proposal",
+      "calculat",
+      "per supplier",
+      "truck"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Most out-of-stock products are best-sellers that come from the same supplier as slow movers.",
+     "acilma_kosulu": "If asked what out-of-stock products have in common",
+     "ipucu_kelimeler": [
+      "in common",
+      "out of stock",
+      "same supplier"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The full-truck rule was introduced last year to cut transport costs; no exception was defined for best-sellers.",
+     "acilma_kosulu": "If asked when the parameters were updated",
+     "ipucu_kelimeler": [
+      "parameters",
+      "last updated",
+      "full truck",
+      "exception"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Products are regularly replenished to the pick face in the warehouse.",
+     "acilma_kosulu": "If asked where the product is in the warehouse",
+     "ipucu_kelimeler": [
+      "before it runs out",
+      "where is the product",
+      "regularly"
+     ]
+    }
+   ],
+   "kok_neden": "Best-sellers wait because of the full-truck rule: orders are approved per supplier once enough product builds up to fill a truck, and no exception was defined for best-sellers that come from the same supplier as slow movers.",
+   "kok_neden_kelimeler": [
+    "truck",
+    "full",
+    "supplier",
+    "exception",
+    "wait"
+   ]
+  }
+ ]
+}

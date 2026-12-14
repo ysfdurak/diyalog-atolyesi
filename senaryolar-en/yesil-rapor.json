@@ -1,0 +1,173 @@
+{
+ "tavir": "Cautious; doesn't want to give anyone away. Talks when he feels safe.",
+ "yaniltici_ipuclari": [
+  "The test team was overly meticulous.",
+  "Surprises happen in projects this size."
+ ],
+ "ideal_sorular": [
+  "How is the colour in the status report decided?",
+  "When a problem is noticed, how does it reach the report?",
+  "What happens in the team when someone reports red?",
+  "When did testing start relative to the schedule?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "The colour only looks at the schedule",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The colour is decided only by milestone dates; if the dates hold, the report is green, and the quality of the work isn't considered.",
+     "acilma_kosulu": "If asked how the report colour is decided",
+     "ipucu_kelimeler": [
+      "colour",
+      "milestone",
+      "date"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Testing was squeezed into the last month of the schedule; before that, only document deliveries were made.",
+     "acilma_kosulu": "If asked when testing started",
+     "ipucu_kelimeler": [
+      "testing",
+      "last month",
+      "squeezed"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Problems reported by teams go to a separate risk list; the risk list isn't part of the status report.",
+     "acilma_kosulu": "If asked how a problem reaches the report",
+     "ipucu_kelimeler": [
+      "problem is noticed",
+      "risk list"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "There's no explicit sanction for reporting red.",
+     "acilma_kosulu": "If asked what happens when someone reports red",
+     "ipucu_kelimeler": [
+      "reports red",
+      "sanction"
+     ]
+    }
+   ],
+   "kok_neden": "The report was green because the colour only looks at the schedule: as long as milestones were delivered on time, the report stayed green, problems piled up on a separate risk list that never entered the report, and since testing was squeezed into the last month, quality was seen late.",
+   "kok_neden_kelimeler": [
+    "schedule",
+    "milestone",
+    "risk list",
+    "testing",
+    "colour"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Red is punished",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The team leader who reported red in the first month was harshly criticised by the steering committee and taken off the project; since then nobody reports red.",
+     "acilma_kosulu": "If asked what happens when someone reports red",
+     "ipucu_kelimeler": [
+      "reports red",
+      "criticised",
+      "taken off"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The colour is based on each team leader's own statement; there's no criterion to verify it.",
+     "acilma_kosulu": "If asked how the report colour is decided",
+     "ipucu_kelimeler": [
+      "colour",
+      "statement",
+      "criterion"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Problems are known through corridor talk but go into the written report as \"being monitored\".",
+     "acilma_kosulu": "If asked how a problem reaches the report",
+     "ipucu_kelimeler": [
+      "problem is noticed",
+      "corridor",
+      "being monitored"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Testing started when planned.",
+     "acilma_kosulu": "If asked when testing started",
+     "ipucu_kelimeler": [
+      "testing",
+      "when planned"
+     ]
+    }
+   ],
+   "kok_neden": "The report was green because red is punished: the first leader to report red was criticised and removed from the project, the colour rests on unverified statements, and problems enter the written report as \"being monitored\".",
+   "kok_neden_kelimeler": [
+    "punish",
+    "red",
+    "statement",
+    "criticis",
+    "being monitored"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Information softens on the way up: amber turns green in the presentation",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "A problem goes first to the team leader, then the project manager, then the programme manager; each layer tries to \"solve it internally\" before writing it in the report.",
+     "acilma_kosulu": "If asked how a problem reaches the report",
+     "ipucu_kelimeler": [
+      "problem is noticed",
+      "layer",
+      "programme manager"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The colour is decided in the programme manager's presentation to the steering committee; items the teams marked amber turn green in the presentation.",
+     "acilma_kosulu": "If asked how the report colour is decided",
+     "ipucu_kelimeler": [
+      "colour",
+      "presentation",
+      "amber"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Testing started on time; the defects were known at team level from the first month.",
+     "acilma_kosulu": "If asked when testing started",
+     "ipucu_kelimeler": [
+      "testing",
+      "first month",
+      "team level"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Nobody in the team was punished for reporting red.",
+     "acilma_kosulu": "If asked what happens when someone reports red",
+     "ipucu_kelimeler": [
+      "reports red",
+      "punished"
+     ]
+    }
+   ],
+   "kok_neden": "The report was green because information softens on the way up: problems pass through three layers, each tries to solve them first, and items the teams marked amber turn green in the committee presentation; the defects had been known at team level for months.",
+   "kok_neden_kelimeler": [
+    "layer",
+    "amber",
+    "presentation",
+    "soften",
+    "team level"
+   ]
+  }
+ ]
+}

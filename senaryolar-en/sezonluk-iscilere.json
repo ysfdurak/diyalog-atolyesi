@@ -1,0 +1,180 @@
+{
+ "tavir": "Tired and practical; says \"that's how seasonal work is\". Explains the end of the season to someone who's genuinely curious.",
+ "yaniltici_ipuclari": [
+  "Seasonal workers are only looking for temporary jobs anyway.",
+  "Nobody wants to do this job for long."
+ ],
+ "ideal_sorular": [
+  "How do you say goodbye to the workers when the season ends?",
+  "When and how were last year's workers contacted this year?",
+  "What's the difference between those who come back and those who don't?",
+  "What kind of work does a seasonal worker do during the season?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Nobody calls: no list of former workers is kept",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Last year's workers were never contacted; their contact details and performance notes stayed in the agency's system.",
+     "acilma_kosulu": "If asked how former workers were contacted",
+     "ipucu_kelimeler": [
+      "last year's workers",
+      "contacted",
+      "contact details",
+      "agency"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The season ends with a group exit on the last day; nobody is told \"come back next year\", and the good workers aren't identified.",
+     "acilma_kosulu": "If asked what happens at the end of the season",
+     "ipucu_kelimeler": [
+      "season ends",
+      "goodbye",
+      "group exit",
+      "next year"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The five who came back are people their supervisor called himself from his personal phone.",
+     "acilma_kosulu": "If asked about the difference between returners and non-returners",
+     "ipucu_kelimeler": [
+      "come back",
+      "personal phone",
+      "called himself"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Seasonal workers mostly do packing and moving.",
+     "acilma_kosulu": "If asked about the seasonal worker's job",
+     "ipucu_kelimeler": [
+      "during the season",
+      "packing and moving"
+     ]
+    }
+   ],
+   "kok_neden": "Seasonal workers don't come back because nobody calls them back: their contact details stay with the agency, good workers aren't identified and invited at the end of the season, and the only ones who return are those their supervisor called personally.",
+   "kok_neden_kelimeler": [
+    "call back",
+    "contact",
+    "agency",
+    "invite",
+    "list"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "No advantage to coming back: same pay, same heaviest work",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "There's no difference between a returner and a first-timer: same pay, same starting point, same heaviest work.",
+     "acilma_kosulu": "If asked about the difference between returners and non-returners",
+     "ipucu_kelimeler": [
+      "come back",
+      "same pay",
+      "same start"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "During the season, seasonal workers do the heaviest jobs, on shifts the permanent staff don't want.",
+     "acilma_kosulu": "If asked about the seasonal worker's job",
+     "ipucu_kelimeler": [
+      "during the season",
+      "heaviest",
+      "shifts"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "When the job ad went out, a bulk message was sent to last year's workers; most had already started at a warehouse paying better.",
+     "acilma_kosulu": "If asked how former workers were contacted",
+     "ipucu_kelimeler": [
+      "last year's workers",
+      "contacted",
+      "bulk message",
+      "already"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "A small celebration is held at the end of the season.",
+     "acilma_kosulu": "If asked what happens at the end of the season",
+     "ipucu_kelimeler": [
+      "season ends",
+      "goodbye",
+      "celebration"
+     ]
+    }
+   ],
+   "kok_neden": "Seasonal workers don't come back because there's no advantage to it: a returner starts on the same pay and heaviest work as a first-timer, the call goes out only when the ad is published, and by then the good ones have started elsewhere.",
+   "kok_neden_kelimeler": [
+    "advantage",
+    "same pay",
+    "heavy work",
+    "late",
+    "no difference"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "The path to a permanent job is closed: seasonal always stays seasonal",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Most returners are hoping to get a permanent job one day; those who didn't return say they applied for a permanent job the previous year and were turned down for being seasonal.",
+     "acilma_kosulu": "If asked about the difference between returners and non-returners",
+     "ipucu_kelimeler": [
+      "come back",
+      "permanent",
+      "turned down"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Even when there are permanent vacancies at the end of the season, seasonal workers aren't considered; permanent staff are hired from outside.",
+     "acilma_kosulu": "If asked what happens at the end of the season",
+     "ipucu_kelimeler": [
+      "season ends",
+      "goodbye",
+      "vacanc",
+      "not considered"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Last year's workers were contacted in time, but most turned down the offer, saying \"seasonal again?\".",
+     "acilma_kosulu": "If asked how former workers were contacted",
+     "ipucu_kelimeler": [
+      "last year's workers",
+      "contacted",
+      "seasonal again",
+      "turned down"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Seasonal workers rotate between different departments.",
+     "acilma_kosulu": "If asked about the seasonal worker's job",
+     "ipucu_kelimeler": [
+      "during the season",
+      "rotate"
+     ]
+    }
+   ],
+   "kok_neden": "Seasonal workers don't come back because the path to a permanent job is closed: even with permanent vacancies at season end, seasonal workers aren't considered, permanent staff are hired from outside, and good workers turn down another seasonal offer.",
+   "kok_neden_kelimeler": [
+    "permanent",
+    "path",
+    "seasonal",
+    "not considered",
+    "career"
+   ]
+  }
+ ]
+}

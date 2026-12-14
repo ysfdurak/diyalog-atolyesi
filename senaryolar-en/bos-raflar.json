@@ -1,0 +1,191 @@
+{
+ "tavir": "Hard-working and overwhelmed; says \"there's stock in the back, but no hands to carry it to the shelf\". Open with someone who asks how the work flows.",
+ "yaniltici_ipuclari": [
+  "The team is lazy.",
+  "Head office sends too little stock."
+ ],
+ "ideal_sorular": [
+  "When and by whom is shelf replenishment done?",
+  "Who notices empty shelves first, and how?",
+  "How do you find where a product is in the stockroom?",
+  "When does the delivery from head office reach the store?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Replenishment once in the morning: nobody during the day",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Shelves are filled only before opening in the morning; nobody is assigned to replenishment during the day, and the sales staff deal with customers.",
+     "acilma_kosulu": "If asked when and by whom replenishment is done",
+     "ipucu_kelimeler": [
+      "replenish",
+      "refill",
+      "by whom",
+      "morning",
+      "during the day"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Usually a customer notices the empty shelf and asks; there is no regular check round in the aisle.",
+     "acilma_kosulu": "If asked how empty shelves are noticed",
+     "ipucu_kelimeler": [
+      "notices",
+      "who notices",
+      "customer",
+      "check round"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "For best-selling products the morning fill lasts until noon; no second fill was planned for the afternoon rush.",
+     "acilma_kosulu": "If asked when the delivery arrives",
+     "ipucu_kelimeler": [
+      "delivery",
+      "head office",
+      "second fill",
+      "until noon"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Products in the stockroom have locations.",
+     "acilma_kosulu": "If asked how products are found in the stockroom",
+     "ipucu_kelimeler": [
+      "find where",
+      "stockroom",
+      "location"
+     ]
+    }
+   ],
+   "kok_neden": "The shelves are empty because of the replenishment pattern: shelves are filled only once in the morning, nobody is assigned to filling during the day, and best-sellers run out by noon; only customers notice the empty shelf.",
+   "kok_neden_kelimeler": [
+    "replenish",
+    "morning",
+    "during the day",
+    "second fill",
+    "check"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Messy stockroom: the product is there but cannot be found",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The store's stockroom has no location system; products are put wherever there is space and cannot be found when needed.",
+     "acilma_kosulu": "If asked how products are found in the stockroom",
+     "ipucu_kelimeler": [
+      "find where",
+      "stockroom",
+      "location",
+      "can't be found",
+      "cannot be found"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Replenishment is done twice a day, but searching the stockroom takes half the replenishment time.",
+     "acilma_kosulu": "If asked when and by whom replenishment is done",
+     "ipucu_kelimeler": [
+      "replenish",
+      "refill",
+      "by whom",
+      "twice",
+      "search"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The empty shelf is noticed, but because the system shows the product in stock, people say \"it's in the back\" and nobody can find it.",
+     "acilma_kosulu": "If asked how empty shelves are noticed",
+     "ipucu_kelimeler": [
+      "notices",
+      "who notices",
+      "in stock",
+      "in the back"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The delivery arrives early in the morning.",
+     "acilma_kosulu": "If asked when the delivery arrives",
+     "ipucu_kelimeler": [
+      "delivery",
+      "head office",
+      "early morning"
+     ]
+    }
+   ],
+   "kok_neden": "The shelves are empty because of the stockroom: there is no location system, products are put anywhere and cannot be found, and half the replenishment time goes into searching; even when the system shows stock, the product never reaches the shelf.",
+   "kok_neden_kelimeler": [
+    "stockroom",
+    "location",
+    "can't be found",
+    "search",
+    "messy"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Late delivery: the goods are at receiving in the afternoon",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "For three months the delivery from head office has been arriving around 14:00 instead of in the morning; the transport route changed.",
+     "acilma_kosulu": "If asked when the delivery arrives",
+     "ipucu_kelimeler": [
+      "delivery",
+      "head office",
+      "14:00",
+      "2 pm",
+      "route"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Shelves are filled after the delivery arrives, but in the afternoon receiving and replenishment are done by the same small team at the busiest sales time.",
+     "acilma_kosulu": "If asked when and by whom replenishment is done",
+     "ipucu_kelimeler": [
+      "replenish",
+      "refill",
+      "by whom",
+      "receiving",
+      "small team"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The location of products in the stockroom is clear, but the shelves are already empty before the delivery is unpacked.",
+     "acilma_kosulu": "If asked how products are found in the stockroom",
+     "ipucu_kelimeler": [
+      "find where",
+      "stockroom",
+      "before",
+      "unpacked"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The department lead notices empty shelves on an hourly round.",
+     "acilma_kosulu": "If asked how empty shelves are noticed",
+     "ipucu_kelimeler": [
+      "notices",
+      "who notices",
+      "hourly round"
+     ]
+    }
+   ],
+   "kok_neden": "The shelves are empty because the delivery comes late: the transport route changed and the delivery now arrives in the afternoon, receiving and replenishment are done by the same small team at the busiest sales time, and by then the shelves are already empty.",
+   "kok_neden_kelimeler": [
+    "delivery",
+    "afternoon",
+    "route",
+    "receiving",
+    "late"
+   ]
+  }
+ ]
+}

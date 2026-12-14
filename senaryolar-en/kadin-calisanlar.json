@@ -1,0 +1,180 @@
+{
+ "tavir": "Outspoken and cautious; says \"when you say it, they think you're complaining\". Gives concrete examples once she feels taken seriously.",
+ "yaniltici_ipuclari": [
+  "Warehouse work is too heavy for women.",
+  "Women don't want to do this job for long."
+ ],
+ "ideal_sorular": [
+  "What did the women who left say when they left?",
+  "What are the facilities and conditions like for women in the warehouse?",
+  "How do the shift and transport arrangements work for women employees?",
+  "What work are women given, and how is work allocated?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Facilities: the changing room and toilet are far away",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The only changing room and toilet for women are in the admin building; going there and back takes half of the break.",
+     "acilma_kosulu": "If asked about facilities and conditions",
+     "ipucu_kelimeler": [
+      "facilities",
+      "conditions",
+      "admin building",
+      "half of the break"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Most leavers mentioned not making it to the toilet during the break and the changing room being small.",
+     "acilma_kosulu": "If asked what the leavers said",
+     "ipucu_kelimeler": [
+      "said when they left",
+      "toilet",
+      "small"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "There's no difference in how work is allocated, but in practice women's breaks end up shorter, and this shows in their productivity.",
+     "acilma_kosulu": "If asked how work is allocated",
+     "ipucu_kelimeler": [
+      "what work",
+      "allocat",
+      "break",
+      "productivity"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The shuttle suits the shift times.",
+     "acilma_kosulu": "If asked about shifts and transport",
+     "ipucu_kelimeler": [
+      "transport",
+      "shuttle suits"
+     ]
+    }
+   ],
+   "kok_neden": "Women leave because of the facilities: their changing room and toilet are in the admin building, getting there and back takes half the break, and this both makes daily life harder and shows in their productivity.",
+   "kok_neden_kelimeler": [
+    "facilit",
+    "toilet",
+    "changing room",
+    "break",
+    "far"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Transport and safety: the night shuttle drops them on the main road",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "At the end of the night shift the shuttle only stops on the main road; women have to walk a long way in the dark.",
+     "acilma_kosulu": "If asked about shifts and transport",
+     "ipucu_kelimeler": [
+      "transport",
+      "main road",
+      "dark"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Most leavers said they didn't feel safe getting home after the night shift.",
+     "acilma_kosulu": "If asked what the leavers said",
+     "ipucu_kelimeler": [
+      "said when they left",
+      "safe",
+      "getting home"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "New starters are first put on rotating night shifts; choosing a shift is only possible after a year.",
+     "acilma_kosulu": "If asked how work is allocated",
+     "ipucu_kelimeler": [
+      "what work",
+      "allocat",
+      "rotating night",
+      "a year"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "There's a separate changing room for women in the warehouse.",
+     "acilma_kosulu": "If asked about facilities and conditions",
+     "ipucu_kelimeler": [
+      "facilities",
+      "conditions",
+      "separate changing room"
+     ]
+    }
+   ],
+   "kok_neden": "Women leave because of safety concerns: new starters are put on rotating night shifts, the shuttle only drops off on the main road after night shifts, and employees who have to walk home in the dark don't feel safe.",
+   "kok_neden_kelimeler": [
+    "safe",
+    "shuttle",
+    "night",
+    "transport",
+    "dark"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Job design and exclusion: equipment isn't fitted to the person",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Women are mostly put in packing; when they apply for picking or forklift training they're turned down as it's \"heavy work\".",
+     "acilma_kosulu": "If asked how work is allocated",
+     "ipucu_kelimeler": [
+      "what work",
+      "allocat",
+      "packing",
+      "forklift training"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Most leavers said they had no chance to progress and were treated like \"guests\" in the team.",
+     "acilma_kosulu": "If asked what the leavers said",
+     "ipucu_kelimeler": [
+      "said when they left",
+      "progress",
+      "guest"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Rack heights and trolleys are one-size; there are no steps or adjustable equipment for shorter employees.",
+     "acilma_kosulu": "If asked about facilities and conditions",
+     "ipucu_kelimeler": [
+      "facilities",
+      "conditions",
+      "step",
+      "adjustable"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The shuttle picks them up and drops them off at the door.",
+     "acilma_kosulu": "If asked about shifts and transport",
+     "ipucu_kelimeler": [
+      "transport",
+      "door"
+     ]
+    }
+   ],
+   "kok_neden": "Women leave because they can't progress: most are kept in packing, their applications for picking and forklift training are turned down as \"heavy work\", the equipment is one-size, and they feel like guests in the team.",
+   "kok_neden_kelimeler": [
+    "progress",
+    "forklift",
+    "turned down",
+    "equipment",
+    "exclu"
+   ]
+  }
+ ]
+}

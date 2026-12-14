@@ -1,0 +1,173 @@
+{
+ "tavir": "Hurt but polite; wants to say \"I'd rather not go anymore\". Explains when he feels listened to.",
+ "yaniltici_ipuclari": [
+  "It's very busy over there, everyone's tense.",
+  "I guess I just haven't got used to it."
+ ],
+ "ideal_sorular": [
+  "How did the day go the last time you went to support?",
+  "How is it decided who goes to support?",
+  "What work are you given there?",
+  "What happens here when you come back from support?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Unfair allocation: the same people who never object always go",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The shift supervisor decides at the last minute who goes to support; the same four people are always sent, because they don't object.",
+     "acilma_kosulu": "If asked how it's decided who goes to support",
+     "ipucu_kelimeler": [
+      "who goes",
+      "same people",
+      "object"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "When he comes back, his own work has piled up and he's still held responsible for that day's target.",
+     "acilma_kosulu": "If asked what happens on returning from support",
+     "ipucu_kelimeler": [
+      "come back",
+      "piled up",
+      "responsible"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "He finds out he's going to support when he arrives in the morning; there's no advance notice.",
+     "acilma_kosulu": "If asked how the last support day went",
+     "ipucu_kelimeler": [
+      "how did the day go",
+      "notice",
+      "morning"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "He's usually given simple moving jobs there.",
+     "acilma_kosulu": "If asked what work is given there",
+     "ipucu_kelimeler": [
+      "what work",
+      "moving"
+     ]
+    }
+   ],
+   "kok_neden": "Support is a problem because it's allocated unfairly: the same people who never object are always sent, they find out in the morning without notice, and when they come back they're also held responsible for their own work that piled up.",
+   "kok_neden_kelimeler": [
+    "same people",
+    "fair",
+    "no notice",
+    "pile up",
+    "responsible"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "No reception: nobody to show the work, no person in charge, no system access",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Nobody shows him the work there; he's left waiting in a corner, then put on the heaviest job.",
+     "acilma_kosulu": "If asked what work is given there",
+     "ipucu_kelimeler": [
+      "what work",
+      "left waiting",
+      "heaviest"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "On the last support day he spent two hours looking for the person in charge; since he had no access to that department's system, he couldn't enter any records.",
+     "acilma_kosulu": "If asked how the last support day went",
+     "ipucu_kelimeler": [
+      "how did the day go",
+      "access",
+      "person in charge"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The support request comes by phone as \"we need two people\"; what skill is needed and who will receive them isn't written down.",
+     "acilma_kosulu": "If asked how it's decided who goes to support",
+     "ipucu_kelimeler": [
+      "who goes",
+      "request",
+      "skill"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "His own team welcomes him back well.",
+     "acilma_kosulu": "If asked what happens on returning from support",
+     "ipucu_kelimeler": [
+      "come back",
+      "welcome"
+     ]
+    }
+   ],
+   "kok_neden": "Support doesn't work because nobody receives the person on the other side: the request comes only as a headcount, there's nobody there to show the work or be in charge, system access isn't opened for the person who goes, and they're left waiting and then put on the heaviest job.",
+   "kok_neden_kelimeler": [
+    "receiv",
+    "person in charge",
+    "access",
+    "request",
+    "left waiting"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "The effort is invisible: support hours aren't recorded in performance",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "When he comes back, the hours he spent on support show up as a gap in his performance report; his productivity comes out low in the monthly review.",
+     "acilma_kosulu": "If asked what happens on returning from support",
+     "ipucu_kelimeler": [
+      "come back",
+      "performance",
+      "report"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "On the last support day he worked all day, but the work he did wasn't recorded anywhere.",
+     "acilma_kosulu": "If asked how the last support day went",
+     "ipucu_kelimeler": [
+      "how did the day go",
+      "recorded"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Who goes is decided by the performance ranking; those who look least productive are sent, and support lowers their productivity even further.",
+     "acilma_kosulu": "If asked how it's decided who goes to support",
+     "ipucu_kelimeler": [
+      "who goes",
+      "ranking",
+      "productiv"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "He knows the work given there and does it comfortably.",
+     "acilma_kosulu": "If asked what work is given there",
+     "ipucu_kelimeler": [
+      "what work",
+      "comfortabl"
+     ]
+    }
+   ],
+   "kok_neden": "Support has turned into a punishment: support hours aren't recorded in the performance report, the person who goes looks unproductive, and because the least productive are the ones sent, support becomes a vicious circle.",
+   "kok_neden_kelimeler": [
+    "performance",
+    "productiv",
+    "record",
+    "report",
+    "ranking"
+   ]
+  }
+ ]
+}

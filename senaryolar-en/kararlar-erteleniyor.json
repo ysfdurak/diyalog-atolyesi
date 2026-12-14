@@ -1,0 +1,179 @@
+{
+ "tavir": "Orderly and diplomatic; avoids criticising board members. Speaks openly to someone who asks about the process.",
+ "yaniltici_ipuclari": [
+  "The board members are indecisive.",
+  "Everyone is busy with other things."
+ ],
+ "ideal_sorular": [
+  "What information was presented to the board for the decision?",
+  "What gets discussed in the meetings instead of a decision?",
+  "Who on the board makes this decision?",
+  "What is done after each postponement?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "No options were presented: the board wants a decision, not an analysis",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "A 40-page technical analysis was presented to the board; the options, their costs and the recommended choice weren't summarised on one page.",
+     "acilma_kosulu": "If asked what information was presented to the board",
+     "ipucu_kelimeler": [
+      "presented to the board",
+      "40-page",
+      "recommend"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "In meetings board members ask about details in the analysis and request more analysis; the decision question is never asked clearly.",
+     "acilma_kosulu": "If asked what gets discussed in the meetings",
+     "ipucu_kelimeler": [
+      "instead of a decision",
+      "discussed",
+      "more analysis",
+      "never asked clearly"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "After each postponement the team prepares a longer analysis; the presentation grows every time.",
+     "acilma_kosulu": "If asked what is done after a postponement",
+     "ipucu_kelimeler": [
+      "after each postponement",
+      "longer",
+      "grows"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The board chair makes the decision.",
+     "acilma_kosulu": "If asked who makes the decision",
+     "ipucu_kelimeler": [
+      "who makes",
+      "decision",
+      "chair"
+     ]
+    }
+   ],
+   "kok_neden": "The postponement comes from the presentation: the board was given a long technical analysis instead of options and a recommendation, the decision question was never asked clearly, and the analysis grew with each postponement.",
+   "kok_neden_kelimeler": [
+    "option",
+    "recommend",
+    "analysis",
+    "decision question",
+    "clear"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "The decision owner is unclear: who on the board decides isn't defined",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "It isn't defined who on the board owns the decision; the operations and finance directors argue for different rack types, and nobody has the final say.",
+     "acilma_kosulu": "If asked who makes the decision",
+     "ipucu_kelimeler": [
+      "who makes",
+      "decision",
+      "not defined",
+      "final say"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The meetings are spent on the two directors' debate; the chair is waiting for a compromise.",
+     "acilma_kosulu": "If asked what gets discussed in the meetings",
+     "ipucu_kelimeler": [
+      "instead of a decision",
+      "discussed",
+      "debate",
+      "compromise"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "After a postponement no in-between meeting is held to bring the two directors together.",
+     "acilma_kosulu": "If asked what is done after a postponement",
+     "ipucu_kelimeler": [
+      "after each postponement",
+      "in-between meeting",
+      "together"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The options were presented to the board clearly.",
+     "acilma_kosulu": "If asked what information was presented to the board",
+     "ipucu_kelimeler": [
+      "presented to the board",
+      "clearly"
+     ]
+    }
+   ],
+   "kok_neden": "The postponement comes from an unclear decision owner: it isn't defined who has the final say on the board, the two directors argue for different options, and no in-between meeting is held to reach a compromise.",
+   "kok_neden_kelimeler": [
+    "decision owner",
+    "unclear",
+    "two directors",
+    "compromise",
+    "final say"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Waiting on a dependent decision: the budget and lease decision come first",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "In meetings, instead of the rack type, they discuss whether the warehouse lease will be extended; nobody wants to approve a rack investment until that decision is made.",
+     "acilma_kosulu": "If asked what gets discussed in the meetings",
+     "ipucu_kelimeler": [
+      "instead of a decision",
+      "discussed",
+      "lease",
+      "extend"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "After a postponement nobody follows when the lease decision will come; this dependency isn't written in the project plan.",
+     "acilma_kosulu": "If asked what is done after a postponement",
+     "ipucu_kelimeler": [
+      "after each postponement",
+      "dependenc",
+      "nobody follows"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Rack options were presented to the board, but they weren't split by the possible outcomes of the lease decision.",
+     "acilma_kosulu": "If asked what information was presented to the board",
+     "ipucu_kelimeler": [
+      "presented to the board",
+      "possible outcome"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The board decides by majority vote.",
+     "acilma_kosulu": "If asked who makes the decision",
+     "ipucu_kelimeler": [
+      "who makes",
+      "decision",
+      "majority"
+     ]
+    }
+   ],
+   "kok_neden": "The decision depends on another decision: the board first wants to know whether the warehouse lease will be extended, this dependency isn't in the project plan, and the rack options weren't prepared for the possible outcomes of the lease decision.",
+   "kok_neden_kelimeler": [
+    "lease",
+    "dependen",
+    "first",
+    "plan",
+    "possible outcome"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,172 @@
+{
+ "tavir": "Polite and reserved; cuts it short with \"I got an offer\". Speaks openly when he feels genuinely listened to.",
+ "yaniltici_ipuclari": [
+  "Developers always go for a higher salary.",
+  "Everyone in the sector changes jobs."
+ ],
+ "ideal_sorular": [
+  "How does a typical week go for you, and where does most of your time go?",
+  "What did the colleagues who left say when they went?",
+  "How is it possible to grow technically here?",
+  "How, and by whom, are work priorities set?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Firefighting: always urgent work, no plan",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Most of the week goes on urgent requests from campaign and sales teams; planned work can only be touched by staying late at night.",
+     "acilma_kosulu": "If asked how the week goes",
+     "ipucu_kelimeler": [
+      "most of your time",
+      "urgent request",
+      "staying late"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Priority is set by whichever unit asks loudest; the team has no product manager or ranking.",
+     "acilma_kosulu": "If asked about prioritisation",
+     "ipucu_kelimeler": [
+      "priorities",
+      "loudest",
+      "product manager"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Most of those who left said \"I'm burned out, I'm constantly firefighting\".",
+     "acilma_kosulu": "If asked what those who left said",
+     "ipucu_kelimeler": [
+      "colleagues who left",
+      "burned out",
+      "firefight"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "There's a training budget but it isn't used.",
+     "acilma_kosulu": "If asked about technical growth",
+     "ipucu_kelimeler": [
+      "grow technically",
+      "training budget"
+     ]
+    }
+   ],
+   "kok_neden": "The departures come from constant urgent work: priority is set by whichever unit asks loudest, there's no product manager or ranking, and the team can only do planned work by staying late; developers burn out and leave.",
+   "kok_neden_kelimeler": [
+    "urgent",
+    "priorit",
+    "burn",
+    "plan",
+    "firefight"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Old technology: no growth, the job market closes",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The system runs on ten-year-old infrastructure; a proposal to move to new technology was rejected twice, and the team patches old code.",
+     "acilma_kosulu": "If asked about technical growth",
+     "ipucu_kelimeler": [
+      "grow technically",
+      "ten-year-old",
+      "patch"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Most of those who left said \"if I stay here I'll fall behind in the market\".",
+     "acilma_kosulu": "If asked what those who left said",
+     "ipucu_kelimeler": [
+      "colleagues who left",
+      "fall behind"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Most of his time goes on debugging old code.",
+     "acilma_kosulu": "If asked how the week goes",
+     "ipucu_kelimeler": [
+      "most of your time",
+      "debugging",
+      "old code"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The team leader sets the priorities.",
+     "acilma_kosulu": "If asked about prioritisation",
+     "ipucu_kelimeler": [
+      "priorities",
+      "team leader sets"
+     ]
+    }
+   ],
+   "kok_neden": "The departures come from losing growth: the system runs on ten-year-old infrastructure, modernisation proposals were rejected, most time goes on patching old code, and developers think they'll fall behind in the market if they stay.",
+   "kok_neden_kelimeler": [
+    "old",
+    "technology",
+    "growth",
+    "market",
+    "patch"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Not being seen and no career path: no promotion for technical people",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The only way up is becoming a manager; there's no career step for someone who wants to stay a senior developer.",
+     "acilma_kosulu": "If asked about technical growth",
+     "ipucu_kelimeler": [
+      "grow technically",
+      "becoming a manager",
+      "career step"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Two of those who left went after the team lead position was filled from outside.",
+     "acilma_kosulu": "If asked what those who left said",
+     "ipucu_kelimeler": [
+      "colleagues who left",
+      "filled from outside"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Business units set priorities; developers' technical debt or architecture proposals aren't taken into meetings.",
+     "acilma_kosulu": "If asked about prioritisation",
+     "ipucu_kelimeler": [
+      "priorities",
+      "technical debt",
+      "architecture proposal"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "His week goes on planned work.",
+     "acilma_kosulu": "If asked how the week goes",
+     "ipucu_kelimeler": [
+      "most of your time",
+      "planned work"
+     ]
+    }
+   ],
+   "kok_neden": "The departures come from having no career path: the only way up for technical people is management, the team lead position was filled from outside, and developers' technical proposals aren't taken into decision meetings.",
+   "kok_neden_kelimeler": [
+    "career",
+    "promot",
+    "from outside",
+    "technical proposal",
+    "step"
+   ]
+  }
+ ]
+}

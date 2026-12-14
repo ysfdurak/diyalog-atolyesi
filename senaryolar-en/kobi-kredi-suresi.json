@@ -1,0 +1,175 @@
+{
+ "tavir": "Careful and risk-averse; says \"if we rush, bad loans will rise\". Open with someone who asks about the process.",
+ "yaniltici_ipuclari": [
+  "The credit allocation team is too cautious.",
+  "Small businesses' documents are always incomplete."
+ ],
+ "ideal_sorular": [
+  "What steps does an application go through after it comes from the branch?",
+  "In which part of the 21 days is most of the waiting?",
+  "In what state do application files reach you?",
+  "How does the process differ between small and large applications?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Incomplete files: they come from the branch with missing documents",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "60% of files arrive with missing documents; branch staff don't know which documents are mandatory.",
+     "acilma_kosulu": "If asked about the state of incoming files",
+     "ipucu_kelimeler": [
+      "what state",
+      "missing document",
+      "mandatory"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The longest wait is files sent back to the branch for missing documents coming back again; each round takes a week on average.",
+     "acilma_kosulu": "If asked where the waiting is concentrated",
+     "ipucu_kelimeler": [
+      "21 days",
+      "sent back",
+      "each round"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The file is scanned at the branch and sent to head office; head office only notices what's missing when the file reaches review.",
+     "acilma_kosulu": "If asked about the application steps",
+     "ipucu_kelimeler": [
+      "what steps",
+      "scanned",
+      "reaches review"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "There are different approval levels by amount.",
+     "acilma_kosulu": "If asked how the process differs by amount",
+     "ipucu_kelimeler": [
+      "small and large",
+      "approval level"
+     ]
+    }
+   ],
+   "kok_neden": "The time grows because of incomplete files: most files come from the branch with missing documents, the gap is noticed only when the file reaches review, and each send-back round adds a week.",
+   "kok_neden_kelimeler": [
+    "missing",
+    "document",
+    "sent back",
+    "round",
+    "branch"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "One process: a 50,000 TL loan goes the same way as a 5 million one",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "A 50,000 TL loan goes through the same detailed analysis and the same committee approval as a 5 million TL loan.",
+     "acilma_kosulu": "If asked how the process differs by amount",
+     "ipucu_kelimeler": [
+      "small and large",
+      "50",
+      "000",
+      "same detailed"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The longest wait is the credit committee that meets once a week; small applications also wait for the committee slot.",
+     "acilma_kosulu": "If asked where the waiting is concentrated",
+     "ipucu_kelimeler": [
+      "21 days",
+      "once a week",
+      "committee"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The steps: branch, credit analysis, risk, committee, disbursement; each step waits in its own queue.",
+     "acilma_kosulu": "If asked about the application steps",
+     "ipucu_kelimeler": [
+      "what steps",
+      "disburse",
+      "own queue"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Files mostly arrive complete.",
+     "acilma_kosulu": "If asked about the state of incoming files",
+     "ipucu_kelimeler": [
+      "what state",
+      "complete"
+     ]
+    }
+   ],
+   "kok_neden": "The time grows because there's no distinction by amount: a small loan goes through the same detailed analysis and weekly committee as large loans; there's no fast track or scoring for small applications.",
+   "kok_neden_kelimeler": [
+    "amount",
+    "committee",
+    "distinction",
+    "small",
+    "fast track"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Waiting on outside data: credit intelligence and valuation",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The longest wait is the property valuation for collateral; the valuation firm sends its report in 10 days on average.",
+     "acilma_kosulu": "If asked where the waiting is concentrated",
+     "ipucu_kelimeler": [
+      "21 days",
+      "valuation",
+      "10 days"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The review is sequential, not parallel: the valuation is requested after the financial analysis is finished.",
+     "acilma_kosulu": "If asked about the application steps",
+     "ipucu_kelimeler": [
+      "what steps",
+      "sequential",
+      "after"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Property collateral is required even for small loans; there's no unsecured or guarantee-based product.",
+     "acilma_kosulu": "If asked how the process differs by amount",
+     "ipucu_kelimeler": [
+      "small and large",
+      "collateral",
+      "guarantee"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Files come from the branch in good order.",
+     "acilma_kosulu": "If asked about the state of incoming files",
+     "ipucu_kelimeler": [
+      "what state",
+      "good order"
+     ]
+    }
+   ],
+   "kok_neden": "The time grows because of outside waits: property collateral is required even for small loans, the valuation is requested only after the financial analysis, and the valuation firm sends its report in ten days.",
+   "kok_neden_kelimeler": [
+    "valuation",
+    "collateral",
+    "sequential",
+    "outside",
+    "wait"
+   ]
+  }
+ ]
+}

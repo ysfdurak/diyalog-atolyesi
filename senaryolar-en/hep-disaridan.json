@@ -1,0 +1,182 @@
+{
+ "tavir": "Experienced and clear; says \"we choose the best candidate\". Speaks openly to someone who asks about the selection criteria.",
+ "yaniltici_ipuclari": [
+  "There aren't good enough candidates internally.",
+  "Someone from outside brings a fresh perspective."
+ ],
+ "ideal_sorular": [
+  "What criteria are candidates compared on?",
+  "Where in the process are internal applicants eliminated?",
+  "How is someone inside prepared for a supervisor role?",
+  "How were the decisions made for the recent positions, and who had a say?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Eliminated on paper: a degree and outside experience are required",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "At the top of the criteria are a university degree and management experience at another company.",
+     "acilma_kosulu": "If asked what criteria candidates are compared on",
+     "ipucu_kelimeler": [
+      "criteri",
+      "compared",
+      "degree",
+      "management experience"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Most internal applicants are cut at pre-screening and aren't even invited to interview because of the degree requirement.",
+     "acilma_kosulu": "If asked where internal applicants are eliminated",
+     "ipucu_kelimeler": [
+      "internal applicant",
+      "eliminat",
+      "pre-screen",
+      "interview"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "There's no internal programme preparing people for supervisor roles; acting or supervised management experience is never recorded.",
+     "acilma_kosulu": "If asked how people inside are prepared for supervisor roles",
+     "ipucu_kelimeler": [
+      "prepared",
+      "acting",
+      "programme",
+      "program"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The regional HR and the warehouse manager decide together.",
+     "acilma_kosulu": "If asked how and with whom the decision is made",
+     "ipucu_kelimeler": [
+      "had a say",
+      "decided",
+      "together"
+     ]
+    }
+   ],
+   "kok_neden": "Internal people are eliminated on paper: the criteria require a degree and management experience at another company, internal applicants fall at pre-screening, and their acting experience inside isn't recorded anywhere.",
+   "kok_neden_kelimeler": [
+    "degree",
+    "criteri",
+    "pre-screen",
+    "acting",
+    "record"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Supervisors won't let their good people go: \"not ready yet\"",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "For recent positions the candidate's current supervisor also gives an opinion; supervisors say \"not ready yet\" so as not to lose their best people.",
+     "acilma_kosulu": "If asked how and with whom the decision is made",
+     "ipucu_kelimeler": [
+      "had a say",
+      "decided",
+      "current supervisor",
+      "not ready"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Internal applicants get as far as the interview; they're mostly eliminated after their current supervisor's opinion.",
+     "acilma_kosulu": "If asked where internal applicants are eliminated",
+     "ipucu_kelimeler": [
+      "internal applicant",
+      "eliminat",
+      "opinion"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "There's no path for preparation, because developing a good person means a gap in the supervisor's own team, and that gap isn't backfilled.",
+     "acilma_kosulu": "If asked how people inside are prepared for supervisor roles",
+     "ipucu_kelimeler": [
+      "prepared",
+      "gap",
+      "backfill"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The criteria are competency-based and written down.",
+     "acilma_kosulu": "If asked what criteria candidates are compared on",
+     "ipucu_kelimeler": [
+      "criteri",
+      "compared",
+      "written"
+     ]
+    }
+   ],
+   "kok_neden": "Internal people are eliminated by their current supervisors' opinions: supervisors say \"not ready\" so as not to lose their best people, because the gap left by someone they develop is never backfilled.",
+   "kok_neden_kelimeler": [
+    "supervisor",
+    "not ready",
+    "gap",
+    "backfill",
+    "lose"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "The process suits outside candidates: they're cut at the presentation stage",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Candidates are compared through a structured interview and a 20-minute presentation; performance on the floor isn't a criterion.",
+     "acilma_kosulu": "If asked what criteria candidates are compared on",
+     "ipucu_kelimeler": [
+      "criteri",
+      "compared",
+      "presentation",
+      "performance on the floor"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Internal applicants are mostly eliminated at the presentation stage; most have never given a presentation before.",
+     "acilma_kosulu": "If asked where internal applicants are eliminated",
+     "ipucu_kelimeler": [
+      "internal applicant",
+      "eliminat",
+      "presentation stage"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "There's no opportunity for internal people to gain experience in things like presenting, budgets or reporting.",
+     "acilma_kosulu": "If asked how people inside are prepared for supervisor roles",
+     "ipucu_kelimeler": [
+      "prepared",
+      "opportunit",
+      "budget"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The decision is made on the total of interview scores.",
+     "acilma_kosulu": "If asked how and with whom the decision is made",
+     "ipucu_kelimeler": [
+      "had a say",
+      "decided",
+      "score"
+     ]
+    }
+   ],
+   "kok_neden": "The selection process is built for outside candidates: the criteria are the presentation and interview, not performance on the floor, internal people are cut at the presentation stage, and they have no opportunity to build these skills.",
+   "kok_neden_kelimeler": [
+    "presentation",
+    "performance on the floor",
+    "interview",
+    "opportunit",
+    "skill"
+   ]
+  }
+ ]
+}

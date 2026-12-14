@@ -1,0 +1,174 @@
+{
+ "tavir": "Careful and worried; says \"the room temperatures are normal\". Gives details to someone who asks about the product's journey.",
+ "yaniltici_ipuclari": [
+  "The loggers measure wrongly.",
+  "Hauliers switch off the cooling."
+ ],
+ "ideal_sorular": [
+  "What happens after a product leaves the cold room until it reaches the truck?",
+  "At what times and in which shipments do breaches happen most?",
+  "What changed in the cold chain flow in the last three months?",
+  "What is done after a logger raises an alert?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Waiting on the dock: cold products on an open dock",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "After a product leaves the room, it's gathered and waits on the warm dock until the truck arrives; the wait sometimes reaches an hour.",
+     "acilma_kosulu": "If asked about the product's journey from room to truck",
+     "ipucu_kelimeler": [
+      "leaves the cold room",
+      "dock",
+      "until the truck"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Breaches happen mostly in the afternoon and on hot days, in shipments where the truck is late.",
+     "acilma_kosulu": "If asked where breaches are concentrated",
+     "ipucu_kelimeler": [
+      "breaches",
+      "afternoon",
+      "hot day"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Three months ago the refrigerated dock set aside for cold products was given to normal shipping.",
+     "acilma_kosulu": "If asked what changed in the cold chain flow",
+     "ipucu_kelimeler": [
+      "last three months",
+      "refrigerated dock",
+      "normal shipping"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "When an alert comes, the product is quarantined.",
+     "acilma_kosulu": "If asked what is done after an alert",
+     "ipucu_kelimeler": [
+      "alert",
+      "quarantine"
+     ]
+    }
+   ],
+   "kok_neden": "The breaches happen on the dock: the refrigerated dock set aside for cold products was given to normal shipping, products wait for the truck on the warm dock after leaving the room, and breaches occur on hot afternoons when the truck is late.",
+   "kok_neden_kelimeler": [
+    "dock",
+    "refrigerat",
+    "wait",
+    "truck",
+    "hot"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "The picking method: cold products are picked together with ambient products",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Three months ago cold and ambient products started being picked together in the same order; the cold product stays on the trolley until the order is complete.",
+     "acilma_kosulu": "If asked what changed in the cold chain flow",
+     "ipucu_kelimeler": [
+      "last three months",
+      "picked together",
+      "trolley"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The cold product is taken from the room and travels for half an hour through the aisles where ambient products are picked.",
+     "acilma_kosulu": "If asked about the product's journey from room to truck",
+     "ipucu_kelimeler": [
+      "leaves the cold room",
+      "half an hour",
+      "aisle"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Breaches are mostly in mixed (cold + ambient) orders; shipments with only cold products have no breaches.",
+     "acilma_kosulu": "If asked where breaches are concentrated",
+     "ipucu_kelimeler": [
+      "breaches",
+      "mixed order",
+      "only cold"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "When an alert comes, the customer is informed.",
+     "acilma_kosulu": "If asked what is done after an alert",
+     "ipucu_kelimeler": [
+      "alert",
+      "inform"
+     ]
+    }
+   ],
+   "kok_neden": "The breaches come from the picking method: cold and ambient products started being picked together in the same order, cold products ride on a trolley through ambient aisles for half an hour, and breaches only occur in mixed orders.",
+   "kok_neden_kelimeler": [
+    "picked together",
+    "mixed",
+    "ambient",
+    "trolley",
+    "half an hour"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Logger settings and false alerts: the threshold changed",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Three months ago they switched to new-model loggers; the alert threshold comes set to 6 °C instead of 8 °C as on the old device.",
+     "acilma_kosulu": "If asked what changed in the cold chain flow",
+     "ipucu_kelimeler": [
+      "last three months",
+      "new model",
+      "threshold"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Most breaches are short deviations between 6 and 8 °C; the old devices didn't count these as alerts.",
+     "acilma_kosulu": "If asked where breaches are concentrated",
+     "ipucu_kelimeler": [
+      "breaches",
+      "6-8",
+      "short deviation"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "When an alert comes, the product is rejected or destroyed entirely; the length of the deviation and the product's tolerance aren't considered.",
+     "acilma_kosulu": "If asked what is done after an alert",
+     "ipucu_kelimeler": [
+      "alert",
+      "destroy",
+      "length"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "When the product leaves the room, it's loaded straight onto a refrigerated truck.",
+     "acilma_kosulu": "If asked about the product's journey from room to truck",
+     "ipucu_kelimeler": [
+      "leaves the cold room",
+      "straight"
+     ]
+    }
+   ],
+   "kok_neden": "Most breaches aren't real but come from the settings: the new loggers came with a 6 °C alert threshold, short deviations the old devices didn't count now appear as breaches, and when an alert comes the product is rejected without considering duration.",
+   "kok_neden_kelimeler": [
+    "threshold",
+    "logger",
+    "setting",
+    "short deviation",
+    "new model"
+   ]
+  }
+ ]
+}

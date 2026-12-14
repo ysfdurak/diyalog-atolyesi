@@ -1,0 +1,174 @@
+{
+ "tavir": "Diligent but tired; says \"updating the board is a separate job\". Explains to someone who is genuinely curious.",
+ "yaniltici_ipuclari": [
+  "The team leaders are lazy.",
+  "The boards are unnecessary."
+ ],
+ "ideal_sorular": [
+  "How long does it take to update the board every day, and how is it done?",
+  "Who uses the information on the board afterwards, and for what?",
+  "What happens to a problem written on the board afterwards?",
+  "What was discussed with the team leaders when the boards were set up?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Double work: the same data goes into the system and onto the board",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The figures on the board are read from the system and written by hand every day; it takes half an hour, and the same figures are already in the system.",
+     "acilma_kosulu": "If asked about the effort of updating the board",
+     "ipucu_kelimeler": [
+      "update the board",
+      "by hand",
+      "already in the system"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Nobody uses the figures on the board; managers see the same data on their own screens.",
+     "acilma_kosulu": "If asked how the board is used",
+     "ipucu_kelimeler": [
+      "information on the board",
+      "own screens",
+      "nobody uses"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The board design came from head office; team leaders weren't asked what information would be useful to them.",
+     "acilma_kosulu": "If asked how the boards were set up",
+     "ipucu_kelimeler": [
+      "set up",
+      "head office",
+      "weren't asked"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Problems on the board are discussed in the weekly meeting.",
+     "acilma_kosulu": "If asked how problems on the board are followed up",
+     "ipucu_kelimeler": [
+      "written on the board",
+      "weekly meeting"
+     ]
+    }
+   ],
+   "kok_neden": "The boards aren't updated because it's double work and nobody uses them: the figures are copied by hand from the system every day, managers see the same data on their own screens, and the board design came from head office without asking team leaders.",
+   "kok_neden_kelimeler": [
+    "double work",
+    "by hand",
+    "nobody uses",
+    "weren't asked",
+    "system"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Problems don't get solved: the board turned into a complaint list",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Most problems written on the board have sat unsolved for months; most are outside the team leader's authority.",
+     "acilma_kosulu": "If asked how problems on the board are followed up",
+     "ipucu_kelimeler": [
+      "written on the board",
+      "for months",
+      "outside",
+      "authority"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Managers never come to the board; nobody escalates the problems on it.",
+     "acilma_kosulu": "If asked how the board is used",
+     "ipucu_kelimeler": [
+      "information on the board",
+      "managers never come",
+      "escalat"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Updating it is quick, but rewriting the same problems every week feels pointless to the team.",
+     "acilma_kosulu": "If asked about the effort of updating the board",
+     "ipucu_kelimeler": [
+      "update the board",
+      "pointless",
+      "rewrit"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The boards were designed together with the team leaders.",
+     "acilma_kosulu": "If asked how the boards were set up",
+     "ipucu_kelimeler": [
+      "set up",
+      "designed together"
+     ]
+    }
+   ],
+   "kok_neden": "The boards aren't updated because the problems written on them don't get solved: most are outside the team leader's authority, managers never come to the board, and rewriting the same problems every week became pointless.",
+   "kok_neden_kelimeler": [
+    "not solved",
+    "authority",
+    "manager",
+    "escalat",
+    "pointless"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "No owner and no routine: there was support at first, then it disappeared",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "For the first two months after the boards were set up, the improvement team held a short meeting with the teams at the boards every morning; then these meetings stopped.",
+     "acilma_kosulu": "If asked how the boards were set up",
+     "ipucu_kelimeler": [
+      "set up",
+      "every morning",
+      "stopped"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Updating takes ten minutes, but it never became a daily routine; who updates it and when isn't defined.",
+     "acilma_kosulu": "If asked about the effort of updating the board",
+     "ipucu_kelimeler": [
+      "update the board",
+      "routine",
+      "not defined"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "It's unclear who uses the board; the boards lost their meaning along with the morning meetings.",
+     "acilma_kosulu": "If asked how the board is used",
+     "ipucu_kelimeler": [
+      "information on the board",
+      "lost their meaning"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Problems on the board are usually solved quickly.",
+     "acilma_kosulu": "If asked how problems on the board are followed up",
+     "ipucu_kelimeler": [
+      "written on the board",
+      "solved quickly"
+     ]
+    }
+   ],
+   "kok_neden": "The boards aren't updated because no routine was built: the morning board meetings the improvement team held for the first two months stopped, who updates the board and when was never defined, and the board never became part of the daily work.",
+   "kok_neden_kelimeler": [
+    "routine",
+    "morning meeting",
+    "stopped",
+    "defin",
+    "owner"
+   ]
+  }
+ ]
+}

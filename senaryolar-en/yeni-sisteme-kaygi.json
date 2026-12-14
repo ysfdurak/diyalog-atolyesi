@@ -1,0 +1,185 @@
+{
+ "tavir": "Cautious and quiet; answers formal questions with \"I don't know, you know best\". Opens up when asked for his opinion and invited to ask questions.",
+ "yaniltici_ipuclari": [
+  "Older employees resist technology.",
+  "He doesn't take the training seriously."
+ ],
+ "ideal_sorular": [
+  "What have you heard about the new system so far?",
+  "What will change most in your daily work?",
+  "In the switchover, what would you like to be able to choose yourself?",
+  "What would you like to ask me about this switchover?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Job security: a rumour about headcount",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "In the team people are saying the system will make six people redundant; nobody has said anything about headcount.",
+     "acilma_kosulu": "If asked what he has heard about the new system",
+     "ipucu_kelimeler": [
+      "heard",
+      "six people",
+      "redundant",
+      "headcount"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "When he asked a question he was told \"senior management decided\"; since then he's been reluctant to ask, and sees going to training as preparation for being laid off.",
+     "acilma_kosulu": "If asked what he would like to ask about the switchover",
+     "ipucu_kelimeler": [
+      "like to ask",
+      "senior management",
+      "reluctant"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "If the headcount plan and the fact that nobody will be laid off were explained in writing and face to face, he'd come to training.",
+     "acilma_kosulu": "If asked what he would like to choose himself in the switchover",
+     "ipucu_kelimeler": [
+      "choose",
+      "headcount plan",
+      "in writing",
+      "face to face"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Routes and scanning will change in his daily work; he thinks he can learn that.",
+     "acilma_kosulu": "If asked what will change in his daily work",
+     "ipucu_kelimeler": [
+      "will change",
+      "route",
+      "scanning"
+     ]
+    }
+   ],
+   "kok_neden": "The anxiety comes from job security: the rumour that the system will make six people redundant was never addressed, and a question got the answer \"senior management decided\"; if the headcount plan is explained openly and there's room to ask questions, he'll come to training.",
+   "kok_neden_kelimeler": [
+    "job security",
+    "headcount",
+    "rumour",
+    "not addressed",
+    "question"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "How he learns: fast group training",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "In the first training, voice commands were rushed through in a group of 20; the young ones adapted easily with headsets, he fell behind.",
+     "acilma_kosulu": "If asked what he has heard about the new system",
+     "ipucu_kelimeler": [
+      "heard",
+      "group",
+      "fast",
+      "headset"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "In the noisy area he won't always hear the voice command, and he's afraid of picking the wrong product and being embarrassed in front of everyone.",
+     "acilma_kosulu": "If asked what will change in his daily work",
+     "ipucu_kelimeler": [
+      "will change",
+      "noise",
+      "can't hear",
+      "embarrass"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "He wants to learn if there's an option to practise one-to-one at his own pace, with a partner or at a quiet time.",
+     "acilma_kosulu": "If asked what he would like to choose himself in the switchover",
+     "ipucu_kelimeler": [
+      "choose",
+      "own pace",
+      "one-to-one",
+      "partner"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "He didn't ask questions in the training because he didn't want to say \"I didn't understand\" in front of the group.",
+     "acilma_kosulu": "If asked what he would like to ask about the switchover",
+     "ipucu_kelimeler": [
+      "like to ask",
+      "didn't understand",
+      "group"
+     ]
+    }
+   ],
+   "kok_neden": "The anxiety comes from how he learns: he fell behind in a crowded, fast group training and is afraid of missing commands in the noise and being embarrassed; if offered practice at his own pace, one-to-one or with a partner, he'll learn.",
+   "kok_neden_kelimeler": [
+    "training",
+    "fast",
+    "group",
+    "one-to-one",
+    "own pace"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Loss of control: his experience loses its value",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "He heard the system will dictate the order in which products are picked; he thinks the ways he knows won't be used.",
+     "acilma_kosulu": "If asked what he has heard about the new system",
+     "ipucu_kelimeler": [
+      "heard",
+      "order",
+      "dictate",
+      "ways"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "He says the shortcuts he learned over 15 years, like the habit of putting heavy products at the bottom, will \"go in the bin\".",
+     "acilma_kosulu": "If asked what will change in his daily work",
+     "ipucu_kelimeler": [
+      "will change",
+      "15 years",
+      "shortcut",
+      "heavy"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "If he were in the pilot group that sets the route rules, or a key user, he'd champion the switchover himself.",
+     "acilma_kosulu": "If asked what he would like to choose himself in the switchover",
+     "ipucu_kelimeler": [
+      "choose",
+      "pilot",
+      "key user",
+      "rule"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "He says nobody has asked him how the system builds its route logic.",
+     "acilma_kosulu": "If asked what he would like to ask about the switchover",
+     "ipucu_kelimeler": [
+      "like to ask",
+      "route logic",
+      "asked"
+     ]
+    }
+   ],
+   "kok_neden": "The anxiety comes from loss of control: he thinks the system will dictate the picking order and his 15 years of floor knowledge (shortcuts, heavy items at the bottom) won't be used; a pilot or key user role contributing to the route rules would turn anxiety into ownership.",
+   "kok_neden_kelimeler": [
+    "control",
+    "experience",
+    "route",
+    "pilot",
+    "key user"
+   ]
+  }
+ ]
+}

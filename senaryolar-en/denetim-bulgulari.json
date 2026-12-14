@@ -1,0 +1,179 @@
+{
+ "tavir": "Orderly and rule-bound; says \"we close the forms, but I don't run the floor\". Speaks openly to someone who asks about the process.",
+ "yaniltici_ipuclari": [
+  "People on the floor don't follow the rules.",
+  "The auditors get hung up on details."
+ ],
+ "ideal_sorular": [
+  "What is done before a finding is marked as closed?",
+  "How is the root cause of the corrective action determined?",
+  "How long after closing did the repeat findings come back?",
+  "Who owns the finding on the floor?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "The paperwork closes, the floor doesn't change: closed with a photo and a stock root cause",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "A finding is closed with a single fix and a photo: the area in front of the cabinet is cleared once, a photo is taken, the form is closed.",
+     "acilma_kosulu": "If asked what is done before a finding is closed",
+     "ipucu_kelimeler": [
+      "marked as closed",
+      "before a finding",
+      "photo",
+      "form"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The root cause form has preset options; \"staff carelessness\" is chosen in most cases and the corrective action becomes \"staff were informed\".",
+     "acilma_kosulu": "If asked how the root cause is determined",
+     "ipucu_kelimeler": [
+      "root cause",
+      "carelessness",
+      "option",
+      "preset"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The findings came back two or three weeks after closing; the first follow-up audit is six months later.",
+     "acilma_kosulu": "If asked how long after closing the findings came back",
+     "ipucu_kelimeler": [
+      "came back",
+      "follow-up",
+      "weeks"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "On the form, the owner of the findings is shown as the quality team.",
+     "acilma_kosulu": "If asked who owns the finding on the floor",
+     "ipucu_kelimeler": [
+      "owns",
+      "owner",
+      "quality team"
+     ]
+    }
+   ],
+   "kok_neden": "The findings are closed on paper, not on the floor: the form is closed with a photo of a one-off fix, the root cause is filled with the stock \"carelessness\" option, and because the follow-up audit comes months later, the recurrence isn't seen.",
+   "kok_neden_kelimeler": [
+    "photo",
+    "form",
+    "careless",
+    "root cause",
+    "follow-up"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "A physical cause: temporary space runs out in busy weeks",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The front of the fire cabinet gets blocked again every busy week; the findings come back at the start of each season.",
+     "acilma_kosulu": "If asked how long after closing the findings came back",
+     "ipucu_kelimeler": [
+      "came back",
+      "season",
+      "busy"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The root cause review never looked at space capacity; in busy weeks temporary space runs out, so pallets are put in the aisles and in front of cabinets.",
+     "acilma_kosulu": "If asked how the root cause is determined",
+     "ipucu_kelimeler": [
+      "root cause",
+      "space",
+      "pallet"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Keeping the front of the cabinet clear has no owner on the floor; shifts leave it to each other, and whoever puts the pallet there has no other option.",
+     "acilma_kosulu": "If asked who owns the finding on the floor",
+     "ipucu_kelimeler": [
+      "owns",
+      "owner",
+      "shift"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "A photo is considered enough for closing.",
+     "acilma_kosulu": "If asked what is done before a finding is closed",
+     "ipucu_kelimeler": [
+      "marked as closed",
+      "before a finding",
+      "photo"
+     ]
+    }
+   ],
+   "kok_neden": "The findings come back because there isn't enough space: temporary space fills up in busy weeks, pallets are put in front of cabinets, and since the root cause review never looks at capacity, the fix is always \"clear it\".",
+   "kok_neden_kelimeler": [
+    "space",
+    "busy",
+    "pallet",
+    "capacity",
+    "temporary"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "The form can't be done: a 28-item forklift form with no time set aside",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The forklift check form has 28 items; filling it in at the start of the shift takes 10 minutes, but no time is set aside for it at shift handover.",
+     "acilma_kosulu": "If asked how the root cause is determined",
+     "ipucu_kelimeler": [
+      "root cause",
+      "items",
+      "time"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The finding was closed by reminding operators to fill in the form; nobody looked at the form itself.",
+     "acilma_kosulu": "If asked what is done before a finding is closed",
+     "ipucu_kelimeler": [
+      "marked as closed",
+      "before a finding",
+      "remind"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Operators fill in the form, but quality designed it; operators were never asked which items really matter.",
+     "acilma_kosulu": "If asked who owns the finding on the floor",
+     "ipucu_kelimeler": [
+      "owns",
+      "owner",
+      "operator",
+      "design"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "After closing, the forms were filled in for a few days, then left blank again.",
+     "acilma_kosulu": "If asked how long after closing the findings came back",
+     "ipucu_kelimeler": [
+      "came back",
+      "a few days"
+     ]
+    }
+   ],
+   "kok_neden": "The blank forms come from the form itself, not carelessness: the 28-item form needs 10 minutes per shift that were never set aside, it was designed without asking operators, and the finding was closed with just a reminder.",
+   "kok_neden_kelimeler": [
+    "form",
+    "item",
+    "time",
+    "operator",
+    "remind"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,172 @@
+{
+ "tavir": "Systematic and fed up; says \"I announced it to everyone\". Speaks openly to someone who asks how the training is delivered.",
+ "yaniltici_ipuclari": [
+  "Employees don't care about training.",
+  "Supervisors don't release employees."
+ ],
+ "ideal_sorular": [
+  "Where, when and how is the training delivered?",
+  "How do employees find out about the training?",
+  "What's the difference between those who complete the training and those who don't?",
+  "Is training time deducted from working hours, and how is it planned?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Access: training is on computers, and there are no computers in the warehouse",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The training is online; it opens from a company computer, or from a phone with a company account.",
+     "acilma_kosulu": "If asked how the training is delivered",
+     "ipucu_kelimeler": [
+      "training delivered",
+      "online",
+      "company account"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Most of those who completed it are supervisors working near the office; pickers have no company account or computer access.",
+     "acilma_kosulu": "If asked about the difference among those who complete it",
+     "ipucu_kelimeler": [
+      "complete",
+      "near the office",
+      "no access"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The announcement goes by company email; most employees don't have email.",
+     "acilma_kosulu": "If asked how it's announced",
+     "ipucu_kelimeler": [
+      "find out",
+      "don't have email"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Training time counts as working time.",
+     "acilma_kosulu": "If asked how training time is planned",
+     "ipucu_kelimeler": [
+      "working hours",
+      "counts as working time"
+     ]
+    }
+   ],
+   "kok_neden": "The training isn't completed because employees can't reach it: it's only online courses opened with a company account, announcements come by email, and pickers have neither email nor computer access.",
+   "kok_neden_kelimeler": [
+    "access",
+    "email",
+    "computer",
+    "online",
+    "can't reach"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "No time was set aside: training was expected outside working hours",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Training time doesn't count as working time and isn't in the shift plan; employees are expected to do it on breaks or at home.",
+     "acilma_kosulu": "If asked how training time is planned",
+     "ipucu_kelimeler": [
+      "working hours",
+      "break",
+      "at home"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Those who completed it are in teams whose supervisor set aside half an hour during the shift.",
+     "acilma_kosulu": "If asked about the difference among those who complete it",
+     "ipucu_kelimeler": [
+      "complete",
+      "half an hour"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The training modules total four hours; they have to be finished in one sitting, and if left halfway they start over.",
+     "acilma_kosulu": "If asked how the training is delivered",
+     "ipucu_kelimeler": [
+      "training delivered",
+      "four hours",
+      "start over"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Employees find out about the training through their supervisors.",
+     "acilma_kosulu": "If asked how it's announced",
+     "ipucu_kelimeler": [
+      "find out",
+      "through their supervisors"
+     ]
+    }
+   ],
+   "kok_neden": "The training isn't completed because no time was set aside: four hours of training has no place in the shift, it's expected to be finished on breaks or at home, it restarts if left halfway, and only teams whose supervisor makes time complete it.",
+   "kok_neden_kelimeler": [
+    "time",
+    "shift",
+    "working hours",
+    "start over",
+    "set aside"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "No follow-up: nobody knows who is missing",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The announcement is made once a year; there are no reminders afterwards.",
+     "acilma_kosulu": "If asked how it's announced",
+     "ipucu_kelimeler": [
+      "find out",
+      "once a year",
+      "reminder"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "There's no clear difference between completers and non-completers; supervisors don't get a list showing who in their team is missing.",
+     "acilma_kosulu": "If asked about the difference among those who complete it",
+     "ipucu_kelimeler": [
+      "complete",
+      "list",
+      "who is missing"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The training is short modules that can easily be opened during the shift, but completion is only checked at year end before the audit.",
+     "acilma_kosulu": "If asked how the training is delivered",
+     "ipucu_kelimeler": [
+      "training delivered",
+      "before the audit",
+      "short module"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Training time counts against working hours.",
+     "acilma_kosulu": "If asked how training time is planned",
+     "ipucu_kelimeler": [
+      "working hours",
+      "counts against"
+     ]
+    }
+   ],
+   "kok_neden": "The training isn't completed because it isn't followed up: the announcement goes out once a year, there are no reminders, supervisors don't see a list of who is missing, and completion is only checked before the audit.",
+   "kok_neden_kelimeler": [
+    "follow up",
+    "reminder",
+    "list",
+    "audit",
+    "supervisor"
+   ]
+  }
+ ]
+}

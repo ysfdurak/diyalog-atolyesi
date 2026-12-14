@@ -1,0 +1,179 @@
+{
+ "tavir": "Overwhelmed but knowledgeable; says \"stock numbers are updated late\". Speaks openly to someone who asks about the systems.",
+ "yaniltici_ipuclari": [
+  "The warehouse counts are wrong.",
+  "Customers buy very fast."
+ ],
+ "ideal_sorular": [
+  "How often is the stock information on the site updated from the warehouse?",
+  "What do the cancelled products have in common?",
+  "Which other channels sell the same stock?",
+  "When an order is cancelled, how is the customer told?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Delayed updates: stock is transferred once a day",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Stock information is transferred from the warehouse to the site once a night; items sold during the day aren't deducted until the next day.",
+     "acilma_kosulu": "If asked how often stock is updated",
+     "ipucu_kelimeler": [
+      "how often",
+      "updated",
+      "once a night",
+      "next day"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Most cancellations are on low-stock, fast-selling products; the last few units are sold more than once during the day.",
+     "acilma_kosulu": "If asked what cancelled products have in common",
+     "ipucu_kelimeler": [
+      "in common",
+      "cancelled products",
+      "low stock",
+      "last few"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The customer learns about the cancellation two days after ordering, from an automatic email.",
+     "acilma_kosulu": "If asked how the cancellation is communicated",
+     "ipucu_kelimeler": [
+      "how is the customer told",
+      "two days",
+      "automatic"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The stock is sold only on the site.",
+     "acilma_kosulu": "If asked which other channels sell the stock",
+     "ipucu_kelimeler": [
+      "other channels",
+      "only on the site"
+     ]
+    }
+   ],
+   "kok_neden": "The site sells products it doesn't have because stock is updated once a day: the last units sold during the day are deducted only the next night, low-stock fast sellers are sold more than once, and the customer learns of the cancellation two days later.",
+   "kok_neden_kelimeler": [
+    "once a day",
+    "updat",
+    "stock",
+    "last unit",
+    "delay"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Shared stock: stores and the marketplace sell the same stock",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The same warehouse stock is used for the site, two marketplaces and store orders; there's no reservation between channels.",
+     "acilma_kosulu": "If asked which other channels sell the stock",
+     "ipucu_kelimeler": [
+      "other channels",
+      "marketplace",
+      "reserv"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Most cancelled products are also shipped to stores; store orders are picked first.",
+     "acilma_kosulu": "If asked what cancelled products have in common",
+     "ipucu_kelimeler": [
+      "in common",
+      "cancelled products",
+      "to stores",
+      "picked first"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Stock is updated every hour, but each channel shows the whole stock as if it were its own.",
+     "acilma_kosulu": "If asked how often stock is updated",
+     "ipucu_kelimeler": [
+      "how often",
+      "updated",
+      "every hour",
+      "whole stock"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The cancellation is communicated to the customer by phone.",
+     "acilma_kosulu": "If asked how the cancellation is communicated",
+     "ipucu_kelimeler": [
+      "how is the customer told",
+      "phone"
+     ]
+    }
+   ],
+   "kok_neden": "The site sells products it doesn't have because stock is shared but not split: the site, marketplaces and stores sell the same stock at the same time, each channel shows the whole stock, and store orders take priority.",
+   "kok_neden_kelimeler": [
+    "channel",
+    "shared stock",
+    "reserv",
+    "store",
+    "marketplace"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "The physical stock is wrong: damaged and lost items show as in stock",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Most cancelled products are marked \"not found\" in the warehouse; they're in the system but not on the shelf.",
+     "acilma_kosulu": "If asked what cancelled products have in common",
+     "ipucu_kelimeler": [
+      "in common",
+      "cancelled products",
+      "not found",
+      "not on the shelf"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Stock is updated often, but deducting damaged and lost items in the warehouse waits for the monthly count.",
+     "acilma_kosulu": "If asked how often stock is updated",
+     "ipucu_kelimeler": [
+      "how often",
+      "updated",
+      "damaged",
+      "monthly count"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The stock is sold only on the site.",
+     "acilma_kosulu": "If asked which other channels sell the stock",
+     "ipucu_kelimeler": [
+      "other channels",
+      "only on the site"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The cancellation is communicated to the customer the same day.",
+     "acilma_kosulu": "If asked how the cancellation is communicated",
+     "ipucu_kelimeler": [
+      "how is the customer told",
+      "same day"
+     ]
+    }
+   ],
+   "kok_neden": "The site sells products it doesn't have because the warehouse stock doesn't reflect reality: damaged and lost items aren't deducted until the monthly count, the system shows items that aren't on the shelf as sellable, and the warehouse cancels them as \"not found\".",
+   "kok_neden_kelimeler": [
+    "damaged",
+    "lost",
+    "count",
+    "not on the shelf",
+    "not deducted"
+   ]
+  }
+ ]
+}

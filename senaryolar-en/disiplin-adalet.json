@@ -1,0 +1,186 @@
+{
+ "tavir": "Rule-bound and cautious; says \"we follow the procedure\". Speaks honestly to someone curious about the data.",
+ "yaniltici_ipuclari": [
+  "Employees don't follow the rules.",
+  "Everyone who gets a written warning objects."
+ ],
+ "ideal_sorular": [
+  "In which teams and by which supervisors are written warnings issued most?",
+  "Is the employee heard before a written warning is issued, and how?",
+  "What kinds of sanctions have been applied to different people for the same violation?",
+  "When and how are the rules explained to employees?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "It depends on the supervisor: half the warnings come from two supervisors",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "21 of the 34 written warnings come from the same two shift supervisors; other supervisors settle for a verbal warning in the same situations.",
+     "acilma_kosulu": "If asked about how the warnings are distributed",
+     "ipucu_kelimeler": [
+      "which supervisors",
+      "which teams",
+      "two shift supervisors",
+      "verbal warning"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "For the same lateness, one shift issues a written warning and another does nothing; there is no common scale of sanctions.",
+     "acilma_kosulu": "If asked about different sanctions for the same violation",
+     "ipucu_kelimeler": [
+      "same violation",
+      "lateness",
+      "late",
+      "no common",
+      "scale"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The employee is not heard before the warning is issued; the supervisor's report goes straight to HR.",
+     "acilma_kosulu": "If asked whether the employee is heard",
+     "ipucu_kelimeler": [
+      "is the employee heard",
+      "heard",
+      "listened",
+      "straight to hr"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The rules are given in writing at onboarding.",
+     "acilma_kosulu": "If asked how the rules are explained",
+     "ipucu_kelimeler": [
+      "rules explained",
+      "explain the rules",
+      "onboarding"
+     ]
+    }
+   ],
+   "kok_neden": "The process is seen as unfair because it depends on the supervisor: most warnings come from two supervisors, the same violation gets a written warning on one shift and nothing on another, and the employee is not heard before the warning.",
+   "kok_neden_kelimeler": [
+    "supervisor",
+    "inconsistent",
+    "same violation",
+    "not heard",
+    "scale"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "The right to defend is only on paper: nobody is heard in person",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The employee is given a defence form, but there is no hearing in person; employees with weak literacy leave the form blank.",
+     "acilma_kosulu": "If asked whether the employee is heard",
+     "ipucu_kelimeler": [
+      "is the employee heard",
+      "heard",
+      "listened",
+      "defence form",
+      "literacy"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The warnings are evenly spread across teams.",
+     "acilma_kosulu": "If asked about how the warnings are distributed",
+     "ipucu_kelimeler": [
+      "which supervisors",
+      "which teams",
+      "evenly"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "A blank defence is treated as \"accepted\" and a sanction is applied; those who write a defence get lighter sanctions.",
+     "acilma_kosulu": "If asked about different sanctions for the same violation",
+     "ipucu_kelimeler": [
+      "same violation",
+      "blank",
+      "accepted"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The rules are posted on the noticeboard.",
+     "acilma_kosulu": "If asked how the rules are explained",
+     "ipucu_kelimeler": [
+      "rules explained",
+      "explain the rules",
+      "noticeboard"
+     ]
+    }
+   ],
+   "kok_neden": "The process is seen as unfair because the right to defend exists only on paper: employees aren't heard in person, those with weak literacy leave the defence form blank, and a blank defence counts as acceptance and gets a heavier sanction.",
+   "kok_neden_kelimeler": [
+    "defence",
+    "heard",
+    "form",
+    "blank",
+    "accept"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Nobody knows the rules: changes are enforced without being announced",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Employees sign the rules once at onboarding; in the last year the break, phone and personal belongings rules changed, and the changes were only emailed to supervisors.",
+     "acilma_kosulu": "If asked how the rules are explained",
+     "ipucu_kelimeler": [
+      "rules explained",
+      "explain the rules",
+      "sign",
+      "changes"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Most warnings are for the new rules: phone use and break length; employees learned that the rule had changed by getting a warning.",
+     "acilma_kosulu": "If asked about different sanctions for the same violation",
+     "ipucu_kelimeler": [
+      "same violation",
+      "phone",
+      "learned",
+      "by getting a warning"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The employee is heard; most defences say \"I didn't know the rule\".",
+     "acilma_kosulu": "If asked whether the employee is heard",
+     "ipucu_kelimeler": [
+      "is the employee heard",
+      "heard",
+      "listened",
+      "didn't know"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The warnings are evenly spread across teams.",
+     "acilma_kosulu": "If asked about how the warnings are distributed",
+     "ipucu_kelimeler": [
+      "which supervisors",
+      "which teams",
+      "evenly"
+     ]
+    }
+   ],
+   "kok_neden": "The process is seen as unfair because rules are enforced before people know them: the break, phone and personal belongings rules changed but were only emailed to supervisors, and employees learned the rule had changed when they got a warning.",
+   "kok_neden_kelimeler": [
+    "rule",
+    "announc",
+    "didn't know",
+    "change",
+    "warning"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,200 @@
+{
+ "tavir": "Meticulous, speaks in numbers. Tenses up when the word \"loss\" comes up because her team is being viewed with suspicion. Gives details to someone curious about how the process works.",
+ "yaniltici_ipuclari": [
+  "The warehouse is big, it's not easy to track everything.",
+  "Maybe someone from outside is taking things, I can't tell."
+ ],
+ "ideal_sorular": [
+  "What changed in the process before the differences started to grow?",
+  "In which products and which zones do the differences show up most?",
+  "What steps does a product go through from entering the warehouse to being counted?",
+  "Where might the system record and what's on the shelf be diverging?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Not loss but a recording delay: returns are booked into the system late",
+   "gizli_bilgiler": [
+    {
+     "id": "iade-gecikme",
+     "bilgi": "Two months ago returns processing was given to a separate team; returned products are put on the shelf but booked into the system 3-4 days later.",
+     "acilma_kosulu": "If asked what changed in the process recently or how returns are processed",
+     "ipucu_kelimeler": [
+      "chang",
+      "return",
+      "before",
+      "what happened",
+      "new"
+     ]
+    },
+    {
+     "id": "fazla-yonunde",
+     "bilgi": "Most differences are on the surplus side: there's more product on the shelf than the system shows.",
+     "acilma_kosulu": "If asked about the direction of the differences (short or surplus), which products, or what kind of difference",
+     "ipucu_kelimeler": [
+      "which product",
+      "surplus",
+      "more",
+      "short",
+      "direction",
+      "what kind"
+     ]
+    },
+    {
+     "id": "sabah-sayimi",
+     "bilgi": "Counts are done in the morning; at that time the previous days' returns haven't been booked into the system yet.",
+     "acilma_kosulu": "If asked when and how counts are done, or where the difference between system and shelf arises",
+     "ipucu_kelimeler": [
+      "when",
+      "how are counts",
+      "time",
+      "diverg",
+      "system",
+      "record"
+     ]
+    },
+    {
+     "id": "terminal-yok",
+     "bilgi": "The returns team has no handheld terminals; they enter transactions in bulk on a desktop at the end of the day.",
+     "acilma_kosulu": "If asked how the returns team enters transactions or what tools they use",
+     "ipucu_kelimeler": [
+      "terminal",
+      "tool",
+      "how do they enter",
+      "equipment"
+     ]
+    }
+   ],
+   "kok_neden": "The difference comes from a recording delay, not loss: since returns moved to a separate team, products put on the shelf are booked into the system days later, and morning counts catch the products in between as differences.",
+   "kok_neden_kelimeler": [
+    "return",
+    "delay",
+    "record",
+    "booked",
+    "morning"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Not loss but location errors: aisles were rearranged without records",
+   "gizli_bilgiler": [
+    {
+     "id": "kayitsiz-tasima",
+     "bilgi": "At the season change two aisles were rearranged; hundreds of products were moved by hand to new locations without move transactions in the system.",
+     "acilma_kosulu": "If asked what changed in the process or layout recently",
+     "ipucu_kelimeler": [
+      "chang",
+      "rearrang",
+      "moved",
+      "new",
+      "before",
+      "what happened"
+     ]
+    },
+    {
+     "id": "iki-koridor",
+     "bilgi": "Most differences are in the two rearranged aisles; the same product shows short at one location and surplus at a nearby one.",
+     "acilma_kosulu": "If asked in which zone or products the differences are, or what kind they are",
+     "ipucu_kelimeler": [
+      "which zone",
+      "zone",
+      "aisle",
+      "which product",
+      "what kind"
+     ]
+    },
+    {
+     "id": "istisna-girilmiyor",
+     "bilgi": "When pickers can't find the product at the location the system shows, they take it from a nearby location; because entering an exception takes long, they press \"completed\" on the terminal.",
+     "acilma_kosulu": "If asked where the difference between system and shelf arises, how picking is done, or the steps a product goes through",
+     "ipucu_kelimeler": [
+      "diverg",
+      "system",
+      "record",
+      "picker",
+      "step"
+     ]
+    },
+    {
+     "id": "yetki-iki-kiside",
+     "bilgi": "Only two people have the authority to enter location moves in the system.",
+     "acilma_kosulu": "If asked who can enter move transactions or about permissions",
+     "ipucu_kelimeler": [
+      "authority",
+      "permission",
+      "who can"
+     ]
+    }
+   ],
+   "kok_neden": "The difference comes from location errors, not loss: when the aisles were rearranged, products were moved without move transactions in the system, and pickers not recording exceptions made the difference grow every day.",
+   "kok_neden_kelimeler": [
+    "location",
+    "moved",
+    "record",
+    "aisle",
+    "rearrang"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Not loss but a master data error: case quantity changed, the item card wasn't updated",
+   "gizli_bilgiler": [
+    {
+     "id": "koli-adedi",
+     "bilgi": "Two months ago a supplier reduced units per case from 12 to 10; the item card still says 12.",
+     "acilma_kosulu": "If asked what changed recently, about suppliers, or product information",
+     "ipucu_kelimeler": [
+      "chang",
+      "supplier",
+      "case",
+      "what happened",
+      "before",
+      "new"
+     ]
+    },
+    {
+     "id": "hep-eksik",
+     "bilgi": "Most differences are in that supplier's products and always on the short side.",
+     "acilma_kosulu": "If asked in which products or in which direction the differences are",
+     "ipucu_kelimeler": [
+      "which product",
+      "short",
+      "surplus",
+      "what kind",
+      "direction"
+     ]
+    },
+    {
+     "id": "mal-kabul",
+     "bilgi": "At receiving, cases are booked into stock without being opened, as number of cases times the quantity on the card; units aren't counted.",
+     "acilma_kosulu": "If asked how products enter the warehouse, how receiving is done, or the steps a product goes through",
+     "ipucu_kelimeler": [
+      "receiving",
+      "entering",
+      "step",
+      "receipt"
+     ]
+    },
+    {
+     "id": "irsaliye",
+     "bilgi": "The supplier's delivery note shows the new quantity, but nobody compares it with the quantity on the card.",
+     "acilma_kosulu": "If asked about documents, delivery notes or checks",
+     "ipucu_kelimeler": [
+      "delivery note",
+      "document",
+      "paperwork"
+     ]
+    }
+   ],
+   "kok_neden": "The difference comes from master data, not loss: the supplier reduced units per case, the item card wasn't updated, and since receiving books cases without opening them, using the card quantity, every incoming case inflates the stock.",
+   "kok_neden_kelimeler": [
+    "case",
+    "quantity",
+    "card",
+    "receiving",
+    "supplier",
+    "master data"
+   ]
+  }
+ ]
+}

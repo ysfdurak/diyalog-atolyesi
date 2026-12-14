@@ -1,0 +1,199 @@
+{
+ "tavir": "Believes she does her job well and is proud of hitting her targets. Bristles at any hint of \"carelessness\". Gives details to someone curious about how the work is done.",
+ "yaniltici_ipuclari": [
+  "Stores complain about everything these days.",
+  "Of course there's a bit of carelessness on busy days."
+ ],
+ "ideal_sorular": [
+  "What changed in the team or the targets before the complaints started to rise?",
+  "What steps does a case go through when it's prepared?",
+  "Do the wrongly shipped products have anything in common, and which products is it happening with?",
+  "At which step would an error normally have been caught?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Incentive conflicts with control: a speed bonus and a skipped barcode check",
+   "gizli_bilgiler": [
+    {
+     "id": "hiz-primi",
+     "bilgi": "Last month a speed bonus tied to cases per hour started; since then the team has focused on speed.",
+     "acilma_kosulu": "If asked what changed in the last month, about targets, the bonus, or what the team is assessed on",
+     "ipucu_kelimeler": [
+      "chang",
+      "target",
+      "bonus",
+      "assess",
+      "measur",
+      "what happened",
+      "new"
+     ]
+    },
+    {
+     "id": "kontrol-atlaniyor",
+     "bilgi": "The final barcode check before a case is closed is often skipped because it takes time; the system doesn't make this step mandatory.",
+     "acilma_kosulu": "If asked about the steps in preparing a case, how the check is done, or where errors should normally be caught",
+     "ipucu_kelimeler": [
+      "step",
+      "check",
+      "prepared",
+      "caught",
+      "process",
+      "case is closed",
+      "how is it done"
+     ]
+    },
+    {
+     "id": "benzer-urun",
+     "bilgi": "Most errors involve different colours and sizes of the same model, stored on adjacent shelves.",
+     "acilma_kosulu": "If asked which products the errors involve, where or what kind, or whether they have anything in common",
+     "ipucu_kelimeler": [
+      "which product",
+      "what kind",
+      "in common",
+      "where",
+      "example",
+      "similar",
+      "which error"
+     ]
+    },
+    {
+     "id": "kayit-yok",
+     "bilgi": "Errors aren't recorded by person or station; they only arrive as store complaints.",
+     "acilma_kosulu": "If asked how errors are tracked, recorded or about their data",
+     "ipucu_kelimeler": [
+      "track",
+      "record",
+      "data",
+      "report",
+      "who does"
+     ]
+    }
+   ],
+   "kok_neden": "The speed bonus rewarded skipping the final barcode check, which the system doesn't make mandatory; when similar products stored side by side get mixed up, the errors go out uncaught. The problem isn't carelessness but an incentive that conflicts with control.",
+   "kok_neden_kelimeler": [
+    "bonus",
+    "speed",
+    "check",
+    "barcode",
+    "similar",
+    "skip"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Right product, wrong store: the dispatch doors and a broken label printer",
+   "gizli_bilgiler": [
+    {
+     "id": "kapi-duzeni",
+     "bilgi": "A month ago the dispatch doors were rearranged; the doors for two stores with similar names ended up next to each other.",
+     "acilma_kosulu": "If asked what changed in the team, layout or targets before the complaints rose",
+     "ipucu_kelimeler": [
+      "chang",
+      "what happened",
+      "new",
+      "layout"
+     ]
+    },
+    {
+     "id": "yanlis-magaza",
+     "bilgi": "The case contents are prepared correctly; during loading the case is put on the wrong store's cage. The store reports another store's order as \"wrong product\".",
+     "acilma_kosulu": "If asked what the wrongly shipped products have in common, which products, or what kind of error",
+     "ipucu_kelimeler": [
+      "which product",
+      "in common",
+      "feature",
+      "what kind"
+     ]
+    },
+    {
+     "id": "etiket-yazici",
+     "bilgi": "The label printer has been broken for two weeks; store labels are handwritten and the label scan check can't be done at loading.",
+     "acilma_kosulu": "If asked about the steps a case goes through or at which step an error would be caught",
+     "ipucu_kelimeler": [
+      "step",
+      "caught",
+      "check",
+      "load"
+     ]
+    },
+    {
+     "id": "toplama-ayni",
+     "bilgi": "The picking error rate actually hasn't changed.",
+     "acilma_kosulu": "If asked about picking errors or records",
+     "ipucu_kelimeler": [
+      "picking",
+      "rate",
+      "data",
+      "record"
+     ]
+    }
+   ],
+   "kok_neden": "The product is picked correctly but goes to the wrong store: when the dispatch doors were rearranged, similarly named stores' doors ended up side by side, and because the label printer is broken, the scan check can't be done at loading.",
+   "kok_neden_kelimeler": [
+    "loading",
+    "door",
+    "label",
+    "store",
+    "scan"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Master data: old barcodes on new products, and the check confirms the error",
+   "gizli_bilgiler": [
+    {
+     "id": "barkod-tekrar",
+     "bilgi": "For the new season the supplier reused old barcodes on some products; the same barcode now points to a different product.",
+     "acilma_kosulu": "If asked what changed before the complaints rose",
+     "ipucu_kelimeler": [
+      "chang",
+      "new",
+      "what happened",
+      "season"
+     ]
+    },
+    {
+     "id": "yeni-sezon",
+     "bilgi": "All the errors are on products that came with the new season; there's no increase on older products.",
+     "acilma_kosulu": "If asked what the wrongly shipped products have in common or which products",
+     "ipucu_kelimeler": [
+      "which product",
+      "in common",
+      "feature",
+      "what kind"
+     ]
+    },
+    {
+     "id": "kontrol-geciyor",
+     "bilgi": "The final barcode check is done and passes, because the scanned barcode is still linked to the old item card in the system; the check takes the wrong product for the right one.",
+     "acilma_kosulu": "If asked about the steps a case goes through, the checks, or at which step an error would be caught",
+     "ipucu_kelimeler": [
+      "step",
+      "caught",
+      "check"
+     ]
+    },
+    {
+     "id": "toplu-yukleme",
+     "bilgi": "Item cards are bulk-loaded from the supplier list; nobody checks them.",
+     "acilma_kosulu": "If asked how item cards or master data are updated",
+     "ipucu_kelimeler": [
+      "card",
+      "load",
+      "master data",
+      "system"
+     ]
+    }
+   ],
+   "kok_neden": "The error comes from master data, not carelessness: the supplier reused old barcodes on new products, the item cards weren't updated, and since the barcode check takes the wrong product for the right one, the error isn't caught.",
+   "kok_neden_kelimeler": [
+    "barcode",
+    "master data",
+    "card",
+    "supplier",
+    "updat"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,180 @@
+{
+ "tavir": "Energetic but disappointed; says \"our stand was the best at the fair\". Honest with someone who asks about the planning.",
+ "yaniltici_ipuclari": [
+  "Trade fairs aren't what they used to be.",
+  "Visitors come for the giveaways."
+ ],
+ "ideal_sorular": [
+  "Who were the visitors to the stand, and how were they welcomed?",
+  "How were the details of the people you spoke to collected, and who were they passed to?",
+  "Which customers had meetings been arranged with before the fair?",
+  "What did the sales team do after the fair?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "No follow-up: the business cards stayed in a box",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The business cards of the people they spoke to were collected in a box; two weeks after the fair they were typed into Excel and sent to sales in a bulk email.",
+     "acilma_kosulu": "If asked how lead details were collected and passed on",
+     "ipucu_kelimeler": [
+      "how were the details",
+      "business card",
+      "two weeks"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The sales team called only 40 of the 600 people on the list; the list didn't say who was a hot or cold lead.",
+     "acilma_kosulu": "If asked about sales follow-up after the fair",
+     "ipucu_kelimeler": [
+      "after the fair",
+      "600",
+      "hot",
+      "called"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "A large share of the visitors really were buyers with decision-making power.",
+     "acilma_kosulu": "If asked about the visitor profile and how they were welcomed",
+     "ipucu_kelimeler": [
+      "who were the visitors",
+      "welcomed",
+      "decision",
+      "buyer"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Invitations were sent to a few customers before the fair.",
+     "acilma_kosulu": "If asked about meetings arranged beforehand",
+     "ipucu_kelimeler": [
+      "meeting",
+      "arranged",
+      "invitation"
+     ]
+    }
+   ],
+   "kok_neden": "The fair produced nothing because of a lack of follow-up: most visitors were real decision-makers, but the business cards sat in a box for two weeks, the list didn't say who wanted what, and the sales team called only 40 of 600 people.",
+   "kok_neden_kelimeler": [
+    "follow-up",
+    "business card",
+    "list",
+    "sales team",
+    "call"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "The wrong visitors: a crowd drawn to the stand but not buyers",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The stand was mostly visited by students and other companies' employees who came for the prize draw and free coffee.",
+     "acilma_kosulu": "If asked about the visitor profile and how they were welcomed",
+     "ipucu_kelimeler": [
+      "who were the visitors",
+      "welcomed",
+      "prize draw",
+      "student"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "No meetings were arranged with any customer before the fair; the big customers were in competitors' private meeting rooms.",
+     "acilma_kosulu": "If asked about meetings arranged beforehand",
+     "ipucu_kelimeler": [
+      "meeting",
+      "arranged",
+      "no meetings",
+      "meeting room"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Details were collected on a tablet and transferred to the CRM straight away; most were people with no purchasing authority.",
+     "acilma_kosulu": "If asked how lead details were collected and passed on",
+     "ipucu_kelimeler": [
+      "how were the details",
+      "tablet",
+      "no purchasing authority"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The sales team called the list within a week.",
+     "acilma_kosulu": "If asked about sales follow-up after the fair",
+     "ipucu_kelimeler": [
+      "after the fair",
+      "within a week"
+     ]
+    }
+   ],
+   "kok_neden": "The fair produced nothing because it drew the wrong visitors: the prize draw and refreshments attracted students and competitors' staff, no meetings were arranged with decision-makers in advance, and the big customers were in competitors' private meetings.",
+   "kok_neden_kelimeler": [
+    "visitor",
+    "meeting",
+    "decision-maker",
+    "prize draw",
+    "target"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "The wrong message: the stand told the brand story, not the product",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Visitors came, but the stand had only a brand film and decor; there was no area to try the products or talk about prices.",
+     "acilma_kosulu": "If asked about the visitor profile and how they were welcomed",
+     "ipucu_kelimeler": [
+      "who were the visitors",
+      "welcomed",
+      "brand film",
+      "try"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Throughout the fair the sales team gave the stand two people in rotation; visitors mostly talked to promoters hired by the agency.",
+     "acilma_kosulu": "If asked about sales follow-up after the fair",
+     "ipucu_kelimeler": [
+      "after the fair",
+      "promoter",
+      "two people"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Details were collected and passed on, but the conversations stayed shallow because visitors couldn't ask questions about the product.",
+     "acilma_kosulu": "If asked how lead details were collected and passed on",
+     "ipucu_kelimeler": [
+      "how were the details",
+      "shallow",
+      "couldn't ask"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Meetings with key customers had been arranged.",
+     "acilma_kosulu": "If asked about meetings arranged beforehand",
+     "ipucu_kelimeler": [
+      "meeting",
+      "arranged"
+     ]
+    }
+   ],
+   "kok_neden": "The fair produced nothing because of the wrong message: the stand was decor telling the brand story, with no area to try the product or talk prices, and since visitors spoke to the agency's promoters rather than salespeople, the conversations stayed shallow.",
+   "kok_neden_kelimeler": [
+    "message",
+    "product",
+    "promoter",
+    "salespeople",
+    "shallow"
+   ]
+  }
+ ]
+}

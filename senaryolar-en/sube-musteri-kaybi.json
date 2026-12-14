@@ -1,0 +1,174 @@
+{
+ "tavir": "Experienced and proud; says \"we can't keep up with competitors on interest rates\". Open with someone who asks about the customer experience.",
+ "yaniltici_ipuclari": [
+  "Competitors offer better interest rates.",
+  "Young people go to digital banks anyway."
+ ],
+ "ideal_sorular": [
+  "What do leaving customers say when they close their accounts?",
+  "What do the leaving customers have in common?",
+  "What changed at the branch over the past year?",
+  "What do customers come to the branch for most?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "The relationship manager changed: customers felt like strangers",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "A year ago the branch's three experienced customer advisers were moved to the regional office; they were replaced by new staff who change often.",
+     "acilma_kosulu": "If asked about changes at the branch",
+     "ipucu_kelimeler": [
+      "at the branch",
+      "regional office",
+      "change often"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Most of those leaving are customers over 50 and retirees who had worked with the same adviser for years.",
+     "acilma_kosulu": "If asked what leaving customers have in common",
+     "ipucu_kelimeler": [
+      "in common",
+      "retiree",
+      "same adviser"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Those closing their accounts say \"nobody knows me any more, I have to explain everything from scratch every time\"; some went to another bank where their former adviser moved.",
+     "acilma_kosulu": "If asked what leaving customers say",
+     "ipucu_kelimeler": [
+      "close their accounts",
+      "nobody knows me",
+      "former adviser"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Customers come mostly for bill payments and pension matters.",
+     "acilma_kosulu": "If asked why customers come to the branch",
+     "ipucu_kelimeler": [
+      "come to the branch for",
+      "bill"
+     ]
+    }
+   ],
+   "kok_neden": "Customers leave when the relationship breaks: the experienced advisers were moved to the regional office and replaced by frequently changing new staff; retirees who had worked with the same person for years felt like strangers and left.",
+   "kok_neden_kelimeler": [
+    "adviser",
+    "relationship",
+    "chang",
+    "retiree",
+    "knows me"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Waiting time: fewer staff, longer queues",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "A year ago the number of counters was cut from four to two, assuming a shift to digital channels.",
+     "acilma_kosulu": "If asked about changes at the branch",
+     "ipucu_kelimeler": [
+      "at the branch",
+      "four to two",
+      "counter"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Most customers come for things they can't do digitally: cash deposits, document approvals, power of attorney transactions.",
+     "acilma_kosulu": "If asked why customers come to the branch",
+     "ipucu_kelimeler": [
+      "come to the branch for",
+      "cash",
+      "power of attorney"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Those leaving say \"I wait 45 minutes every time I come\"; the average wait at the branch rose from 12 to 40 minutes.",
+     "acilma_kosulu": "If asked what leaving customers say",
+     "ipucu_kelimeler": [
+      "close their accounts",
+      "45 minutes",
+      "wait"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Those leaving are from different age groups.",
+     "acilma_kosulu": "If asked what leaving customers have in common",
+     "ipucu_kelimeler": [
+      "in common",
+      "different age"
+     ]
+    }
+   ],
+   "kok_neden": "Customers leave because of waiting: the number of counters was halved assuming a shift to digital, but customers keep coming for things they can't do digitally, and the waiting time more than tripled.",
+   "kok_neden_kelimeler": [
+    "wait",
+    "counter",
+    "queue",
+    "digital",
+    "staff"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "A fee change: an unannounced account maintenance fee",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "A year ago a monthly maintenance fee was introduced for low-balance accounts; customers were told only by a small note on their statement.",
+     "acilma_kosulu": "If asked about changes at the branch",
+     "ipucu_kelimeler": [
+      "at the branch",
+      "maintenance fee",
+      "statement"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Most of those leaving hold low-balance secondary accounts and have their salary paid into another bank.",
+     "acilma_kosulu": "If asked what leaving customers have in common",
+     "ipucu_kelimeler": [
+      "in common",
+      "low balance",
+      "secondary account"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Those closing their accounts say \"money was taken without me knowing\"; most complaints are fee refund requests.",
+     "acilma_kosulu": "If asked what leaving customers say",
+     "ipucu_kelimeler": [
+      "close their accounts",
+      "without me knowing",
+      "fee refund"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Customers come mostly for card transactions.",
+     "acilma_kosulu": "If asked why customers come to the branch",
+     "ipucu_kelimeler": [
+      "come to the branch for",
+      "card"
+     ]
+    }
+   ],
+   "kok_neden": "Customers leave because of an unannounced fee: a monthly fee was introduced for low-balance accounts and announced only in a small note on the statement; when customers see money \"taken without warning\", they close the account.",
+   "kok_neden_kelimeler": [
+    "fee",
+    "unannounced",
+    "announce",
+    "low balance",
+    "taken"
+   ]
+  }
+ ]
+}
