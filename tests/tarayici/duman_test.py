@@ -37,6 +37,22 @@ try:
         ok('raporda beş "Neden bu puan?" kutusu', pg.locator('details.dayanak').count() == 5)
         pg.locator('details.dayanak').nth(2).locator('summary').click()
         ok('yönlendirici soru dayanağı kullanıcının kendi sorusu', 'Ekip isteksiz mi çalışıyor?' in pg.locator('details.dayanak').nth(2).inner_text())
+        ok('ekip yönetimi dışı raporda yaklaşım notu yok', pg.locator('section.yaklasim').count() == 0)
+        # Ö-026: Ekip yönetimi senaryosunda "Çalışana yaklaşım" notu (puana girmez), dayandığı soru metniyle.
+        pg.goto(URL); pg.wait_for_timeout(1500)
+        kart = pg.locator('article.kart', has_text='Yeni sistem gelirken deneyimli çalışan neden kaygılı?')
+        while not kart.is_visible() and pg.locator('#daha-fazla').is_visible():
+            pg.locator('#daha-fazla').click(); pg.wait_for_timeout(300)
+        kart.get_by_role('button', name='Başla').click()
+        pg.wait_for_timeout(1500)
+        for soru in ['Eğitimi bu hafta mı almak istersin yoksa gelecek hafta mı?', 'Bu geçişle ilgili bana neler sormak istersin?']:
+            pg.fill('#soru', soru); pg.locator('button[type=submit]').first.click(); pg.wait_for_timeout(1500)
+        pg.get_by_role('button', name='Sorularım bitti').click(); pg.wait_for_timeout(500)
+        pg.fill('#tahmin', 'Kontrolü kaybetme kaygısı'); pg.locator('button[type=submit]').first.click(); pg.wait_for_timeout(2500)
+        y = pg.locator('section.yaklasim')
+        ok('ekip yönetimi raporunda yaklaşım notu ve "Puana girmez" etiketi', y.count() == 1 and 'Puana girmez' in y.inner_text())
+        ok('yaklaşım notu kullanıcının sorusunu gösterir', 'bana neler sormak istersin' in (y.inner_text() if y.count() else ''))
+        ok('rapor yine beş boyutlu', pg.locator('details.dayanak').count() == 5)
         pg.goto(URL + 'gizlilik.html'); pg.wait_for_timeout(500)
         ok('gizlilik sayfası açılıyor', 'Gizlilik ve veri' in pg.locator('h1').inner_text())
         ok('sayfa hatası yok', not hatalar)

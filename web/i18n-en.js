@@ -202,5 +202,16 @@ window.I18N_EN = {
  "İşe yarayan soru kalıpları": "Question patterns that work",
  "Şu an çok fazla açık oturum var. Birkaç dakika sonra tekrar dene.": "There are too many open sessions right now. Try again in a few minutes.",
  "Şöyle sorabilirdin:": "You could have asked:",
- "← Senaryolar": "← Scenarios"
+ "← Senaryolar": "← Scenarios",
+ "Gerekçe verme": "Giving reasons",
+ "Örnek: \"Vardiya planını değiştirmeyi düşünüyoruz çünkü kampanya haftası yaklaşıyor; bu senin işini nasıl etkiler?\"": "Example: \"We are thinking of changing the shift plan because campaign week is coming; how would that affect your work?\"",
+ "Soru sormaya davet": "Inviting questions",
+ "Örnek: \"Bu konuda bana neler sormak istersin?\"": "Example: \"What would you like to ask me about this?\"",
+ "Seçenek sunma": "Offering choices",
+ "Örnek: \"Eğitime bu hafta mı başlamak istersin, yoksa gelecek hafta mı?\"": "Example: \"Would you like to start the training this week, or next week?\"",
+ "Çalışana yaklaşım": "Approach to the employee",
+ "Puana girmez": "Not scored",
+ "Çalışanın direnci; kararın gerekçesini anlattığında, onu soru sormaya davet ettiğinde ve ona seçenek sunduğunda azalır. Soruların bu üç davranışa göre tarandı.": "An employee's resistance drops when you explain the reason for a decision, invite them to ask questions and offer them choices. Your questions were checked for these three behaviours.",
+ "{0} sorudan {1} tanesinde": "in {1} of {0} questions",
+ "Bu not soru metnindeki kalıplardan çıkarılır; yaklaşık bir hatırlatmadır, ölçüm değildir.": "This note comes from patterns in the question text; it is a rough reminder, not a measurement."
 };
