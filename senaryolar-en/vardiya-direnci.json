@@ -1,0 +1,174 @@
+{
+ "tavir": "Determined but respectful; says \"the team doesn't want this\". Gives details when he feels taken seriously.",
+ "yaniltici_ipuclari": [
+  "People resist change.",
+  "The team is attached to its comfort."
+ ],
+ "ideal_sorular": [
+  "How will the new pattern change an employee's week?",
+  "How was the decision announced to the team?",
+  "What are the people collecting signatures most worried about?",
+  "Under what conditions would this pattern be acceptable?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Loss of income: overtime and shift allowance disappear",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "In the new pattern overtime almost disappears and the night shift allowance drops; employees' monthly income falls by 12% on average.",
+     "acilma_kosulu": "If asked how the new pattern will change the week",
+     "ipucu_kelimeler": [
+      "change an employee's week",
+      "overtime",
+      "12%"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The biggest worry is loss of income; most of the team have built overtime into their budget as regular income.",
+     "acilma_kosulu": "If asked what the biggest worry is",
+     "ipucu_kelimeler": [
+      "most worried",
+      "loss of income",
+      "budget"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "If there were a shift allowance making up the loss of income, most would accept the new pattern.",
+     "acilma_kosulu": "If asked under what conditions the pattern would be acceptable",
+     "ipucu_kelimeler": [
+      "acceptable",
+      "shift allowance",
+      "make up"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The decision was announced in a meeting.",
+     "acilma_kosulu": "If asked how the decision was announced",
+     "ipucu_kelimeler": [
+      "how was the decision announced",
+      "in a meeting"
+     ]
+    }
+   ],
+   "kok_neden": "The resistance comes from loss of income: in the new pattern overtime and the night allowance drop, monthly income falls 12% on average, and most of the team counted overtime as regular income; an allowance that makes up the loss would make it acceptable.",
+   "kok_neden_kelimeler": [
+    "income",
+    "overtime",
+    "allowance",
+    "loss",
+    "12%"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "The announcement: posted on the board without asking",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The decision was learned from a notice pinned on the board one morning; nobody was asked their opinion beforehand, and it starts in two weeks.",
+     "acilma_kosulu": "If asked how the decision was announced",
+     "ipucu_kelimeler": [
+      "how was the decision announced",
+      "board",
+      "two weeks"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The biggest worry is that the next decision will come the same way, without asking; the team wants a say.",
+     "acilma_kosulu": "If asked what the biggest worry is",
+     "ipucu_kelimeler": [
+      "most worried",
+      "a say",
+      "without asking"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "With a trial period and a working group where the team helps plan shifts, they wouldn't oppose the pattern.",
+     "acilma_kosulu": "If asked under what conditions the pattern would be acceptable",
+     "ipucu_kelimeler": [
+      "acceptable",
+      "trial period",
+      "working group"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The new pattern has little effect on income.",
+     "acilma_kosulu": "If asked how the new pattern will change the week",
+     "ipucu_kelimeler": [
+      "change an employee's week",
+      "effect on income"
+     ]
+    }
+   ],
+   "kok_neden": "The resistance isn't to the pattern but to the method: the decision was announced by a notice on the board without asking anyone, and it starts in two weeks; the team wants a say, and with a trial period and involvement they wouldn't oppose it.",
+   "kok_neden_kelimeler": [
+    "without asking",
+    "announce",
+    "a say",
+    "trial",
+    "involve"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Life routines: childcare and staff bus times",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "On a 12-hour shift, finishing time becomes 19:00; for employees who collect children from nursery at 18:00, that's impossible.",
+     "acilma_kosulu": "If asked how the new pattern will change the week",
+     "ipucu_kelimeler": [
+      "change an employee's week",
+      "nursery",
+      "19:00"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The worry is mostly childcare and the staff bus; bus times weren't changed for the new shift, and the evening bus still leaves at 18:00.",
+     "acilma_kosulu": "If asked what the biggest worry is",
+     "ipucu_kelimeler": [
+      "most worried",
+      "bus",
+      "childcare"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "An 8-hour option for parents, or the bus matching the new times, would make it acceptable.",
+     "acilma_kosulu": "If asked under what conditions the pattern would be acceptable",
+     "ipucu_kelimeler": [
+      "acceptable",
+      "option",
+      "new times"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The decision was explained in a meeting and questions were taken.",
+     "acilma_kosulu": "If asked how the decision was announced",
+     "ipucu_kelimeler": [
+      "how was the decision announced",
+      "questions were taken"
+     ]
+    }
+   ],
+   "kok_neden": "The resistance comes from life routines: on a 12-hour shift finishing time becomes 19:00, impossible for employees who collect children from nursery, and the evening bus still leaves at 18:00; without a parent option or bus changes, the switch will lose people.",
+   "kok_neden_kelimeler": [
+    "child",
+    "nursery",
+    "bus",
+    "19:00",
+    "routine"
+   ]
+  }
+ ]
+}

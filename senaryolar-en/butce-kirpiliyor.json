@@ -1,0 +1,185 @@
+{
+ "tavir": "A numbers person and polite; says \"everyone's request gets cut\". Speaks openly to someone who asks about the evaluation method.",
+ "yaniltici_ipuclari": [
+  "Finance doesn't understand operations.",
+  "The company is in savings mode."
+ ],
+ "ideal_sorular": [
+  "How are budget requests evaluated on the finance side?",
+  "How does our request differ from other departments' requests?",
+  "How much of last year's approved budget was actually spent?",
+  "In which meeting, and by whom, is the decision to cut made?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "No justification: the request is last year plus inflation",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Finance expects a justification and a return for every line; lines without a justification are cut first.",
+     "acilma_kosulu": "If asked how requests are evaluated",
+     "ipucu_kelimeler": [
+      "how are budget requests evaluated",
+      "evaluat",
+      "justif",
+      "return"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Our request is prepared by adding inflation to last year's budget; other departments submit requests justified job by job.",
+     "acilma_kosulu": "If asked how the request differs from others",
+     "ipucu_kelimeler": [
+      "other departments",
+      "differ",
+      "inflation",
+      "job by job"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The cut is made in the budget committee; nobody is in the meeting to defend the lines, only the written request is read.",
+     "acilma_kosulu": "If asked how the decision to cut is made",
+     "ipucu_kelimeler": [
+      "decision to cut",
+      "cut",
+      "committee",
+      "defend"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Last year's budget was largely spent.",
+     "acilma_kosulu": "If asked how much of last year's budget was spent",
+     "ipucu_kelimeler": [
+      "actually spent",
+      "spent",
+      "largely"
+     ]
+    }
+   ],
+   "kok_neden": "The request is cut because it has no justification: the warehouse budget is last year's figure plus inflation, finance expects a justification and return, and with nobody in the committee to defend the lines, the cut lands on this request first.",
+   "kok_neden_kelimeler": [
+    "justif",
+    "inflation",
+    "return",
+    "committee",
+    "defend"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Unspent budget: half of it was not used last year",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Only 55% of last year's approved budget was spent; some of the work could not be started during the year because of purchasing processes.",
+     "acilma_kosulu": "If asked how much of last year's budget was spent",
+     "ipucu_kelimeler": [
+      "actually spent",
+      "spent",
+      "55%",
+      "could not be started"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Finance automatically lowers next year's request according to the previous year's spending rate.",
+     "acilma_kosulu": "If asked how requests are evaluated",
+     "ipucu_kelimeler": [
+      "how are budget requests evaluated",
+      "evaluat",
+      "spending rate",
+      "automatic"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Other departments spend more than 90% of their budget within the year.",
+     "acilma_kosulu": "If asked how the request differs from others",
+     "ipucu_kelimeler": [
+      "other departments",
+      "differ",
+      "90%"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The decision to cut is made in the CFO's meeting.",
+     "acilma_kosulu": "If asked how the decision to cut is made",
+     "ipucu_kelimeler": [
+      "decision to cut",
+      "cut",
+      "cfo"
+     ]
+    }
+   ],
+   "kok_neden": "The request is cut because of past performance: only 55% of last year's approved budget was spent, and finance automatically lowers the next request by the spending rate; the money went unspent because work got stuck in purchasing.",
+   "kok_neden_kelimeler": [
+    "spent",
+    "55%",
+    "automatic",
+    "purchasing",
+    "rate"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "The risk is not explained: the cost of postponing is invisible",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Other departments answer \"what happens if this isn't done\" with numbers; our request doesn't state the cost of postponing.",
+     "acilma_kosulu": "If asked how the request differs from others",
+     "ipucu_kelimeler": [
+      "other departments",
+      "differ",
+      "isn't done",
+      "postpon"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Finance protects lines whose cost or risk grows if they are postponed; a line with no stated risk is treated as \"can be postponed\".",
+     "acilma_kosulu": "If asked how requests are evaluated",
+     "ipucu_kelimeler": [
+      "how are budget requests evaluated",
+      "evaluat",
+      "can be postponed",
+      "risk"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "In the committee, nobody ever mentioned that the roof repair postponed last year was done this year at twice the cost.",
+     "acilma_kosulu": "If asked how the decision to cut is made",
+     "ipucu_kelimeler": [
+      "decision to cut",
+      "cut",
+      "roof",
+      "twice"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Last year's budget was fully spent.",
+     "acilma_kosulu": "If asked how much of last year's budget was spent",
+     "ipucu_kelimeler": [
+      "actually spent",
+      "spent",
+      "fully"
+     ]
+    }
+   ],
+   "kok_neden": "The request is cut because the risk is not explained: finance protects lines that grow when postponed, the warehouse request doesn't state the cost of postponing, and the work that was postponed last year and then done at twice the cost was never shown to the committee.",
+   "kok_neden_kelimeler": [
+    "risk",
+    "postpon",
+    "cost",
+    "committee",
+    "twice"
+   ]
+  }
+ ]
+}

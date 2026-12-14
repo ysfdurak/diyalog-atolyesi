@@ -1,0 +1,172 @@
+{
+ "tavir": "Shaken and defensive; says \"the team wasn't there that weekend\". Honest with someone who asks about the timeline.",
+ "yaniltici_ipuclari": [
+  "Everything gets exaggerated on social media.",
+  "Competitors stirred it up."
+ ],
+ "ideal_sorular": [
+  "When was the first post noticed and when was the first reply given?",
+  "What did the first reply say?",
+  "What approvals are needed before replying to a post?",
+  "How was the complaining customer's problem resolved afterwards?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Noticed late: nobody monitors at the weekend",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The first post was made on Friday evening; there's no monitoring at weekends, and the first reply was given at noon on Monday.",
+     "acilma_kosulu": "If asked when it was noticed and when the first reply came",
+     "ipucu_kelimeler": [
+      "first reply given",
+      "friday evening",
+      "monday"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "A reply needs approval from legal and the marketing manager; the approvers aren't reachable at weekends.",
+     "acilma_kosulu": "If asked about approvals for replying",
+     "ipucu_kelimeler": [
+      "what approvals",
+      "legal and marketing",
+      "reachable"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The customer's problem was never really resolved; the product was only replaced after the crisis reached the news.",
+     "acilma_kosulu": "If asked how the customer's problem was resolved",
+     "ipucu_kelimeler": [
+      "resolved",
+      "replaced",
+      "reached the news"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The first reply was a polite apology.",
+     "acilma_kosulu": "If asked what the first reply said",
+     "ipucu_kelimeler": [
+      "first reply say",
+      "polite"
+     ]
+    }
+   ],
+   "kok_neden": "The crisis grew because it was noticed late: the post was made on Friday evening, there's no weekend monitoring, the legal and manager approval needed to reply couldn't be obtained at the weekend, and the first reply came three days later.",
+   "kok_neden_kelimeler": [
+    "weekend",
+    "late",
+    "monitor",
+    "approval",
+    "first reply"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "The first reply fanned the flames: boilerplate and defensive",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The post was noticed and answered within two hours.",
+     "acilma_kosulu": "If asked when it was noticed and when the first reply came",
+     "ipucu_kelimeler": [
+      "first reply given",
+      "within two hours"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The first reply was a boilerplate text: \"Our products comply with all quality standards, please send us a private message.\" A screenshot of this reply spread.",
+     "acilma_kosulu": "If asked what the first reply said",
+     "ipucu_kelimeler": [
+      "first reply say",
+      "boilerplate",
+      "screenshot"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The team can only reply with ready-made texts approved by legal; they have no authority to write their own sentences.",
+     "acilma_kosulu": "If asked about approvals for replying",
+     "ipucu_kelimeler": [
+      "what approvals",
+      "ready-made text",
+      "no authority"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The customer's product was eventually replaced.",
+     "acilma_kosulu": "If asked how the customer's problem was resolved",
+     "ipucu_kelimeler": [
+      "resolved",
+      "replaced"
+     ]
+    }
+   ],
+   "kok_neden": "The crisis grew because of the first reply: the post was noticed quickly, but the team can only reply with boilerplate texts approved by legal; the screenshot of the defensive \"complies with standards\" reply spread further than the original complaint.",
+   "kok_neden_kelimeler": [
+    "boilerplate",
+    "defensive",
+    "authority",
+    "ready-made",
+    "first reply"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "The problem wasn't solved: an apology, but no solution",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The customer sent their details by private message; the call centre gave them a one-week wait for a replacement, and the customer posted that too.",
+     "acilma_kosulu": "If asked how the customer's problem was resolved",
+     "ipucu_kelimeler": [
+      "resolved",
+      "call centre",
+      "one week"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The first reply was a sincere apology and a promise of a solution.",
+     "acilma_kosulu": "If asked what the first reply said",
+     "ipucu_kelimeler": [
+      "first reply say",
+      "sincere",
+      "promise"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The social media team has no authority to offer the customer a solution directly; they pass the case to the call centre, where it follows the standard process.",
+     "acilma_kosulu": "If asked about approvals for replying",
+     "ipucu_kelimeler": [
+      "what approvals",
+      "pass the case"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The post was noticed the same day.",
+     "acilma_kosulu": "If asked when it was noticed and when the first reply came",
+     "ipucu_kelimeler": [
+      "first reply given",
+      "same day"
+     ]
+    }
+   ],
+   "kok_neden": "The crisis grew because no solution came: the apology was quick and sincere, but the social media team has no authority to solve anything, the case fell into the call centre's standard process, the customer was given a one-week wait for a replacement and posted that too.",
+   "kok_neden_kelimeler": [
+    "solution",
+    "authority",
+    "call centre",
+    "process",
+    "apology"
+   ]
+  }
+ ]
+}

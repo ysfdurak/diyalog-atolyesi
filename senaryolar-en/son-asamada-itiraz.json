@@ -1,0 +1,174 @@
+{
+ "tavir": "Disappointed; says \"they threw a spanner in the works at the last minute\". Honest with someone who asks about the stakeholder process.",
+ "yaniltici_ipuclari": [
+  "Customer service resists change.",
+  "The director wants to take ownership of the project."
+ ],
+ "ideal_sorular": [
+  "Which departments were identified as stakeholders at the start of the project?",
+  "When and how did customer service get involved in the project?",
+  "What exactly is the director's objection?",
+  "How were interim approvals obtained during the project?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "The stakeholder map was incomplete: customer service was never on it",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "At the start of the project only the warehouse and IT were identified as stakeholders; the customer-facing side of the returns process wasn't considered.",
+     "acilma_kosulu": "If asked how stakeholders were identified",
+     "ipucu_kelimeler": [
+      "stakeholder",
+      "warehouse and it",
+      "customer-facing"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The director's objection is that in the new process refunds to customers are delayed by two days and the call centre will take on a complaint load.",
+     "acilma_kosulu": "If asked what the objection is",
+     "ipucu_kelimeler": [
+      "objection",
+      "refund",
+      "call centre"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Customer service first heard about the project from the invitation to the final approval meeting.",
+     "acilma_kosulu": "If asked how customer service got involved",
+     "ipucu_kelimeler": [
+      "involved",
+      "final approval",
+      "invitation"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Interim approvals were obtained from the warehouse manager and IT.",
+     "acilma_kosulu": "If asked how interim approvals were obtained",
+     "ipucu_kelimeler": [
+      "interim approval",
+      "warehouse manager and it"
+     ]
+    }
+   ],
+   "kok_neden": "The objection came late because the affected department was never counted as a stakeholder: the project ran with only the warehouse and IT, customer service learned of it from the final approval invitation, and the new process delays refunds and increases their workload.",
+   "kok_neden_kelimeler": [
+    "stakeholder",
+    "customer service",
+    "late",
+    "refund",
+    "involv"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Informed but no say: update emails",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Customer service received a monthly update email throughout the project; they weren't invited to design meetings.",
+     "acilma_kosulu": "If asked how customer service got involved",
+     "ipucu_kelimeler": [
+      "involved",
+      "update email",
+      "design meeting"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Only the project team signed the interim approvals; no approval was sought from customer service.",
+     "acilma_kosulu": "If asked how interim approvals were obtained",
+     "ipucu_kelimeler": [
+      "interim approval",
+      "sign",
+      "no approval was sought"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The director's objection is that her team has never seen the new screens and there's no training plan.",
+     "acilma_kosulu": "If asked what the objection is",
+     "ipucu_kelimeler": [
+      "objection",
+      "screens",
+      "training plan"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "At the start of the project all departments were written onto the stakeholder list.",
+     "acilma_kosulu": "If asked how stakeholders were identified",
+     "ipucu_kelimeler": [
+      "stakeholder",
+      "written onto the list"
+     ]
+    }
+   ],
+   "kok_neden": "The objection came at the final stage because customer service was informed but not involved: they only got a monthly email, didn't take part in design or interim approvals, and their team saw the new screens for the first time at the final stage.",
+   "kok_neden_kelimeler": [
+    "inform",
+    "involv",
+    "approval",
+    "say",
+    "email"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "The director changed: no handover to the new director",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Customer service was in the project from the start, but the former director left three months ago and the project wasn't explained to the new director.",
+     "acilma_kosulu": "If asked how customer service got involved",
+     "ipucu_kelimeler": [
+      "involved",
+      "former director",
+      "new director"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The new director's objection isn't to the project but to a decision the former director made: moving returns approval authority to the warehouse.",
+     "acilma_kosulu": "If asked what the objection is",
+     "ipucu_kelimeler": [
+      "objection",
+      "approval authority",
+      "former director"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Interim approvals weren't written; they were given verbally in meetings, so there's no decision record to show the new director.",
+     "acilma_kosulu": "If asked how interim approvals were obtained",
+     "ipucu_kelimeler": [
+      "interim approval",
+      "verbal",
+      "decision record"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The stakeholder list was kept broad at the start of the project.",
+     "acilma_kosulu": "If asked how stakeholders were identified",
+     "ipucu_kelimeler": [
+      "stakeholder",
+      "kept broad"
+     ]
+    }
+   ],
+   "kok_neden": "The objection comes from a change of stakeholder: customer service was in the project but their director changed, the project wasn't explained to the new director, and because the former director's decisions weren't written down, the new director doesn't accept them.",
+   "kok_neden_kelimeler": [
+    "director",
+    "explained",
+    "written",
+    "decision",
+    "handover"
+   ]
+  }
+ ]
+}

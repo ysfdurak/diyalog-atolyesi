@@ -1,0 +1,173 @@
+{
+ "tavir": "Rule-bound and anxious; says \"there's personal data, we have to be careful\". Speaks openly to someone curious about the process.",
+ "yaniltici_ipuclari": [
+  "Departments are impatient.",
+  "The rules are too strict."
+ ],
+ "ideal_sorular": [
+  "When an access request comes in, what steps does it go through?",
+  "What data do most requests ask to access?",
+  "Who makes the approval decision?",
+  "What do you know about informal sharing?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Every request goes through the same heavy process: no risk distinction",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Every request goes through legal, IT security and data owner approval in sequence, regardless of the type of data.",
+     "acilma_kosulu": "If asked about the steps of a request",
+     "ipucu_kelimeler": [
+      "access request comes in",
+      "legal",
+      "in sequence"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Most requests are for operational data with no personal data: stock, orders, productivity.",
+     "acilma_kosulu": "If asked what data is requested",
+     "ipucu_kelimeler": [
+      "what data",
+      "no personal data",
+      "operational data"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Legal approval is mandatory even for simple requests without personal data; legal reviews these requests in bulk once a month.",
+     "acilma_kosulu": "If asked who makes the approval decision",
+     "ipucu_kelimeler": [
+      "approval decision",
+      "once a month",
+      "in bulk"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Informal sharing has been seen in a few teams.",
+     "acilma_kosulu": "If asked about informal sharing",
+     "ipucu_kelimeler": [
+      "informal",
+      "a few teams"
+     ]
+    }
+   ],
+   "kok_neden": "Requests wait because there's no risk distinction: even simple requests for operational data with no personal data go through legal, IT security and data owner approval in sequence, and legal looks at them once a month.",
+   "kok_neden_kelimeler": [
+    "risk",
+    "distinction",
+    "personal data",
+    "legal",
+    "in sequence"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "The data owner is unclear: nobody knows who the request is waiting with",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The approval decision lies with the data owner, but for most tables no data owner has been defined, and requests wait while an owner is searched for.",
+     "acilma_kosulu": "If asked who makes the approval decision",
+     "ipucu_kelimeler": [
+      "approval decision",
+      "data owner",
+      "not defined"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Requests come into a shared email inbox; it isn't clear who will look at which request.",
+     "acilma_kosulu": "If asked about the steps of a request",
+     "ipucu_kelimeler": [
+      "access request comes in",
+      "shared inbox",
+      "who will look"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Because teams can't find out who the request is waiting with, they turn to informal routes.",
+     "acilma_kosulu": "If asked about informal sharing",
+     "ipucu_kelimeler": [
+      "informal",
+      "waiting with"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Requests are mostly for sales data.",
+     "acilma_kosulu": "If asked what data is requested",
+     "ipucu_kelimeler": [
+      "what data",
+      "sales data"
+     ]
+    }
+   ],
+   "kok_neden": "Requests wait because data ownership is unclear: most tables have no defined owner, requests sit in a shared inbox where nobody knows who will look at them, and requesters who can't find out the status turn to informal routes.",
+   "kok_neden_kelimeler": [
+    "owner",
+    "unclear",
+    "shared inbox",
+    "informal",
+    "defined"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Requests are incomplete: purpose and scope aren't written",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The request form only asks for the table name; it doesn't ask for what purpose, which fields or for how long access is needed.",
+     "acilma_kosulu": "If asked about the steps of a request",
+     "ipucu_kelimeler": [
+      "access request comes in",
+      "table name",
+      "purpose"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Approvers don't know the purpose, so they send requests back with extra questions; each round takes a week.",
+     "acilma_kosulu": "If asked who makes the approval decision",
+     "ipucu_kelimeler": [
+      "approval decision",
+      "send back",
+      "each round"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Most requests ask for the whole table; the real need is usually a few columns.",
+     "acilma_kosulu": "If asked what data is requested",
+     "ipucu_kelimeler": [
+      "what data",
+      "whole table",
+      "a few columns"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "A warning about informal sharing was published.",
+     "acilma_kosulu": "If asked about informal sharing",
+     "ipucu_kelimeler": [
+      "informal",
+      "warning"
+     ]
+    }
+   ],
+   "kok_neden": "Requests wait because they arrive incomplete: the form doesn't ask for purpose, fields or duration, requests unnecessarily ask for whole tables, and approvers send them back round after round to understand the purpose.",
+   "kok_neden_kelimeler": [
+    "purpose",
+    "form",
+    "send back",
+    "scope",
+    "incomplete"
+   ]
+  }
+ ]
+}

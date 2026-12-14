@@ -1,0 +1,187 @@
+{
+ "tavir": "Busy and honest; says \"this profile is in high demand on the market\". Speaks openly to someone who asks about the process.",
+ "yaniltici_ipuclari": [
+  "This profile doesn't exist on the market.",
+  "Candidates ask for too high a salary."
+ ],
+ "ideal_sorular": [
+  "How is the position described in the job ad and in interviews?",
+  "What did the candidates who dropped out say?",
+  "How many stages does the interview process have, and how long does it take?",
+  "Who will the person in this role report to, and what is the team like?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "The role asks for everything: five jobs in one person",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The ad asks one person for social media, ad management, content, graphic design and data analysis.",
+     "acilma_kosulu": "If asked how the position is described",
+     "ipucu_kelimeler": [
+      "position described",
+      "job ad",
+      "graphic design",
+      "data analysis"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The candidates who dropped out said \"this is five separate jobs loaded onto one person\".",
+     "acilma_kosulu": "If asked what the dropouts said",
+     "ipucu_kelimeler": [
+      "dropped out",
+      "candidates say",
+      "five separate jobs",
+      "one person"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The person in the role will be on their own; the rest of the team is sales support staff.",
+     "acilma_kosulu": "If asked about reporting line and team",
+     "ipucu_kelimeler": [
+      "report to",
+      "the team",
+      "on their own",
+      "sales support"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The process has three stages.",
+     "acilma_kosulu": "If asked how long the interview process is",
+     "ipucu_kelimeler": [
+      "how many stages",
+      "how long",
+      "three stages"
+     ]
+    }
+   ],
+   "kok_neden": "Experienced candidates don't come because the role isn't realistic: the ad asks one person for social media, ads, content, design and data analysis, the person will be alone in the team, and experienced candidates see that it is five separate jobs and drop out.",
+   "kok_neden_kelimeler": [
+    "role",
+    "one person",
+    "five",
+    "alone",
+    "realistic"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Long process: candidates accept another offer",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The interview process has five stages: HR, manager, case study, general manager and personality test; it takes seven weeks on average.",
+     "acilma_kosulu": "If asked how long the interview process is",
+     "ipucu_kelimeler": [
+      "how many stages",
+      "how long",
+      "five stages",
+      "seven weeks"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "All three candidates who dropped out said \"meanwhile I accepted another offer\".",
+     "acilma_kosulu": "If asked what the dropouts said",
+     "ipucu_kelimeler": [
+      "dropped out",
+      "candidates say",
+      "another offer"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The role is described clearly and reasonably in the ad.",
+     "acilma_kosulu": "If asked how the position is described",
+     "ipucu_kelimeler": [
+      "position described",
+      "job ad",
+      "clear",
+      "reasonabl"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The role reports directly to the marketing manager.",
+     "acilma_kosulu": "If asked about reporting line and team",
+     "ipucu_kelimeler": [
+      "report to",
+      "the team",
+      "directly"
+     ]
+    }
+   ],
+   "kok_neden": "Experienced candidates are lost because the process is too long: in a five-stage process lasting seven weeks, candidates with several offers accept someone else's.",
+   "kok_neden_kelimeler": [
+    "process",
+    "long",
+    "seven weeks",
+    "stage",
+    "offer"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "The offer lags behind: pay and flexibility below the market",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The dropouts said the pay is 25% below the market and there is no option to work remotely.",
+     "acilma_kosulu": "If asked what the dropouts said",
+     "ipucu_kelimeler": [
+      "dropped out",
+      "candidates say",
+      "25%",
+      "remote"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The role will be in a team that works in the office five days a week and is tightly bound to office hours.",
+     "acilma_kosulu": "If asked about reporting line and team",
+     "ipucu_kelimeler": [
+      "report to",
+      "the team",
+      "five days",
+      "office hours"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The ad doesn't state pay or working arrangements; candidates learn about them at the last stage.",
+     "acilma_kosulu": "If asked how the position is described",
+     "ipucu_kelimeler": [
+      "position described",
+      "job ad",
+      "pay",
+      "salary",
+      "last stage"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The interview process finishes in two weeks.",
+     "acilma_kosulu": "If asked how long the interview process is",
+     "ipucu_kelimeler": [
+      "how many stages",
+      "how long",
+      "two weeks"
+     ]
+    }
+   ],
+   "kok_neden": "Experienced candidates don't come because the offer lags behind the market: pay is a quarter below the market, there is no remote or flexible work, and candidates learn this at the last stage rather than in the ad, and then drop out.",
+   "kok_neden_kelimeler": [
+    "pay",
+    "salary",
+    "market",
+    "flexib",
+    "remote",
+    "last stage"
+   ]
+  }
+ ]
+}

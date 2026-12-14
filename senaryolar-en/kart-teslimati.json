@@ -1,0 +1,181 @@
+{
+ "tavir": "Knowledgeable and patient; says \"the courier delivers late\". Open with someone who asks about the process piece by piece.",
+ "yaniltici_ipuclari": [
+  "The courier company is slow.",
+  "The addresses are always wrong."
+ ],
+ "ideal_sorular": [
+  "Of the 14 days, how much is spent in printing and how much with the courier?",
+  "When and how are cards sent to the printing supplier?",
+  "What happens to cards that can't be delivered?",
+  "What do the cards that arrive late have in common?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Printing orders are batched: cards go to print once a week",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "To cut costs, card printing requests are sent to the printing supplier once a week in a batch file.",
+     "acilma_kosulu": "If asked how printing orders are sent",
+     "ipucu_kelimeler": [
+      "printing supplier",
+      "once a week",
+      "batch"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "About six of the 14 days go into waiting for the request to be sent to printing.",
+     "acilma_kosulu": "If asked how the time is split",
+     "ipucu_kelimeler": [
+      "how much",
+      "printing",
+      "six days",
+      "waiting"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Most late cards are ones approved early in the week; they wait until Friday.",
+     "acilma_kosulu": "If asked what late cards have in common",
+     "ipucu_kelimeler": [
+      "arrive late",
+      "in common",
+      "early in the week",
+      "friday"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Cards that can't be delivered are sent to the branch.",
+     "acilma_kosulu": "If asked about undeliverable cards",
+     "ipucu_kelimeler": [
+      "can't be delivered",
+      "branch"
+     ]
+    }
+   ],
+   "kok_neden": "Cards arrive late because of the printing schedule: requests are batched once a week to save costs, a card approved early in the week waits until Friday to go to print, and about six days are lost to this wait.",
+   "kok_neden_kelimeler": [
+    "printing",
+    "once a week",
+    "batch",
+    "wait",
+    "cost"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Can't be delivered: the courier makes one attempt",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The courier can only hand the card to the customer in person; if the customer isn't found on the single attempt, the card goes back to the distribution centre and from there to the branch.",
+     "acilma_kosulu": "If asked about undeliverable cards",
+     "ipucu_kelimeler": [
+      "can't be delivered",
+      "in person",
+      "one attempt",
+      "single attempt"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Most late cards belong to working customers who aren't home during the day.",
+     "acilma_kosulu": "If asked what late cards have in common",
+     "ipucu_kelimeler": [
+      "arrive late",
+      "in common",
+      "not home",
+      "working customer"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Printing takes two days; the courier makes the first attempt within three days; returned cards reach the branch a week later.",
+     "acilma_kosulu": "If asked how the time is split",
+     "ipucu_kelimeler": [
+      "how much",
+      "printing",
+      "returned",
+      "a week later"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Printing requests are sent every day.",
+     "acilma_kosulu": "If asked how printing orders are sent",
+     "ipucu_kelimeler": [
+      "printing supplier",
+      "every day"
+     ]
+    }
+   ],
+   "kok_neden": "Cards arrive late because of the delivery setup: the courier can only hand the card over in person on a single attempt, working customers who aren't home during the day are missed, and returned cards reach the branch a week later.",
+   "kok_neden_kelimeler": [
+    "deliver",
+    "one attempt",
+    "courier",
+    "home",
+    "return"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Old address data: cards go to the old address",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Most late cards belong to customers who have moved in the last few years; the card goes to the old address in the system.",
+     "acilma_kosulu": "If asked what late cards have in common",
+     "ipucu_kelimeler": [
+      "arrive late",
+      "in common",
+      "moved",
+      "old address"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The printing request is sent with the address from when the customer opened the account; address updates aren't passed to the card system.",
+     "acilma_kosulu": "If asked how printing orders are sent",
+     "ipucu_kelimeler": [
+      "printing supplier",
+      "address update",
+      "not passed"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Undeliverable cards are destroyed and reprinting starts when the customer calls; the clock starts again.",
+     "acilma_kosulu": "If asked about undeliverable cards",
+     "ipucu_kelimeler": [
+      "can't be delivered",
+      "destroyed",
+      "reprint"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Printing and courier times are close to target.",
+     "acilma_kosulu": "If asked how the time is split",
+     "ipucu_kelimeler": [
+      "how much",
+      "printing",
+      "close to target"
+     ]
+    }
+   ],
+   "kok_neden": "Cards arrive late because they go to the old address: address updates aren't passed to the card system, cards for customers who've moved go to the old address, undeliverable cards are destroyed, and when the customer calls the clock starts over.",
+   "kok_neden_kelimeler": [
+    "address",
+    "updat",
+    "old address",
+    "not passed",
+    "reprint"
+   ]
+  }
+ ]
+}

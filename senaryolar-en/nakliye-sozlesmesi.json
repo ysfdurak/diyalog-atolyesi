@@ -1,0 +1,180 @@
+{
+ "tavir": "Pragmatic and a bit fed up; says \"it looks good on paper, but...\". Gives concrete examples to someone who asks about how it works in practice.",
+ "yaniltici_ipuclari": [
+  "The haulier doesn't care about penalties.",
+  "Traffic gets worse every year."
+ ],
+ "ideal_sorular": [
+  "How is on-time delivery measured, and who keeps the data?",
+  "How is the penalty clause applied in practice?",
+  "What do the late deliveries have in common?",
+  "When and how is performance discussed with the haulier?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Measurement sits with the haulier: it reports its own data",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "On-time delivery is measured from the haulier's own monthly report; in the haulier's report the rate is 96%.",
+     "acilma_kosulu": "If asked how it is measured",
+     "ipucu_kelimeler": [
+      "who keeps the data",
+      "measured",
+      "own report",
+      "96%"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Penalties can only be applied based on a rate we measure ourselves, but we have no independent delivery data.",
+     "acilma_kosulu": "If asked how the penalty is applied",
+     "ipucu_kelimeler": [
+      "penalty clause",
+      "independent",
+      "delivery data"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Performance is discussed in a monthly meeting based on the haulier's report; customer complaints don't come to the meeting.",
+     "acilma_kosulu": "If asked how performance is discussed",
+     "ipucu_kelimeler": [
+      "performance",
+      "monthly meeting",
+      "customer complaint"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The late ones are on various routes.",
+     "acilma_kosulu": "If asked what late deliveries have in common",
+     "ipucu_kelimeler": [
+      "late deliveries",
+      "in common",
+      "various"
+     ]
+    }
+   ],
+   "kok_neden": "The contract doesn't work because measurement sits with the haulier: on-time delivery is measured from the haulier's own report, penalties can't be applied without independent delivery data, and customer complaints never reach the performance meeting.",
+   "kok_neden_kelimeler": [
+    "measure",
+    "independent",
+    "report",
+    "penalty",
+    "data"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "We are the source of the delay: trucks wait in the warehouse",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Most late deliveries are shipments where the truck left the warehouse two hours later than planned.",
+     "acilma_kosulu": "If asked what late deliveries have in common",
+     "ipucu_kelimeler": [
+      "late deliveries",
+      "in common",
+      "left late",
+      "two hours"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Under the contract, no penalty applies if the delay comes from the warehouse; for every delay the haulier shows the departure time as proof.",
+     "acilma_kosulu": "If asked how the penalty is applied",
+     "ipucu_kelimeler": [
+      "penalty clause",
+      "from the warehouse",
+      "proof"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Measurement is based on arrival time at the customer and is correct; to split the delay, departure time from the warehouse is recorded separately.",
+     "acilma_kosulu": "If asked how it is measured",
+     "ipucu_kelimeler": [
+      "who keeps the data",
+      "measured",
+      "arrival time",
+      "departure time"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Performance is discussed once a quarter.",
+     "acilma_kosulu": "If asked how performance is discussed",
+     "ipucu_kelimeler": [
+      "performance",
+      "quarter"
+     ]
+    }
+   ],
+   "kok_neden": "The contract doesn't work because the warehouse is the source of the delay: trucks leave the warehouse later than planned, the contract has no penalty for delays caused by the warehouse, and the haulier shows the departure time as proof every time.",
+   "kok_neden_kelimeler": [
+    "warehouse",
+    "late departure",
+    "source",
+    "penalty",
+    "departure time"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "The penalty isn't applied: so as not to damage the relationship",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "There's a penalty clause but it has never been applied; purchasing didn't want to apply penalties for fear of damaging the relationship and not finding trucks in peak season.",
+     "acilma_kosulu": "If asked how the penalty is applied",
+     "ipucu_kelimeler": [
+      "penalty clause",
+      "relationship",
+      "finding trucks"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Delays are discussed in performance meetings, but no actions or dates are written down.",
+     "acilma_kosulu": "If asked how performance is discussed",
+     "ipucu_kelimeler": [
+      "performance",
+      "action",
+      "no dates"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Most late deliveries are in busy periods and on long routes; the haulier puts its oldest trucks on these routes.",
+     "acilma_kosulu": "If asked what late deliveries have in common",
+     "ipucu_kelimeler": [
+      "late deliveries",
+      "in common",
+      "long route",
+      "old truck"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "On-time delivery is measured independently from the vehicle tracking system.",
+     "acilma_kosulu": "If asked how it is measured",
+     "ipucu_kelimeler": [
+      "who keeps the data",
+      "measured",
+      "vehicle tracking"
+     ]
+    }
+   ],
+   "kok_neden": "The contract doesn't work because the penalty is never applied: purchasing fears damaging the relationship and not finding trucks in busy periods, no actions are written in meetings, and the haulier keeps putting its oldest trucks on long routes.",
+   "kok_neden_kelimeler": [
+    "penalty",
+    "applied",
+    "relationship",
+    "action",
+    "old truck"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,177 @@
+{
+ "tavir": "Friendly and a bit worried; says \"I can't hold anyone accountable\". Speaks openly to someone curious about the process.",
+ "yaniltici_ipuclari": [
+  "Employees waste materials.",
+  "Prices went up."
+ ],
+ "ideal_sorular": [
+  "Who are materials issued to from the store, and how?",
+  "For which material and in which department did spending rise most?",
+  "What changed in the work before the increase started?",
+  "How is material used when a case or pallet is prepared?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "The order mix changed: e-commerce raised material per case",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Six months ago e-commerce orders were moved to this warehouse; small single-item orders increased.",
+     "acilma_kosulu": "If asked what changed in the work before the increase",
+     "ipucu_kelimeler": [
+      "before the increase",
+      "changed",
+      "e-commerce",
+      "small order"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Most of the increase is in packing tape and labels, in the packing department.",
+     "acilma_kosulu": "If asked where spending rose most",
+     "ipucu_kelimeler": [
+      "which material",
+      "packing tape",
+      "packing"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "A small case takes as much tape and labelling as a big case; material per item quadrupled.",
+     "acilma_kosulu": "If asked how material is used",
+     "ipucu_kelimeler": [
+      "material is used",
+      "per item",
+      "big case"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Materials are issued weekly to department leads.",
+     "acilma_kosulu": "If asked who materials are issued to and how",
+     "ipucu_kelimeler": [
+      "issued",
+      "weekly"
+     ]
+    }
+   ],
+   "kok_neden": "The increase comes from the order mix, not waste: e-commerce orders moved to this warehouse, small single-item cases increased, and since material per case stayed the same, material per item quadrupled.",
+   "kok_neden_kelimeler": [
+    "e-commerce",
+    "small",
+    "per case",
+    "per item",
+    "order mix"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Cheap materials backfired: more wraps, more tape",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Six months ago purchasing switched to cheaper stretch film and tape.",
+     "acilma_kosulu": "If asked what changed in the work before the increase",
+     "ipucu_kelimeler": [
+      "before the increase",
+      "changed",
+      "cheap",
+      "purchasing"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Because the new stretch film tears easily, pallets are wrapped four times instead of twice; because the new tape doesn't hold, cases are taped twice.",
+     "acilma_kosulu": "If asked how material is used",
+     "ipucu_kelimeler": [
+      "material is used",
+      "wrap",
+      "twice"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The increase is highest in stretch film, in the shipping department.",
+     "acilma_kosulu": "If asked where spending rose most",
+     "ipucu_kelimeler": [
+      "which material",
+      "stretch",
+      "shipping"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Materials are issued with a logbook and records are kept.",
+     "acilma_kosulu": "If asked who materials are issued to and how",
+     "ipucu_kelimeler": [
+      "issued",
+      "logbook"
+     ]
+    }
+   ],
+   "kok_neden": "Cheap materials backfired: purchasing switched to cheaper stretch film and tape, and because the new materials are weaker, wraps per pallet and tape per case doubled.",
+   "kok_neden_kelimeler": [
+    "cheap",
+    "weak",
+    "wrap",
+    "stretch",
+    "tape"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Uncontrolled issue: materials on an open shelf, no records",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Three months ago the consumables room was closed and materials were put on an open shelf in the corridor; whoever wants takes them, and no records are kept.",
+     "acilma_kosulu": "If asked who materials are issued to and how",
+     "ipucu_kelimeler": [
+      "issued",
+      "open shelf",
+      "record"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The change was made temporarily, as \"everyone take your own\", while the consumables lead was on leave, and it stayed that way.",
+     "acilma_kosulu": "If asked what changed in the work before the increase",
+     "ipucu_kelimeler": [
+      "before the increase",
+      "changed",
+      "leave",
+      "everyone"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The increase is across all materials and all departments; some material also leaves the warehouse.",
+     "acilma_kosulu": "If asked where spending rose most",
+     "ipucu_kelimeler": [
+      "which material",
+      "leaves the warehouse",
+      "all departments"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Cases are prepared to a standard instruction.",
+     "acilma_kosulu": "If asked how material is used",
+     "ipucu_kelimeler": [
+      "material is used",
+      "instruction"
+     ]
+    }
+   ],
+   "kok_neden": "The increase comes from uncontrolled issue: the consumables room was closed and materials put on an open shelf, no records are kept, a temporary change became permanent, and some material leaves the warehouse.",
+   "kok_neden_kelimeler": [
+    "open shelf",
+    "record",
+    "uncontrolled",
+    "leaves the warehouse",
+    "issue"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,185 @@
+{
+ "tavir": "Knows the metrics well; says \"agents are focused on closing calls quickly\". Open with someone who asks about the content of the calls.",
+ "yaniltici_ipuclari": [
+  "Customers don't understand.",
+  "Older customers call a lot."
+ ],
+ "ideal_sorular": [
+  "What topics do repeat callers call about most?",
+  "What is the customer told on the first call, and how is the call closed?",
+  "What transactions are agents authorised to do?",
+  "Which metrics are agents assessed on?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "No authority: the agent opens a ticket, the fix is in another unit",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Agents have no authority for card limits, fee refunds or disputes; for each of these they open a ticket to the back office.",
+     "acilma_kosulu": "If asked about agent authority",
+     "ipucu_kelimeler": [
+      "authoris",
+      "authority",
+      "allowed",
+      "back office",
+      "refund"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "On the first call the customer is told \"your request has been received, we will get back to you within 3-5 working days\"; the back office often doesn't get back.",
+     "acilma_kosulu": "If asked how the first call is closed",
+     "ipucu_kelimeler": [
+      "first call",
+      "3-5",
+      "get back",
+      "closed"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Most repeat callers call to ask \"what happened to my request\".",
+     "acilma_kosulu": "If asked about repeat call topics",
+     "ipucu_kelimeler": [
+      "what topics",
+      "repeat call",
+      "what happened to my request"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Agents are measured on call duration.",
+     "acilma_kosulu": "If asked about agent metrics",
+     "ipucu_kelimeler": [
+      "metric",
+      "measured",
+      "call duration"
+     ]
+    }
+   ],
+   "kok_neden": "Customers call again because there is no fix on the first call: agents have no authority for things like fee refunds and disputes, everything goes to the back office as a ticket, and the promised call-back often never happens.",
+   "kok_neden_kelimeler": [
+    "authority",
+    "ticket",
+    "back office",
+    "get back",
+    "fix"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Wrong metric: fast closing is rewarded",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Agents are measured and paid a bonus on average call duration; calls over 4 minutes lower their performance.",
+     "acilma_kosulu": "If asked about agent metrics",
+     "ipucu_kelimeler": [
+      "metric",
+      "measured",
+      "4 minutes",
+      "bonus"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Agents cut complex questions short by saying \"go to a branch\" or \"call again\".",
+     "acilma_kosulu": "If asked how the first call is closed",
+     "ipucu_kelimeler": [
+      "first call",
+      "go to a branch",
+      "call again",
+      "cut short"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Repeat callers' topics are complex transactions: loan restructuring, disputes, account closure.",
+     "acilma_kosulu": "If asked about repeat call topics",
+     "ipucu_kelimeler": [
+      "what topics",
+      "repeat call",
+      "restructur",
+      "dispute"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Agents are authorised for many transactions.",
+     "acilma_kosulu": "If asked about agent authority",
+     "ipucu_kelimeler": [
+      "authoris",
+      "authority",
+      "many transactions"
+     ]
+    }
+   ],
+   "kok_neden": "Customers call again because the metric rewards speed: agents earn a bonus on average call duration, complex questions are cut short with \"go to a branch\" or \"call again\", and first-call resolution is never measured.",
+   "kok_neden_kelimeler": [
+    "call duration",
+    "bonus",
+    "speed",
+    "first-call resolution",
+    "cut short"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Inconsistent information: every agent gives a different answer",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Most repeat callers call to check the answer they got on the first call: \"the previous agent told me something else\".",
+     "acilma_kosulu": "If asked about repeat call topics",
+     "ipucu_kelimeler": [
+      "what topics",
+      "repeat call",
+      "something else",
+      "check"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "On the first call agents explain product rules from memory, not from the information screen; the information screen has not been updated for three months.",
+     "acilma_kosulu": "If asked how the first call is closed",
+     "ipucu_kelimeler": [
+      "first call",
+      "information screen",
+      "from memory"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Authority is sufficient, but product and fee rules change often and the changes are sent to agents by email.",
+     "acilma_kosulu": "If asked about agent authority",
+     "ipucu_kelimeler": [
+      "authoris",
+      "authority",
+      "change often",
+      "email"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Agents are assessed on customer satisfaction.",
+     "acilma_kosulu": "If asked about agent metrics",
+     "ipucu_kelimeler": [
+      "metric",
+      "measured",
+      "satisfaction"
+     ]
+    }
+   ],
+   "kok_neden": "Customers call again because the answers are inconsistent: product and fee rules change often, changes come by email, the information screen is out of date, and when agents give different answers from memory, customers call again to check.",
+   "kok_neden_kelimeler": [
+    "inconsistent",
+    "information screen",
+    "up to date",
+    "different answer",
+    "check"
+   ]
+  }
+ ]
+}

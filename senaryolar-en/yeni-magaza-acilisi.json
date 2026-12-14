@@ -1,0 +1,173 @@
+{
+ "tavir": "Proud of her project; says \"we opened on time and on budget\". Honest with someone who asks what happened after the opening.",
+ "yaniltici_ipuclari": [
+  "The mall isn't busy.",
+  "New stores are always weak in the first year."
+ ],
+ "ideal_sorular": [
+  "How, and with what assumptions, was the store's sales target set?",
+  "How ready was the store on opening day, and what was missing?",
+  "How and when was the store team hired and trained?",
+  "How has the mall itself developed since the opening?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "An optimistic target: the traffic the mall promised",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The target was set based on the mall management's estimate of 40,000 visitors a day; no independent traffic measurement was done.",
+     "acilma_kosulu": "If asked about the assumptions behind the target",
+     "ipucu_kelimeler": [
+      "assumptions",
+      "40",
+      "000",
+      "independent"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Two of the mall's big stores haven't opened yet; daily traffic is half the estimate.",
+     "acilma_kosulu": "If asked how the mall has developed",
+     "ipucu_kelimeler": [
+      "since the opening",
+      "haven't opened",
+      "half"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The store was fully ready at opening.",
+     "acilma_kosulu": "If asked what was missing at opening",
+     "ipucu_kelimeler": [
+      "what was missing",
+      "fully ready"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The team was hired a month before opening.",
+     "acilma_kosulu": "If asked about hiring and training the team",
+     "ipucu_kelimeler": [
+      "hired and trained",
+      "a month before"
+     ]
+    }
+   ],
+   "kok_neden": "The store is below target because the target rests on an optimistic traffic assumption: it was set using the mall management's 40,000-visitor estimate with no independent measurement, and since the mall's big stores haven't opened, traffic is half the estimate.",
+   "kok_neden_kelimeler": [
+    "target",
+    "assumption",
+    "traffic",
+    "mall",
+    "estimate"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "An incomplete opening: products and systems weren't complete",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "On opening day 30% of the products hadn't arrived; the till system kept going down for two weeks and card payments couldn't be taken.",
+     "acilma_kosulu": "If asked what was missing at opening",
+     "ipucu_kelimeler": [
+      "what was missing",
+      "30%",
+      "till system"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The target was set realistically, based on a similar store's first months.",
+     "acilma_kosulu": "If asked about the assumptions behind the target",
+     "ipucu_kelimeler": [
+      "assumptions",
+      "similar store"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The mall has been busy since opening; neighbouring stores are hitting their targets.",
+     "acilma_kosulu": "If asked how the mall has developed",
+     "ipucu_kelimeler": [
+      "since the opening",
+      "busy",
+      "neighbouring store"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The team was trained two weeks before opening.",
+     "acilma_kosulu": "If asked about hiring and training the team",
+     "ipucu_kelimeler": [
+      "hired and trained",
+      "two weeks before"
+     ]
+    }
+   ],
+   "kok_neden": "The store is below target because it opened incomplete: to hit the opening date it opened before a third of the products arrived and before the till system was stable; in the first weeks customers met empty shelves and payment problems, and the first impression was lost.",
+   "kok_neden_kelimeler": [
+    "incomplete",
+    "opening",
+    "product",
+    "till system",
+    "first impression"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "The team wasn't ready: hired three days before opening",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Most of the team were hired three days before opening; product and till training was done in one day, and nobody was experienced.",
+     "acilma_kosulu": "If asked about hiring and training the team",
+     "ipucu_kelimeler": [
+      "hired and trained",
+      "three days before",
+      "one day"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The store was physically ready, but two sales assistants and the assistant manager left in the first month.",
+     "acilma_kosulu": "If asked what was missing at opening",
+     "ipucu_kelimeler": [
+      "what was missing",
+      "left",
+      "assistant manager"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The mall is busy; in customer surveys the lowest score is \"staff attentiveness and knowledge\".",
+     "acilma_kosulu": "If asked how the mall has developed",
+     "ipucu_kelimeler": [
+      "since the opening",
+      "customer survey",
+      "attentiveness and knowledge"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The target was set with realistic data.",
+     "acilma_kosulu": "If asked about the assumptions behind the target",
+     "ipucu_kelimeler": [
+      "assumptions",
+      "realistic"
+     ]
+    }
+   ],
+   "kok_neden": "The store is below target because the team wasn't ready: the team was hired three days before opening and trained in one day, nobody was experienced, there were departures in the first month, and customers gave the lowest score to staff attentiveness and knowledge.",
+   "kok_neden_kelimeler": [
+    "team",
+    "training",
+    "experience",
+    "hiring",
+    "left"
+   ]
+  }
+ ]
+}

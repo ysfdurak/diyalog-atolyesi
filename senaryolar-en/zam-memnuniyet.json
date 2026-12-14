@@ -1,0 +1,174 @@
+{
+ "tavir": "Puzzled and a bit hurt; says \"we gave a raise above the market\". Speaks openly to someone who asks about the details.",
+ "yaniltici_ipuclari": [
+  "Employees are never satisfied.",
+  "Inflation eats everything."
+ ],
+ "ideal_sorular": [
+  "How was the raise distributed among employees?",
+  "How and when was the raise announced to employees?",
+  "What else changed along with the raise?",
+  "What did the senior staff who resigned say when they left?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Seniority eroded: newcomers and long-serving staff ended up on the same pay",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The raise was a fixed amount based on the lowest wage; the gap between a new starter and a ten-year employee shrank from 30% to 5%.",
+     "acilma_kosulu": "If asked how the raise was distributed",
+     "ipucu_kelimeler": [
+      "distributed",
+      "fixed amount",
+      "5%"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The senior staff who resigned said \"my ten years count for nothing now\".",
+     "acilma_kosulu": "If asked what those who resigned said",
+     "ipucu_kelimeler": [
+      "resigned",
+      "ten years",
+      "count for nothing"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Along with the raise, the seniority bonus was abolished and folded into the wage.",
+     "acilma_kosulu": "If asked what else changed with the raise",
+     "ipucu_kelimeler": [
+      "along with the raise",
+      "seniority bonus",
+      "abolished"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The raise was announced by email.",
+     "acilma_kosulu": "If asked how the raise was announced",
+     "ipucu_kelimeler": [
+      "how and when was the raise announced",
+      "email"
+     ]
+    }
+   ],
+   "kok_neden": "The raise didn't bring satisfaction because it eroded seniority: with a fixed-amount raise and the seniority bonus abolished, the gap between a new starter and a ten-year employee almost closed, and senior staff felt their effort had lost its value.",
+   "kok_neden_kelimeler": [
+    "seniority",
+    "gap",
+    "fixed amount",
+    "value",
+    "equalis"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Extra items disappeared: net income actually rose little",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Along with the raise, the meal card, travel allowance and overtime multiplier were folded into gross pay; the separate payments stopped.",
+     "acilma_kosulu": "If asked what else changed with the raise",
+     "ipucu_kelimeler": [
+      "along with the raise",
+      "meal card",
+      "travel allowance"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "On paper everyone got the same 35% raise, but with the old extra payments gone, the increase in net income averaged only 12%.",
+     "acilma_kosulu": "If asked how the raise was distributed",
+     "ipucu_kelimeler": [
+      "distributed",
+      "net income",
+      "12%"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The raise was announced on the noticeboard as \"a historic 35% raise\"; there was no explanation showing the net effect.",
+     "acilma_kosulu": "If asked how the raise was announced",
+     "ipucu_kelimeler": [
+      "how and when was the raise announced",
+      "historic",
+      "noticeboard"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Those who resigned said they'd moved to a job closer to home.",
+     "acilma_kosulu": "If asked what those who resigned said",
+     "ipucu_kelimeler": [
+      "resigned",
+      "closer"
+     ]
+    }
+   ],
+   "kok_neden": "The raise didn't bring satisfaction because what was promised and what reached pockets differed: with the raise announced as \"35%\", the meal card, travel allowance and overtime multiplier were folded into pay, the net income increase stayed at 12%, and this wasn't explained.",
+   "kok_neden_kelimeler": [
+    "net income",
+    "extra payment",
+    "announce",
+    "35%",
+    "explain"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Timing and fairness: on the same day, more for another department",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The raise was announced on the same day and in the same email as a 45% raise for office staff.",
+     "acilma_kosulu": "If asked how the raise was announced",
+     "ipucu_kelimeler": [
+      "how and when was the raise announced",
+      "45%",
+      "office staff"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Those who resigned left saying \"is our work worth less than the office's?\".",
+     "acilma_kosulu": "If asked what those who resigned said",
+     "ipucu_kelimeler": [
+      "resigned",
+      "our work",
+      "office's"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "In the warehouse everyone got the same percentage raise; warehouse staff weren't told why the rate was different.",
+     "acilma_kosulu": "If asked how the raise was distributed",
+     "ipucu_kelimeler": [
+      "distributed",
+      "why",
+      "weren't told"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Nothing else changed along with the raise.",
+     "acilma_kosulu": "If asked what else changed with the raise",
+     "ipucu_kelimeler": [
+      "along with the raise",
+      "nothing else changed"
+     ]
+    }
+   ],
+   "kok_neden": "The raise didn't bring satisfaction because the comparison looked unfair: the warehouse raise was announced on the same day, in the same email, as a bigger raise for the office, the reason for the difference wasn't explained, and warehouse staff felt their work was valued less.",
+   "kok_neden_kelimeler": [
+    "fair",
+    "office",
+    "compar",
+    "not explained",
+    "same day"
+   ]
+  }
+ ]
+}

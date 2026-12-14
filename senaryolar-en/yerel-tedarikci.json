@@ -1,0 +1,173 @@
+{
+ "tavir": "Started out keen but has been let down; says \"everyone wants the old supplier\". Open with someone who asks about the process.",
+ "yaniltici_ipuclari": [
+  "The teams won't let go of their habits.",
+  "The local supplier is small and unreliable."
+ ],
+ "ideal_sorular": [
+  "How were the local supplier's products received in the warehouse?",
+  "How was the switchover plan prepared, and who was involved?",
+  "What is the local supplier struggling with?",
+  "What did the old supplier do during the switchover?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Capacity: the local supplier can't cover the volume",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The local supplier can only produce 15% of the monthly volume; it splits deliveries on large orders.",
+     "acilma_kosulu": "If asked what the supplier is struggling with",
+     "ipucu_kelimeler": [
+      "struggling with",
+      "15%",
+      "splits deliveries"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The switchover plan was prepared based on the statement in the quote form, without visiting the supplier's production capacity.",
+     "acilma_kosulu": "If asked how the switchover plan was prepared",
+     "ipucu_kelimeler": [
+      "switchover plan",
+      "visit",
+      "statement"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The warehouse complained when split deliveries meant receiving the same product three times a week.",
+     "acilma_kosulu": "If asked how the products were received in the warehouse",
+     "ipucu_kelimeler": [
+      "received",
+      "split deliveries",
+      "three times a week"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The old supplier lowered its prices a little.",
+     "acilma_kosulu": "If asked about the old supplier's reaction",
+     "ipucu_kelimeler": [
+      "old supplier",
+      "a little"
+     ]
+    }
+   ],
+   "kok_neden": "The switch stalled because of capacity: the local supplier can produce only a small share of the volume, the plan was based on its own statement without visiting the factory, and when split deliveries created extra work in the warehouse, people asked to go back.",
+   "kok_neden_kelimeler": [
+    "capacity",
+    "visit",
+    "statement",
+    "split",
+    "volume"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "A quality gap: the product meets the spec but not the floor",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The packing team reported that the local supplier's cases jam in the tape machine and have different fold lines.",
+     "acilma_kosulu": "If asked how the products were received in the warehouse",
+     "ipucu_kelimeler": [
+      "received",
+      "jam",
+      "fold"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The warehouse and packing weren't included in the switchover plan; the samples only passed a dimension check and weren't tried on the machine.",
+     "acilma_kosulu": "If asked how the switchover plan was prepared",
+     "ipucu_kelimeler": [
+      "switchover plan",
+      "sample",
+      "tried on the machine"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The supplier is waiting for technical information to change the case specification; nobody has given it the machine information.",
+     "acilma_kosulu": "If asked what the supplier is struggling with",
+     "ipucu_kelimeler": [
+      "struggling with",
+      "technical information",
+      "machine information"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The old supplier didn't get involved in the switchover.",
+     "acilma_kosulu": "If asked about the old supplier's reaction",
+     "ipucu_kelimeler": [
+      "old supplier",
+      "didn't get involved"
+     ]
+    }
+   ],
+   "kok_neden": "The switch stalled because of a quality mismatch: the local supplier's cases meet the spec but jam in the tape machine, the samples weren't tried on the machine, packing wasn't part of the planning, and the supplier wasn't given the machine information it needs to adapt.",
+   "kok_neden_kelimeler": [
+    "machine",
+    "sample",
+    "involv",
+    "fit",
+    "packing"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "The old supplier fought back: a price cut and the relationship",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "When the switch began, the old supplier cut its prices by 8% and contacted the warehouse team directly, promising fast delivery.",
+     "acilma_kosulu": "If asked about the old supplier's reaction",
+     "ipucu_kelimeler": [
+      "old supplier",
+      "8%",
+      "contacted directly"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The switchover plan rested only on the local supplier's price advantage; the old supplier fighting back wasn't considered as a scenario.",
+     "acilma_kosulu": "If asked how the switchover plan was prepared",
+     "ipucu_kelimeler": [
+      "switchover plan",
+      "price advantage",
+      "scenario"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The warehouse questioned the point of dealing with the local supplier when the old supplier had a new price and a promise of fast delivery.",
+     "acilma_kosulu": "If asked how the products were received in the warehouse",
+     "ipucu_kelimeler": [
+      "received",
+      "questioned the point"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The local supplier isn't struggling with deliveries.",
+     "acilma_kosulu": "If asked what the supplier is struggling with",
+     "ipucu_kelimeler": [
+      "struggling with",
+      "isn't struggling"
+     ]
+    }
+   ],
+   "kok_neden": "The switch stalled when the old supplier fought back: the switch rested only on a price advantage, the old supplier cut its price and promised the warehouse fast delivery, and since the other reasons, like transport time and spreading risk, were never explained to anyone, the switch lost its point.",
+   "kok_neden_kelimeler": [
+    "price",
+    "old supplier",
+    "reason",
+    "scenario",
+    "fought back"
+   ]
+  }
+ ]
+}

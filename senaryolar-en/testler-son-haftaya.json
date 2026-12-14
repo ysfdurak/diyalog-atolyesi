@@ -1,0 +1,173 @@
+{
+ "tavir": "Systematic and fed up; says \"the test environment always comes late\". Speaks openly to someone who asks about planning.",
+ "yaniltici_ipuclari": [
+  "Users don't like testing.",
+  "The software team is slow."
+ ],
+ "ideal_sorular": [
+  "How does the test schedule fit into the project plan?",
+  "When and how are the users who will test chosen?",
+  "When are the test environment and test data ready?",
+  "How often do users see the product during development?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "The plan uses testing as a buffer: development delays eat into testing",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The plan puts testing at the very end; every time development slips, the go-live date stays fixed, so the delay is cut from testing time.",
+     "acilma_kosulu": "If asked where testing sits in the plan",
+     "ipucu_kelimeler": [
+      "test schedule",
+      "very end",
+      "fixed"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Users only see the product once development is finished; there are no interim demos.",
+     "acilma_kosulu": "If asked how often users see the product",
+     "ipucu_kelimeler": [
+      "how often",
+      "interim demo",
+      "finished"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The test environment is set up once development is finished; setup takes a week.",
+     "acilma_kosulu": "If asked when the test environment is ready",
+     "ipucu_kelimeler": [
+      "test environment",
+      "set up",
+      "a week"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Test users are chosen at the start of the project.",
+     "acilma_kosulu": "If asked how test users are chosen",
+     "ipucu_kelimeler": [
+      "users who will test",
+      "start of the project"
+     ]
+    }
+   ],
+   "kok_neden": "Testing ends up at the end because the plan uses it as a buffer: testing comes last, when development slips the fixed go-live date cuts testing time, and users first see the product when development is finished.",
+   "kok_neden_kelimeler": [
+    "buffer",
+    "last",
+    "fixed",
+    "development",
+    "interim demo"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "No test users: nobody can be pulled from operations",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Test users are requested a few days before the test week; operations can't release anyone at such short notice.",
+     "acilma_kosulu": "If asked how test users are chosen",
+     "ipucu_kelimeler": [
+      "users who will test",
+      "few days before",
+      "release"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The test schedule doesn't plan users' time; it only lists test dates.",
+     "acilma_kosulu": "If asked where testing sits in the plan",
+     "ipucu_kelimeler": [
+      "test schedule",
+      "time isn't planned"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Because users don't see the product during development, fundamental design objections come up in testing.",
+     "acilma_kosulu": "If asked how often users see the product",
+     "ipucu_kelimeler": [
+      "how often",
+      "fundamental design",
+      "objection"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The test environment is ready on time.",
+     "acilma_kosulu": "If asked when the test environment is ready",
+     "ipucu_kelimeler": [
+      "test environment",
+      "ready on time"
+     ]
+    }
+   ],
+   "kok_neden": "Testing ends up at the end because test users aren't planned: they're requested a few days before the test week, operations can't release anyone, and users who haven't seen the product during development raise fundamental objections in testing.",
+   "kok_neden_kelimeler": [
+    "test user",
+    "plann",
+    "operations",
+    "objection",
+    "release"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "No test data: realistic scenarios aren't prepared",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The test environment is set up on time but has no realistic data; product, order and stock data are entered by hand in the test week.",
+     "acilma_kosulu": "If asked when the test environment is ready",
+     "ipucu_kelimeler": [
+      "test environment",
+      "realistic data",
+      "by hand"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The schedule has no step for preparing test scenarios and test data.",
+     "acilma_kosulu": "If asked where testing sits in the plan",
+     "ipucu_kelimeler": [
+      "test schedule",
+      "test scenario",
+      "no step"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Users see the product regularly, but always with sample data; they first meet real data in the final week.",
+     "acilma_kosulu": "If asked how often users see the product",
+     "ipucu_kelimeler": [
+      "how often",
+      "sample data",
+      "first meet"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Test users are chosen on time.",
+     "acilma_kosulu": "If asked how test users are chosen",
+     "ipucu_kelimeler": [
+      "users who will test",
+      "chosen on time"
+     ]
+    }
+   ],
+   "kok_neden": "Testing ends up at the end because test data isn't prepared: the schedule has no step for test scenarios and data preparation, realistic data is entered by hand in the test week, and users first meet real data in the final week.",
+   "kok_neden_kelimeler": [
+    "test data",
+    "scenario",
+    "realistic",
+    "by hand",
+    "prepar"
+   ]
+  }
+ ]
+}

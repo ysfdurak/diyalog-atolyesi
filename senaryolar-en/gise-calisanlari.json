@@ -1,0 +1,181 @@
+{
+ "tavir": "On top of the numbers and pragmatic; says \"the young generation is impatient\". Honest with someone who asks for the leavers' stories.",
+ "yaniltici_ipuclari": [
+  "Young people like changing jobs.",
+  "Banking isn't as attractive as it used to be."
+ ],
+ "ideal_sorular": [
+  "How do a new employee's first three months go?",
+  "What do leavers say in the exit interview?",
+  "What is a teller's daily work, and which targets is it measured against?",
+  "How, and how fast, does someone move from this role to the next one?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "It turned into a sales role: the job hired for is a different job",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The ad says \"customer service\", but half the daily work is selling credit cards and insurance, and employees are measured on units sold.",
+     "acilma_kosulu": "If asked about daily work and targets",
+     "ipucu_kelimeler": [
+      "daily work",
+      "target",
+      "measured",
+      "units sold",
+      "credit card"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Leavers say \"if I'd known I'd be selling, I wouldn't have applied\".",
+     "acilma_kosulu": "If asked what leavers say",
+     "ipucu_kelimeler": [
+      "exit interview",
+      "leavers say",
+      "if i'd known"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The first month is classroom training; from the second month a sales target is set.",
+     "acilma_kosulu": "If asked about the first three months",
+     "ipucu_kelimeler": [
+      "first three months",
+      "second month",
+      "sales target"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Moving up a role takes two years.",
+     "acilma_kosulu": "If asked about the career path",
+     "ipucu_kelimeler": [
+      "next role",
+      "move",
+      "two years"
+     ]
+    }
+   ],
+   "kok_neden": "New employees leave because of an expectation gap: the ad says customer service, but half the work is sales, a sales target arrives from the second month, and employees say they wouldn't have applied had they known they'd be selling.",
+   "kok_neden_kelimeler": [
+    "sales",
+    "ad",
+    "expectation",
+    "target",
+    "customer service"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Left alone: no support after training",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "After two weeks of training the employee is put straight on the counter; there's no mentor beside them, and senior staff are busy with their own queues.",
+     "acilma_kosulu": "If asked about the first three months",
+     "ipucu_kelimeler": [
+      "first three months",
+      "mentor",
+      "straight on the counter"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Leavers say \"in the first month I was afraid of making mistakes and couldn't ask anyone\"; till shortages are deducted from pay.",
+     "acilma_kosulu": "If asked what leavers say",
+     "ipucu_kelimeler": [
+      "exit interview",
+      "leavers say",
+      "till shortage",
+      "couldn't ask"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Counter work is cash- and transaction-heavy; the error rate is high in the first months.",
+     "acilma_kosulu": "If asked about daily work and targets",
+     "ipucu_kelimeler": [
+      "daily work",
+      "target",
+      "cash",
+      "error"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The move to the next role is clearly defined.",
+     "acilma_kosulu": "If asked about the career path",
+     "ipucu_kelimeler": [
+      "next role",
+      "move",
+      "clearly defined"
+     ]
+    }
+   ],
+   "kok_neden": "New employees leave because they're left alone: after two weeks of training they are put on the counter without a mentor, they can't ask anyone, and when till shortages in the first months are deducted from pay, they get scared and leave.",
+   "kok_neden_kelimeler": [
+    "mentor",
+    "alone",
+    "till shortage",
+    "support",
+    "training"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "No visible future: the promotion path is blocked",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Moving from teller to customer representative takes at least three years and an exam; nobody in the region has made the move in the last two years.",
+     "acilma_kosulu": "If asked about the career path",
+     "ipucu_kelimeler": [
+      "next role",
+      "move",
+      "three years",
+      "exam"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Most leavers started at other banks in a higher role.",
+     "acilma_kosulu": "If asked what leavers say",
+     "ipucu_kelimeler": [
+      "exit interview",
+      "leavers say",
+      "higher role"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The first three months go well; there's a mentor and regular feedback.",
+     "acilma_kosulu": "If asked about the first three months",
+     "ipucu_kelimeler": [
+      "first three months",
+      "regular feedback"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The targets are reasonable.",
+     "acilma_kosulu": "If asked about daily work and targets",
+     "ipucu_kelimeler": [
+      "daily work",
+      "target",
+      "reasonable"
+     ]
+    }
+   ],
+   "kok_neden": "New employees leave because they see no future: moving up from teller takes at least three years and an exam, nobody has made it in the last two years, and employees start at other banks in higher roles.",
+   "kok_neden_kelimeler": [
+    "promotion",
+    "three years",
+    "future",
+    "higher role",
+    "path"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,184 @@
+{
+ "tavir": "Tired and a bit hurt; says \"nobody sees the night team\". Opens up to someone curious about night-time conditions.",
+ "yaniltici_ipuclari": [
+  "People on nights are sleepy.",
+  "The night team is less careful."
+ ],
+ "ideal_sorular": [
+  "How is the warehouse different on the night shift compared with the day?",
+  "At what hours of the night and in which tasks do errors happen most?",
+  "When a problem comes up at night, how do you solve it?",
+  "How is work handed over to the night team from the day team?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Light: lighting was cut in half to save energy",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "To save energy, half of the aisle lighting is switched off at night; the rack labels are hard to read.",
+     "acilma_kosulu": "If asked how the warehouse differs at night from the day",
+     "ipucu_kelimeler": [
+      "different",
+      "compared with the day",
+      "lighting",
+      "light"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Errors happen mostly on the top racks, as mix-ups between similar product codes, equally at every hour of the night.",
+     "acilma_kosulu": "If asked where errors are concentrated at night",
+     "ipucu_kelimeler": [
+      "what hours",
+      "which tasks",
+      "top rack",
+      "similar"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "When a problem comes up they use a torch; they can't reach facilities management, who decide on the lighting.",
+     "acilma_kosulu": "If asked how problems are solved at night",
+     "ipucu_kelimeler": [
+      "problem comes up",
+      "solve",
+      "torch",
+      "flashlight",
+      "facilities"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Handover notes are left in writing.",
+     "acilma_kosulu": "If asked how work is handed over from the day",
+     "ipucu_kelimeler": [
+      "handed over",
+      "handover note"
+     ]
+    }
+   ],
+   "kok_neden": "The night errors come from light, not fatigue: half the aisle lighting is switched off to save energy, labels on the top racks are hard to read and similar codes get mixed up; the team can't reach facilities management, who made the decision.",
+   "kok_neden_kelimeler": [
+    "lighting",
+    "light",
+    "label",
+    "saving",
+    "top rack"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "No support: one supervisor at night, problems get worked around",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "At night, when a system error or stock problem comes up, there is no IT or inventory person to reach; the team \"works around\" the problem and carries on.",
+     "acilma_kosulu": "If asked how problems are solved at night",
+     "ipucu_kelimeler": [
+      "problem comes up",
+      "solve",
+      "inventory",
+      "work around"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Errors happen mostly with products the system shows in stock but that aren't on the rack; the picker takes a similar product nearby.",
+     "acilma_kosulu": "If asked where errors are concentrated at night",
+     "ipucu_kelimeler": [
+      "what hours",
+      "which tasks",
+      "shows in stock",
+      "nearby"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "In the day every area has a person in charge and a support team; at night a single supervisor looks after 60 people.",
+     "acilma_kosulu": "If asked how the warehouse differs at night from the day",
+     "ipucu_kelimeler": [
+      "different",
+      "compared with the day",
+      "single supervisor",
+      "support team"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "A short conversation takes place at handover.",
+     "acilma_kosulu": "If asked how work is handed over from the day",
+     "ipucu_kelimeler": [
+      "handed over",
+      "short conversation"
+     ]
+    }
+   ],
+   "kok_neden": "The night errors come from a lack of support: in the day there is someone to turn to for every problem, at night there is one supervisor, and when a stock or system problem comes up pickers take a similar product and work around it.",
+   "kok_neden_kelimeler": [
+    "support",
+    "person in charge",
+    "single supervisor",
+    "work around",
+    "similar product"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Different work: difficult orders are left for the night",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The day team leaves complex, multi-line orders for the night; easy orders are finished during the day.",
+     "acilma_kosulu": "If asked how work is handed over from the day",
+     "ipucu_kelimeler": [
+      "handed over",
+      "complex",
+      "leaves"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Most errors happen in the first hours of the night, on multi-line orders handed over from the day.",
+     "acilma_kosulu": "If asked where errors are concentrated at night",
+     "ipucu_kelimeler": [
+      "what hours",
+      "which tasks",
+      "first hours",
+      "multi-line"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The night order mix is very different from the day's, but error rates are compared across the two shifts without looking at order difficulty.",
+     "acilma_kosulu": "If asked how the warehouse differs at night from the day",
+     "ipucu_kelimeler": [
+      "different",
+      "compared with the day",
+      "order mix",
+      "difficult"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "When a problem comes up, the on-call manager can be phoned.",
+     "acilma_kosulu": "If asked how problems are solved at night",
+     "ipucu_kelimeler": [
+      "problem comes up",
+      "solve",
+      "on-call"
+     ]
+    }
+   ],
+   "kok_neden": "The difference comes from the work, not the team: the day team leaves complex, multi-line orders for the night, errors concentrate in these handed-over orders, and the two shifts are compared without looking at order difficulty.",
+   "kok_neden_kelimeler": [
+    "handed over",
+    "multi-line",
+    "complex",
+    "difficult",
+    "compar"
+   ]
+  }
+ ]
+}

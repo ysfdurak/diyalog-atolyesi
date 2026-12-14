@@ -1,0 +1,180 @@
+{
+ "tavir": "Proud and hurt; says \"I didn't do anything\". Explains once she feels nobody is taking sides.",
+ "yaniltici_ipuclari": [
+  "This is a personal matter.",
+  "They're both difficult people."
+ ],
+ "ideal_sorular": [
+  "When and how did the distance between you start?",
+  "What gets lost between the two of you at handover?",
+  "How are tasks and responsibilities split between you?",
+  "What would need to happen for this to get better?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Role ambiguity: both were given the same responsibility",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "After the team leader left, no new leader was appointed; both were told separately \"you keep an eye on the team\".",
+     "acilma_kosulu": "If asked how tasks are split",
+     "ipucu_kelimeler": [
+      "split",
+      "keep an eye",
+      "no leader",
+      "appointed"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The distance started when the two of them gave the team different instructions on the same day; the team didn't know whom to follow.",
+     "acilma_kosulu": "If asked when the distance started",
+     "ipucu_kelimeler": [
+      "when",
+      "distance",
+      "start",
+      "different instruction"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "If it becomes clear who decides what, and this is told openly to the team, the problem goes away.",
+     "acilma_kosulu": "If asked what is needed for things to improve",
+     "ipucu_kelimeler": [
+      "get better",
+      "clear",
+      "told openly"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Some information about faulty equipment isn't passed on at handover.",
+     "acilma_kosulu": "If asked what gets lost at handover",
+     "ipucu_kelimeler": [
+      "handover",
+      "faulty equipment"
+     ]
+    }
+   ],
+   "kok_neden": "The rift isn't personal but structural: when the team leader left nobody was appointed, both were separately told to \"keep an eye on the team\", and they clashed when they gave different instructions the same day; who decides what was never made clear.",
+   "kok_neden_kelimeler": [
+    "role",
+    "leader",
+    "instruction",
+    "clear",
+    "ambigu"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Unfair work allocation: one always gets the hard work",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Heavy and cold-room work always falls to Ayten's team, easy work to Rıdvan's; the allocation is done by a supervisor who is close to Rıdvan.",
+     "acilma_kosulu": "If asked how tasks are split",
+     "ipucu_kelimeler": [
+      "split",
+      "heavy",
+      "cold room"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The distance started after the meeting where Rıdvan's team got the monthly award and Ayten's team was called \"slow\".",
+     "acilma_kosulu": "If asked when the distance started",
+     "ipucu_kelimeler": [
+      "when",
+      "distance",
+      "start",
+      "award",
+      "slow"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "If work is rotated and both teams are assessed with the same measure, the coldness will pass.",
+     "acilma_kosulu": "If asked what is needed for things to improve",
+     "ipucu_kelimeler": [
+      "get better",
+      "rotat",
+      "same measure"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Notes are left in writing at handover but not read.",
+     "acilma_kosulu": "If asked what gets lost at handover",
+     "ipucu_kelimeler": [
+      "handover",
+      "not read"
+     ]
+    }
+   ],
+   "kok_neden": "The rift comes from unfair allocation: heavy work always falls to Ayten's team, the award went to Rıdvan's team, which gets the easy work, and the two teams aren't assessed by the same measure; rotating the work would ease the coldness.",
+   "kok_neden_kelimeler": [
+    "fair",
+    "heavy work",
+    "award",
+    "rotat",
+    "allocation"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "An old incident was never discussed: a mistake was pinned on one person",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The distance started six months ago when a big wrong shipment was put down to Ayten; Ayten thinks the mistake happened on Rıdvan's shift.",
+     "acilma_kosulu": "If asked when the distance started",
+     "ipucu_kelimeler": [
+      "when",
+      "distance",
+      "start",
+      "wrong shipment",
+      "put down"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The incident was never discussed with the two of them together; Ayten wants it reviewed openly and her record corrected.",
+     "acilma_kosulu": "If asked what is needed for things to improve",
+     "ipucu_kelimeler": [
+      "get better",
+      "review",
+      "record corrected"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "At handover they don't give each other information; for fear of \"it'll be put on me again\", Ayten checks everything herself.",
+     "acilma_kosulu": "If asked what gets lost at handover",
+     "ipucu_kelimeler": [
+      "handover",
+      "put on me",
+      "check"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The task split is written and clear.",
+     "acilma_kosulu": "If asked how tasks are split",
+     "ipucu_kelimeler": [
+      "split",
+      "written and clear"
+     ]
+    }
+   ],
+   "kok_neden": "The rift comes from an incident nobody discussed: a big mistake six months ago was put down to Ayten, she thinks it happened on Rıdvan's shift, and because it was never reviewed together, they don't share information at handover.",
+   "kok_neden_kelimeler": [
+    "incident",
+    "not discussed",
+    "mistake",
+    "review",
+    "handover"
+   ]
+  }
+ ]
+}

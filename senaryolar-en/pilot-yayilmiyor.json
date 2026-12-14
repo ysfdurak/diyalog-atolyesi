@@ -1,0 +1,175 @@
+{
+ "tavir": "Proud of the pilot but tired; sums it up as \"the others don't want it\". Explains honestly to someone who asks for details.",
+ "yaniltici_ipuclari": [
+  "The other warehouse managers are closed to new things.",
+  "Everyone is used to their own method."
+ ],
+ "ideal_sorular": [
+  "What was different in your warehouse while the pilot was succeeding?",
+  "How were the cost and effort of the pilot covered?",
+  "What happened when the other warehouses tried the system?",
+  "Who is running the roll-out, and how was it planned?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Conditions that can't be repeated: a chosen area, the best team, a free expert",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The pilot was run in the warehouse's tidiest area with its 12 most experienced pickers; it was never tried in other areas.",
+     "acilma_kosulu": "If asked what was different in the pilot warehouse",
+     "ipucu_kelimeler": [
+      "different",
+      "area",
+      "experienced"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Throughout the pilot, two of the supplier's experts were on the floor free of charge; in the roll-out this support is paid for and isn't in the budget.",
+     "acilma_kosulu": "If asked how the pilot's cost and effort were covered",
+     "ipucu_kelimeler": [
+      "cost",
+      "budget",
+      "expert"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "One warehouse tried the system in its mixed-product area; voice recognition made mistakes in the noise and they gave up after two weeks.",
+     "acilma_kosulu": "If asked what happened when other warehouses tried it",
+     "ipucu_kelimeler": [
+      "tried",
+      "noise",
+      "gave up"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "No separate project lead was appointed for the roll-out.",
+     "acilma_kosulu": "If asked who runs the roll-out and how it was planned",
+     "ipucu_kelimeler": [
+      "who is running",
+      "lead",
+      "owner"
+     ]
+    }
+   ],
+   "kok_neden": "The pilot succeeded under conditions that can't be repeated: it was run in the tidiest area, with the most experienced team and the supplier's free expert support; the other warehouses have neither these conditions nor a budget for support.",
+   "kok_neden_kelimeler": [
+    "condition",
+    "experienced",
+    "support",
+    "budget",
+    "repeat"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "A roll-out with no owner: no lead, the cost was pushed onto the warehouses",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "No project lead was appointed for the roll-out; the decision was recorded in the meeting minutes as \"the warehouses will implement it\".",
+     "acilma_kosulu": "If asked who runs the roll-out and how it was planned",
+     "ipucu_kelimeler": [
+      "who is running",
+      "lead",
+      "minutes"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The pilot's cost was covered by the head office budget; the roll-out's cost will be charged to each warehouse's own budget, and the warehouses didn't put it in their budgets.",
+     "acilma_kosulu": "If asked how the pilot's cost and effort were covered",
+     "ipucu_kelimeler": [
+      "cost",
+      "budget",
+      "charged"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The pilot had weekly follow-up meetings and the general manager's close attention; the roll-out has none of these.",
+     "acilma_kosulu": "If asked what was different in the pilot warehouse",
+     "ipucu_kelimeler": [
+      "different",
+      "follow-up",
+      "attention"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The other warehouses never tried the system; they only watched a presentation.",
+     "acilma_kosulu": "If asked what happened when other warehouses tried it",
+     "ipucu_kelimeler": [
+      "tried",
+      "presentation"
+     ]
+    }
+   ],
+   "kok_neden": "The roll-out has no owner: no project lead was appointed, the cost was charged to the warehouses' budgets but never put in them, and the pilot's follow-up and management attention didn't continue.",
+   "kok_neden_kelimeler": [
+    "owner",
+    "lead",
+    "budget",
+    "follow-up",
+    "cost"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Technical incompatibility: the other warehouses are on an old WMS version",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Two warehouses started installation testing; the voice system couldn't connect to their WMS version.",
+     "acilma_kosulu": "If asked what happened when other warehouses tried it",
+     "ipucu_kelimeler": [
+      "tried",
+      "installation",
+      "test"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The pilot warehouse was the only one that had moved to the new WMS version; the other four warehouses are on the old version.",
+     "acilma_kosulu": "If asked what was different in the pilot warehouse",
+     "ipucu_kelimeler": [
+      "different",
+      "wms",
+      "version"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The other warehouses' WMS migration is scheduled for next year in IT's calendar; the roll-out plan was made without looking at this calendar.",
+     "acilma_kosulu": "If asked who runs the roll-out and how it was planned",
+     "ipucu_kelimeler": [
+      "who is running",
+      "calendar",
+      "it"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The pilot's cost came in below expectations.",
+     "acilma_kosulu": "If asked how the pilot's cost and effort were covered",
+     "ipucu_kelimeler": [
+      "cost",
+      "expect"
+     ]
+    }
+   ],
+   "kok_neden": "The pilot can't spread for technical reasons: the voice system depends on the new WMS version, the other warehouses are on the old version, and while their migration is scheduled for next year in IT's calendar, the roll-out plan was made without looking at it.",
+   "kok_neden_kelimeler": [
+    "wms",
+    "version",
+    "calendar",
+    "it",
+    "migrat"
+   ]
+  }
+ ]
+}

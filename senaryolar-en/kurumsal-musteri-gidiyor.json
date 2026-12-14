@@ -1,0 +1,174 @@
+{
+ "tavir": "Experienced and hurt; says \"our pricing is competitive\". Open with someone who asks about the customer's daily experience.",
+ "yaniltici_ipuclari": [
+  "Rival banks are undercutting on price.",
+  "The customer's new finance manager came from another bank."
+ ],
+ "ideal_sorular": [
+  "What does the customer's finance team go through in daily transactions?",
+  "When was your last meeting with the customer, and what kind of meeting was it?",
+  "What does the other bank offer the customer besides price?",
+  "What has changed in the customer's business in the last year?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Digital gaps: no bulk payments and no integration",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The customer's finance team enters payments to 300 suppliers one by one; the bank has no bulk payment file and no ERP integration.",
+     "acilma_kosulu": "If asked about the daily transaction experience",
+     "ipucu_kelimeler": [
+      "daily transaction",
+      "bulk payment",
+      "erp"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The other bank set up a direct connection to the customer's accounting system; payments go out automatically.",
+     "acilma_kosulu": "If asked what the competitor offers",
+     "ipucu_kelimeler": [
+      "besides price",
+      "direct connection",
+      "automatic"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The customer doubled in size in a year; the number of suppliers went from 100 to 300.",
+     "acilma_kosulu": "If asked how the customer's business changed",
+     "ipucu_kelimeler": [
+      "customer's business",
+      "doubled",
+      "100 to 300"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The last meeting was at a lunch three months ago.",
+     "acilma_kosulu": "If asked about the last meeting",
+     "ipucu_kelimeler": [
+      "last meeting",
+      "lunch"
+     ]
+    }
+   ],
+   "kok_neden": "The customer is moving its business because of digital gaps: the customer grew and had to enter payments to 300 suppliers one by one; the bank has no bulk payments or ERP integration, while the rival bank connected payments to the accounting system and automated them.",
+   "kok_neden_kelimeler": [
+    "digital",
+    "bulk payment",
+    "integration",
+    "grew",
+    "automat"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "The relationship broke down: meetings only at limit renewal",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The customer is only met once a year, when the credit limit is renewed; the relationship manager's portfolio went from 15 to 40 customers.",
+     "acilma_kosulu": "If asked about the last meeting",
+     "ipucu_kelimeler": [
+      "last meeting",
+      "once a year",
+      "40 customers"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The customer started exporting this year; the relationship manager found out when he saw the customer doing business with another bank.",
+     "acilma_kosulu": "If asked how the customer's business changed",
+     "ipucu_kelimeler": [
+      "customer's business",
+      "export",
+      "another bank"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The other bank noticed the customer's export plan early and assigned a trade finance specialist.",
+     "acilma_kosulu": "If asked what the competitor offers",
+     "ipucu_kelimeler": [
+      "besides price",
+      "trade finance specialist",
+      "early"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Daily transactions run without problems.",
+     "acilma_kosulu": "If asked about the daily transaction experience",
+     "ipucu_kelimeler": [
+      "daily transaction",
+      "without problems"
+     ]
+    }
+   ],
+   "kok_neden": "The customer is moving its business because the relationship broke down: the relationship manager's portfolio nearly tripled, the customer is only met at limit renewal, and the rival bank spotted the customer's move into exports early and assigned a trade finance specialist.",
+   "kok_neden_kelimeler": [
+    "relationship",
+    "meeting",
+    "portfolio",
+    "export",
+    "didn't notice"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Service errors: delays in trade finance transactions",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "In the last six months three of the customer's trade finance payments waited for days at document checks; one shipment got stuck at customs.",
+     "acilma_kosulu": "If asked about the daily transaction experience",
+     "ipucu_kelimeler": [
+      "daily transaction",
+      "trade finance payment",
+      "customs"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The other bank gave the customer a same-day processing guarantee and a directly reachable trade finance desk.",
+     "acilma_kosulu": "If asked what the competitor offers",
+     "ipucu_kelimeler": [
+      "besides price",
+      "same-day",
+      "trade finance desk"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The last meeting with the customer was after the errors; the relationship manager described them as the operations unit's problem and couldn't promise a fix.",
+     "acilma_kosulu": "If asked about the last meeting",
+     "ipucu_kelimeler": [
+      "last meeting",
+      "operations unit",
+      "promise a fix"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "There's no big change in the customer's business.",
+     "acilma_kosulu": "If asked how the customer's business changed",
+     "ipucu_kelimeler": [
+      "customer's business",
+      "big change"
+     ]
+    }
+   ],
+   "kok_neden": "The customer is moving its business because of service errors: trade finance payments waited days at document checks and a shipment got stuck at customs, the relationship manager couldn't promise a fix, and the rival bank offered a same-day processing guarantee.",
+   "kok_neden_kelimeler": [
+    "service",
+    "trade finance",
+    "delay",
+    "fix",
+    "same-day"
+   ]
+  }
+ ]
+}

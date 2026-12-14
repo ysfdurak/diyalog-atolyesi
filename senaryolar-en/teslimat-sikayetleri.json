@@ -1,0 +1,173 @@
+{
+ "tavir": "Practical and tired; says \"carriers are like this everywhere\". Speaks openly to someone who asks about the data.",
+ "yaniltici_ipuclari": [
+  "The parcel delivery sector is always bad.",
+  "Customers are impatient."
+ ],
+ "ideal_sorular": [
+  "In which regions and with which carrier are complaints highest?",
+  "What changed in the carrier setup over the past year?",
+  "How are orders that show as delivered but never arrive resolved afterwards?",
+  "How is the delivery date communicated to the customer?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "A cheap carrier: switched to a single company, capacity falls short",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "A year ago, of the two carriers, they switched entirely to the cheaper one.",
+     "acilma_kosulu": "If asked about the change in the carrier setup",
+     "ipucu_kelimeler": [
+      "carrier setup",
+      "entirely",
+      "cheaper"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Most complaints come from this carrier's small branches in Anatolia; on busy days the branches leave parcels until the next day.",
+     "acilma_kosulu": "If asked where complaints are concentrated",
+     "ipucu_kelimeler": [
+      "which regions",
+      "small branch",
+      "next day"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Most parcels that show as \"delivered\" are waiting at the branch; couriers enter bulk deliveries to hit their daily target.",
+     "acilma_kosulu": "If asked how orders shown as delivered but not received are resolved",
+     "ipucu_kelimeler": [
+      "show as delivered",
+      "bulk deliver",
+      "daily target"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The customer is given a standard 2-4 day estimate.",
+     "acilma_kosulu": "If asked what date the customer is told",
+     "ipucu_kelimeler": [
+      "delivery date",
+      "2-4 days"
+     ]
+    }
+   ],
+   "kok_neden": "The complaints come from switching to a single cheap carrier: all volume went to one low-cost company, its small branches hold parcels on busy days, and couriers mark parcels \"delivered\" without delivering them to hit their targets.",
+   "kok_neden_kelimeler": [
+    "single carrier",
+    "capacity",
+    "branch",
+    "delivered",
+    "cheap"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "The promised date isn't realistic: the site always says \"tomorrow\"",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The site says \"at your door tomorrow\" for every order; marketing added this promise without looking at warehouse and carrier times.",
+     "acilma_kosulu": "If asked what date the customer is told",
+     "ipucu_kelimeler": [
+      "delivery date",
+      "door tomorrow",
+      "marketing"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The carrier setup didn't change, but a year ago the promised time was cut from three days to one.",
+     "acilma_kosulu": "If asked about the change in the carrier setup",
+     "ipucu_kelimeler": [
+      "carrier setup",
+      "one day",
+      "promised"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Most complaints are about orders that were actually delivered in the normal two to three days.",
+     "acilma_kosulu": "If asked where complaints are concentrated",
+     "ipucu_kelimeler": [
+      "which regions",
+      "normal time"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Few orders show as delivered without arriving.",
+     "acilma_kosulu": "If asked how orders shown as delivered but not received are resolved",
+     "ipucu_kelimeler": [
+      "show as delivered",
+      "few"
+     ]
+    }
+   ],
+   "kok_neden": "The complaints come from the promise: deliveries take the normal time, but by marketing's decision the site tells every order \"at your door tomorrow\"; a promise made without changing warehouse and carrier times makes even normal deliveries look late.",
+   "kok_neden_kelimeler": [
+    "promise",
+    "tomorrow",
+    "expectation",
+    "marketing",
+    "realistic"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Address and contact: the courier can't reach the customer",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "For most parcels that show as delivered but didn't arrive, the courier note says \"not found at address\" or \"left with a neighbour\".",
+     "acilma_kosulu": "If asked how orders shown as delivered but not received are resolved",
+     "ipucu_kelimeler": [
+      "show as delivered",
+      "not found at address",
+      "neighbour"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "A year ago the phone field on the order screen was made optional; the courier can't call the customer.",
+     "acilma_kosulu": "If asked about the change in the carrier setup",
+     "ipucu_kelimeler": [
+      "carrier setup",
+      "phone field",
+      "optional"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Most complaints are for addresses in housing complexes and apartment blocks; flat and block numbers aren't asked for in a separate field.",
+     "acilma_kosulu": "If asked where complaints are concentrated",
+     "ipucu_kelimeler": [
+      "which regions",
+      "flat",
+      "block"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The delivery day is sent to the customer by SMS.",
+     "acilma_kosulu": "If asked what date the customer is told",
+     "ipucu_kelimeler": [
+      "delivery date",
+      "sms"
+     ]
+    }
+   ],
+   "kok_neden": "The complaints come from address and contact details: the phone field was made optional, and block and flat numbers aren't asked for separately for housing complexes and apartments; when the courier can't reach the customer, the parcel is left with a neighbour or returned as undeliverable.",
+   "kok_neden_kelimeler": [
+    "address",
+    "phone",
+    "block",
+    "flat",
+    "contact"
+   ]
+  }
+ ]
+}

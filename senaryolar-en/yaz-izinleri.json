@@ -1,0 +1,173 @@
+{
+ "tavir": "Caught in the middle; says \"everyone's children are on school holidays\". Speaks openly to someone who asks about the process.",
+ "yaniltici_ipuclari": [
+  "Everyone wants leave in summer, nothing can be done.",
+  "Employees don't plan."
+ ],
+ "ideal_sorular": [
+  "When and how are leave requests collected?",
+  "How is it decided how many people can be on leave at the same time?",
+  "How does the workload change in the summer months?",
+  "How was last year's summer period reviewed afterwards?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "No plan: first come, first served",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Leave requests are approved one by one throughout the year on a first-come basis; there's no collective planning for summer.",
+     "acilma_kosulu": "If asked how leave requests are collected",
+     "ipucu_kelimeler": [
+      "when and how are leave requests",
+      "first come",
+      "one by one"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "There's no written limit on how many people can be on leave at once; the supervisor looks at the situation at the time for each request.",
+     "acilma_kosulu": "If asked how the simultaneous leave limit is set",
+     "ipucu_kelimeler": [
+      "same time",
+      "limit",
+      "written"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Last year's summer period was never reviewed; the same problem is met every year as if it were happening for the first time.",
+     "acilma_kosulu": "If asked how last summer was reviewed",
+     "ipucu_kelimeler": [
+      "last year's",
+      "never reviewed"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The workload drops a little in the summer months.",
+     "acilma_kosulu": "If asked how the workload changes in summer",
+     "ipucu_kelimeler": [
+      "summer months",
+      "drops"
+     ]
+    }
+   ],
+   "kok_neden": "The crisis comes from having no plan: summer leave is approved one by one on a first-come basis, there's no written limit on how many can be off at once, and since last year was never reviewed, the same crisis repeats every year.",
+   "kok_neden_kelimeler": [
+    "plan",
+    "first come",
+    "limit",
+    "review",
+    "one by one"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "A calendar clash: the busiest period is summer",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Because of garden and outdoor products, July-August is the busiest period of the year; workload rises 40%.",
+     "acilma_kosulu": "If asked how the workload changes in summer",
+     "ipucu_kelimeler": [
+      "summer months",
+      "garden",
+      "busiest"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The leave limit was set on the average annual workload; the summer peak wasn't taken into account.",
+     "acilma_kosulu": "If asked how the simultaneous leave limit is set",
+     "ipucu_kelimeler": [
+      "same time",
+      "average",
+      "taken into account"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Leave requests are collected in April, but sales' summer forecast comes in June; leave has already been approved before the forecast.",
+     "acilma_kosulu": "If asked how leave requests are collected",
+     "ipucu_kelimeler": [
+      "when and how are leave requests",
+      "april",
+      "forecast"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Last year a short meeting was held at the end of summer.",
+     "acilma_kosulu": "If asked how last summer was reviewed",
+     "ipucu_kelimeler": [
+      "last year's",
+      "short meeting"
+     ]
+    }
+   ],
+   "kok_neden": "The crisis comes from a calendar clash: summer is the busiest period of the year, the leave limit was set on the average annual workload, and leave is approved before sales' summer forecast arrives.",
+   "kok_neden_kelimeler": [
+    "busy",
+    "average",
+    "forecast",
+    "calendar",
+    "season"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Not headcount but skills: two operators on leave at once",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The limit is set by headcount but skills aren't considered; both forklift operators can go on leave in the same weeks.",
+     "acilma_kosulu": "If asked how the simultaneous leave limit is set",
+     "ipucu_kelimeler": [
+      "same time",
+      "skill",
+      "forklift"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Last summer shipments stalled most in the week both operators were on leave at once; it was discussed, but no skills plan was made.",
+     "acilma_kosulu": "If asked how last summer was reviewed",
+     "ipucu_kelimeler": [
+      "last year's",
+      "operator",
+      "skills"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Leave requests are on separate lists held by supervisors; the two shifts' leave can't see each other.",
+     "acilma_kosulu": "If asked how leave requests are collected",
+     "ipucu_kelimeler": [
+      "when and how are leave requests",
+      "separate list",
+      "can't see each other"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Summer workload is close to the annual average.",
+     "acilma_kosulu": "If asked how the workload changes in summer",
+     "ipucu_kelimeler": [
+      "summer months",
+      "annual average"
+     ]
+    }
+   ],
+   "kok_neden": "The crisis comes from skills, not headcount: the leave limit only looks at numbers, skills held by few people (forklift) can all go on leave at once, and the shifts' leave lists can't see each other.",
+   "kok_neden_kelimeler": [
+    "skill",
+    "forklift",
+    "headcount",
+    "list",
+    "competenc"
+   ]
+  }
+ ]
+}

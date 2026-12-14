@@ -1,0 +1,175 @@
+{
+ "tavir": "Quick and target-driven; says \"finding sellers isn't the problem\". Honest with someone curious about the seller experience.",
+ "yaniltici_ipuclari": [
+  "Small sellers can't hold on.",
+  "There's too much competition."
+ ],
+ "ideal_sorular": [
+  "How does a new seller's first month go?",
+  "What do sellers who leave say when they go?",
+  "What deductions are taken from the seller's earnings, and when are they paid?",
+  "What's the difference between the sellers who stay and those who leave?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Payment is late: cash flow kills small sellers",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Sellers are paid 45 days after delivery; payment can't be received until the return period ends.",
+     "acilma_kosulu": "If asked about deductions and payment",
+     "ipucu_kelimeler": [
+      "deductions",
+      "paid",
+      "45 days",
+      "return period"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Most leavers say \"I couldn't finance the stock\".",
+     "acilma_kosulu": "If asked what leavers say",
+     "ipucu_kelimeler": [
+      "sellers who leave",
+      "financ"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Most sellers who stay are large, well-capitalised firms; the leavers are small producers.",
+     "acilma_kosulu": "If asked about the difference between stayers and leavers",
+     "ipucu_kelimeler": [
+      "stay",
+      "capital",
+      "small producer"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "In the first month a training video is sent to the seller.",
+     "acilma_kosulu": "If asked about a new seller's first month",
+     "ipucu_kelimeler": [
+      "first month",
+      "training video"
+     ]
+    }
+   ],
+   "kok_neden": "Sellers leave because of cash flow: they're paid 45 days after delivery, small producers can't finance their stock for that long, and only large, well-capitalised sellers stay.",
+   "kok_neden_kelimeler": [
+    "payment",
+    "45 days",
+    "cash",
+    "financ",
+    "small"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Invisibility: new sellers don't show up in search",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "In the first month a new seller's products drop to the bottom of search; ranking is based on past sales and reviews.",
+     "acilma_kosulu": "If asked about a new seller's first month",
+     "ipucu_kelimeler": [
+      "first month",
+      "search",
+      "ranking"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Leavers say \"nobody saw my products, zero sales\".",
+     "acilma_kosulu": "If asked what leavers say",
+     "ipucu_kelimeler": [
+      "sellers who leave",
+      "nobody saw",
+      "zero sales"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The ones who stay are those who paid for a promoted listing from their own ad budget in the first month.",
+     "acilma_kosulu": "If asked about the difference between stayers and leavers",
+     "ipucu_kelimeler": [
+      "stay",
+      "ad budget",
+      "promot"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The commission rate is at the industry average.",
+     "acilma_kosulu": "If asked about deductions and payment",
+     "ipucu_kelimeler": [
+      "deductions",
+      "paid",
+      "industry average"
+     ]
+    }
+   ],
+   "kok_neden": "Sellers leave because they're invisible: since ranking is based on past sales and reviews, new sellers drop to the bottom of search and make almost no sales in the first months; only those who pay for ads stay.",
+   "kok_neden_kelimeler": [
+    "visib",
+    "search",
+    "ranking",
+    "new seller",
+    "ad"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Penalties and rules: a new seller loses score at the first mistake",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "In the first month every order that misses the shipping deadline or is cancelled lowers the seller's score; when the score drops, products are delisted.",
+     "acilma_kosulu": "If asked about a new seller's first month",
+     "ipucu_kelimeler": [
+      "first month",
+      "seller score",
+      "delist"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Leavers say \"nobody explained the rules, the first week was full of penalties\".",
+     "acilma_kosulu": "If asked what leavers say",
+     "ipucu_kelimeler": [
+      "sellers who leave",
+      "nobody explained",
+      "penalt"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "On top of the deductions, penalty fees are charged for late shipping and cancellations.",
+     "acilma_kosulu": "If asked about deductions and payment",
+     "ipucu_kelimeler": [
+      "deductions",
+      "paid",
+      "penalty fee"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Most sellers who stay have sold on another marketplace before.",
+     "acilma_kosulu": "If asked about the difference between stayers and leavers",
+     "ipucu_kelimeler": [
+      "stay",
+      "another marketplace"
+     ]
+    }
+   ],
+   "kok_neden": "Sellers leave because of the rules: the rules aren't explained up front, in the first week they lose score and pay penalty fees for late shipping and cancellations, and when their score drops their products are delisted.",
+   "kok_neden_kelimeler": [
+    "rule",
+    "penalt",
+    "score",
+    "not explained",
+    "first week"
+   ]
+  }
+ ]
+}

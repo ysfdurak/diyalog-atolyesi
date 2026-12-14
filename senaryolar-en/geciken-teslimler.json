@@ -1,0 +1,205 @@
+{
+ "tavir": "Tired and reserved. Doesn't want to look like he's complaining; takes the problem on himself. Talks once he feels he isn't being judged.",
+ "yaniltici_ipuclari": [
+  "I think my motivation has dropped a bit.",
+  "I've been distracted lately."
+ ],
+ "ideal_sorular": [
+  "What has changed in your work over the last month?",
+  "What takes up most of your time when you prepare a report?",
+  "What work is on your plate right now, and who does it come from?",
+  "What kind of support from me would make your work easier?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Two managers and no training on the tool",
+   "gizli_bilgiler": [
+    {
+     "id": "cift-yonetici",
+     "bilgi": "For a month, a manager from another department has also been giving him work directly; the priorities clash.",
+     "acilma_kosulu": "If asked about workload, what changed in the last month, what takes his time, or who else gives him work",
+     "ipucu_kelimeler": [
+      "workload",
+      "chang",
+      "your time",
+      "another",
+      "priorit",
+      "on your plate",
+      "busy"
+     ]
+    },
+    {
+     "id": "arac-egitimi",
+     "bilgi": "He didn't get training on the new reporting tool; he still builds reports by hand in Excel.",
+     "acilma_kosulu": "If asked how he prepares reports, where the work gets stuck, about tools or what he needs",
+     "ipucu_kelimeler": [
+      "how do you prepare",
+      "tool",
+      "stuck",
+      "need",
+      "struggl",
+      "process",
+      "training",
+      "most of your time"
+     ]
+    },
+    {
+     "id": "hayir-diyememe",
+     "bilgi": "He didn't tell his manager about the extra work because he didn't want to look like \"someone who can't say no\".",
+     "acilma_kosulu": "If asked why he didn't share this earlier, how he feels, or what he expects from his manager",
+     "ipucu_kelimeler": [
+      "why didn't you",
+      "share",
+      "feel",
+      "expect",
+      "support",
+      "how can i help",
+      "earlier"
+     ]
+    },
+    {
+     "id": "fazla-mesai",
+     "bilgi": "He does about 8 hours of overtime a week.",
+     "acilma_kosulu": "If asked about working hours, overtime or tiredness",
+     "ipucu_kelimeler": [
+      "overtime",
+      "hours",
+      "tired",
+      "what time",
+      "rest"
+     ]
+    }
+   ],
+   "kok_neden": "Unclear prioritisation and a missing tool: work from two managers clashes and reports are built by hand. The drop in motivation is the result, not the cause.",
+   "kok_neden_kelimeler": [
+    "priorit",
+    "two managers",
+    "workload",
+    "tool",
+    "training",
+    "by hand"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "A data problem: the data warehouse was migrated, data arrives late and wrong",
+   "gizli_bilgiler": [
+    {
+     "id": "veri-gec",
+     "bilgi": "A month ago the data warehouse was moved to a new system; report data now arrives two days late.",
+     "acilma_kosulu": "If asked what changed in his work over the last month",
+     "ipucu_kelimeler": [
+      "chang",
+      "last month",
+      "data",
+      "what happened"
+     ]
+    },
+    {
+     "id": "elle-duzeltme",
+     "bilgi": "The data from the new system has duplicate and missing records; Mert fixes most of the data by hand for every report.",
+     "acilma_kosulu": "If asked what takes most time when preparing a report or where he gets stuck",
+     "ipucu_kelimeler": [
+      "your time",
+      "most",
+      "prepare",
+      "stuck",
+      "struggl"
+     ]
+    },
+    {
+     "id": "soylemedi",
+     "bilgi": "He wrote to the data team twice and got no reply; he didn't take it to his manager so as not to look like he was complaining about another team.",
+     "acilma_kosulu": "If asked what support he expects from his manager or why he didn't share this earlier",
+     "ipucu_kelimeler": [
+      "support",
+      "easier",
+      "why didn't you",
+      "share",
+      "expect"
+     ]
+    },
+    {
+     "id": "is-ayni",
+     "bilgi": "The amount of work on his plate hasn't changed; he prepares the same reports.",
+     "acilma_kosulu": "If asked about the work on his plate or who it comes from",
+     "ipucu_kelimeler": [
+      "what work",
+      "who does it come from",
+      "on your plate",
+      "workload"
+     ]
+    }
+   ],
+   "kok_neden": "The delay comes from the data, not Mert: since the data warehouse was migrated, data arrives late and wrong, Mert fixes every report by hand, and he never took the problem of the data team not replying to his manager.",
+   "kok_neden_kelimeler": [
+    "data",
+    "late",
+    "wrong",
+    "by hand",
+    "migrat"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "A measurement problem: the approval round counts as delay",
+   "gizli_bilgiler": [
+    {
+     "id": "yeni-onay",
+     "bilgi": "For a month, reports have had to pass the approval of the new department manager before delivery.",
+     "acilma_kosulu": "If asked what changed in his work over the last month",
+     "ipucu_kelimeler": [
+      "chang",
+      "last month",
+      "what happened",
+      "new"
+     ]
+    },
+    {
+     "id": "onay-turu",
+     "bilgi": "Mert finishes reports on time; most of the time goes on the formatting corrections the manager asks for every time and on waiting for approval; one round takes 2-3 days.",
+     "acilma_kosulu": "If asked what takes most time when preparing a report or where he waits",
+     "ipucu_kelimeler": [
+      "your time",
+      "most",
+      "prepare",
+      "stuck",
+      "wait"
+     ]
+    },
+    {
+     "id": "tarih-kaydi",
+     "bilgi": "The delivery date is recorded as the day approval comes through, so the approval wait looks like Mert's delay.",
+     "acilma_kosulu": "If asked how the delay is measured or what support he expects from his manager",
+     "ipucu_kelimeler": [
+      "how is it measured",
+      "record",
+      "date",
+      "support",
+      "easier"
+     ]
+    },
+    {
+     "id": "yazili-kural-yok",
+     "bilgi": "The formatting rules the manager wants aren't written down anywhere.",
+     "acilma_kosulu": "If asked about the report template, rules, or who the work comes from",
+     "ipucu_kelimeler": [
+      "rule",
+      "template",
+      "written",
+      "who does it come from"
+     ]
+    }
+   ],
+   "kok_neden": "The delay comes from the approval process, not Mert's work: reports are finished on time, but the new manager's approval round takes days, and because the delivery date is the approval date, the waiting looks like Mert's delay.",
+   "kok_neden_kelimeler": [
+    "approv",
+    "manager",
+    "wait",
+    "date",
+    "process"
+   ]
+  }
+ ]
+}

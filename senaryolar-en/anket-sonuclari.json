@@ -1,0 +1,186 @@
+{
+ "tavir": "Eager but disappointed; says \"we share the reports on time\". Speaks openly to someone who asks about the process.",
+ "yaniltici_ipuclari": [
+  "Employees don't take the survey seriously.",
+  "The survey is too long."
+ ],
+ "ideal_sorular": [
+  "Who receives the survey results, how and when?",
+  "What steps are expected after the results?",
+  "How do employees find out about the results and what was done?",
+  "Which topic stood out most in last year's results?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "The action plan has no owner: the report is sent and left",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The results go to managers by email as a 60-page report; there is no meeting to read or discuss them together.",
+     "acilma_kosulu": "If asked who receives the results",
+     "ipucu_kelimeler": [
+      "who receives",
+      "results",
+      "60-page",
+      "60 page",
+      "email"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "An action plan is expected after the results, but who prepares it and when it will be followed up is not defined.",
+     "acilma_kosulu": "If asked about the steps expected after the results",
+     "ipucu_kelimeler": [
+      "what steps",
+      "action plan",
+      "who prepares",
+      "follow"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Last year's biggest topic was the changing room and the break area; nothing was done.",
+     "acilma_kosulu": "If asked about last year's main topic",
+     "ipucu_kelimeler": [
+      "last year",
+      "stood out",
+      "changing room",
+      "break area"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Employees can see the results in the summary on the noticeboard.",
+     "acilma_kosulu": "If asked how employees find out what was done",
+     "ipucu_kelimeler": [
+      "find out",
+      "what was done",
+      "noticeboard"
+     ]
+    }
+   ],
+   "kok_neden": "The results don't turn into anything because the action plan has no owner: the report is sent to managers and left, who prepares and follows up the action plan is not defined, and nothing was done about last year's biggest complaint, the changing and break areas.",
+   "kok_neden_kelimeler": [
+    "action plan",
+    "owner",
+    "follow",
+    "report",
+    "nothing was done"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "What was done is invisible: no feedback loop",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Employees never see the results; improvements are announced without linking them to the survey, or not announced at all.",
+     "acilma_kosulu": "If asked how employees find out what was done",
+     "ipucu_kelimeler": [
+      "find out",
+      "what was done",
+      "never see",
+      "link"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Last year, based on the survey, the shuttle route and break length were changed; but nobody said this was what the survey asked for.",
+     "acilma_kosulu": "If asked about the steps expected after the results",
+     "ipucu_kelimeler": [
+      "what steps",
+      "shuttle",
+      "break length"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Last year's biggest topics were transport and breaks; employees don't know these changes came from the survey.",
+     "acilma_kosulu": "If asked about last year's main topic",
+     "ipucu_kelimeler": [
+      "last year",
+      "stood out",
+      "transport",
+      "don't know"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The results are discussed with managers in a meeting.",
+     "acilma_kosulu": "If asked who receives the results",
+     "ipucu_kelimeler": [
+      "who receives",
+      "results",
+      "meeting"
+     ]
+    }
+   ],
+   "kok_neden": "The results do turn into something, but it is invisible: the shuttle and breaks were changed based on the survey, yet employees were never shown the results or told the changes came from the survey, so they think what they wrote was wasted.",
+   "kok_neden_kelimeler": [
+    "invisible",
+    "feedback",
+    "not told",
+    "shuttle",
+    "loop"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "No trust: nobody believes it is anonymous, the topics stay shallow",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The results go to managers broken down by team, down to teams of five; employees think it will be clear who wrote what.",
+     "acilma_kosulu": "If asked who receives the results",
+     "ipucu_kelimeler": [
+      "who receives",
+      "results",
+      "team of five",
+      "teams of five",
+      "breakdown"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Last year, after one team's low score, the supervisor gathered the team and asked \"who wrote this\".",
+     "acilma_kosulu": "If asked about last year's main topic",
+     "ipucu_kelimeler": [
+      "last year",
+      "stood out",
+      "who wrote",
+      "low score"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Because the real problems don't come up in the survey, action plans stay shallow; employees don't write about risky topics.",
+     "acilma_kosulu": "If asked about the steps expected after the results",
+     "ipucu_kelimeler": [
+      "what steps",
+      "risky",
+      "shallow"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Employees hear about the results from their supervisors.",
+     "acilma_kosulu": "If asked how employees find out what was done",
+     "ipucu_kelimeler": [
+      "find out",
+      "what was done",
+      "supervisor"
+     ]
+    }
+   ],
+   "kok_neden": "The results don't turn into anything because employees don't write the truth: the results are broken down to teams of five, a supervisor asked \"who wrote this\" after a low score, and employees who don't trust the anonymity don't write about risky topics, so the plans stay shallow.",
+   "kok_neden_kelimeler": [
+    "anonym",
+    "trust",
+    "who wrote",
+    "breakdown",
+    "shallow"
+   ]
+  }
+ ]
+}

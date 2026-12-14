@@ -1,0 +1,185 @@
+{
+ "tavir": "Experienced and patient; says \"the information we get is incomplete\". Gives details to someone who asks about the system.",
+ "yaniltici_ipuclari": [
+  "The cross-dock team isn't big enough.",
+  "Suppliers deliver late."
+ ],
+ "ideal_sorular": [
+  "When a cross-dock product comes through the door, how do you find out where it is going?",
+  "What are most of the waiting products waiting for, and where?",
+  "How are cross-dock products separated on inbound trucks?",
+  "How is the departure time of the store trucks decided?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Distribution information arrives late: store quantities come afterwards",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Which store gets how many units is learned from the distribution list sent by sales planning after the product has arrived.",
+     "acilma_kosulu": "If asked how they learn where the product is going",
+     "ipucu_kelimeler": [
+      "where it is going",
+      "find out",
+      "distribution list",
+      "sales planning"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Most waiting products are waiting for the distribution list; the list usually arrives two days after the product.",
+     "acilma_kosulu": "If asked what waiting products are waiting for",
+     "ipucu_kelimeler": [
+      "waiting for",
+      "waiting products",
+      "list",
+      "two days"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Store trucks leave at the same time every day; a product whose list hasn't arrived cannot be loaded onto that truck.",
+     "acilma_kosulu": "If asked about store truck departure times",
+     "ipucu_kelimeler": [
+      "departure",
+      "store truck",
+      "same time",
+      "cannot be loaded"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Cross-dock products arrive on separate pallets on the truck.",
+     "acilma_kosulu": "If asked how cross-dock products are separated on the truck",
+     "ipucu_kelimeler": [
+      "separated",
+      "inbound truck",
+      "separate pallet"
+     ]
+    }
+   ],
+   "kok_neden": "The products wait because they are waiting for information: which store gets how many units is learned from a distribution list that arrives two days after the product, and a product without a list can't be loaded onto the fixed-time store truck.",
+   "kok_neden_kelimeler": [
+    "distribution list",
+    "information",
+    "two days",
+    "sales planning",
+    "store truck"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "It arrives mixed: cross-dock products on the same pallet as stock items",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Suppliers send cross-dock products on the same pallets as stock items, without separate labels.",
+     "acilma_kosulu": "If asked how cross-dock products are separated on the truck",
+     "ipucu_kelimeler": [
+      "separated",
+      "inbound truck",
+      "same pallet",
+      "label"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Most waiting products are at receiving, waiting for mixed pallets to be broken down and sorted; they never reached the cross-dock area.",
+     "acilma_kosulu": "If asked what waiting products are waiting for",
+     "ipucu_kelimeler": [
+      "waiting for",
+      "waiting products",
+      "receiving",
+      "broken down",
+      "sorted"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The destination is known, but until the product leaves receiving and reaches the cross-dock area it is handled like a stock item.",
+     "acilma_kosulu": "If asked how they learn where the product is going",
+     "ipucu_kelimeler": [
+      "where it is going",
+      "find out",
+      "like a stock item"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Store truck times are flexible.",
+     "acilma_kosulu": "If asked about store truck departure times",
+     "ipucu_kelimeler": [
+      "departure",
+      "store truck",
+      "flexible"
+     ]
+    }
+   ],
+   "kok_neden": "The products get lost at receiving: suppliers send cross-dock products unlabelled on the same pallets as stock items, the mixed pallets wait to be broken down at receiving, and the product is handled like a stock item.",
+   "kok_neden_kelimeler": [
+    "mixed",
+    "same pallet",
+    "label",
+    "receiving",
+    "supplier"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Truck fill rule: the store truck won't leave until it is full",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Store trucks can only leave at least 80% full; trucks for small stores wait several days to fill up.",
+     "acilma_kosulu": "If asked about store truck departure times",
+     "ipucu_kelimeler": [
+      "departure",
+      "store truck",
+      "80%",
+      "full"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Most waiting products are ready, labelled and palletised; they are waiting for the trucks to small stores.",
+     "acilma_kosulu": "If asked what waiting products are waiting for",
+     "ipucu_kelimeler": [
+      "waiting for",
+      "waiting products",
+      "small store",
+      "ready"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The destination is known before the product arrives; the information comes on time.",
+     "acilma_kosulu": "If asked how they learn where the product is going",
+     "ipucu_kelimeler": [
+      "where it is going",
+      "find out",
+      "on time"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Products arrive on the trucks with separate labels.",
+     "acilma_kosulu": "If asked how cross-dock products are separated on the truck",
+     "ipucu_kelimeler": [
+      "separated",
+      "inbound truck",
+      "separate label"
+     ]
+    }
+   ],
+   "kok_neden": "The products wait because of the truck fill rule: a store truck can't leave until it is 80% full, small stores' products wait for days for the truck to fill even though they are ready, and there is no exception for campaign products.",
+   "kok_neden_kelimeler": [
+    "fill",
+    "80%",
+    "small store",
+    "exception",
+    "truck"
+   ]
+  }
+ ]
+}

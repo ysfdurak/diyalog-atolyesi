@@ -1,0 +1,181 @@
+{
+ "tavir": "Experienced and proud; dislikes being labelled as \"resistant to change\". Hardens when he feels opposed; talks openly to someone who asks about his work.",
+ "yaniltici_ipuclari": [
+  "Everyone wants to protect their own warehouse.",
+  "Old teams struggle to adapt to change."
+ ],
+ "ideal_sorular": [
+  "When you first saw the plan, what bothered you most and what did you think?",
+  "What does this plan overlook about your warehouse?",
+  "How did your team take this merger?",
+  "Under what conditions would this plan work for you?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "People: the new warehouse is far from employees' homes",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Most of the 60 employees at the north warehouse walk or take a single bus to work; the new warehouse is 35 km away and has no public transport.",
+     "acilma_kosulu": "If asked how his team took the merger or about the employees' situation",
+     "ipucu_kelimeler": [
+      "your team",
+      "employee",
+      "transport",
+      "commut"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The plan calculates staff costs with the same headcount; nobody asked how many employees could actually move to the new warehouse.",
+     "acilma_kosulu": "If asked what bothered him when he first saw the plan",
+     "ipucu_kelimeler": [
+      "first saw",
+      "bothered",
+      "staff",
+      "headcount"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "He thinks he could keep most of his team if a shuttle route and travel support during the transition are planned.",
+     "acilma_kosulu": "If asked under what conditions the plan would work",
+     "ipucu_kelimeler": [
+      "condition",
+      "would work",
+      "shuttle",
+      "travel"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The north warehouse's most experienced forklift operators are close to retirement.",
+     "acilma_kosulu": "If asked what the plan overlooks in his warehouse",
+     "ipucu_kelimeler": [
+      "overlook",
+      "experience",
+      "retire"
+     ]
+    }
+   ],
+   "kok_neden": "The objection is not to the merger but about people: the new warehouse is far from employees' homes with no public transport, the plan assumes the headcount will move as is, and no shuttle or travel support was considered.",
+   "kok_neden_kelimeler": [
+    "employee",
+    "shuttle",
+    "headcount",
+    "far",
+    "transport"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Missing space calculation: temperature-controlled products and a licence",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The north warehouse has a temperature-controlled section for pharmaceuticals and cosmetics; in the plan these products were added to general stock.",
+     "acilma_kosulu": "If asked what the plan overlooks in his warehouse",
+     "ipucu_kelimeler": [
+      "overlook",
+      "temperature",
+      "product"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "When he first saw the plan, what came to mind was that the special storage conditions of his products were missing from the space calculation.",
+     "acilma_kosulu": "If asked what bothered him when he first saw the plan",
+     "ipucu_kelimeler": [
+      "first saw",
+      "bothered",
+      "space calculation"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "If the new warehouse plans a separate temperature-controlled section and the required licence, he has no objection; getting the licence can take a year.",
+     "acilma_kosulu": "If asked under what conditions the plan would work",
+     "ipucu_kelimeler": [
+      "condition",
+      "would work",
+      "licen",
+      "section"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "His team is curious about the merger; they want to work with new equipment.",
+     "acilma_kosulu": "If asked how his team took the merger",
+     "ipucu_kelimeler": [
+      "your team",
+      "curious"
+     ]
+    }
+   ],
+   "kok_neden": "The objection is not to the merger but to a missing space calculation: the north warehouse's temperature-controlled products were added to general stock in the plan, with no separate section or licence considered; the licence lead time also changes the schedule.",
+   "kok_neden_kelimeler": [
+    "temperature",
+    "licen",
+    "section",
+    "space",
+    "special storage"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Uncertainty: one of three managers will stay, nobody says which",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The plan has a single warehouse manager position; it doesn't say which of the three managers will stay or what happens to the others.",
+     "acilma_kosulu": "If asked what bothered him when he first saw the plan",
+     "ipucu_kelimeler": [
+      "first saw",
+      "bothered",
+      "manager",
+      "position"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "His team keeps asking \"is our manager leaving?\"; because he can't answer, rumours spread and two senior supervisors are looking for other jobs.",
+     "acilma_kosulu": "If asked how his team took the merger",
+     "ipucu_kelimeler": [
+      "your team",
+      "rumour",
+      "supervisor"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "He would support the plan if his own role were discussed openly from the start and he were given a task during the transition.",
+     "acilma_kosulu": "If asked under what conditions the plan would work",
+     "ipucu_kelimeler": [
+      "condition",
+      "would work",
+      "role",
+      "task"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "He finds the plan's operational calculations generally correct.",
+     "acilma_kosulu": "If asked what the plan overlooks in his warehouse",
+     "ipucu_kelimeler": [
+      "overlook",
+      "calculation"
+     ]
+    }
+   ],
+   "kok_neden": "The objection is not to the plan but to uncertainty: there is one manager position in the plan, but who stays and what the others' roles will be has not been discussed; this uncertainty spreads through the team as rumours.",
+   "kok_neden_kelimeler": [
+    "role",
+    "uncertain",
+    "manager",
+    "rumour",
+    "position"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,173 @@
+{
+ "tavir": "Observant and cautious; brushes it off with \"everyone's busy\". Speaks openly when she feels safe.",
+ "yaniltici_ipuclari": [
+  "People are shy.",
+  "The team is disengaged."
+ ],
+ "ideal_sorular": [
+  "The last time someone raised a problem in the meeting, what happened?",
+  "How is the meeting agenda set?",
+  "What do people talk about in the corridor after the meeting?",
+  "Do you see how a problem raised in the meeting is followed up afterwards?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "The person who speaks up is held responsible: whoever raises a problem is told to fix it",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Last time, an employee criticised the dock layout; at the end of the meeting she was assigned to find the solution, and it became extra work.",
+     "acilma_kosulu": "If asked what happened the last time a problem was raised",
+     "ipucu_kelimeler": [
+      "last time someone",
+      "assigned",
+      "extra work"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "In the corridor everyone says \"if you speak up, it lands on you\"; problems get discussed there.",
+     "acilma_kosulu": "If asked what's talked about after the meeting",
+     "ipucu_kelimeler": [
+      "in the corridor",
+      "lands on you"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The assigned person is given no time or support; if they can't solve it, it's counted as their failing.",
+     "acilma_kosulu": "If asked how problems are followed up",
+     "ipucu_kelimeler": [
+      "followed up",
+      "time or support",
+      "failing"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The manager prepares the agenda.",
+     "acilma_kosulu": "If asked how the agenda is set",
+     "ipucu_kelimeler": [
+      "agenda set",
+      "manager prepares"
+     ]
+    }
+   ],
+   "kok_neden": "The team is silent because speaking up is punished: whoever raises a problem is assigned to fix it without time or support, and if they can't, it's counted as their failing; everyone says \"if you speak up, it lands on you\".",
+   "kok_neden_kelimeler": [
+    "speaks up",
+    "assigned",
+    "support",
+    "punish",
+    "lands on you"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "A one-way agenda: the meeting is for passing on information",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The manager prepares the agenda; 25 minutes of the meeting are spent on announcements and reading out numbers, leaving questions for the last five minutes.",
+     "acilma_kosulu": "If asked how the agenda is set",
+     "ipucu_kelimeler": [
+      "agenda set",
+      "announcement",
+      "last five minutes"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The last time someone raised a problem, time had run out, so they said \"let's talk about this later\" and it was never discussed.",
+     "acilma_kosulu": "If asked what happened the last time a problem was raised",
+     "ipucu_kelimeler": [
+      "last time someone",
+      "talk about this later",
+      "time had run out"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Problems raised in the meeting aren't noted down; nobody follows them up.",
+     "acilma_kosulu": "If asked how problems are followed up",
+     "ipucu_kelimeler": [
+      "followed up",
+      "noted down",
+      "nobody follows"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "People usually talk about day-to-day work in the corridor.",
+     "acilma_kosulu": "If asked what's talked about after the meeting",
+     "ipucu_kelimeler": [
+      "in the corridor",
+      "day-to-day"
+     ]
+    }
+   ],
+   "kok_neden": "The team is silent because the meeting is built for listening: the manager sets the agenda, most of the time goes on announcements and numbers, five minutes are left for questions, and problems raised aren't noted or followed up.",
+   "kok_neden_kelimeler": [
+    "agenda",
+    "announcement",
+    "one-way",
+    "note",
+    "follow up"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Supervisors are in the meeting: employees can't criticise their supervisors",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Most problems discussed in the corridor are about shift supervisors' decisions; the supervisors also sit in the meeting.",
+     "acilma_kosulu": "If asked what's talked about after the meeting",
+     "ipucu_kelimeler": [
+      "in the corridor",
+      "supervisor",
+      "decisions"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The last time someone criticised the shift plan, their supervisor put them on the heaviest job the following week.",
+     "acilma_kosulu": "If asked what happened the last time a problem was raised",
+     "ipucu_kelimeler": [
+      "last time someone",
+      "heaviest job",
+      "following week"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Problems raised in the meeting are handed to the relevant supervisor to follow up; a problem about a supervisor is followed up by that same supervisor.",
+     "acilma_kosulu": "If asked how problems are followed up",
+     "ipucu_kelimeler": [
+      "followed up",
+      "relevant supervisor",
+      "same supervisor"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Anyone can add items to the agenda.",
+     "acilma_kosulu": "If asked how the agenda is set",
+     "ipucu_kelimeler": [
+      "agenda set",
+      "add items"
+     ]
+    }
+   ],
+   "kok_neden": "The team is silent because most problems concern supervisors, and the supervisors are in the meeting: someone who criticised their supervisor was put on the heaviest job the next week, and a problem about a supervisor is followed up by that supervisor.",
+   "kok_neden_kelimeler": [
+    "supervisor",
+    "criticis",
+    "heaviest job",
+    "follow up",
+    "safe"
+   ]
+  }
+ ]
+}

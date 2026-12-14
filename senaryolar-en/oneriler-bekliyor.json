@@ -1,0 +1,184 @@
+{
+ "tavir": "Eager but tired; says \"approval comes from me, implementation doesn't\". Speaks openly to someone who asks about the process.",
+ "yaniltici_ipuclari": [
+  "Departments are reluctant to implement suggestions.",
+  "Too many suggestions come in."
+ ],
+ "ideal_sorular": [
+  "After a suggestion is approved, who does it go to and how does it move forward?",
+  "What kind of work are most of the pending suggestions?",
+  "What is the difference between implemented suggestions and pending ones?",
+  "How is the system's success measured?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "No owner after approval: no responsible person and no date",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "An approved suggestion stays in \"approved\" status in the system; no one is assigned to implement it and no date is set.",
+     "acilma_kosulu": "If asked how a suggestion moves after approval",
+     "ipucu_kelimeler": [
+      "after a suggestion is approved",
+      "responsible",
+      "date",
+      "assigned"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Most implemented suggestions were done by the employee who made them, in their own department; the pending ones are jobs another department has to do.",
+     "acilma_kosulu": "If asked about the difference between implemented and pending",
+     "ipucu_kelimeler": [
+      "implemented",
+      "difference",
+      "did it themselves",
+      "another department"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The system is measured by the number of suggestions received and approved per month; the implementation rate isn't reported.",
+     "acilma_kosulu": "If asked how the system is measured",
+     "ipucu_kelimeler": [
+      "system's success",
+      "measured",
+      "number of suggestions",
+      "implementation rate"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Pending suggestions are of all kinds.",
+     "acilma_kosulu": "If asked what kind of suggestions are pending",
+     "ipucu_kelimeler": [
+      "pending",
+      "what kind",
+      "all kinds"
+     ]
+    }
+   ],
+   "kok_neden": "Suggestions have no owner after approval: no implementer or date is assigned, suggestions that another department has to do sit waiting, and the system is measured by the number of suggestions, not the implementation rate.",
+   "kok_neden_kelimeler": [
+    "owner",
+    "responsible",
+    "date",
+    "implementation rate",
+    "number of suggestions"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Budget and IT queue: even small spending enters a big queue",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Most pending suggestions need small spending (shelf labels, mirrors, trolleys) or a small screen change in the WMS.",
+     "acilma_kosulu": "If asked what kind of suggestions are pending",
+     "ipucu_kelimeler": [
+      "pending",
+      "what kind",
+      "small spending",
+      "screen change"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "After approval, a suggestion that needs spending becomes a purchasing request, and one that needs a system change becomes an IT request, and joins the queue there.",
+     "acilma_kosulu": "If asked how a suggestion moves after approval",
+     "ipucu_kelimeler": [
+      "after a suggestion is approved",
+      "purchasing request",
+      "it request"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The implemented ones are suggestions that don't need money or a system change; the pending ones are waiting for budget or IT, however small.",
+     "acilma_kosulu": "If asked about the difference between implemented and pending",
+     "ipucu_kelimeler": [
+      "implemented",
+      "difference",
+      "money",
+      "budget"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The system is measured by the gains from implemented suggestions.",
+     "acilma_kosulu": "If asked how the system is measured",
+     "ipucu_kelimeler": [
+      "system's success",
+      "measured",
+      "gain"
+     ]
+    }
+   ],
+   "kok_neden": "Suggestions get stuck in budget and IT queues: even a suggestion needing a small expense or a screen change turns into a normal purchasing or IT request and joins the queue; there's no small budget or fast track set aside for suggestions.",
+   "kok_neden_kelimeler": [
+    "budget",
+    "it",
+    "queue",
+    "purchasing",
+    "fast track"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Approval isn't real evaluation: 90% get approved",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "To encourage people to make suggestions, the coordinator approves 90% of incoming suggestions; the system is measured by its approval rate.",
+     "acilma_kosulu": "If asked how the system is measured",
+     "ipucu_kelimeler": [
+      "system's success",
+      "measured",
+      "approval rate",
+      "encourag"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Some pending suggestions are technically impossible or duplicates of each other, but because they were approved, they stay on the list.",
+     "acilma_kosulu": "If asked what kind of suggestions are pending",
+     "ipucu_kelimeler": [
+      "pending",
+      "what kind",
+      "impossible",
+      "duplicate"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The implemented suggestions are those where the relevant department lead was consulted before approval.",
+     "acilma_kosulu": "If asked about the difference between implemented and pending",
+     "ipucu_kelimeler": [
+      "implemented",
+      "difference",
+      "consult",
+      "department lead"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Approved suggestions are emailed to the relevant department manager.",
+     "acilma_kosulu": "If asked how a suggestion moves after approval",
+     "ipucu_kelimeler": [
+      "after a suggestion is approved",
+      "email"
+     ]
+    }
+   ],
+   "kok_neden": "Approval isn't a real evaluation: 90% of suggestions are approved to encourage people, impossible and duplicate suggestions stay on the list, and the department that has to implement them isn't consulted before approval.",
+   "kok_neden_kelimeler": [
+    "approv",
+    "impossible",
+    "consult",
+    "encourag",
+    "duplicate"
+   ]
+  }
+ ]
+}

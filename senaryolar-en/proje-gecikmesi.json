@@ -1,0 +1,188 @@
+{
+ "tavir": "Tired and cautious; expects to be blamed because she has had to account for every postponement. Speaks openly to someone curious about how the project works.",
+ "yaniltici_ipuclari": [
+  "Projects like this always run long, it's normal in the industry.",
+  "If the team worked a bit faster, we'd make it."
+ ],
+ "ideal_sorular": [
+  "What has changed between the planned date and today?",
+  "What is holding up the work most right now?",
+  "Who is on the project, and how do they split their time?",
+  "How does a decision or change request move through the project?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "No scope control: requests come in outside any record or approval",
+   "gizli_bilgiler": [
+    {
+     "id": "kapsam-buyudu",
+     "bilgi": "At the start there were 12 reports and 3 processes; today there are 31 reports and 7 processes. New requests come by email or in the corridor, and none of them is recorded.",
+     "acilma_kosulu": "If asked what has changed since the planned date, about scope, or about incoming requests",
+     "ipucu_kelimeler": [
+      "chang",
+      "scope",
+      "request",
+      "what happened",
+      "start"
+     ]
+    },
+    {
+     "id": "onay-yok",
+     "bilgi": "There's no approval process for change requests; every request is added to the plan as \"it won't take long\", but the schedule isn't updated.",
+     "acilma_kosulu": "If asked how a decision or change request moves through the project",
+     "ipucu_kelimeler": [
+      "decision",
+      "change request",
+      "move through",
+      "approv"
+     ]
+    },
+    {
+     "id": "test-acilyor",
+     "bilgi": "Every new request reopens the test plan from scratch; testing hasn't been finished for two months.",
+     "acilma_kosulu": "If asked what is holding up the work most or about the status of testing",
+     "ipucu_kelimeler": [
+      "holding up",
+      "most",
+      "test",
+      "stuck"
+     ]
+    },
+    {
+     "id": "talep-edenler",
+     "bilgi": "Most of the requesters are the sponsor's own managers.",
+     "acilma_kosulu": "If asked who brings the requests or who is on the project",
+     "ipucu_kelimeler": [
+      "who",
+      "requester"
+     ]
+    }
+   ],
+   "kok_neden": "The dates keep slipping because there's no scope control: requests come in outside any record or approval, each one reopens testing, but the schedule is never updated.",
+   "kok_neden_kelimeler": [
+    "scope",
+    "approv",
+    "request",
+    "schedule",
+    "test"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Dependence on a single key user: he can't be taken off operations",
+   "gizli_bilgiler": [
+    {
+     "id": "anahtar-kullanici",
+     "bilgi": "The only key user who knows the warehouse processes is shift supervisor Hakan; because he can't be taken off operations, he can only give the project a few hours a week.",
+     "acilma_kosulu": "If asked who is on the project or how they split their time",
+     "ipucu_kelimeler": [
+      "who",
+      "time",
+      "split",
+      "key user"
+     ]
+    },
+    {
+     "id": "cevapsiz-sorular",
+     "bilgi": "More than 40 process questions are waiting for Hakan's answer; development is stalled because of unanswered questions.",
+     "acilma_kosulu": "If asked what is holding up the work most or where things are stuck",
+     "ipucu_kelimeler": [
+      "holding up",
+      "most",
+      "wait",
+      "stuck"
+     ]
+    },
+    {
+     "id": "planda-yok",
+     "bilgi": "No time was set aside for Hakan in the project plan; his operations targets weren't lowered for this time either.",
+     "acilma_kosulu": "If asked what has changed since the planned date or how the plan was made",
+     "ipucu_kelimeler": [
+      "chang",
+      "plan",
+      "start",
+      "what happened"
+     ]
+    },
+    {
+     "id": "izinde-durdu",
+     "bilgi": "When Hakan went on leave for two weeks, the project stopped completely.",
+     "acilma_kosulu": "If asked what happens when Hakan isn't there",
+     "ipucu_kelimeler": [
+      "leave",
+      "away",
+      "isn't there"
+     ]
+    }
+   ],
+   "kok_neden": "The project depends on a single key user: the only person who knows the processes can't be taken off operations, no time was set aside for him in the plan, and questions waiting for his answer stall development.",
+   "kok_neden_kelimeler": [
+    "key user",
+    "single person",
+    "time",
+    "plan",
+    "operations"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "An outside supplier: no dates or penalties in the contract, nobody following up",
+   "gizli_bilgiler": [
+    {
+     "id": "entegrasyon",
+     "bilgi": "Integrating the new software with the existing system is with an outside supplier; this work has slipped three times in the supplier's own schedule.",
+     "acilma_kosulu": "If asked what is holding up the work most or about work that depends on outsiders",
+     "ipucu_kelimeler": [
+      "holding up",
+      "most",
+      "wait",
+      "outside",
+      "supplier",
+      "stuck"
+     ]
+    },
+    {
+     "id": "sozlesme",
+     "bilgi": "The supplier contract has no delivery date or delay penalty; it only says \"as soon as possible\".",
+     "acilma_kosulu": "If asked what the planned dates are based on, why the planned date didn't hold, or about the agreement with the supplier",
+     "ipucu_kelimeler": [
+      "planned",
+      "date",
+      "contract",
+      "agreement"
+     ]
+    },
+    {
+     "id": "takip-yok",
+     "bilgi": "There's no regular meeting with the supplier; communication runs through a single email thread and nobody clearly owns it.",
+     "acilma_kosulu": "If asked who is on the project, how decisions or communication with the supplier move forward",
+     "ipucu_kelimeler": [
+      "who",
+      "move through",
+      "communicat",
+      "follow"
+     ]
+    },
+    {
+     "id": "ic-isler-bitti",
+     "bilgi": "The project team has finished the work that doesn't depend on the supplier.",
+     "acilma_kosulu": "If asked about the status of the team's own work",
+     "ipucu_kelimeler": [
+      "how far",
+      "finished",
+      "ready"
+     ]
+    }
+   ],
+   "kok_neden": "The delay comes from the outside supplier, not the project team: the integration keeps slipping in the supplier's schedule, the contract has no dates or penalties, and nobody follows up the supplier regularly.",
+   "kok_neden_kelimeler": [
+    "supplier",
+    "integration",
+    "contract",
+    "follow",
+    "penalt"
+   ]
+  }
+ ]
+}

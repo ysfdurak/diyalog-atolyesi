@@ -1,0 +1,174 @@
+{
+ "tavir": "Defends her work but is honest; says \"technically it works without problems\". Open with someone who asks about the customer side.",
+ "yaniltici_ipuclari": [
+  "Customers don't want to carry a card.",
+  "Everyone already has loads of programmes."
+ ],
+ "ideal_sorular": [
+  "How does a customer join the programme in store or on the website?",
+  "What does a customer who joins gain in the first month?",
+  "How do the till and store teams explain the programme to customers?",
+  "What was learned from customers when the programme was designed?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Joining is a hassle: download an app, fill in a long form",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "To join you have to download the app, fill in a 12-field form and verify by SMS; joining at the till isn't possible.",
+     "acilma_kosulu": "If asked about the joining process",
+     "ipucu_kelimeler": [
+      "how does a customer join",
+      "app",
+      "12-field"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Cashiers don't explain the programme so the queue doesn't grow; even when they do, the customer can't join at the till.",
+     "acilma_kosulu": "If asked about the store team's role",
+     "ipucu_kelimeler": [
+      "till",
+      "queue",
+      "don't explain"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Customers weren't consulted in the design; the programme was adapted from an example in another country.",
+     "acilma_kosulu": "If asked about customer input during design",
+     "ipucu_kelimeler": [
+      "designed",
+      "not consulted",
+      "adapted"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "New members get a welcome discount.",
+     "acilma_kosulu": "If asked what is gained in the first month",
+     "ipucu_kelimeler": [
+      "first month",
+      "welcome"
+     ]
+    }
+   ],
+   "kok_neden": "The programme didn't take off because joining is a hassle: to become a member you have to download an app and fill in a long form, joining at the till isn't possible, and cashiers don't explain the programme so the queue doesn't grow.",
+   "kok_neden_kelimeler": [
+    "join",
+    "app",
+    "form",
+    "till",
+    "hassle"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "The reward is far off: spending points takes months",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Almost nothing is gained in the first month; a 100 TL discount needs 5,000 TL of shopping, and points can only be used after 45 days.",
+     "acilma_kosulu": "If asked what is gained in the first month",
+     "ipucu_kelimeler": [
+      "first month",
+      "5",
+      "000",
+      "45 days"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The design was based on finance's cost limit; customers weren't asked which reward is valuable to them.",
+     "acilma_kosulu": "If asked about customer input during design",
+     "ipucu_kelimeler": [
+      "designed",
+      "cost limit",
+      "weren't asked"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Joining is easy; you can sign up at the till with a phone number.",
+     "acilma_kosulu": "If asked about the joining process",
+     "ipucu_kelimeler": [
+      "how does a customer join",
+      "phone number"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Cashiers explain the programme to every customer.",
+     "acilma_kosulu": "If asked about the store team's role",
+     "ipucu_kelimeler": [
+      "till",
+      "every customer"
+     ]
+    }
+   ],
+   "kok_neden": "The programme didn't take off because the reward is too far off: joining is easy, but the first discount needs heavy spending, points can only be used after 45 days, and the design was based on finance's cost limit without asking customers.",
+   "kok_neden_kelimeler": [
+    "reward",
+    "point",
+    "far off",
+    "cost",
+    "weren't asked"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "The store team isn't encouraged: only one channel works",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Store teams don't know the programme's goals; they weren't trained, and member sign-ups aren't in their targets.",
+     "acilma_kosulu": "If asked about the store team's role",
+     "ipucu_kelimeler": [
+      "till",
+      "don't know the goals",
+      "trained"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Joining is easy both at the till and on the website, but 90% of members come from the website.",
+     "acilma_kosulu": "If asked about the joining process",
+     "ipucu_kelimeler": [
+      "how does a customer join",
+      "90%",
+      "website"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The programme was designed by the digital team; store operations weren't invited to the meetings.",
+     "acilma_kosulu": "If asked about customer input during design",
+     "ipucu_kelimeler": [
+      "designed",
+      "digital team",
+      "not invited"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Points can be used immediately on the first purchase.",
+     "acilma_kosulu": "If asked what is gained in the first month",
+     "ipucu_kelimeler": [
+      "first month",
+      "immediately"
+     ]
+    }
+   ],
+   "kok_neden": "The programme never started in the stores: the digital team designed it without involving store operations, store teams were neither trained nor given sign-up targets, and no members come from the stores, where most sales happen.",
+   "kok_neden_kelimeler": [
+    "store",
+    "training",
+    "involv",
+    "digital",
+    "target"
+   ]
+  }
+ ]
+}

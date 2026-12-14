@@ -1,0 +1,174 @@
+{
+ "tavir": "Polite and reserved; says \"I was considering another offer\". Opens up to someone who's sincerely curious.",
+ "yaniltici_ipuclari": [
+  "I guess the other place paid more.",
+  "Candidates are very selective these days."
+ ],
+ "ideal_sorular": [
+  "How did you get to know us during the process, and what caught your attention?",
+  "What was on your mind most when you made your decision?",
+  "What felt different about the place you chose?",
+  "How did the offer conversation go?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "First impression: a messy warehouse tour, met nobody",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "After the interview they showed him round the warehouse; the messy aisles and tired-looking team caught his attention, and nobody introduced him to the team.",
+     "acilma_kosulu": "If asked how he got to know us and what caught his attention",
+     "ipucu_kelimeler": [
+      "get to know us",
+      "warehouse tour",
+      "messy"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "At the place he chose, after the interview he was introduced to his future team and watched a shift.",
+     "acilma_kosulu": "If asked what was different about the place he chose",
+     "ipucu_kelimeler": [
+      "place you chose",
+      "introduced",
+      "watched a shift"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The real question on his mind was whether the team would accept him and whether he'd have support to fix such a messy area.",
+     "acilma_kosulu": "If asked what was on his mind when deciding",
+     "ipucu_kelimeler": [
+      "on your mind",
+      "support",
+      "accept"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The offer conversation was short and clear.",
+     "acilma_kosulu": "If asked how the offer conversation went",
+     "ipucu_kelimeler": [
+      "offer conversation",
+      "short"
+     ]
+    }
+   ],
+   "kok_neden": "The candidate declined because of the impression, not the pay: on the warehouse tour he saw a messy area and a tired team, wasn't introduced to anyone, and couldn't be sure he'd get support; the competitor introduced him to his future team.",
+   "kok_neden_kelimeler": [
+    "impression",
+    "warehouse tour",
+    "introduc",
+    "support",
+    "messy"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "A vague offer: shift and benefits not in writing",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The offer was made by phone; the shift pattern, staff bus and benefits were never sent in writing.",
+     "acilma_kosulu": "If asked how the offer conversation went",
+     "ipucu_kelimeler": [
+      "offer conversation",
+      "phone",
+      "writing"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Working hours were on his mind most; when he asked whether there were rotating nights, he was told \"it'll be clarified later\".",
+     "acilma_kosulu": "If asked what was on his mind when deciding",
+     "ipucu_kelimeler": [
+      "on your mind",
+      "night",
+      "working hours"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The place he chose sent the shift plan, the staff bus route and the benefits in writing with the offer.",
+     "acilma_kosulu": "If asked what was different about the place he chose",
+     "ipucu_kelimeler": [
+      "place you chose",
+      "bus route",
+      "benefits"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Communication with HR was good throughout the process.",
+     "acilma_kosulu": "If asked how he got to know us and what caught his attention",
+     "ipucu_kelimeler": [
+      "get to know us",
+      "communication"
+     ]
+    }
+   ],
+   "kok_neden": "The candidate declined because of uncertainty: the offer was made by phone, the shift pattern and benefits weren't given in writing, and the night shift question was brushed off with \"it'll be clarified later\"; the competitor sent everything in writing.",
+   "kok_neden_kelimeler": [
+    "writing",
+    "vague",
+    "shift",
+    "benefit",
+    "night"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "A role contradiction: the ad says management, the job is half picking",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "In the interview he was told half the role is picking on the floor; that wasn't in the job ad.",
+     "acilma_kosulu": "If asked how he got to know us and what caught his attention",
+     "ipucu_kelimeler": [
+      "get to know us",
+      "job ad",
+      "picking on the floor"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "What was on his mind most was that having to both manage the team and do their work would leave both half-done.",
+     "acilma_kosulu": "If asked what was on his mind when deciding",
+     "ipucu_kelimeler": [
+      "on your mind",
+      "manage",
+      "half-done"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "At the place he chose the role is management only; there's a backup pool for days the team can't keep up.",
+     "acilma_kosulu": "If asked what was different about the place he chose",
+     "ipucu_kelimeler": [
+      "place you chose",
+      "management only",
+      "backup"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The pay offered was close to his expectation.",
+     "acilma_kosulu": "If asked how the offer conversation went",
+     "ipucu_kelimeler": [
+      "offer conversation",
+      "pay"
+     ]
+    }
+   ],
+   "kok_neden": "The candidate declined because of the role: the ad said it was a management position, but the interview revealed half the job is picking on the floor; he felt he'd do both jobs halfway, while at the competitor the role is management only.",
+   "kok_neden_kelimeler": [
+    "role",
+    "job ad",
+    "picking on the floor",
+    "management",
+    "half"
+   ]
+  }
+ ]
+}

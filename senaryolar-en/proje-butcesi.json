@@ -1,0 +1,175 @@
+{
+ "tavir": "Tense and ready to be held to account; says \"unexpected things happened\". Speaks openly to someone who asks for details.",
+ "yaniltici_ipuclari": [
+  "Material prices went up.",
+  "Projects like this always overrun."
+ ],
+ "ideal_sorular": [
+  "What is the biggest item in the overrun?",
+  "What information was the budget calculated with?",
+  "What changed in the scope during the project?",
+  "When was the overrun first seen, and what was done then?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "An unforeseen floor: a budget without a survey",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The biggest item in the overrun is floor reinforcement; the floor's load capacity wasn't enough for the new racks.",
+     "acilma_kosulu": "If asked about the biggest item in the overrun",
+     "ipucu_kelimeler": [
+      "biggest item",
+      "floor"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The budget was prepared with the supplier's standard price list; to avoid the cost, no floor survey was done.",
+     "acilma_kosulu": "If asked what information the budget was prepared with",
+     "ipucu_kelimeler": [
+      "calculated",
+      "prepared",
+      "survey",
+      "standard price"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The overrun was seen in the second week of installation, but it was only reported to the sponsor when the project ended.",
+     "acilma_kosulu": "If asked when the overrun was seen and what was done",
+     "ipucu_kelimeler": [
+      "first seen",
+      "reported",
+      "sponsor"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The number and type of racks stayed as planned.",
+     "acilma_kosulu": "If asked what changed in scope",
+     "ipucu_kelimeler": [
+      "scope",
+      "number of racks"
+     ]
+    }
+   ],
+   "kok_neden": "The overrun comes from an unforeseen floor: the budget was prepared at standard prices without a floor survey, floor reinforcement became the biggest item, and although the overrun was seen early, it was reported to the sponsor at the end of the project.",
+   "kok_neden_kelimeler": [
+    "floor",
+    "survey",
+    "reinforce",
+    "report",
+    "standard price"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Scope creep: a mezzanine was added with verbal approval",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "During installation, at the request of operations, two extra rack rows and a mezzanine were added; the changes were approved verbally.",
+     "acilma_kosulu": "If asked what changed in scope",
+     "ipucu_kelimeler": [
+      "scope",
+      "mezzanine",
+      "extra rack"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The biggest item in the overrun is the mezzanine; it wasn't in the original budget.",
+     "acilma_kosulu": "If asked about the biggest item in the overrun",
+     "ipucu_kelimeler": [
+      "biggest item",
+      "original budget"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The overrun was seen when the mezzanine was first added, but because there was no change request process, the budget wasn't revised.",
+     "acilma_kosulu": "If asked when the overrun was seen and what was done",
+     "ipucu_kelimeler": [
+      "first seen",
+      "change request",
+      "revis"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The original budget was realistically prepared with quoted prices.",
+     "acilma_kosulu": "If asked what information the budget was prepared with",
+     "ipucu_kelimeler": [
+      "calculated",
+      "prepared",
+      "quote"
+     ]
+    }
+   ],
+   "kok_neden": "The overrun comes from scope: extra rack rows and a mezzanine were added with verbal approval during installation, the budget wasn't revised because there was no change request process, and the overrun only became visible at closing.",
+   "kok_neden_kelimeler": [
+    "scope",
+    "mezzanine",
+    "change request",
+    "verbal",
+    "revis"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Schedule and conditions: night work and outside storage rent",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The biggest item in the overrun is overtime and night work; installation was done at night so as not to stop operations.",
+     "acilma_kosulu": "If asked about the biggest item in the overrun",
+     "ipucu_kelimeler": [
+      "biggest item",
+      "night",
+      "overtime"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Rack delivery was delayed six weeks at the supplier; during this time rent for the outside warehouse kept being paid and the installation was squeezed.",
+     "acilma_kosulu": "If asked when the overrun was seen and what was done",
+     "ipucu_kelimeler": [
+      "first seen",
+      "delay",
+      "rent"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The budget was prepared assuming daytime installation; the ban on stopping operations wasn't reflected in the budget.",
+     "acilma_kosulu": "If asked what information the budget was prepared with",
+     "ipucu_kelimeler": [
+      "calculated",
+      "prepared",
+      "daytime",
+      "assum"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The scope didn't change.",
+     "acilma_kosulu": "If asked what changed in scope",
+     "ipucu_kelimeler": [
+      "scope",
+      "didn't change"
+     ]
+    }
+   ],
+   "kok_neden": "The overrun comes from schedule and working conditions: the budget assumed daytime installation, the work moved to nights because operations couldn't stop, and outside storage rent was paid throughout the supplier's delay.",
+   "kok_neden_kelimeler": [
+    "night",
+    "daytime",
+    "delay",
+    "rent",
+    "assum"
+   ]
+  }
+ ]
+}

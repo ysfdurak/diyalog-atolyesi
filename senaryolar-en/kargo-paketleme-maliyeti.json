@@ -1,0 +1,173 @@
+{
+ "tavir": "Practical and direct; says \"materials got more expensive\". Shows how the work is done to someone who asks.",
+ "yaniltici_ipuclari": [
+  "Material prices went up.",
+  "The team is wasteful."
+ ],
+ "ideal_sorular": [
+  "How is it decided which box size is chosen for an order?",
+  "How has the order mix changed over a year?",
+  "What is the biggest cost item?",
+  "What does marketing have added to the packages?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "The boxes are too big: one standard box is used",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The packer chooses the box size by eye; the warehouse has two box sizes and the small one often runs out.",
+     "acilma_kosulu": "If asked how the box is chosen",
+     "ipucu_kelimeler": [
+      "box size",
+      "by eye",
+      "two sizes"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Most orders are now small single-item orders.",
+     "acilma_kosulu": "If asked how the order mix changed",
+     "ipucu_kelimeler": [
+      "order mix",
+      "single-item"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The biggest items are void fill and the carrier charge based on volume; small products go in big boxes.",
+     "acilma_kosulu": "If asked about the biggest cost item",
+     "ipucu_kelimeler": [
+      "biggest cost",
+      "void fill",
+      "volume"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Marketing only has a thank-you card added.",
+     "acilma_kosulu": "If asked what marketing adds to the packages",
+     "ipucu_kelimeler": [
+      "marketing",
+      "thank-you card"
+     ]
+    }
+   ],
+   "kok_neden": "The cost comes from box selection: the warehouse has only two box sizes, the small one often runs out, small single-item orders go into big boxes, and the extra void fill and volume-based carrier charges inflate the cost.",
+   "kok_neden_kelimeler": [
+    "box",
+    "big",
+    "void fill",
+    "volume",
+    "size"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Marketing extras: gifts, brochures and a special box",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "A year ago marketing started having a branded box, a brochure, a sample and a ribbon added to every package.",
+     "acilma_kosulu": "If asked what marketing adds to the packages",
+     "ipucu_kelimeler": [
+      "marketing",
+      "branded box",
+      "sample"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The biggest items are the branded boxes and the labour for the extras; every order takes 90 seconds longer.",
+     "acilma_kosulu": "If asked about the biggest cost item",
+     "ipucu_kelimeler": [
+      "biggest cost",
+      "labour",
+      "90 seconds"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The order mix hasn't changed much.",
+     "acilma_kosulu": "If asked how the order mix changed",
+     "ipucu_kelimeler": [
+      "order mix",
+      "hasn't changed"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The box size is suggested by the system.",
+     "acilma_kosulu": "If asked how the box is chosen",
+     "ipucu_kelimeler": [
+      "box size",
+      "by the system"
+     ]
+    }
+   ],
+   "kok_neden": "The cost comes from marketing extras: a branded box, brochure, sample and ribbon are now added to every package; both the materials and the extra 90 seconds of labour per order are missing from the budget of that decision.",
+   "kok_neden_kelimeler": [
+    "marketing",
+    "extra",
+    "branded box",
+    "labour",
+    "sample"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Breakage and reshipping: the cost is hidden in returns",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Reshipped orders also go into the cost calculation; broken products get a new package and new shipping.",
+     "acilma_kosulu": "If asked about the biggest cost item",
+     "ipucu_kelimeler": [
+      "biggest cost",
+      "reship",
+      "broken"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "In a year the share of glass and ceramic products doubled.",
+     "acilma_kosulu": "If asked how the order mix changed",
+     "ipucu_kelimeler": [
+      "order mix",
+      "glass",
+      "ceramic",
+      "doubled"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The box choice is right, but there's no separate packing instruction or material for fragile products.",
+     "acilma_kosulu": "If asked how the box is chosen",
+     "ipucu_kelimeler": [
+      "box size",
+      "fragile",
+      "instruction"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Marketing doesn't have anything added to the packages.",
+     "acilma_kosulu": "If asked what marketing adds to the packages",
+     "ipucu_kelimeler": [
+      "marketing",
+      "nothing added"
+     ]
+    }
+   ],
+   "kok_neden": "The cost comes from breakage: the share of glass and ceramic products doubled, there's no separate packing instruction or material for fragile products, and every broken item is repacked and reshipped, so the cost is paid twice.",
+   "kok_neden_kelimeler": [
+    "broken",
+    "reship",
+    "fragile",
+    "instruction",
+    "glass"
+   ]
+  }
+ ]
+}

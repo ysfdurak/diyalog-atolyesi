@@ -1,0 +1,236 @@
+{
+ "tavir": "Defensive. Afraid of being blamed, gives short answers at first. Opens up to someone who listens and asks with curiosity.",
+ "yaniltici_ipuclari": [
+  "The team has been a bit unmotivated lately.",
+  "Working nights is hard, people get tired."
+ ],
+ "ideal_sorular": [
+  "What changed in the process or the setup just before productivity dropped?",
+  "Where do pickers lose the most time while picking an order?",
+  "How is the night team's make-up different from the day team's?",
+  "What does the day team have that the night team doesn't?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "The addressing change was never carried over to the night shift",
+   "gizli_bilgiler": [
+    {
+     "id": "adresleme",
+     "bilgi": "A new location addressing scheme went live 3 weeks ago. The day team was trained, the night team wasn't.",
+     "acilma_kosulu": "If asked what changed in the process, setup or system in recent weeks, what happened before the drop started, or about training",
+     "ipucu_kelimeler": [
+      "chang",
+      "before",
+      "what happened",
+      "training",
+      "trained",
+      "new",
+      "different",
+      "when"
+     ]
+    },
+    {
+     "id": "gecici-personel",
+     "bilgi": "About 40% of the night team are temporary staff, and these people change all the time.",
+     "acilma_kosulu": "If asked about the team's make-up, staffing, experience or staff turnover",
+     "ipucu_kelimeler": [
+      "team",
+      "staff",
+      "people",
+      "experience",
+      "who",
+      "how many",
+      "temporary",
+      "temp"
+     ]
+    },
+    {
+     "id": "el-terminali",
+     "bilgi": "The location data on the handheld terminals isn't updated at night; updates are done only during the day.",
+     "acilma_kosulu": "If asked about equipment, handheld terminals, the system or the difference between day and night",
+     "ipucu_kelimeler": [
+      "terminal",
+      "equipment",
+      "device",
+      "handheld",
+      "system",
+      "day",
+      "differen",
+      "updat"
+     ]
+    },
+    {
+     "id": "adres-hatasi",
+     "bilgi": "At night they often get a \"location not found\" error; pickers lose time searching for the product.",
+     "acilma_kosulu": "If asked where pickers lose time, where the work gets stuck, about errors or complaints",
+     "ipucu_kelimeler": [
+      "time",
+      "lose",
+      "stuck",
+      "error",
+      "complain",
+      "struggl",
+      "problem",
+      "slow"
+     ]
+    }
+   ],
+   "kok_neden": "The addressing change was never carried over to the night shift with training and a system update; constantly changing temporary staff amplified the effect.",
+   "kok_neden_kelimeler": [
+    "address",
+    "location",
+    "training",
+    "temporary",
+    "terminal",
+    "updat"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "A replenishment gap passed on from the day shift and a broken forklift",
+   "gizli_bilgiler": [
+    {
+     "id": "ikmal",
+     "bilgi": "Shelf replenishment was the day team's job. Since the day team was cut by two people 3 weeks ago, replenishment can't keep up; night pickers often arrive at empty locations.",
+     "acilma_kosulu": "If asked what changed in recent weeks, the state of the shelves and stock, or work passed on from day to night",
+     "ipucu_kelimeler": [
+      "chang",
+      "shelf",
+      "shelves",
+      "stock",
+      "empty",
+      "replenish",
+      "handover",
+      "before",
+      "what happened"
+     ]
+    },
+    {
+     "id": "forklift",
+     "bilgi": "One of the two reach trucks used at night has been broken for 3 weeks; they are waiting for a spare part.",
+     "acilma_kosulu": "If asked about equipment, vehicles, forklifts or what is needed to do the work",
+     "ipucu_kelimeler": [
+      "equipment",
+      "vehicle",
+      "forklift",
+      "reach truck",
+      "machine",
+      "broken",
+      "what do you need",
+      "day team have"
+     ]
+    },
+    {
+     "id": "bekleme",
+     "bilgi": "When a location is empty, the picker waits for the only working forklift to bring the product down from the top rack; the wait can reach 20 minutes.",
+     "acilma_kosulu": "If asked where pickers lose time, where they wait, or where the work gets stuck",
+     "ipucu_kelimeler": [
+      "time",
+      "wait",
+      "stuck",
+      "lose",
+      "struggl",
+      "where"
+     ]
+    },
+    {
+     "id": "bakim-yok",
+     "bilgi": "There is no maintenance technician on the night shift; breakdowns wait until morning.",
+     "acilma_kosulu": "If asked how breakdowns are fixed, about maintenance or technical support",
+     "ipucu_kelimeler": [
+      "maintenance",
+      "technician",
+      "technical",
+      "repair",
+      "fix"
+     ]
+    }
+   ],
+   "kok_neden": "Since the day team shrank, shelf replenishment can't keep up; night pickers arrive at empty locations and wait for the only working forklift to bring the product down. The problem isn't the night team's performance, but work passed on from the day shift and broken equipment.",
+   "kok_neden_kelimeler": [
+    "replenish",
+    "empty",
+    "forklift",
+    "reach",
+    "broken",
+    "day",
+    "wait"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "The work didn't slow down, the measure misleads: single-item e-commerce orders",
+   "gizli_bilgiler": [
+    {
+     "id": "eticaret",
+     "bilgi": "3 weeks ago e-commerce orders were moved to the night wave; the night now gets a large number of small single-item orders.",
+     "acilma_kosulu": "If asked what changed in recent weeks, the make-up of incoming orders, or the workload",
+     "ipucu_kelimeler": [
+      "chang",
+      "order",
+      "workload",
+      "what happened",
+      "before",
+      "incoming",
+      "new"
+     ]
+    },
+    {
+     "id": "olcum",
+     "bilgi": "Productivity is measured in units picked per hour; with single-item orders the walking time stays the same while the units picked fall.",
+     "acilma_kosulu": "If asked how productivity is measured or how the 18% drop is calculated",
+     "ipucu_kelimeler": [
+      "measur",
+      "calculat",
+      "how is productivity",
+      "metric",
+      "kpi",
+      "indicator"
+     ]
+    },
+    {
+     "id": "satir",
+     "bilgi": "If you look at the number of order lines picked, the night team is actually doing more work than before.",
+     "acilma_kosulu": "If asked how things look with another measure (lines, number of orders), how much work the team actually does, or the reason for the difference between day and night",
+     "ipucu_kelimeler": [
+      "line",
+      "number of orders",
+      "how much work",
+      "actually",
+      "day"
+     ]
+    },
+    {
+     "id": "toplu-toplama-yok",
+     "bilgi": "E-commerce orders are not batch-picked; a separate tour is made for each order.",
+     "acilma_kosulu": "If asked how orders are picked, the picking method, or where pickers lose time",
+     "ipucu_kelimeler": [
+      "how are orders picked",
+      "how do they pick",
+      "method",
+      "tour",
+      "time",
+      "walk",
+      "where"
+     ]
+    }
+   ],
+   "ideal_sorular": [
+    "What changed in the process or the setup just before productivity dropped?",
+    "How is this 18% drop measured?",
+    "How is the make-up of the orders that arrive at night different from the day?",
+    "Where do pickers lose the most time while picking an order?"
+   ],
+   "kok_neden": "The team didn't slow down: single-item e-commerce orders were moved to the night wave, and because productivity is measured in units picked per hour it only looks like a drop. Work went up in terms of lines; the real opportunity is to batch-pick these orders.",
+   "kok_neden_kelimeler": [
+    "e-commerce",
+    "single item",
+    "measur",
+    "units",
+    "line",
+    "batch"
+   ]
+  }
+ ]
+}

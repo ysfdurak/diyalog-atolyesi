@@ -126,6 +126,74 @@ export function ingilizceOzetYukle(dosya) {
   }
 }
 
+/**
+ * Tam İngilizce senaryolar (senaryolar-en/<id>.json): karakterin tavrı, yanıltıcı ipuçları, ideal sorular ve her
+ * varyantın gizli bilgileri, açılma koşulları, ipucu kelimeleri ve kök nedeni. Kimlikler, önem, zorluk, soru hakkı
+ * gibi yapı alanları Türkçe dosyadan gelir; İngilizce dosya yalnızca metin taşır. Birleşen senaryo aynı doğrulamadan
+ * geçer ve "icerik_dili: 'en'" taşır (istemler buna bakar). Dosyası olmayan senaryo listeye girmez (İngilizce oturum
+ * Türkçe içerik + çeviriyle çalışır); kimliği tutmayan dosya sunucuyu başlatmaz.
+ * @param {string} klasor  senaryolar-en klasörü
+ * @param {Map<string, object>} senaryolar  senaryolariYukle sonucu (normalleştirilmiş Türkçe)
+ * @param {Record<string, object>} ozet  ingilizceOzetYukle sonucu
+ */
+export function ingilizceSenaryolariYukle(klasor, senaryolar, ozet = {}) {
+  const sonuc = new Map();
+  const hatalar = [];
+  let dosyalar = [];
+  try {
+    dosyalar = readdirSync(klasor).filter((d) => d.endsWith('.json') && d !== 'ozet.json');
+  } catch (err) {
+    if (err.code === 'ENOENT') return sonuc;
+    throw err;
+  }
+  for (const dosya of dosyalar.sort()) {
+    const id = dosya.slice(0, -5);
+    const tr = senaryolar.get(id);
+    if (!tr) { hatalar.push(`${dosya}: Türkçesi olmayan senaryo.`); continue; }
+    let en;
+    try {
+      en = JSON.parse(readFileSync(join(klasor, dosya), 'utf8'));
+    } catch (err) {
+      hatalar.push(`${dosya}: JSON okunamadı (${err.message})`);
+      continue;
+    }
+    const h = [];
+    const o = ozet[id] || {};
+    const varyantlar = tr.varyantlar.map((v) => {
+      const ev = (en.varyantlar || []).find((x) => x?.id === v.id);
+      if (!ev) { h.push(`"${v.id}" varyantı yok.`); return v; }
+      const bilgiler = v.gizli_bilgiler.map((b) => {
+        const eb = (ev.gizli_bilgiler || []).find((x) => x?.id === b.id);
+        if (!eb) { h.push(`"${v.id}/${b.id}" bilgisi yok.`); return b; }
+        return { ...b, bilgi: eb.bilgi, acilma_kosulu: eb.acilma_kosulu, ipucu_kelimeler: eb.ipucu_kelimeler || [] };
+      });
+      const yeni = { ...v, not: ev.not ?? v.not, gizli_bilgiler: bilgiler, kok_neden: ev.kok_neden, kok_neden_kelimeler: ev.kok_neden_kelimeler || [] };
+      for (const alan of ['yaniltici_ipuclari', 'ideal_sorular']) {
+        if (v[alan] !== undefined) {
+          if (!Array.isArray(ev[alan]) || ev[alan].length !== v[alan].length) h.push(`"${v.id}.${alan}" Türkçesiyle aynı sayıda değil.`);
+          else yeni[alan] = ev[alan];
+        }
+      }
+      return yeni;
+    });
+    for (const alan of ['yaniltici_ipuclari', 'ideal_sorular']) {
+      if (!Array.isArray(en[alan]) || en[alan].length !== tr[alan].length) h.push(`"${alan}" Türkçesiyle aynı sayıda değil.`);
+    }
+    const birlesik = {
+      ...tr,
+      icerik_dili: 'en',
+      baslik: o.baslik || tr.baslik, acilis: o.acilis || tr.acilis, rolun: o.rolun || tr.rolun,
+      karakter: { ...tr.karakter, rol: o.karakter_rol || tr.karakter.rol, ilk_soz: o.ilk_soz || tr.karakter.ilk_soz, tavir: en.tavir },
+      yaniltici_ipuclari: en.yaniltici_ipuclari, ideal_sorular: en.ideal_sorular, varyantlar,
+    };
+    h.push(...senaryoDogrula(birlesik));
+    if (h.length) hatalar.push(`${dosya}: ${h.join(' ')}`);
+    else sonuc.set(id, birlesik);
+  }
+  if (hatalar.length) throw new Error('İngilizce senaryo hataları:\n - ' + hatalar.join('\n - '));
+  return sonuc;
+}
+
 /** @param {object} [en] bu senaryonun İngilizce özeti; verilirse metin alanları İngilizce döner */
 export function herkeseAcik(s, en) {
   const e = (alan, tr) => (en && typeof en[alan] === 'string' && en[alan].trim() ? en[alan] : tr);

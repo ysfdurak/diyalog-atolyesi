@@ -1,0 +1,194 @@
+{
+ "tavir": "Friendly and knows his job. Takes offence at the hint that \"the sales team isn't trying\". Describes what happens in the field to someone who asks from the customer's point of view.",
+ "yaniltici_ipuclari": [
+  "Customers are always cautious about something new.",
+  "The market is flat, nobody wants extra spending."
+ ],
+ "ideal_sorular": [
+  "When customers hear about the package, what do they say first?",
+  "How is this decision made on the customer side, and who is involved?",
+  "How does selling this package affect a rep's daily work?",
+  "What's different about the one customer who bought it?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "The sales system: the bonus doesn't reward the package",
+   "gizli_bilgiler": [
+    {
+     "id": "prim",
+     "bilgi": "Reps' bonuses are tied only to storage volume; selling additional services doesn't count towards the bonus.",
+     "acilma_kosulu": "If asked how reps are rewarded or how selling the package affects a rep's work",
+     "ipucu_kelimeler": [
+      "bonus",
+      "rep",
+      "count",
+      "target",
+      "earn"
+     ]
+    },
+    {
+     "id": "iki-gun",
+     "bilgi": "Selling the package requires a separate meeting with the customer's operations team and a pricing exercise; for a rep that means at least two days.",
+     "acilma_kosulu": "If asked how much time and effort selling the package takes or how the sales process works",
+     "ipucu_kelimeler": [
+      "time",
+      "how long",
+      "effort",
+      "how is it sold",
+      "meeting"
+     ]
+    },
+    {
+     "id": "operasyondan-geldi",
+     "bilgi": "The one customer who bought it was an acquaintance of the operations manager, not the rep; the sale went directly through operations.",
+     "acilma_kosulu": "If asked what's different about the customer who bought it or how that sale happened",
+     "ipucu_kelimeler": [
+      "one customer",
+      "different",
+      "how did they buy",
+      "that customer"
+     ]
+    },
+    {
+     "id": "ilgi-var",
+     "bilgi": "Customers seem interested when they first hear about the package.",
+     "acilma_kosulu": "If asked about customers' first reaction to the package",
+     "ipucu_kelimeler": [
+      "say first",
+      "hear about",
+      "reaction"
+     ]
+    }
+   ],
+   "kok_neden": "The problem isn't the product but the sales system: the bonus is tied only to storage volume and selling the package costs a rep days, so reps don't offer it; the one sale came through operations.",
+   "kok_neden_kelimeler": [
+    "bonus",
+    "rep",
+    "sales system",
+    "volume",
+    "don't offer"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Sold to the wrong person: the budget is in marketing, the proposal goes to logistics",
+   "gizli_bilgiler": [
+    {
+     "id": "butce-pazarlamada",
+     "bilgi": "At customers, labelling and kit assembly are paid from the marketing budget; the proposal, however, goes to the logistics manager, whose budget has no such line.",
+     "acilma_kosulu": "If asked how the decision is made on the customer side, who is involved, or which budget pays",
+     "ipucu_kelimeler": [
+      "decision",
+      "who",
+      "budget",
+      "involved",
+      "how is it made"
+     ]
+    },
+    {
+     "id": "pazarlamaya-anlatin",
+     "bilgi": "Logistics managers like the package and say \"tell marketing about this too\"; then it goes no further.",
+     "acilma_kosulu": "If asked about customers' first reaction or how meetings end",
+     "ipucu_kelimeler": [
+      "say first",
+      "hear about",
+      "reaction",
+      "what do they say",
+      "end up"
+     ]
+    },
+    {
+     "id": "tek-masa",
+     "bilgi": "At the one customer who bought it, logistics and marketing report to the same director; the decision was made at one table.",
+     "acilma_kosulu": "If asked what's different about the customer who bought it or how that sale happened",
+     "ipucu_kelimeler": [
+      "one customer",
+      "different",
+      "how did they buy",
+      "that customer"
+     ]
+    },
+    {
+     "id": "maliyet-tablosu",
+     "bilgi": "The proposal pack consists only of a cost table; there's nothing aimed at marketing.",
+     "acilma_kosulu": "If asked about the content of the proposal or sales materials",
+     "ipucu_kelimeler": [
+      "proposal",
+      "pack",
+      "presentation",
+      "material"
+     ]
+    }
+   ],
+   "kok_neden": "The package is being sold to the wrong person: the budget for the service sits with the customer's marketing side, but the proposal goes to the logistics manager; since the decision maker isn't at the table, it stalls.",
+   "kok_neden_kelimeler": [
+    "budget",
+    "marketing",
+    "decision maker",
+    "logistics",
+    "wrong person"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Hidden cost: the customer compares against its own internal cost the wrong way",
+   "gizli_bilgiler": [
+    {
+     "id": "kendi-yapiyor",
+     "bilgi": "Most customers do this work in their own warehouse with low-paid seasonal staff; at first glance the package looks expensive to them.",
+     "acilma_kosulu": "If asked about customers' first reaction or how they do this work now",
+     "ipucu_kelimeler": [
+      "say first",
+      "hear about",
+      "what do they say",
+      "now",
+      "themselves"
+     ]
+    },
+    {
+     "id": "gizli-maliyet",
+     "bilgi": "When customers do it themselves, they don't count the cost of errors and returns; reps have no calculation to show this comparison.",
+     "acilma_kosulu": "If asked how the decision is made on the customer side, what it's compared with, or the cost calculation",
+     "ipucu_kelimeler": [
+      "decision",
+      "how is it made",
+      "calculation",
+      "cost",
+      "compar"
+     ]
+    },
+    {
+     "id": "zincir-kaybi",
+     "bilgi": "The one customer who bought it had lost a major retail chain customer one season because of faulty kits.",
+     "acilma_kosulu": "If asked what's different about the customer who bought it or how that sale happened",
+     "ipucu_kelimeler": [
+      "one customer",
+      "different",
+      "how did they buy",
+      "that customer"
+     ]
+    },
+    {
+     "id": "fiyati-savunamiyor",
+     "bilgi": "Reps struggle to defend the package's price.",
+     "acilma_kosulu": "If asked where reps struggle when selling the package",
+     "ipucu_kelimeler": [
+      "rep",
+      "struggle",
+      "daily work"
+     ]
+    }
+   ],
+   "kok_neden": "Customers compare the package with their own internal cost and don't see hidden costs like errors and returns; since the sales team has no calculation to show this comparison, the package looks expensive.",
+   "kok_neden_kelimeler": [
+    "compar",
+    "hidden cost",
+    "error",
+    "return",
+    "calculation",
+    "expensive"
+   ]
+  }
+ ]
+}

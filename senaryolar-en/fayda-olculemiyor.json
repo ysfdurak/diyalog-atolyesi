@@ -1,0 +1,187 @@
+{
+ "tavir": "Proud of his project but tenses up at questions about numbers. Honest with someone who asks about the measurement process.",
+ "yaniltici_ipuclari": [
+  "Benefits like these can't be measured anyway.",
+  "Management wants everything in numbers."
+ ],
+ "ideal_sorular": [
+  "How was the starting situation measured when the project began?",
+  "Which metric was the project's goal defined with?",
+  "After the project ended, who followed up the measurement, and how?",
+  "What else changed in the warehouse in the same period?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "The baseline wasn't measured: there is nothing to compare against",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The starting situation wasn't measured at the beginning of the project; people said \"everyone knew how big the problem was\".",
+     "acilma_kosulu": "If asked how the baseline was measured",
+     "ipucu_kelimeler": [
+      "starting situation",
+      "baseline",
+      "wasn't measured",
+      "everyone knew"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The goal was written as \"reduce travel time\"; no number or metric was defined.",
+     "acilma_kosulu": "If asked which metric the goal was defined with",
+     "ipucu_kelimeler": [
+      "which metric",
+      "metric",
+      "number",
+      "not defined",
+      "goal"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "A measurement was taken after the project ended, but with no baseline value to compare against, the gain couldn't be calculated.",
+     "acilma_kosulu": "If asked how measurement was followed up after delivery",
+     "ipucu_kelimeler": [
+      "after the project",
+      "follow",
+      "compar",
+      "baseline value"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "There was no other major change in the warehouse in the same period.",
+     "acilma_kosulu": "If asked about other changes in the same period",
+     "ipucu_kelimeler": [
+      "same period",
+      "what else changed",
+      "major change"
+     ]
+    }
+   ],
+   "kok_neden": "The benefit can't be measured because the baseline wasn't measured: the goal was written without a number, the starting situation wasn't measured at the beginning, and there is no value to compare the later measurement with.",
+   "kok_neden_kelimeler": [
+    "baseline",
+    "not measured",
+    "number",
+    "compar",
+    "goal"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "No follow-up on results: measurement ended when the project closed",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "When the project ended, the team dispersed; nobody was given the job of following up the results, and the metric was removed from the reports.",
+     "acilma_kosulu": "If asked how measurement was followed up after delivery",
+     "ipucu_kelimeler": [
+      "after the project",
+      "follow",
+      "team dispersed",
+      "removed from the report"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "At the start, travel time was measured for two weeks; the data sits in a project file.",
+     "acilma_kosulu": "If asked how the baseline was measured",
+     "ipucu_kelimeler": [
+      "starting situation",
+      "baseline",
+      "two weeks",
+      "project file"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The goal was defined as a 20% reduction in travel time, but who would own this goal wasn't written down.",
+     "acilma_kosulu": "If asked which metric the goal was defined with",
+     "ipucu_kelimeler": [
+      "which metric",
+      "metric",
+      "20%",
+      "own"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Order volume rose slightly in the same period.",
+     "acilma_kosulu": "If asked about other changes in the same period",
+     "ipucu_kelimeler": [
+      "same period",
+      "what else changed",
+      "order volume"
+     ]
+    }
+   ],
+   "kok_neden": "The benefit can't be measured because the results weren't followed up: the baseline had been measured and the goal defined with a number, but when the project closed the team dispersed, no owner was set for the metric, and it was removed from the reports.",
+   "kok_neden_kelimeler": [
+    "follow",
+    "owner",
+    "close",
+    "metric",
+    "dispersed"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "The effect got mixed up: other changes in the same period",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "In the same period the warehouse got two new forklifts, the shift pattern changed and the order mix changed; the change in productivity is the sum of all of these.",
+     "acilma_kosulu": "If asked about other changes in the same period",
+     "ipucu_kelimeler": [
+      "same period",
+      "what else changed",
+      "new forklift",
+      "shift pattern"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The baseline was measured, but only as overall productivity; travel time wasn't measured separately.",
+     "acilma_kosulu": "If asked how the baseline was measured",
+     "ipucu_kelimeler": [
+      "starting situation",
+      "baseline",
+      "overall productivity",
+      "separately"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "After the project ended, overall productivity was tracked; no method was set to separate how much of the gain came from the project.",
+     "acilma_kosulu": "If asked how measurement was followed up after delivery",
+     "ipucu_kelimeler": [
+      "after the project",
+      "follow",
+      "separate",
+      "method"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The goal was defined as a 10% increase in overall productivity.",
+     "acilma_kosulu": "If asked which metric the goal was defined with",
+     "ipucu_kelimeler": [
+      "which metric",
+      "metric",
+      "10%"
+     ]
+    }
+   ],
+   "kok_neden": "The benefit can't be measured because its effect got mixed up with other changes: new forklifts, a new shift pattern and a different order mix came in the same period; only overall productivity was measured, and no method was set to separate the project's share.",
+   "kok_neden_kelimeler": [
+    "mixed",
+    "overall productivity",
+    "separat",
+    "same period",
+    "method"
+   ]
+  }
+ ]
+}

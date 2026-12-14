@@ -1,0 +1,184 @@
+{
+ "tavir": "Capable but tired; sums it up as \"there are a lot of requests\". Speaks openly to someone who asks about the workflow.",
+ "yaniltici_ipuclari": [
+  "The team is small.",
+  "Managers want everything urgently."
+ ],
+ "ideal_sorular": [
+  "When an analysis request comes in, what do you do first?",
+  "Which part of the three weeks is mostly spent waiting?",
+  "How are the analyses you deliver used afterwards?",
+  "How often do similar requests come back?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Vague question: the time goes into clarifying the question",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Requests usually come as \"have a look at this\"; the first job is to set up a meeting to understand which decision the manager actually has to make.",
+     "acilma_kosulu": "If asked what is done first when a request comes in",
+     "ipucu_kelimeler": [
+      "do first",
+      "first thing",
+      "meeting"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Half of the three weeks goes into finding a meeting slot with the manager and clarifying what the question is.",
+     "acilma_kosulu": "If asked where most of the time goes",
+     "ipucu_kelimeler": [
+      "three weeks",
+      "most of the time",
+      "waiting",
+      "clarif"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Some delivered analyses are reopened because they did not answer the manager's real question.",
+     "acilma_kosulu": "If asked how delivered analyses are used",
+     "ipucu_kelimeler": [
+      "you deliver",
+      "used afterwards",
+      "reopen"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The requests are mostly different from each other.",
+     "acilma_kosulu": "If asked how often similar requests come in",
+     "ipucu_kelimeler": [
+      "similar request",
+      "how often",
+      "different"
+     ]
+    }
+   ],
+   "kok_neden": "The time goes into the question, not the analysis: requests arrive without saying which decision they support, half the time is spent chasing a meeting with the manager to clarify the question, and answers to the wrong question get reopened.",
+   "kok_neden_kelimeler": [
+    "question",
+    "clarif",
+    "decision",
+    "meeting",
+    "reopen"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Data preparation: every analysis from scratch",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Most of the three weeks goes into pulling data from different systems and combining it; the actual analysis takes two days.",
+     "acilma_kosulu": "If asked where most of the time goes",
+     "ipucu_kelimeler": [
+      "three weeks",
+      "most of the time",
+      "combin",
+      "pull"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Half of the requests are about the same few questions (productivity, overtime, order delays), but the data is prepared from scratch every time.",
+     "acilma_kosulu": "If asked how often similar requests come in",
+     "ipucu_kelimeler": [
+      "similar request",
+      "how often",
+      "from scratch",
+      "same"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The first job is to find which system holds the data and request access; an access request can take a week.",
+     "acilma_kosulu": "If asked what is done first when a request comes in",
+     "ipucu_kelimeler": [
+      "do first",
+      "first thing",
+      "access"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The analyses are usually added to a presentation and used.",
+     "acilma_kosulu": "If asked how delivered analyses are used",
+     "ipucu_kelimeler": [
+      "you deliver",
+      "used afterwards",
+      "presentation"
+     ]
+    }
+   ],
+   "kok_neden": "The time goes into data preparation: for every analysis the data is pulled from different systems and combined from scratch, access requests take weeks, and there is no ready data set for frequently repeated questions.",
+   "kok_neden_kelimeler": [
+    "data prep",
+    "from scratch",
+    "combin",
+    "access",
+    "repeat"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "No priority rule: whoever calls most gets ahead",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The first job is to add the request to a list; there is no rule for the order, and the request of the manager who calls most gets ahead.",
+     "acilma_kosulu": "If asked what is done first when a request comes in",
+     "ipucu_kelimeler": [
+      "do first",
+      "first thing",
+      "list",
+      "order",
+      "queue"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "A request waits in the queue for two weeks on average; once started, it is often dropped halfway to switch to some other urgent job.",
+     "acilma_kosulu": "If asked where most of the time goes",
+     "ipucu_kelimeler": [
+      "three weeks",
+      "most of the time",
+      "queue",
+      "halfway"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "A third of delivered analyses are no longer needed; the decision has already been made.",
+     "acilma_kosulu": "If asked how delivered analyses are used",
+     "ipucu_kelimeler": [
+      "you deliver",
+      "used afterwards",
+      "no longer needed",
+      "already"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Similar requests come in now and then.",
+     "acilma_kosulu": "If asked how often similar requests come in",
+     "ipucu_kelimeler": [
+      "similar request",
+      "how often",
+      "now and then"
+     ]
+    }
+   ],
+   "kok_neden": "The time goes into prioritisation: requests wait in a list with no rules, the work of whoever calls most gets ahead, started work is dropped halfway for urgent jobs, and some analyses are delivered after the decision has been made.",
+   "kok_neden_kelimeler": [
+    "priorit",
+    "queue",
+    "halfway",
+    "urgent",
+    "rule"
+   ]
+  }
+ ]
+}

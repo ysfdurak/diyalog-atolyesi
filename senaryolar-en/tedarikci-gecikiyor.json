@@ -1,0 +1,172 @@
+{
+ "tavir": "Protective of the supplier; says \"they haven't caused problems for years\". Speaks openly to someone who asks about the process.",
+ "yaniltici_ipuclari": [
+  "The supplier doesn't care about us any more.",
+  "There's a raw material crisis, everyone delivers late."
+ ],
+ "ideal_sorular": [
+  "When and how do we send an order to the supplier?",
+  "What changed on our side before the delays started?",
+  "Do the late deliveries have anything in common, and which orders are late?",
+  "How does the supplier explain the delay?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Our ordering pattern: order \"when stock runs out\"",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Two months ago order frequency changed from weekly to \"when stock runs out\"; orders now go irregularly and in large batches.",
+     "acilma_kosulu": "If asked what changed on our side before the delays",
+     "ipucu_kelimeler": [
+      "our side",
+      "order frequency",
+      "stock runs out"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The late deliveries are orders more than twice the size of the previous one, requested at short notice.",
+     "acilma_kosulu": "If asked what the late deliveries have in common",
+     "ipucu_kelimeler": [
+      "late deliveries",
+      "large",
+      "short notice"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The supplier says it plans production two weeks ahead and can't squeeze in large orders that arrive unannounced.",
+     "acilma_kosulu": "If asked how the supplier explains the delay",
+     "ipucu_kelimeler": [
+      "explain the delay",
+      "production plan"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Orders go by email through the purchasing system.",
+     "acilma_kosulu": "If asked when and how orders are sent to the supplier",
+     "ipucu_kelimeler": [
+      "send an order",
+      "email"
+     ]
+    }
+   ],
+   "kok_neden": "The delay comes from our ordering pattern, not the supplier: ordering switched from weekly to \"when stock runs out\", orders arrive irregularly in large batches at short notice, and the supplier can't fit them into its two-week production plan.",
+   "kok_neden_kelimeler": [
+    "order",
+    "irregular",
+    "large batch",
+    "production plan",
+    "weekly"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Payment terms got longer: the supplier moved us to the back of the queue",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Three months ago finance extended payment terms from 60 to 90 days; the supplier wasn't told separately.",
+     "acilma_kosulu": "If asked what changed on our side before the delays",
+     "ipucu_kelimeler": [
+      "our side",
+      "payment terms",
+      "payment"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Officially the supplier cites a capacity problem; unofficially, the sales rep said they prioritise customers with shorter payment terms.",
+     "acilma_kosulu": "If asked how the supplier explains the delay",
+     "ipucu_kelimeler": [
+      "explain the delay",
+      "prioritis",
+      "unofficially"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The delays aren't in specific products but in all orders, especially in the supplier's busy periods.",
+     "acilma_kosulu": "If asked what the late deliveries have in common",
+     "ipucu_kelimeler": [
+      "late deliveries",
+      "all orders",
+      "busy period"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Orders go out on a weekly pattern.",
+     "acilma_kosulu": "If asked when and how orders are sent to the supplier",
+     "ipucu_kelimeler": [
+      "send an order",
+      "weekly"
+     ]
+    }
+   ],
+   "kok_neden": "The supplier moved us to the back of the queue: finance extended payment terms to 90 days without telling them, the supplier prioritises customers with shorter terms in busy periods, and officially calls it a capacity problem.",
+   "kok_neden_kelimeler": [
+    "payment terms",
+    "payment",
+    "prioriti",
+    "finance",
+    "queue"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "A size change: the cost of the new mould wasn't discussed",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "All the late deliveries are for two case types whose dimensions changed three months ago; the old types have no delays.",
+     "acilma_kosulu": "If asked what the late deliveries have in common",
+     "ipucu_kelimeler": [
+      "late deliveries",
+      "case type",
+      "dimension"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "At the packing team's request the dimensions of two case types were changed; the change was communicated to the supplier only as a technical drawing.",
+     "acilma_kosulu": "If asked what changed on our side before the delays",
+     "ipucu_kelimeler": [
+      "our side",
+      "packing",
+      "drawing"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The supplier says it had to have a mould made for the new size and is holding the orders because the mould cost was never discussed.",
+     "acilma_kosulu": "If asked how the supplier explains the delay",
+     "ipucu_kelimeler": [
+      "explain the delay",
+      "mould"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Orders go out at regular intervals.",
+     "acilma_kosulu": "If asked when and how orders are sent to the supplier",
+     "ipucu_kelimeler": [
+      "send an order",
+      "regular"
+     ]
+    }
+   ],
+   "kok_neden": "The delay comes from the case size change: two case types changed dimensions, only a drawing was sent to the supplier, and because the cost of the new mould was never discussed, the supplier is holding these orders.",
+   "kok_neden_kelimeler": [
+    "dimension",
+    "mould",
+    "drawing",
+    "change",
+    "case type"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,175 @@
+{
+ "tavir": "Technical and embarrassed; says \"the report was running, it didn't throw an error\". Speaks openly to someone who asks how the system was set up.",
+ "yaniltici_ipuclari": [
+  "The engineer was careless.",
+  "The systems are too complex."
+ ],
+ "ideal_sorular": [
+  "How did the change in the data source happen, and who knew about it?",
+  "How is data accuracy checked while the report runs?",
+  "What do readers of the report do when they see a strange number?",
+  "Who is responsible for maintaining and owning the report?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "The change wasn't announced: the source system changed silently",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The WMS team changed the shift codes in a version update; the report team wasn't told.",
+     "acilma_kosulu": "If asked how the source change happened",
+     "ipucu_kelimeler": [
+      "change in the data source",
+      "version update",
+      "shift code"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The report only checks whether it runs; there's no check for empty or unexpected values.",
+     "acilma_kosulu": "If asked about accuracy checks",
+     "ipucu_kelimeler": [
+      "accuracy",
+      "empty",
+      "unexpected"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The engineer who built the report moved to another project; no owner is defined for the report.",
+     "acilma_kosulu": "If asked who owns the report",
+     "ipucu_kelimeler": [
+      "maintaining",
+      "owner",
+      "another project"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Readers sometimes send an email when they find a number strange.",
+     "acilma_kosulu": "If asked how readers react to a strange number",
+     "ipucu_kelimeler": [
+      "strange number",
+      "email"
+     ]
+    }
+   ],
+   "kok_neden": "The error went unnoticed because nobody was watching: the WMS team changed the shift codes without telling anyone, the report only checks whether it runs, and since the person who built it moved to another project, the report has no owner.",
+   "kok_neden_kelimeler": [
+    "told",
+    "check",
+    "owner",
+    "change",
+    "silent"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Readers noticed but there was no channel: the doubts got lost",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Two warehouse managers found the numbers strange and talked about it between themselves; because they didn't know whom to report to, they didn't pass it on.",
+     "acilma_kosulu": "If asked how readers react to a strange number",
+     "ipucu_kelimeler": [
+      "strange number",
+      "between themselves",
+      "whom to report"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The report doesn't show an owner or contact details; the report comes \"from the system\".",
+     "acilma_kosulu": "If asked who owns the report",
+     "ipucu_kelimeler": [
+      "maintaining",
+      "owner",
+      "contact",
+      "from the system"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The report has no comparison with last week or warning for sudden jumps; productivity rising 18% overnight alarmed nobody.",
+     "acilma_kosulu": "If asked about accuracy checks",
+     "ipucu_kelimeler": [
+      "accuracy",
+      "18%",
+      "warning"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The source change was written in the change calendar.",
+     "acilma_kosulu": "If asked how the source change happened",
+     "ipucu_kelimeler": [
+      "change in the data source",
+      "calendar"
+     ]
+    }
+   ],
+   "kok_neden": "The error was noticed but never reached the right place: readers found the numbers strange but didn't report it because the report has no owner or contact details, and the report doesn't warn about sudden jumps.",
+   "kok_neden_kelimeler": [
+    "report",
+    "owner",
+    "warning",
+    "channel",
+    "strange"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Blind trust: it was assumed correct because it's automatic",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Readers accept the automatic report as correct \"because it comes from the system\"; even when they have doubts, they don't ask.",
+     "acilma_kosulu": "If asked how readers react to a strange number",
+     "ipucu_kelimeler": [
+      "strange number",
+      "from the system",
+      "accept"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "When the report was first set up, it was compared with a manual calculation for a month; then this check was dropped.",
+     "acilma_kosulu": "If asked about accuracy checks",
+     "ipucu_kelimeler": [
+      "accuracy",
+      "manual calculation",
+      "dropped"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The report belongs to the data team, but its owner checks it once a year and that check hadn't come yet.",
+     "acilma_kosulu": "If asked who owns the report",
+     "ipucu_kelimeler": [
+      "maintaining",
+      "owner",
+      "once a year"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The source change was a small field name change.",
+     "acilma_kosulu": "If asked how the source change happened",
+     "ipucu_kelimeler": [
+      "change in the data source",
+      "field name"
+     ]
+    }
+   ],
+   "kok_neden": "The error went unnoticed because it was assumed correct for being automatic: readers didn't question numbers from the system, the manual comparison from set-up was dropped after a month, and the owner's check is done once a year.",
+   "kok_neden_kelimeler": [
+    "automatic",
+    "accepted",
+    "check",
+    "dropped",
+    "question"
+   ]
+  }
+ ]
+}

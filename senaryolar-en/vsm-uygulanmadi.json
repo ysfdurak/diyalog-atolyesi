@@ -1,0 +1,176 @@
+{
+ "tavir": "Knowledgeable and disappointed; says \"the map was very good\". Honest with someone who asks what happened afterwards.",
+ "yaniltici_ipuclari": [
+  "Departments resist change.",
+  "The opportunities were too ambitious."
+ ],
+ "ideal_sorular": [
+  "After the map was drawn, how were the opportunities prioritised?",
+  "Which departments took part in the mapping exercise?",
+  "What sets the two implemented opportunities apart from the others?",
+  "Was an implementation plan made for the future state map, and how?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "No prioritisation and no plan: 22 opportunities stayed a list",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The 22 opportunities were presented to management as a list, without prioritisation and without stating benefit and difficulty.",
+     "acilma_kosulu": "If asked how the opportunities were prioritised",
+     "ipucu_kelimeler": [
+      "prioritised",
+      "list",
+      "benefit and difficulty"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "A future state map was drawn, but no implementation plan with owners, dates and budget was made.",
+     "acilma_kosulu": "If asked about the implementation plan",
+     "ipucu_kelimeler": [
+      "implementation plan",
+      "future state",
+      "owner",
+      "date"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The two implemented opportunities are small changes the lean specialist could make on her own.",
+     "acilma_kosulu": "If asked what sets the implemented ones apart",
+     "ipucu_kelimeler": [
+      "two implemented",
+      "on her own",
+      "small change"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The warehouse, sales and IT took part in the exercise.",
+     "acilma_kosulu": "If asked which departments took part",
+     "ipucu_kelimeler": [
+      "mapping exercise",
+      "warehouse",
+      "sales"
+     ]
+    }
+   ],
+   "kok_neden": "The opportunities weren't implemented because the map never became a plan: 22 opportunities were presented as an unprioritised list, no implementation plan with owners, dates and budget was made for the future state, and only small things the specialist could do alone happened.",
+   "kok_neden_kelimeler": [
+    "plan",
+    "priorit",
+    "list",
+    "owner",
+    "future state"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "The flow is end to end but ownership sits in departments: nobody owns the flow",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Only the warehouse took part in the mapping; most opportunities are in sales', finance's and IT's processes.",
+     "acilma_kosulu": "If asked which departments took part",
+     "ipucu_kelimeler": [
+      "mapping exercise",
+      "only the warehouse",
+      "sales",
+      "finance"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The two implemented opportunities are the only ones that concern the warehouse alone.",
+     "acilma_kosulu": "If asked what sets the implemented ones apart",
+     "ipucu_kelimeler": [
+      "two implemented",
+      "warehouse alone"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The opportunities were prioritised, but the most valuable ones belong to other departments, and those departments don't know about this work.",
+     "acilma_kosulu": "If asked how the opportunities were prioritised",
+     "ipucu_kelimeler": [
+      "prioritised",
+      "other departments",
+      "don't know"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "An implementation plan was made and dated.",
+     "acilma_kosulu": "If asked about the implementation plan",
+     "ipucu_kelimeler": [
+      "implementation plan",
+      "dated"
+     ]
+    }
+   ],
+   "kok_neden": "The opportunities weren't implemented because nobody owns the flow: only the warehouse took part in the mapping, the most valuable opportunities lie in sales', finance's and IT's processes, and those departments don't know about the work; only the two warehouse-only opportunities were implemented.",
+   "kok_neden_kelimeler": [
+    "owner",
+    "only the warehouse",
+    "department",
+    "don't know",
+    "flow"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "The map's sponsor left: support disappeared",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "An implementation plan was made and the operations director became sponsor; the director left two months later and the plan wasn't explained to the new director.",
+     "acilma_kosulu": "If asked about the implementation plan",
+     "ipucu_kelimeler": [
+      "implementation plan",
+      "director left",
+      "explained"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The two implemented opportunities are those the former director approved and allocated budget to before leaving.",
+     "acilma_kosulu": "If asked what sets the implemented ones apart",
+     "ipucu_kelimeler": [
+      "two implemented",
+      "allocated budget",
+      "approved"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The opportunities were prioritised; budget requests for the remaining ones are waiting for the new director's approval.",
+     "acilma_kosulu": "If asked how the opportunities were prioritised",
+     "ipucu_kelimeler": [
+      "prioritised",
+      "budget request",
+      "new director"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "All relevant departments took part in the exercise.",
+     "acilma_kosulu": "If asked which departments took part",
+     "ipucu_kelimeler": [
+      "mapping exercise",
+      "all relevant departments"
+     ]
+    }
+   ],
+   "kok_neden": "The opportunities weren't implemented because the sponsor changed: a plan was made and the operations director backed it, but the director left two months later, the plan wasn't explained to the new director, and the remaining opportunities' budgets are waiting for approval.",
+   "kok_neden_kelimeler": [
+    "sponsor",
+    "director",
+    "explained",
+    "budget",
+    "support"
+   ]
+  }
+ ]
+}

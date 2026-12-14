@@ -1,0 +1,180 @@
+{
+ "tavir": "Not hurt but has lost enthusiasm; says \"it just didn't work\". Explains to someone who really listens.",
+ "yaniltici_ipuclari": [
+  "Newcomers aren't interested.",
+  "Mentoring isn't for everyone."
+ ],
+ "ideal_sorular": [
+  "How did a day go for you as a mentor?",
+  "How was the time you spent on mentoring planned?",
+  "What did being a mentor gain you or cost you?",
+  "What were you told at the start of the programme?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "No time was set aside: the target stayed the same, the bonus went",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "No time was set aside for mentoring; his own picking target stayed the same, and the more time he gave the newcomer, the further behind target he fell.",
+     "acilma_kosulu": "If asked how mentoring time was planned",
+     "ipucu_kelimeler": [
+      "time you spent",
+      "planned",
+      "target",
+      "time"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "During the day he tried to take the newcomer along and explain things, but as his own orders piled up he usually said \"we'll talk later\".",
+     "acilma_kosulu": "If asked how a day as a mentor went",
+     "ipucu_kelimeler": [
+      "a day go",
+      "talk later",
+      "piled up"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Being a mentor cost him his bonus and brought a warning from his supervisor.",
+     "acilma_kosulu": "If asked what mentoring gained or cost him",
+     "ipucu_kelimeler": [
+      "gain",
+      "cost",
+      "bonus",
+      "warning"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "There was a short briefing at the start of the programme.",
+     "acilma_kosulu": "If asked what he was told at the start",
+     "ipucu_kelimeler": [
+      "start of the programme",
+      "briefing"
+     ]
+    }
+   ],
+   "kok_neden": "The programme died from lack of time: no time was set aside for mentoring, mentors' own targets stayed the same, and a mentor who gave time to the newcomer fell behind target and lost his bonus.",
+   "kok_neden_kelimeler": [
+    "time",
+    "set aside",
+    "target",
+    "bonus",
+    "behind"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Unprepared mentors: nobody told them what to teach",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "At the start of the programme they were only told \"help the newcomers\"; what to teach and how to teach it wasn't discussed.",
+     "acilma_kosulu": "If asked what he was told at the start",
+     "ipucu_kelimeler": [
+      "start of the programme",
+      "help the newcomers",
+      "how to teach"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "He made up what to explain each day himself; newcomers learned the same things from different mentors with different answers.",
+     "acilma_kosulu": "If asked how a day as a mentor went",
+     "ipucu_kelimeler": [
+      "a day go",
+      "made up",
+      "different answer"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Being a mentor gained him nothing; he felt inadequate and had nobody to turn to.",
+     "acilma_kosulu": "If asked what mentoring gained or cost him",
+     "ipucu_kelimeler": [
+      "gain",
+      "cost",
+      "inadequate",
+      "turn to"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Two hours a week had been set aside for mentoring.",
+     "acilma_kosulu": "If asked how mentoring time was planned",
+     "ipucu_kelimeler": [
+      "time you spent",
+      "planned",
+      "two hours"
+     ]
+    }
+   ],
+   "kok_neden": "The programme died from lack of preparation: mentors weren't told what or how to teach, each made up their own method, and mentors who felt inadequate had nobody to turn to.",
+   "kok_neden_kelimeler": [
+    "prepar",
+    "how to teach",
+    "inadequate",
+    "turn to",
+    "made up"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Invisible effort: the promises weren't kept",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Being a mentor gained him nothing; neither his supervisor nor the manager asked about the work he did, and mentoring never came up in his year-end review.",
+     "acilma_kosulu": "If asked what mentoring gained or cost him",
+     "ipucu_kelimeler": [
+      "gain",
+      "cost",
+      "year-end",
+      "asked"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "At the start of the programme they were told mentoring would count in their reviews and that they'd get a certificate; neither happened.",
+     "acilma_kosulu": "If asked what he was told at the start",
+     "ipucu_kelimeler": [
+      "start of the programme",
+      "certificate",
+      "count"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "He gave half an hour of his day to newcomers; in the first month there were follow-up meetings with the manager, then they stopped.",
+     "acilma_kosulu": "If asked how a day as a mentor went",
+     "ipucu_kelimeler": [
+      "a day go",
+      "follow-up meeting",
+      "stopped"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Mentoring hours were written into the shift plan.",
+     "acilma_kosulu": "If asked how mentoring time was planned",
+     "ipucu_kelimeler": [
+      "time you spent",
+      "planned",
+      "shift plan"
+     ]
+    }
+   ],
+   "kok_neden": "The programme died from invisibility: the certificate and recognition in reviews promised at the start never came, follow-up meetings stopped after a month, and nobody asked about the mentors' effort.",
+   "kok_neden_kelimeler": [
+    "certificate",
+    "review",
+    "follow-up",
+    "promise",
+    "invisible"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,175 @@
+{
+ "tavir": "A numbers person and worried; says \"we track it separately in the system\". Speaks openly to someone who asks for details.",
+ "yaniltici_ipuclari": [
+  "The supplier's records are wrong.",
+  "The difference comes from losses and theft."
+ ],
+ "ideal_sorular": [
+  "When consignment stock comes into the warehouse, how is it kept separate in the system?",
+  "In which products or months did the difference mostly build up?",
+  "How often and how is reconciliation done with the supplier?",
+  "When a consignment product is sold or returned, how does the record proceed?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "The separation isn't physical: the same product in two statuses on the same shelf",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Consignment products are put on the same shelf as our own stock of the same product; the system only separates them at the receipt record.",
+     "acilma_kosulu": "If asked how separation is done at receipt",
+     "ipucu_kelimeler": [
+      "into the warehouse",
+      "kept separate",
+      "same shelf",
+      "receipt"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "On a sale the system picks which status to deduct from automatically; most of the time it deducts our own stock first.",
+     "acilma_kosulu": "If asked about sales and returns records",
+     "ipucu_kelimeler": [
+      "sold or returned",
+      "status",
+      "automatic"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The difference is mostly in products where the same item exists both as consignment and as our own stock.",
+     "acilma_kosulu": "If asked where the difference is concentrated",
+     "ipucu_kelimeler": [
+      "difference",
+      "both consignment"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Reconciliation is done once a year.",
+     "acilma_kosulu": "If asked about the reconciliation routine",
+     "ipucu_kelimeler": [
+      "reconcil",
+      "once a year"
+     ]
+    }
+   ],
+   "kok_neden": "Control of consignment stock was lost because there's no physical separation: the same product sits on the same shelf in two statuses, on a sale the system picks the status automatically, and the difference builds up in products held in both statuses.",
+   "kok_neden_kelimeler": [
+    "separat",
+    "same shelf",
+    "status",
+    "automatic",
+    "physical"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Reconciliation once a year: the differences built up",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Reconciliation with the supplier is done only at year end; there's no comparison in between.",
+     "acilma_kosulu": "If asked about the reconciliation routine",
+     "ipucu_kelimeler": [
+      "reconcil",
+      "year end",
+      "in between"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The difference built up bit by bit month by month; the biggest jumps were in months when warehouse count adjustments weren't applied to consignment stock.",
+     "acilma_kosulu": "If asked where the difference is concentrated",
+     "ipucu_kelimeler": [
+      "difference",
+      "count adjustment",
+      "not applied"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Sales are reported to the supplier in a monthly report, but returns and damage write-offs aren't included.",
+     "acilma_kosulu": "If asked about sales and returns records",
+     "ipucu_kelimeler": [
+      "sold or returned",
+      "monthly report",
+      "write-off"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Consignment products are kept in a separate zone.",
+     "acilma_kosulu": "If asked how separation is done at receipt",
+     "ipucu_kelimeler": [
+      "into the warehouse",
+      "kept separate",
+      "separate zone"
+     ]
+    }
+   ],
+   "kok_neden": "Control of consignment stock was lost because reconciliation is rare: it's done only at year end, and since count adjustments and returns and damage write-offs never reached the consignment records or the supplier report, the differences built up month by month.",
+   "kok_neden_kelimeler": [
+    "reconcil",
+    "year end",
+    "build up",
+    "count adjustment",
+    "return"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Contractual responsibility is undefined: who carries damage and shrinkage",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Who pays when a consignment product is damaged in the warehouse isn't defined in the contract; damaged items are written off in the system but not reported to the supplier.",
+     "acilma_kosulu": "If asked about sales and returns records",
+     "ipucu_kelimeler": [
+      "sold or returned",
+      "contract",
+      "who pays"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The difference is mostly in fragile products and damage caused by handling in the warehouse.",
+     "acilma_kosulu": "If asked where the difference is concentrated",
+     "ipucu_kelimeler": [
+      "difference",
+      "fragile",
+      "handling"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "At reconciliation the supplier still sees the damaged products as sellable stock in the warehouse.",
+     "acilma_kosulu": "If asked about the reconciliation routine",
+     "ipucu_kelimeler": [
+      "reconcil",
+      "sellable stock"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Consignment products are moved to a separate location on receipt.",
+     "acilma_kosulu": "If asked how separation is done at receipt",
+     "ipucu_kelimeler": [
+      "into the warehouse",
+      "kept separate",
+      "separate location"
+     ]
+    }
+   ],
+   "kok_neden": "The consignment difference comes from undefined responsibility: the contract doesn't say who pays for consignment items damaged in the warehouse, damaged items are written off in the system but not reported to the supplier, and the supplier still counts them as sellable.",
+   "kok_neden_kelimeler": [
+    "contract",
+    "damage",
+    "responsib",
+    "not reported",
+    "undefined"
+   ]
+  }
+ ]
+}

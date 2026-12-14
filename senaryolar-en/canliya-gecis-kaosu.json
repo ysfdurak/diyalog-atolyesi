@@ -1,0 +1,184 @@
+{
+ "tavir": "Exhausted and defensive; says \"technically everything was ready\". Speaks openly to someone who asks about the cutover plan.",
+ "yaniltici_ipuclari": [
+  "The team couldn't get used to the new system.",
+  "There was a bug in the software."
+ ],
+ "ideal_sorular": [
+  "How was the cutover plan prepared, and what was planned for go-live day?",
+  "What happened in the first hours on Monday morning?",
+  "How was data moved from the old system to the new one?",
+  "How was support on the floor organised on go-live day?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Data migration: stock and locations were moved incompletely",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Stock and rack locations were migrated over the weekend; the migration was checked only against the total quantity.",
+     "acilma_kosulu": "If asked how data migration was done",
+     "ipucu_kelimeler": [
+      "how was data",
+      "migrat",
+      "weekend",
+      "total quantity"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "In the morning the pickers' terminals sent them to empty racks; 15% of the locations had been migrated wrongly.",
+     "acilma_kosulu": "If asked what happened on go-live morning",
+     "ipucu_kelimeler": [
+      "first hours",
+      "monday morning",
+      "empty rack",
+      "15%"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The cutover plan had no verification step after migration, such as random rack counts.",
+     "acilma_kosulu": "If asked what the cutover plan contained",
+     "ipucu_kelimeler": [
+      "cutover plan",
+      "random",
+      "verif"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "There was a support person in every area on the floor.",
+     "acilma_kosulu": "If asked about floor support arrangements",
+     "ipucu_kelimeler": [
+      "support on the floor",
+      "every area"
+     ]
+    }
+   ],
+   "kok_neden": "The go-live collapsed because of data migration: stock and locations were migrated over the weekend and checked only by total quantity, 15% of the locations were wrong, and the plan had no post-migration verification step such as rack counts.",
+   "kok_neden_kelimeler": [
+    "data",
+    "migrat",
+    "verif",
+    "location",
+    "total quantity"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "No rollback plan: no decision could be made when problems arose",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The cutover plan had no option to go back to the old system or work manually if problems arose; the old system was shut down on Friday evening.",
+     "acilma_kosulu": "If asked what the cutover plan contained",
+     "ipucu_kelimeler": [
+      "cutover plan",
+      "go back",
+      "old system",
+      "shut down",
+      "rollback"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "In the morning, at the first problems, it was not clear who would decide; the sponsor and the IT director could not be reached until noon.",
+     "acilma_kosulu": "If asked what happened on go-live morning",
+     "ipucu_kelimeler": [
+      "first hours",
+      "monday morning",
+      "who would decide",
+      "could not be reached"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "There was a support team on the floor but it had no authority to decide; every problem was escalated and left waiting.",
+     "acilma_kosulu": "If asked about floor support arrangements",
+     "ipucu_kelimeler": [
+      "support on the floor",
+      "authority",
+      "escalat"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The data migration had been verified.",
+     "acilma_kosulu": "If asked how data migration was done",
+     "ipucu_kelimeler": [
+      "how was data",
+      "migrat",
+      "verified"
+     ]
+    }
+   ],
+   "kok_neden": "The go-live turned into chaos because there was no rollback or decision plan: the old system was shut down on Friday with no manual fallback, the decision-makers could not be reached in the morning, and the floor support team had no authority to decide.",
+   "kok_neden_kelimeler": [
+    "rollback",
+    "decision",
+    "authority",
+    "plan",
+    "could not be reached"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Wrong timing and unprepared users: the Monday peak",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The cutover was scheduled for Monday, the busiest day of the week; orders that had piled up over the weekend also dropped that morning.",
+     "acilma_kosulu": "If asked what the cutover plan contained",
+     "ipucu_kelimeler": [
+      "cutover plan",
+      "busiest day",
+      "piled up",
+      "monday"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Most pickers saw the new terminal screen for the first time that morning; training had been done in a classroom two weeks earlier.",
+     "acilma_kosulu": "If asked what happened on go-live morning",
+     "ipucu_kelimeler": [
+      "first hours",
+      "monday morning",
+      "first time",
+      "classroom",
+      "training"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Floor support was made up of the IT team; there was no super user who knew the warehouse processes.",
+     "acilma_kosulu": "If asked about floor support arrangements",
+     "ipucu_kelimeler": [
+      "support on the floor",
+      "it team",
+      "super user"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The data was migrated completely.",
+     "acilma_kosulu": "If asked how data migration was done",
+     "ipucu_kelimeler": [
+      "how was data",
+      "migrat",
+      "complete"
+     ]
+    }
+   ],
+   "kok_neden": "The go-live collapsed because of timing and preparation: the cutover was put on Monday, the busiest day of the week, pickers saw the screen for the first time that morning, and floor support came from an IT team that didn't know the warehouse processes.",
+   "kok_neden_kelimeler": [
+    "monday",
+    "busiest",
+    "training",
+    "super user",
+    "timing"
+   ]
+  }
+ ]
+}

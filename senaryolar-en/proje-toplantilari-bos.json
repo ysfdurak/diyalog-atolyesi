@@ -1,0 +1,171 @@
+{
+ "tavir": "Respectful but tired; starts with \"I want to come, but...\". Speaks openly when he feels genuinely listened to.",
+ "yaniltici_ipuclari": [
+  "The team doesn't care about the project.",
+  "Everyone is very busy."
+ ],
+ "ideal_sorular": [
+  "What is usually happening in the warehouse at meeting time?",
+  "How was the time you give to the project discussed with your manager?",
+  "What was discussed the last time you attended the meeting?",
+  "What work falls to you after the meeting?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Time slot and time: no time was set aside for the project",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The meeting time is 10:00, when morning shipments in the warehouse are at their busiest.",
+     "acilma_kosulu": "If asked about the situation in the warehouse at meeting time",
+     "ipucu_kelimeler": [
+      "meeting time",
+      "10:00",
+      "shipment"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The time to give to the project was never discussed with his manager; his manager sees the project as extra work and his targets are the same.",
+     "acilma_kosulu": "If asked whether the time for the project was discussed",
+     "ipucu_kelimeler": [
+      "your manager",
+      "extra work",
+      "targets are the same"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "He does the work that falls to him after the meeting after hours, or doesn't get to it at all.",
+     "acilma_kosulu": "If asked about work falling to him after the meeting",
+     "ipucu_kelimeler": [
+      "falls to you",
+      "after hours"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The test schedule was discussed in the last meeting.",
+     "acilma_kosulu": "If asked what was discussed in the last meeting",
+     "ipucu_kelimeler": [
+      "last time",
+      "test schedule"
+     ]
+    }
+   ],
+   "kok_neden": "The team doesn't come because no time was set aside for the project: the meeting falls at the busiest time in the warehouse, the time for the project was never discussed with members' managers, and project work stayed as extra work on top of their targets.",
+   "kok_neden_kelimeler": [
+    "time",
+    "slot",
+    "manager",
+    "extra work",
+    "busy"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "The meeting doesn't produce value: a status-reading meeting",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "In the last meeting each team member read out their status one by one for an hour; no decisions were made.",
+     "acilma_kosulu": "If asked what was discussed in the last meeting",
+     "ipucu_kelimeler": [
+      "last time",
+      "status one by one",
+      "no decisions"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The meeting time is suitable; those who don't come mostly stay away on purpose.",
+     "acilma_kosulu": "If asked about the situation in the warehouse at meeting time",
+     "ipucu_kelimeler": [
+      "meeting time",
+      "on purpose"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "No work falls to him after the meeting; the same information is in the meeting notes, and reading the notes is enough.",
+     "acilma_kosulu": "If asked about work falling to him after the meeting",
+     "ipucu_kelimeler": [
+      "falls to you",
+      "meeting notes",
+      "reading"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Four hours a week were set aside for the project.",
+     "acilma_kosulu": "If asked whether the time for the project was discussed",
+     "ipucu_kelimeler": [
+      "your manager",
+      "four hours"
+     ]
+    }
+   ],
+   "kok_neden": "The team doesn't come because the meeting produces no value: statuses are read out one by one for an hour, no decisions are made, and since the same information can be read in the notes, people stay away on purpose.",
+   "kok_neden_kelimeler": [
+    "decision",
+    "status reading",
+    "value",
+    "notes",
+    "on purpose"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "An unclear role: he doesn't know why he's there",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The last meeting was mostly about software details; there was nothing relevant to the warehouse side.",
+     "acilma_kosulu": "If asked what was discussed in the last meeting",
+     "ipucu_kelimeler": [
+      "last time",
+      "software detail"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "He isn't given any work after the meeting; nobody ever told him what his role in the project is or what he decides on.",
+     "acilma_kosulu": "If asked about work falling to him after the meeting",
+     "ipucu_kelimeler": [
+      "falls to you",
+      "role",
+      "decide"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "His manager signed him up for the project \"so one of us is there\"; what was expected wasn't discussed.",
+     "acilma_kosulu": "If asked whether the time for the project was discussed",
+     "ipucu_kelimeler": [
+      "your manager",
+      "one of us",
+      "signed him up"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The meeting time falls at a quiet hour in the warehouse.",
+     "acilma_kosulu": "If asked about the situation in the warehouse at meeting time",
+     "ipucu_kelimeler": [
+      "meeting time",
+      "quiet"
+     ]
+    }
+   ],
+   "kok_neden": "The team doesn't come because they don't know their role: members were signed up \"so one of us is there\", nobody was told their role or what they decide on, and the meetings are spent on details that don't concern them.",
+   "kok_neden_kelimeler": [
+    "role",
+    "unclear",
+    "expect",
+    "concern",
+    "one of us"
+   ]
+  }
+ ]
+}

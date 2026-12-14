@@ -1,0 +1,204 @@
+{
+ "tavir": "Polite but evasive; wants to brush it off with \"we're evaluating it\". Closes up when he feels sales pressure. Speaks openly to someone who asks about his own problems.",
+ "yaniltici_ipuclari": [
+  "We're very busy these days, we haven't got to it yet.",
+  "It's budget season, decisions move slowly."
+ ],
+ "ideal_sorular": [
+  "What is challenging you most on the logistics side these days?",
+  "How does a decision like this move forward on your side, and who is involved?",
+  "If you were to make a change, what ties you in terms of timing?",
+  "Was there anything you expected to see in the proposal but didn't?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Incomplete discovery: seasonal capacity, the finance director and a running contract",
+   "gizli_bilgiler": [
+    {
+     "id": "asil-dert",
+     "bilgi": "Their real problem is the capacity squeeze in peak season; the proposal mostly talked about the unit cost advantage.",
+     "acilma_kosulu": "If asked what they are dealing with most in logistics right now, their priorities, or what was missing from the proposal",
+     "ipucu_kelimeler": [
+      "priorit",
+      "dealing with",
+      "challeng",
+      "missing",
+      "problem",
+      "most important",
+      "need",
+      "expect"
+     ]
+    },
+    {
+     "id": "karar-verici",
+     "bilgi": "He won't make the decision; the finance director will. Her concern is the switching cost, and the proposal says nothing about it.",
+     "acilma_kosulu": "If asked how and by whom the decision will be made, or who else is involved in the process",
+     "ipucu_kelimeler": [
+      "decision",
+      "decide",
+      "who",
+      "process",
+      "approv",
+      "anyone else",
+      "involved"
+     ]
+    },
+    {
+     "id": "mevcut-sozlesme",
+     "bilgi": "Their contract with the current provider runs for six more months; there is a penalty for early exit.",
+     "acilma_kosulu": "If asked about timing, the current provider, or when they could switch",
+     "ipucu_kelimeler": [
+      "timing",
+      "when",
+      "current",
+      "at the moment",
+      "schedule",
+      "switch",
+      "contract"
+     ]
+    },
+    {
+     "id": "olumlu-izlenim",
+     "bilgi": "He left the first meeting with a positive impression; he wants to visit a reference warehouse but hasn't had the chance to say so.",
+     "acilma_kosulu": "If asked about his impression of the first meeting or what would help in the next step",
+     "ipucu_kelimeler": [
+      "impression",
+      "next step",
+      "help",
+      "how did you find",
+      "useful"
+     ]
+    }
+   ],
+   "kok_neden": "The proposal was written without understanding the customer's real problem (peak-season capacity) and the real decision-maker's concern (switching cost); on top of that, the current contract runs for six more months. The silence comes from incomplete discovery, not from being busy.",
+   "kok_neden_kelimeler": [
+    "capacity",
+    "season",
+    "decision-maker",
+    "finance",
+    "switch",
+    "contract",
+    "discovery"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Decision authority changed hands: the company was sold to a group",
+   "gizli_bilgiler": [
+    {
+     "id": "satin-alindi",
+     "bilgi": "The company was bought by a large group two months ago; decisions about new suppliers are frozen.",
+     "acilma_kosulu": "If asked what is challenging them most these days or what has changed at the company",
+     "ipucu_kelimeler": [
+      "challeng",
+      "most",
+      "these days",
+      "chang"
+     ]
+    },
+    {
+     "id": "yetki-gitti",
+     "bilgi": "Logistics decisions now sit with the group's central procurement team; Kerem no longer has approval authority.",
+     "acilma_kosulu": "If asked how the decision moves forward or who is involved in the process",
+     "ipucu_kelimeler": [
+      "decision",
+      "who",
+      "involved",
+      "move forward",
+      "process"
+     ]
+    },
+    {
+     "id": "ihale-donemi",
+     "bilgi": "The group has its own logistics framework agreement; a new provider can only be evaluated in the group's annual tender period.",
+     "acilma_kosulu": "If asked what ties the timing or when a decision could be made",
+     "ipucu_kelimeler": [
+      "timing",
+      "tie",
+      "when",
+      "schedule"
+     ]
+    },
+    {
+     "id": "onermek-istiyor",
+     "bilgi": "He liked the proposal and wants to recommend you for the group's tender.",
+     "acilma_kosulu": "If asked his view of the proposal or the next step",
+     "ipucu_kelimeler": [
+      "proposal",
+      "next step",
+      "help"
+     ]
+    }
+   ],
+   "kok_neden": "The silence is about decision authority, not the proposal: the company was bought by a group, logistics decisions moved to the group's head office, and a new provider can only be evaluated in the group's annual tender.",
+   "kok_neden_kelimeler": [
+    "bought",
+    "group",
+    "decision authority",
+    "tender",
+    "central"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Internal resistance: their own warehouse team is against it, staff transfer is missing from the proposal",
+   "gizli_bilgiler": [
+    {
+     "id": "calisanlar",
+     "bilgi": "40 people work in the company's own warehouse; outsourcing means an uncertain future for them, and this is what weighs on Kerem most.",
+     "acilma_kosulu": "If asked what is challenging him most these days",
+     "ipucu_kelimeler": [
+      "challeng",
+      "most",
+      "these days",
+      "worr"
+     ]
+    },
+    {
+     "id": "karsi-rapor",
+     "bilgi": "Their own warehouse manager is against the switch; he prepared an internal report against the proposal and management postponed the decision because of it.",
+     "acilma_kosulu": "If asked how the decision moves forward or who is involved in the process",
+     "ipucu_kelimeler": [
+      "decision",
+      "who",
+      "involved",
+      "move forward",
+      "process"
+     ]
+    },
+    {
+     "id": "devir-yok",
+     "bilgi": "The proposal says nothing about transferring the current employees or placing them elsewhere; management won't decide until this is clear.",
+     "acilma_kosulu": "If asked what is holding up the decision or timing, or what was missing from the proposal",
+     "ipucu_kelimeler": [
+      "timing",
+      "tie",
+      "holding",
+      "missing",
+      "didn't see"
+     ]
+    },
+    {
+     "id": "kendisi-destekliyor",
+     "bilgi": "Kerem personally supports outsourcing.",
+     "acilma_kosulu": "If asked for Kerem's personal opinion",
+     "ipucu_kelimeler": [
+      "personal",
+      "in your view",
+      "your opinion",
+      "what do you think"
+     ]
+    }
+   ],
+   "kok_neden": "The silence comes from internal resistance and the staff question: their own warehouse team is against outsourcing, the warehouse manager wrote a counter-report, and the proposal never addresses what happens to the 40 current employees.",
+   "kok_neden_kelimeler": [
+    "employee",
+    "internal resistance",
+    "warehouse manager",
+    "transfer",
+    "outsourc"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,174 @@
+{
+ "tavir": "Careful and worried; says \"competitors might be writing fake reviews\". Open with someone who asks about the content of the reviews.",
+ "yaniltici_ipuclari": [
+  "Competitors are writing fake reviews.",
+  "Customers give bad ratings to everything these days."
+ ],
+ "ideal_sorular": [
+  "What do low-rated reviews say most?",
+  "What do the products whose ratings fell most have in common?",
+  "What changed in production or supply six months ago?",
+  "How are bad reviews responded to afterwards?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "The supplier changed: material quality dropped",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Six months ago, to cut costs, the manufacturer of the own-brand textile products was changed.",
+     "acilma_kosulu": "If asked about changes six months ago",
+     "ipucu_kelimeler": [
+      "six months ago",
+      "manufacturer",
+      "cut costs"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The products whose ratings fell most are towels and bed linen from the new manufacturer.",
+     "acilma_kosulu": "If asked what the products with falling ratings have in common",
+     "ipucu_kelimeler": [
+      "fell most",
+      "towel",
+      "bed linen"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Low-rated reviews most often say \"shrank in the first wash\" and \"sheds fluff\".",
+     "acilma_kosulu": "If asked about the content of bad reviews",
+     "ipucu_kelimeler": [
+      "low-rated reviews",
+      "first wash",
+      "fluff"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Bad reviews get a standard apology message.",
+     "acilma_kosulu": "If asked how reviews are responded to",
+     "ipucu_kelimeler": [
+      "bad reviews",
+      "standard"
+     ]
+    }
+   ],
+   "kok_neden": "The ratings fell because of product quality: the manufacturer was changed to cut costs, and towels and bed linen from the new manufacturer shrink in the first wash and shed fluff; the reviews repeat the same problems.",
+   "kok_neden_kelimeler": [
+    "manufacturer",
+    "quality",
+    "wash",
+    "supplier",
+    "material"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Packaging damage: the product is fine, it arrives damaged",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Most low-rated reviews say \"arrived broken\" or \"the box was crushed\".",
+     "acilma_kosulu": "If asked about the content of bad reviews",
+     "ipucu_kelimeler": [
+      "low-rated reviews",
+      "arrived broken",
+      "crushed"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The products whose ratings fell are glass and ceramic items; reviews about the product itself are positive.",
+     "acilma_kosulu": "If asked what the products with falling ratings have in common",
+     "ipucu_kelimeler": [
+      "fell most",
+      "glass",
+      "ceramic"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Six months ago the void fill used for shipping was switched to paper and case sizes were reduced.",
+     "acilma_kosulu": "If asked about changes six months ago",
+     "ipucu_kelimeler": [
+      "six months ago",
+      "void fill",
+      "case size"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Broken products are replaced free of charge.",
+     "acilma_kosulu": "If asked how reviews are responded to",
+     "ipucu_kelimeler": [
+      "bad reviews",
+      "replaced free"
+     ]
+    }
+   ],
+   "kok_neden": "The ratings fell because of packaging, not the product: the void fill for glass and ceramic items was changed and cases were made smaller; products arrive broken and customers rate the product.",
+   "kok_neden_kelimeler": [
+    "packaging",
+    "broken",
+    "void fill",
+    "case",
+    "glass"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "An expectation gap: the description oversells",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Low-rated reviews most often say \"not as described\" and \"not as big as in the photo\".",
+     "acilma_kosulu": "If asked about the content of bad reviews",
+     "ipucu_kelimeler": [
+      "low-rated reviews",
+      "as described",
+      "not as big"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Six months ago an agency rewrote the product descriptions to increase conversion; the dimensions were moved to the end of the text in small print.",
+     "acilma_kosulu": "If asked about changes six months ago",
+     "ipucu_kelimeler": [
+      "six months ago",
+      "agency",
+      "dimensions"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The products whose ratings fell most are furniture and decoration items; sales of the same products rose in the first month, then fell along with the ratings.",
+     "acilma_kosulu": "If asked what the products with falling ratings have in common",
+     "ipucu_kelimeler": [
+      "fell most",
+      "furniture",
+      "first month"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Bad reviews get a personal reply.",
+     "acilma_kosulu": "If asked how reviews are responded to",
+     "ipucu_kelimeler": [
+      "bad reviews",
+      "personal reply"
+     ]
+    }
+   ],
+   "kok_neden": "The ratings fell because of an expectation gap: product descriptions were rewritten to oversell, and dimensions were moved to the end in small print; when customers get a product smaller or different than expected, they rate it low.",
+   "kok_neden_kelimeler": [
+    "description",
+    "expectation",
+    "dimension",
+    "agency",
+    "oversell"
+   ]
+  }
+ ]
+}

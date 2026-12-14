@@ -5,11 +5,11 @@ import { dirname, join } from 'node:path';
 import { mkdtempSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { fileURLToPath } from 'node:url';
-import { EN_ALANLARI, gununSenaryosu, herkeseAcik, ingilizceOzetYukle, senaryoDogrula, senaryolariYukle, varyantCozumle } from '../src/cekirdek/senaryolar.js';
+import { EN_ALANLARI, gununSenaryosu, herkeseAcik, ingilizceOzetYukle, ingilizceSenaryolariYukle, senaryoDogrula, senaryolariYukle, varyantCozumle } from '../src/cekirdek/senaryolar.js';
 import { BOYUTLAR, degerlendirmeyiDuzelt, orandanPuana, puanla } from '../src/cekirdek/puanlama.js';
 import { KuralHatasi, oturumServisi } from '../src/cekirdek/oturum.js';
 import { anthropicModel, ModelHatasi, sahteModel } from '../src/cekirdek/model.js';
-import { DEGERLENDIRICI_ARACI_EN, DEGERLENDIRICI_ISTEMI, DEGERLENDIRICI_ISTEMI_EN, degerlendirmeMesaji, karakterIstemi } from '../src/cekirdek/istemler.js';
+import { DEGERLENDIRICI_ARACI, DEGERLENDIRICI_ARACI_EN, DEGERLENDIRICI_ARACI_EN_TAM, DEGERLENDIRICI_ISTEMI, DEGERLENDIRICI_ISTEMI_EN, DEGERLENDIRICI_ISTEMI_EN_TAM, degerlendirmeMesaji, karakterIstemi } from '../src/cekirdek/istemler.js';
 import { ICERIK_OZETI } from '../src/cekirdek/surum.js';
 
 const kok = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -428,6 +428,79 @@ test('ingilizce: Türkçe istemler aynen kalır; İngilizce istem dili ve çevir
   assert.ok(!degerlendirmeMesaji(mesaj).includes('kimlik:'));
   const en = degerlendirmeMesaji({ ...mesaj, dil: 'en' });
   assert.ok(en.includes(`kimlik: ${depo.gizli_bilgiler[0].id}`) && en.includes('İDEAL SORULAR'));
+});
+
+// --- Tam İngilizce senaryolar (senaryolar-en/<id>.json) -------------------------------------
+const ingilizceTam = ingilizceSenaryolariYukle(join(kok, 'senaryolar-en'), senaryolar, ingilizce);
+// Türkçe kalmış metni yakalar: büyük harfle başlayan sözcükler (kişi ve yer adları: Rıdvan, Kübra) hariç tutulur.
+const turkceGibi = (t) => /[çğışöüÇĞİŞÖÜ]/.test(String(t).replace(/\b[A-ZÇĞİÖŞÜ][\p{L}']*/gu, ''));
+
+test('tam ingilizce: her senaryonun dosyası var, kimlikler ve sayılar Türkçesiyle aynı, metin Türkçe değil', () => {
+  assert.equal(ingilizceTam.size, senaryolar.size, 'her Türkçe senaryonun tam İngilizcesi olmalı');
+  for (const [id, en] of ingilizceTam) {
+    const tr = senaryolar.get(id);
+    assert.equal(en.icerik_dili, 'en');
+    assert.deepEqual(en.varyantlar.map((v) => v.id), tr.varyantlar.map((v) => v.id), id);
+    const metinler = [en.karakter.tavir, ...en.yaniltici_ipuclari, ...en.ideal_sorular];
+    en.varyantlar.forEach((v, i) => {
+      const tv = tr.varyantlar[i];
+      assert.deepEqual(v.gizli_bilgiler.map((b) => [b.id, b.onem]), tv.gizli_bilgiler.map((b) => [b.id, b.onem]), `${id}/${v.id}`);
+      assert.ok(v.kok_neden_kelimeler.length, `${id}/${v.id}: kök neden kelimeleri boş`);
+      metinler.push(v.kok_neden, ...v.kok_neden_kelimeler, ...(v.yaniltici_ipuclari || []), ...(v.ideal_sorular || []));
+      for (const b of v.gizli_bilgiler) {
+        assert.ok(b.ipucu_kelimeler.length, `${id}/${v.id}/${b.id}: ipucu kelimesi yok`);
+        metinler.push(b.bilgi, b.acilma_kosulu, ...b.ipucu_kelimeler);
+      }
+    });
+    for (const m of metinler) assert.ok(!turkceGibi(m), `${id}: Türkçe görünüyor: ${m}`);
+    assert.equal(en.baslik, ingilizce[id].baslik);
+  }
+});
+
+test('tam ingilizce: yükleyici kimliği ya da sayısı tutmayan dosyayı reddeder', () => {
+  const klasor = mkdtempSync(join(tmpdir(), 'dy-en-'));
+  const dogru = JSON.parse(readFileSync(join(kok, 'senaryolar-en', 'depo-verim-dususu.json'), 'utf8'));
+  writeFileSync(join(klasor, 'depo-verim-dususu.json'), JSON.stringify({ ...dogru, ideal_sorular: dogru.ideal_sorular.slice(1) }));
+  assert.throws(() => ingilizceSenaryolariYukle(klasor, senaryolar, ingilizce), /ideal_sorular/);
+  const v = structuredClone(dogru);
+  v.varyantlar[0].gizli_bilgiler[0].id = 'uydurma';
+  writeFileSync(join(klasor, 'depo-verim-dususu.json'), JSON.stringify(v));
+  assert.throws(() => ingilizceSenaryolariYukle(klasor, senaryolar, ingilizce), /bilgisi yok/);
+  writeFileSync(join(klasor, 'depo-verim-dususu.json'), '{}');
+  writeFileSync(join(klasor, 'olmayan-senaryo.json'), JSON.stringify(dogru));
+  assert.throws(() => ingilizceSenaryolariYukle(klasor, senaryolar, ingilizce), /Türkçesi olmayan/);
+  assert.equal(ingilizceSenaryolariYukle(join(klasor, 'yok'), senaryolar, ingilizce).size, 0, 'klasör yoksa boş');
+});
+
+test('tam ingilizce: oturum İngilizce senaryoyu oynar; sahte karakter İngilizce soruya bilgi açar, rapor çevirisiz İngilizce', async () => {
+  const servis = oturumServisi({ varyantSec: ilkVaryant, senaryolar, ingilizce, ingilizceTam, model: sahteModel(), limit: serbest });
+  const en = ingilizceTam.get('depo-verim-dususu');
+  const ev = varyantCozumle(en, 'v1');
+  const { oturumId } = servis.baslat({ senaryoId: 'depo-verim-dususu', dil: 'en' });
+  const c = await servis.soruSor({ oturumId, soru: 'What changed before productivity dropped?' });
+  assert.equal(c.cevap, ev.gizli_bilgiler[0].bilgi, 'İngilizce ipucu kelimesi bilgiyi açar');
+  const r = await servis.degerlendir({ oturumId, tahmin: 'New address labels and temporary staff without training.' });
+  assert.equal(r.kokNeden, ev.kok_neden);
+  assert.deepEqual(r.idealSorular, ev.ideal_sorular);
+  assert.equal(r.acilanlar[0].bilgi, ev.gizli_bilgiler[0].bilgi);
+  assert.ok(r.kacirilanlar.every((b) => !turkceGibi(b.bilgi)));
+  assert.match(r.surum.icerik, /^en-tam-[0-9a-f]{12}$/);
+  assert.ok(r.toplam > 0);
+  // Türkçe oturum etkilenmez
+  const t = servis.baslat({ senaryoId: 'depo-verim-dususu' });
+  await servis.soruSor({ oturumId: t.oturumId, soru: 'Ne değişti?' });
+  assert.equal((await servis.degerlendir({ oturumId: t.oturumId, tahmin: 'x' })).kokNeden, depo.kok_neden);
+});
+
+test('tam ingilizce: istemler çeviri istemez; Türkçe ve çevirili İngilizce istemler değişmez', () => {
+  const ev = varyantCozumle(ingilizceTam.get('depo-verim-dususu'), 'v1');
+  assert.match(karakterIstemi(ev, [], 'en'), /senaryo bilgileri de İngilizce/);
+  assert.match(karakterIstemi(depo, [], 'en'), /Türkçe yazılmış olsa da/);
+  assert.ok(DEGERLENDIRICI_ISTEMI_EN_TAM.includes('İngilizce yaz') && !DEGERLENDIRICI_ISTEMI_EN_TAM.includes('"cevir"'));
+  assert.equal(DEGERLENDIRICI_ARACI_EN_TAM, DEGERLENDIRICI_ARACI);
+  assert.ok(!DEGERLENDIRICI_ARACI_EN_TAM.input_schema.required.includes('cevir'));
+  const mesaj = degerlendirmeMesaji({ senaryo: ev, gecmis: [{ soru: 'Q', cevap: 'A' }], acilanlar: [], tahmin: 't', dil: 'en' });
+  assert.ok(!mesaj.includes('kimlik:') && !mesaj.includes('İDEAL SORULAR') && mesaj.includes(ev.kok_neden));
 });
 
 test('senaryo doğrulama: geçersiz sektör hata mesajı verir (çökmez)', () => {

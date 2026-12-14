@@ -1,0 +1,184 @@
+{
+ "tavir": "Tired and scattered; says \"everything is urgent\". Speaks honestly to someone curious about his day.",
+ "yaniltici_ipuclari": [
+  "The team isn't fast enough.",
+  "The projects are very complex."
+ ],
+ "ideal_sorular": [
+  "Could you walk me through how your day goes?",
+  "How, and by whose decision, does a new project come into the team?",
+  "How is priority decided between projects?",
+  "Why can't the project closest to finishing be closed?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "No entry gate for projects: every manager adds projects",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Every department manager can give the team a project directly; there is no evaluation or capacity check before taking on a new project.",
+     "acilma_kosulu": "If asked how new projects are taken on",
+     "ipucu_kelimeler": [
+      "new project",
+      "department manager",
+      "capacity check",
+      "whose decision"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Priority isn't decided; the project of whichever manager called last jumps ahead that week.",
+     "acilma_kosulu": "If asked how priority is decided",
+     "ipucu_kelimeler": [
+      "priority",
+      "between projects",
+      "called last",
+      "jumps ahead"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "His day goes on meetings for seven projects; each gets less than an hour a day.",
+     "acilma_kosulu": "If asked how his day goes",
+     "ipucu_kelimeler": [
+      "your day",
+      "day goes",
+      "seven projects",
+      "less than an hour"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The closest project is waiting for its final report.",
+     "acilma_kosulu": "If asked why the closest project isn't closing",
+     "ipucu_kelimeler": [
+      "closest to finishing",
+      "closed",
+      "final report"
+     ]
+    }
+   ],
+   "kok_neden": "Nothing finishes because there is no entry gate for projects: every manager gives the team projects directly, capacity is never checked, priority follows whoever called last, and the team is split across seven projects without enough time for any.",
+   "kok_neden_kelimeler": [
+    "capacity",
+    "priority",
+    "gate",
+    "seven projects",
+    "split"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "No definition of closing: the team moves on before projects finish",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "In the project closest to finishing, the change was implemented, but nobody set a date for measuring the results and handing over; people say \"it counts as done\".",
+     "acilma_kosulu": "If asked why the closest project isn't closing",
+     "ipucu_kelimeler": [
+      "closest to finishing",
+      "closed",
+      "measur",
+      "counts as done"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "New projects start before old ones are formally closed; there are no closing criteria.",
+     "acilma_kosulu": "If asked how new projects are taken on",
+     "ipucu_kelimeler": [
+      "new project",
+      "closing criteri",
+      "formally"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "There is a priority list, but projects showing \"90% done\" always drop to the bottom.",
+     "acilma_kosulu": "If asked how priority is decided",
+     "ipucu_kelimeler": [
+      "priority",
+      "between projects",
+      "90%",
+      "bottom"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "His day is mostly spent on the floor.",
+     "acilma_kosulu": "If asked how his day goes",
+     "ipucu_kelimeler": [
+      "your day",
+      "day goes",
+      "on the floor"
+     ]
+    }
+   ],
+   "kok_neden": "Nothing finishes because closing is not defined: projects \"count as done\" once implemented, but measurement and handover never happen, new projects start before old ones close, and projects at 90% drop to the bottom of the priority list.",
+   "kok_neden_kelimeler": [
+    "closing",
+    "measure",
+    "90%",
+    "criteri",
+    "handover"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Waiting and dependencies: every project is waiting on someone else",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The project closest to finishing is waiting for IT to change a report; the other projects are waiting on purchasing, maintenance or other departments.",
+     "acilma_kosulu": "If asked why the closest project isn't closing",
+     "ipucu_kelimeler": [
+      "closest to finishing",
+      "closed",
+      "waiting for it",
+      "purchasing"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "His day goes on chasing who is waiting for what and sending reminders.",
+     "acilma_kosulu": "If asked how his day goes",
+     "ipucu_kelimeler": [
+      "your day",
+      "day goes",
+      "remind",
+      "chasing"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Priority changes daily according to whichever work is not on hold; when the team takes on a new project while waiting, everything takes longer.",
+     "acilma_kosulu": "If asked how priority is decided",
+     "ipucu_kelimeler": [
+      "priority",
+      "between projects",
+      "on hold",
+      "new project while waiting"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "New projects are accepted in a monthly meeting.",
+     "acilma_kosulu": "If asked how new projects are taken on",
+     "ipucu_kelimeler": [
+      "new project",
+      "monthly meeting"
+     ]
+    }
+   ],
+   "kok_neden": "Nothing finishes because projects wait on outside dependencies: every project is waiting for IT, purchasing or another department, the team takes on new projects while it waits, and his day goes on sending reminders.",
+   "kok_neden_kelimeler": [
+    "wait",
+    "dependenc",
+    "it",
+    "remind",
+    "new project"
+   ]
+  }
+ ]
+}

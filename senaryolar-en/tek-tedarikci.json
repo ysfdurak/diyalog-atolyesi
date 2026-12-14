@@ -1,0 +1,174 @@
+{
+ "tavir": "Shaken and defensive; says \"this supplier was trouble-free for ten years\". Honest with someone who asks about the process.",
+ "yaniltici_ipuclari": [
+  "A fire is something nobody can control.",
+  "The supplier was unlucky."
+ ],
+ "ideal_sorular": [
+  "How was the supplier for this material chosen, and was there an alternative?",
+  "How, and how often, are supplier risks assessed?",
+  "How is the stock level for this material set in the warehouse?",
+  "What happened in the first hours when news of the fire came?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "A single supplier for price: the second source was dropped",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Three years ago the second supplier was dropped to get a volume discount; all the volume went to a single supplier.",
+     "acilma_kosulu": "If asked about supplier selection and alternatives",
+     "ipucu_kelimeler": [
+      "alternative",
+      "volume discount",
+      "second supplier"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Supplier risks are assessed only on price and delivery performance; single-source risk isn't part of the assessment.",
+     "acilma_kosulu": "If asked about the risk assessment",
+     "ipucu_kelimeler": [
+      "risks assessed",
+      "price and delivery",
+      "single source"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Stock is kept at two days, on the assumption that the supplier is reliable.",
+     "acilma_kosulu": "If asked how the stock level is set",
+     "ipucu_kelimeler": [
+      "stock level",
+      "two days",
+      "reliable"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "News of the fire came from the supplier by phone.",
+     "acilma_kosulu": "If asked about the first hours of the crisis",
+     "ipucu_kelimeler": [
+      "news of the fire",
+      "phone"
+     ]
+    }
+   ],
+   "kok_neden": "The dependency was created deliberately for price but the risk wasn't seen: the second supplier was dropped for a volume discount, the risk assessment only looks at price and delivery, and stock is kept at two days assuming the supplier never fails.",
+   "kok_neden_kelimeler": [
+    "single source",
+    "volume discount",
+    "risk",
+    "two days",
+    "price"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "The hidden sub-supplier: two suppliers buy from the same factory",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "On paper there are two suppliers, but both buy label rolls from the same factory and resell them.",
+     "acilma_kosulu": "If asked about supplier selection and alternatives",
+     "ipucu_kelimeler": [
+      "alternative",
+      "same factory",
+      "resell"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The risk assessment only looks at direct suppliers; sub-suppliers are never asked about.",
+     "acilma_kosulu": "If asked about the risk assessment",
+     "ipucu_kelimeler": [
+      "risks assessed",
+      "sub-supplier",
+      "direct"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "When news of the fire came, the second supplier was called; only then did it become clear they had no stock either.",
+     "acilma_kosulu": "If asked about the first hours of the crisis",
+     "ipucu_kelimeler": [
+      "news of the fire",
+      "second supplier was called",
+      "only then"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "A week's stock was kept in the warehouse.",
+     "acilma_kosulu": "If asked how the stock level is set",
+     "ipucu_kelimeler": [
+      "stock level",
+      "a week"
+     ]
+    }
+   ],
+   "kok_neden": "The dependency was invisible: on paper there were two suppliers but both bought from the same factory; since the risk assessment never looked at sub-suppliers, this only became clear when the second supplier was called during the crisis.",
+   "kok_neden_kelimeler": [
+    "sub-supplier",
+    "same factory",
+    "invisible",
+    "risk",
+    "two suppliers"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "No crisis plan: who would do what wasn't clear",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "When news of the fire came, on the first day it wasn't clear who would decide; purchasing, the warehouse and IT kept calling each other.",
+     "acilma_kosulu": "If asked about the first hours of the crisis",
+     "ipucu_kelimeler": [
+      "news of the fire",
+      "who would decide",
+      "calling each other"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Label stock was a week's worth, but it's kept separately for two printer models, and one ran out in two days.",
+     "acilma_kosulu": "If asked how the stock level is set",
+     "ipucu_kelimeler": [
+      "stock level",
+      "printer model",
+      "two days"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Alternative suppliers were known, but there was no pre-agreement or sample approval with any of them; the new supplier's labels didn't fit the printer.",
+     "acilma_kosulu": "If asked about supplier selection and alternatives",
+     "ipucu_kelimeler": [
+      "alternative",
+      "pre-agreement",
+      "sample"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Risk assessment is done once a year.",
+     "acilma_kosulu": "If asked about the risk assessment",
+     "ipucu_kelimeler": [
+      "risks assessed",
+      "once a year"
+     ]
+    }
+   ],
+   "kok_neden": "Unpreparedness, not the dependency, made it worse: there were no pre-agreements or sample approvals with alternative suppliers, stock was split by printer model, and it wasn't clear who would decide during the crisis.",
+   "kok_neden_kelimeler": [
+    "crisis plan",
+    "pre-agreement",
+    "sample",
+    "decide",
+    "prepar"
+   ]
+  }
+ ]
+}

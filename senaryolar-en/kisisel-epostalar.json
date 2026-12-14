@@ -1,0 +1,179 @@
+{
+ "tavir": "Technical and eager; says \"the algorithm is working correctly\". Speaks openly to someone who asks where the data comes from.",
+ "yaniltici_ipuclari": [
+  "Customers are tired of email.",
+  "Email is an old channel now."
+ ],
+ "ideal_sorular": [
+  "What data is the personalisation based on?",
+  "What do customers see in the emails; can you describe an example?",
+  "How did sending frequency and timing change after the switch?",
+  "What do people who unsubscribe and the complaints say?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Old data: it recommends products already bought",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Personalisation is based on browsing and basket data from the last 12 months; purchase data sits in a separate system, so it isn't matched.",
+     "acilma_kosulu": "If asked what data the personalisation is based on",
+     "ipucu_kelimeler": [
+      "what data",
+      "based on",
+      "browsing",
+      "purchase data"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Example: a customer who bought a fridge last month is recommended a fridge every week.",
+     "acilma_kosulu": "If asked for an email example",
+     "ipucu_kelimeler": [
+      "example",
+      "fridge",
+      "every week"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Most people who unsubscribe say \"you're trying to sell me the product I already bought\".",
+     "acilma_kosulu": "If asked what unsubscribers say",
+     "ipucu_kelimeler": [
+      "unsubscribe",
+      "already bought",
+      "sell me"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Emails are sent once a week.",
+     "acilma_kosulu": "If asked about sending frequency and timing",
+     "ipucu_kelimeler": [
+      "frequency",
+      "timing",
+      "once a week"
+     ]
+    }
+   ],
+   "kok_neden": "The emails are opened less because personalisation runs on incomplete data: recommendations are based on browsing and basket data, and because purchase data isn't matched, customers are recommended products they've already bought over and over.",
+   "kok_neden_kelimeler": [
+    "purchase data",
+    "match",
+    "already bought",
+    "browsing",
+    "incomplete data"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Frequency went up: every behaviour triggers an email",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "After the switch, every product view and add-to-basket triggers an email; some customers get 9-10 emails a week.",
+     "acilma_kosulu": "If asked about sending frequency and timing",
+     "ipucu_kelimeler": [
+      "frequency",
+      "timing",
+      "trigger",
+      "9-10"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Unsubscribers and complainers say \"emails come every day\"; some emails have started landing in spam folders.",
+     "acilma_kosulu": "If asked what unsubscribers say",
+     "ipucu_kelimeler": [
+      "unsubscribe",
+      "every day",
+      "spam"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Personalisation is based on the right data; the recommended products match customers' interests.",
+     "acilma_kosulu": "If asked what data the personalisation is based on",
+     "ipucu_kelimeler": [
+      "what data",
+      "based on",
+      "interests"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The emails include product images and prices.",
+     "acilma_kosulu": "If asked for an email example",
+     "ipucu_kelimeler": [
+      "example",
+      "product image"
+     ]
+    }
+   ],
+   "kok_neden": "The emails are opened less because frequency exploded: every view and basket action triggers an email, some customers get ten emails a week, emails have started landing in spam, and unsubscribes rose.",
+   "kok_neden_kelimeler": [
+    "frequen",
+    "trigger",
+    "spam",
+    "too many",
+    "unsubscri"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Personal but creepy: overly personal subject lines",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Subject lines include the customer's name, the product they viewed and the time they viewed it: \"Ayşe, the sofa you looked at at 02:14 last night is waiting for you\".",
+     "acilma_kosulu": "If asked for an email example",
+     "ipucu_kelimeler": [
+      "example",
+      "time they viewed",
+      "02:14"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Complaints often include \"I feel watched\" and \"how do you know this\".",
+     "acilma_kosulu": "If asked what unsubscribers say",
+     "ipucu_kelimeler": [
+      "unsubscribe",
+      "watched",
+      "how do you know"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Personalisation uses the right data; to increase conversion, the agency recommended using as much personal information as possible in subject lines.",
+     "acilma_kosulu": "If asked what data the personalisation is based on",
+     "ipucu_kelimeler": [
+      "what data",
+      "based on",
+      "subject line",
+      "as much personal"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Sending frequency hasn't changed.",
+     "acilma_kosulu": "If asked about sending frequency and timing",
+     "ipucu_kelimeler": [
+      "frequency",
+      "timing",
+      "hasn't changed"
+     ]
+    }
+   ],
+   "kok_neden": "The emails are opened less because the personalisation is creepy: subject lines use the customer's name, the product they viewed and the time they viewed it, customers feel watched, and they delete emails unopened or complain.",
+   "kok_neden_kelimeler": [
+    "creepy",
+    "watched",
+    "personal information",
+    "subject line",
+    "trust"
+   ]
+  }
+ ]
+}

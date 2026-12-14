@@ -1,0 +1,183 @@
+{
+ "tavir": "Honest and a little guilty; says \"the risk was on the list\". Speaks openly to someone who asks how risk management works.",
+ "yaniltici_ipuclari": [
+  "The campaign date changed at the last minute.",
+  "The contractor was late."
+ ],
+ "ideal_sorular": [
+  "What was done about the risk after it was written on the list?",
+  "When and how was it noticed that the risk was about to happen?",
+  "How is the risk list used in project meetings?",
+  "How were the campaign dates reflected in the project plan?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "The risk was written down but had no owner: no mitigation and no trigger",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The risk was written on the list, but no owner, mitigation or trigger point such as \"stop the work if this date passes\" was set.",
+     "acilma_kosulu": "If asked what was done after the risk was logged",
+     "ipucu_kelimeler": [
+      "after it was written",
+      "after it was logged",
+      "owner",
+      "trigger",
+      "mitigat"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The risk list is attached to the project file once a month; it is not read in meetings.",
+     "acilma_kosulu": "If asked how the risk list is used",
+     "ipucu_kelimeler": [
+      "risk list",
+      "once a month",
+      "not read",
+      "meeting"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The overrun was noticed a week before the campaign, with two dock doors already removed; it was too late to go back.",
+     "acilma_kosulu": "If asked when the risk was noticed",
+     "ipucu_kelimeler": [
+      "noticed",
+      "a week before",
+      "removed"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The campaign dates had been entered in the plan.",
+     "acilma_kosulu": "If asked how the campaign dates were reflected in the plan",
+     "ipucu_kelimeler": [
+      "campaign date",
+      "in the plan",
+      "entered"
+     ]
+    }
+   ],
+   "kok_neden": "The risk was known but not managed: it was put on the list without an owner, a mitigation or a \"stop if this date passes\" trigger, the list was not read in meetings, and the overrun was noticed when two dock doors had already been removed.",
+   "kok_neden_kelimeler": [
+    "owner",
+    "trigger",
+    "mitigat",
+    "not managed",
+    "not read"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Schedule pressure: the warning was given, the work was started anyway",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The overrun risk was noticed two months earlier when the contractor reported a material delay, and it was passed on to the sponsor.",
+     "acilma_kosulu": "If asked when the risk was noticed",
+     "ipucu_kelimeler": [
+      "noticed",
+      "two months",
+      "material delay"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Despite the warning, the work was started as planned because the money had to be spent before the budget year ended.",
+     "acilma_kosulu": "If asked what was done after the risk was logged",
+     "ipucu_kelimeler": [
+      "after it was written",
+      "after it was logged",
+      "budget year",
+      "spend"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The campaign dates were in the plan, but moving the work after the campaign meant the budget slipping into the next year.",
+     "acilma_kosulu": "If asked how the campaign dates were reflected in the plan",
+     "ipucu_kelimeler": [
+      "campaign date",
+      "in the plan",
+      "after the campaign",
+      "next year"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The risk list is reviewed in every meeting.",
+     "acilma_kosulu": "If asked how the risk list is used",
+     "ipucu_kelimeler": [
+      "risk list",
+      "every meeting"
+     ]
+    }
+   ],
+   "kok_neden": "The risk was taken knowingly: the overrun was spotted two months earlier and passed to the sponsor, but the work was not postponed because the budget had to be spent before the year ended; moving it after the campaign would have pushed the budget into the next year.",
+   "kok_neden_kelimeler": [
+    "budget",
+    "knowingly",
+    "postpon",
+    "spend",
+    "warning"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "The campaign date never entered the plan: marketing did not tell anyone",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The project plan was built on last year's campaign calendar; this year the campaign was brought forward two weeks and the project team was not told.",
+     "acilma_kosulu": "If asked how the campaign dates were reflected in the plan",
+     "ipucu_kelimeler": [
+      "campaign date",
+      "in the plan",
+      "two weeks",
+      "brought forward",
+      "not told"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "It was noticed that the risk had happened when the campaign products started arriving at the docks.",
+     "acilma_kosulu": "If asked when the risk was noticed",
+     "ipucu_kelimeler": [
+      "noticed",
+      "campaign product",
+      "arriving"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The risk list was read in meetings, but the campaign date on it was never verified.",
+     "acilma_kosulu": "If asked how the risk list is used",
+     "ipucu_kelimeler": [
+      "risk list",
+      "verif",
+      "checked"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "A backup crew had been arranged with the contractor for the risk.",
+     "acilma_kosulu": "If asked what was done after the risk was logged",
+     "ipucu_kelimeler": [
+      "after it was written",
+      "after it was logged",
+      "backup crew"
+     ]
+    }
+   ],
+   "kok_neden": "The risk happened because nobody knew the campaign date had changed: the plan was built on last year's calendar, marketing brought the campaign forward two weeks without telling the project team, and the date on the list was never verified.",
+   "kok_neden_kelimeler": [
+    "campaign",
+    "date",
+    "told",
+    "verif",
+    "marketing"
+   ]
+  }
+ ]
+}

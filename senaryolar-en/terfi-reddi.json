@@ -1,0 +1,187 @@
+{
+ "tavir": "Polite and determined; doesn't want to feel she has to justify herself. Shuts down when she senses persuasion, opens up to someone genuinely curious.",
+ "yaniltici_ipuclari": [
+  "I guess taking on responsibility isn't for me.",
+  "I'm fine as I am for now."
+ ],
+ "ideal_sorular": [
+  "What would this role change in your daily life?",
+  "What made you think most when making this decision?",
+  "What have you seen happen to people who took on this role before?",
+  "How would this offer need to look for you to consider it?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Not the role but the shift pattern: night shifts and childcare",
+   "gizli_bilgiler": [
+    {
+     "id": "gece-vardiyasi",
+     "bilgi": "Shift leads rotate onto the night shift; Selin currently works fixed days.",
+     "acilma_kosulu": "If asked what the role would change in her daily life or working pattern",
+     "ipucu_kelimeler": [
+      "daily life",
+      "change",
+      "shift",
+      "hours",
+      "pattern"
+     ]
+    },
+    {
+     "id": "cocuk-bakimi",
+     "bilgi": "She has a school-age child and looks after them herself in the evenings; night shifts would make that impossible.",
+     "acilma_kosulu": "If asked what made her think most when deciding, or about her personal situation",
+     "ipucu_kelimeler": [
+      "think most",
+      "made you think",
+      "family",
+      "personal"
+     ]
+    },
+    {
+     "id": "sabit-gunduz",
+     "bilgi": "If a fixed day shift were kept, she'd gladly take the role.",
+     "acilma_kosulu": "If asked how the offer would need to look or under what condition she'd accept",
+     "ipucu_kelimeler": [
+      "need to look",
+      "condition",
+      "consider"
+     ]
+    },
+    {
+     "id": "hic-olmadi",
+     "bilgi": "There has never been a lead in the team who ran the role on a fixed day shift.",
+     "acilma_kosulu": "If asked about people who took the role before",
+     "ipucu_kelimeler": [
+      "before",
+      "took on",
+      "seen"
+     ]
+    }
+   ],
+   "kok_neden": "Selin isn't turning down the role but the shift pattern: leads rotate onto nights, and she looks after her child herself in the evenings. With a fixed day shift she'd take the role.",
+   "kok_neden_kelimeler": [
+    "shift",
+    "night",
+    "child",
+    "day",
+    "fixed"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "The promotion lowers her income: overtime and bonus disappear",
+   "gizli_bilgiler": [
+    {
+     "id": "mesai-primi",
+     "bilgi": "As a picker she gets regular overtime and a performance bonus; a shift lead's salary is fixed and overtime isn't paid.",
+     "acilma_kosulu": "If asked what the role would change in her daily life or income",
+     "ipucu_kelimeler": [
+      "daily life",
+      "change",
+      "salary",
+      "pay",
+      "income"
+     ]
+    },
+    {
+     "id": "net-kayip",
+     "bilgi": "When she worked it out, her monthly take-home pay drops with the promotion; she's reluctant to say so because she doesn't want to look \"money-minded\".",
+     "acilma_kosulu": "If asked what made her think most when deciding, or why she doesn't say it openly",
+     "ipucu_kelimeler": [
+      "think most",
+      "made you think",
+      "worked it out",
+      "reluctant"
+     ]
+    },
+    {
+     "id": "geri-donmek-istedi",
+     "bilgi": "The previous lead wanted to go back to picking after six months for the same reason.",
+     "acilma_kosulu": "If asked what she has seen in people who took the role before",
+     "ipucu_kelimeler": [
+      "before",
+      "took on",
+      "seen",
+      "previous"
+     ]
+    },
+    {
+     "id": "fark-kapanirsa",
+     "bilgi": "If the pay gap were closed, she'd want the role.",
+     "acilma_kosulu": "If asked how the offer would need to look or under what condition she'd accept",
+     "ipucu_kelimeler": [
+      "need to look",
+      "condition"
+     ]
+    }
+   ],
+   "kok_neden": "The promotion lowers Selin's income: the overtime and performance bonus she gets as a picker don't exist for leads, and the salary difference doesn't make up for it. The previous lead also wanted to go back for the same reason.",
+   "kok_neden_kelimeler": [
+    "overtime",
+    "bonus",
+    "income",
+    "salary",
+    "pay"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Managing her friends and being alone: the previous lead was shut out",
+   "gizli_bilgiler": [
+    {
+     "id": "arkadaslari",
+     "bilgi": "The team she'd manage are close friends she's worked with for years; she's wary of having to allocate work to them and give them warnings.",
+     "acilma_kosulu": "If asked what the role would change in her daily life or her relationship with the team",
+     "ipucu_kelimeler": [
+      "daily life",
+      "change",
+      "team",
+      "friend",
+      "relationship"
+     ]
+    },
+    {
+     "id": "dislandi",
+     "bilgi": "The previous lead was shut out by former friends and eventually left the job; Selin saw this up close.",
+     "acilma_kosulu": "If asked what she has seen in people who took the role before",
+     "ipucu_kelimeler": [
+      "before",
+      "took on",
+      "seen",
+      "previous"
+     ]
+    },
+    {
+     "id": "destek-yok",
+     "bilgi": "New leads get neither training nor anyone to back them up in difficult situations; she thinks she'd be on her own.",
+     "acilma_kosulu": "If asked what made her think most when deciding, or about training or support",
+     "ipucu_kelimeler": [
+      "think most",
+      "made you think",
+      "support",
+      "training",
+      "alone"
+     ]
+    },
+    {
+     "id": "baska-ekip",
+     "bilgi": "She might consider it in another team, or if she started with training and a mentor.",
+     "acilma_kosulu": "If asked how the offer would need to look or under what condition she'd accept",
+     "ipucu_kelimeler": [
+      "need to look",
+      "condition"
+     ]
+    }
+   ],
+   "kok_neden": "Selin is wary of managing her friends and being left alone: she saw the previous lead shut out by former teammates, and new leads are given no training or support.",
+   "kok_neden_kelimeler": [
+    "friend",
+    "shut out",
+    "support",
+    "training",
+    "alone"
+   ]
+  }
+ ]
+}

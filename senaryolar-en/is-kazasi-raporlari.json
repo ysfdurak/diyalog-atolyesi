@@ -1,0 +1,182 @@
+{
+ "tavir": "Experienced and tired; says \"I write the report according to the rules\". Speaks openly to someone who asks about the method.",
+ "yaniltici_ipuclari": [
+  "Employees don't follow the rules.",
+  "Accidents are bad luck."
+ ],
+ "ideal_sorular": [
+  "How is an accident investigation done, and who takes part?",
+  "What do the accidents have in common: where do they happen and during which work?",
+  "Who does the accident report go to afterwards, and what happens?",
+  "How is the root cause field in the report filled in?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "The investigation stops at the injured person: the site and the system aren't examined",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "After an accident, the investigation is done only by talking to the injured person and their supervisor; the scene isn't examined and witnesses aren't spoken to.",
+     "acilma_kosulu": "If asked how the investigation is done",
+     "ipucu_kelimeler": [
+      "investigation",
+      "who takes part",
+      "injured",
+      "scene"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Most accidents happen in the same two aisles and at corners where forklifts and pedestrians meet.",
+     "acilma_kosulu": "If asked what the accidents have in common",
+     "ipucu_kelimeler": [
+      "in common",
+      "where do they happen",
+      "two aisles",
+      "corner"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The root cause field has preset options; \"employee carelessness\" is the first option and the easiest to close.",
+     "acilma_kosulu": "If asked how the root cause field is filled in",
+     "ipucu_kelimeler": [
+      "root cause field",
+      "preset",
+      "first option"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The report goes to the occupational doctor and the manager.",
+     "acilma_kosulu": "If asked where the report goes afterwards",
+     "ipucu_kelimeler": [
+      "report go",
+      "afterwards",
+      "occupational doctor"
+     ]
+    }
+   ],
+   "kok_neden": "The reports always reach the same conclusion because the investigation stops at the injured person: the scene and witnesses aren't examined, the root cause field offers a ready-made \"carelessness\" option, and nobody sees that accidents cluster in the same aisles and corners.",
+   "kok_neden_kelimeler": [
+    "investigat",
+    "scene",
+    "preset",
+    "corner",
+    "careless"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Writing down a system problem has a cost: the report goes to management",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The report goes to head office and the insurer; if an equipment or layout problem is written, a debate about investment and liability starts.",
+     "acilma_kosulu": "If asked where the report goes afterwards",
+     "ipucu_kelimeler": [
+      "report go",
+      "afterwards",
+      "insur",
+      "liabilit"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The root cause field is filled from a draft the specialist finalises together with the manager; the manager prefers \"employee-related\" to be written.",
+     "acilma_kosulu": "If asked how the root cause field is filled in",
+     "ipucu_kelimeler": [
+      "root cause field",
+      "draft",
+      "employee-related"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Most accidents involve two old forklifts with weak brakes.",
+     "acilma_kosulu": "If asked what the accidents have in common",
+     "ipucu_kelimeler": [
+      "in common",
+      "where do they happen",
+      "old",
+      "brake"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The supervisor and witnesses take part in the investigation.",
+     "acilma_kosulu": "If asked how the investigation is done",
+     "ipucu_kelimeler": [
+      "investigation",
+      "who takes part",
+      "witness"
+     ]
+    }
+   ],
+   "kok_neden": "The reports reach the same conclusion because writing a system problem has a cost: the report goes to head office and the insurer, writing an equipment problem triggers a debate about investment and liability, and the manager prefers \"employee-related\"; meanwhile the accidents involve the same old forklifts.",
+   "kok_neden_kelimeler": [
+    "cost",
+    "insur",
+    "equipment",
+    "employee-related",
+    "forklift"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "No near misses: only accidents are investigated",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Most accidents happen in the last hours, when loading is behind, during rushed work.",
+     "acilma_kosulu": "If asked what the accidents have in common",
+     "ipucu_kelimeler": [
+      "in common",
+      "where do they happen",
+      "last hours",
+      "rush"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "An investigation is done only when there's an accident; near misses aren't reported or investigated.",
+     "acilma_kosulu": "If asked how the investigation is done",
+     "ipucu_kelimeler": [
+      "investigation",
+      "who takes part",
+      "near miss"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The report just goes into a file; there's no yearly review looking for patterns across similar accidents.",
+     "acilma_kosulu": "If asked where the report goes afterwards",
+     "ipucu_kelimeler": [
+      "report go",
+      "afterwards",
+      "file",
+      "pattern"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The root cause field is filled in as free text.",
+     "acilma_kosulu": "If asked how the root cause field is filled in",
+     "ipucu_kelimeler": [
+      "root cause field",
+      "free text"
+     ]
+    }
+   ],
+   "kok_neden": "The reports reach the same conclusion because each accident is investigated on its own: near misses are never reported, nobody looks for patterns across accidents, and nobody sees that they all cluster in rushed work in the last hours.",
+   "kok_neden_kelimeler": [
+    "near miss",
+    "pattern",
+    "on its own",
+    "last hours",
+    "rush"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,178 @@
+{
+ "tavir": "Cautious; doesn't want to reveal what goes on inside the committee. Shuts down with someone who disputes the decision, opens up to someone genuinely trying to understand.",
+ "yaniltici_ipuclari": [
+  "Budgets are tight for everyone this year.",
+  "The committee is always cautious about new investments."
+ ],
+ "ideal_sorular": [
+  "What was asked most when the proposal was discussed in committee?",
+  "How does the committee evaluate an investment, and what does it look at?",
+  "Who was decisive in the committee on this decision?",
+  "In what form could the proposal have been approved?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "The numbers: the volume assumption contradicts the sales plan",
+   "gizli_bilgiler": [
+    {
+     "id": "hacim-varsayimi",
+     "bilgi": "What the committee asked most about was the 15% annual volume growth assumed in the proposal; the sales plan shows 4% growth.",
+     "acilma_kosulu": "If asked what the committee asked most or about the proposal's assumptions",
+     "ipucu_kelimeler": [
+      "asked most",
+      "assumption",
+      "volume"
+     ]
+    },
+    {
+     "id": "geri-odeme",
+     "bilgi": "Finance redid the calculation with its own volume data; the payback period went from 2.1 to 4.5 years. The company's threshold is 3 years.",
+     "acilma_kosulu": "If asked how the committee evaluates an investment or which criteria it looks at",
+     "ipucu_kelimeler": [
+      "evaluate",
+      "look at",
+      "payback",
+      "threshold",
+      "criteri"
+     ]
+    },
+    {
+     "id": "asamali",
+     "bilgi": "If the volume assumption is tied to the sales plan and the line is split into two phases, payback drops below the threshold.",
+     "acilma_kosulu": "If asked in what form the proposal could be approved",
+     "ipucu_kelimeler": [
+      "what form",
+      "approved",
+      "condition"
+     ]
+    },
+    {
+     "id": "cfo",
+     "bilgi": "In practice the finance director made the decision; there's no objection on the technical side.",
+     "acilma_kosulu": "If asked who was decisive in the decision",
+     "ipucu_kelimeler": [
+      "who was decisive",
+      "who",
+      "objection"
+     ]
+    }
+   ],
+   "kok_neden": "The proposal failed on the numbers, not the idea: the volume growth assumption contradicts the sales plan, and with real volumes the payback period exceeds the company's threshold.",
+   "kok_neden_kelimeler": [
+    "assumption",
+    "volume",
+    "payback",
+    "threshold",
+    "sales plan"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Ownership: the operations director who'd use the line doesn't support it",
+   "gizli_bilgiler": [
+    {
+     "id": "sahiplik-soruldu",
+     "bilgi": "What the committee asked most was whether the operations director wanted this investment.",
+     "acilma_kosulu": "If asked what the committee asked most",
+     "ipucu_kelimeler": [
+      "asked most"
+     ]
+    },
+    {
+     "id": "direktor",
+     "bilgi": "In the meeting the operations director said \"it's not our priority\"; his word was decisive.",
+     "acilma_kosulu": "If asked who was decisive or whose view carried most weight",
+     "ipucu_kelimeler": [
+      "who was decisive",
+      "who",
+      "view"
+     ]
+    },
+    {
+     "id": "sezon",
+     "bilgi": "The director's reservation is that installation would stop the line for three weeks, falling in peak season; nobody talked to him while the proposal was being prepared.",
+     "acilma_kosulu": "If asked in what form the proposal could be approved or about the director's reservation",
+     "ipucu_kelimeler": [
+      "what form",
+      "approved",
+      "reservation"
+     ]
+    },
+    {
+     "id": "kural",
+     "bilgi": "The committee doesn't approve an investment the using department doesn't own, even if the numbers are good.",
+     "acilma_kosulu": "If asked how the committee evaluates an investment",
+     "ipucu_kelimeler": [
+      "evaluate",
+      "look at",
+      "criteri"
+     ]
+    }
+   ],
+   "kok_neden": "It wasn't the numbers but ownership that was missing: the operations director who would use the investment didn't support it because installation would stop the line in peak season, and nobody talked to him while the proposal was being prepared.",
+   "kok_neden_kelimeler": [
+    "owner",
+    "operations director",
+    "support",
+    "installation",
+    "season"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Sequencing: the line depends on the new WMS, no alternative was offered",
+   "gizli_bilgiler": [
+    {
+     "id": "entegrasyon",
+     "bilgi": "What the committee asked most was how the case line would connect to the new WMS; the line needs integration, and all of IT's capacity next year is in the WMS replacement.",
+     "acilma_kosulu": "If asked what the committee asked most",
+     "ipucu_kelimeler": [
+      "asked most",
+      "integration"
+     ]
+    },
+    {
+     "id": "kiyas",
+     "bilgi": "The committee compares investments against each other in the same budget pool; because the WMS replacement has to come first, the case line wasn't scheduled.",
+     "acilma_kosulu": "If asked how the committee evaluates or ranks investments",
+     "ipucu_kelimeler": [
+      "evaluate",
+      "look at",
+      "compar",
+      "rank"
+     ]
+    },
+    {
+     "id": "alternatif",
+     "bilgi": "The proposal only offered buying; there was no option such as leasing or a phased installation after the WMS.",
+     "acilma_kosulu": "If asked in what form the proposal could be approved or about alternatives",
+     "ipucu_kelimeler": [
+      "what form",
+      "approved",
+      "alternative",
+      "option"
+     ]
+    },
+    {
+     "id": "ertelendi",
+     "bilgi": "The committee liked the idea; it recorded the decision as \"postponed\", not \"rejected\".",
+     "acilma_kosulu": "If asked who was decisive or how the decision was recorded",
+     "ipucu_kelimeler": [
+      "who was decisive",
+      "who",
+      "record"
+     ]
+    }
+   ],
+   "kok_neden": "The proposal wasn't evaluated alone but alongside other investments: the line depends on integration with the new WMS, IT's capacity is in the WMS replacement, and the proposal didn't offer an alternative that fits that sequence (leasing, phased installation).",
+   "kok_neden_kelimeler": [
+    "wms",
+    "integration",
+    "alternative",
+    "sequenc",
+    "it capacity"
+   ]
+  }
+ ]
+}

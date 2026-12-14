@@ -1,0 +1,181 @@
+{
+ "tavir": "Exhausted and defensive; says \"we had passed the load tests\". Honest with someone who asks about the preparation process.",
+ "yaniltici_ipuclari": [
+  "Traffic was far above what was expected.",
+  "The cloud provider had a problem."
+ ],
+ "ideal_sorular": [
+  "With what scenario and how much traffic was the load test done?",
+  "In which part of the site did the crash start?",
+  "When were the campaign's time and scope finalised?",
+  "What was done in the first minutes when the problem started?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "The wrong test: browsing was tested, checkout wasn't",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The load test was based on visitors browsing pages; checkout and stock deduction weren't tested.",
+     "acilma_kosulu": "If asked about the scope of the load test",
+     "ipucu_kelimeler": [
+      "load test",
+      "scenario",
+      "brows",
+      "stock deduct"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The crash started in the checkout and stock service; when thousands of people paid for the same product at once, the stock service locked up.",
+     "acilma_kosulu": "If asked where the crash started",
+     "ipucu_kelimeler": [
+      "which part",
+      "start",
+      "stock service",
+      "lock"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "In the first minutes the number of servers was increased, but it didn't help because the problem was in the stock database, not the servers.",
+     "acilma_kosulu": "If asked about the first response",
+     "ipucu_kelimeler": [
+      "first minutes",
+      "number of servers",
+      "database"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The campaign scope was finalised a month earlier.",
+     "acilma_kosulu": "If asked when the campaign scope was finalised",
+     "ipucu_kelimeler": [
+      "finalis",
+      "a month"
+     ]
+    }
+   ],
+   "kok_neden": "The site crashed because the wrong thing was tested: the load test was based on browsing, checkout and stock deduction weren't tested; at launch thousands of simultaneous payments for the same products locked the stock service, and adding servers didn't help.",
+   "kok_neden_kelimeler": [
+    "test",
+    "checkout",
+    "stock",
+    "lock",
+    "database"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "A last-minute change: the campaign setup changed the day before",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The campaign's time and scope changed the day before at marketing's request: a midnight launch and an extra 20% discount in the first hour were added.",
+     "acilma_kosulu": "If asked when the campaign scope was finalised",
+     "ipucu_kelimeler": [
+      "finalis",
+      "the day before",
+      "midnight"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The load test used traffic spread over the whole day; the sudden surge in the first hour wasn't tested.",
+     "acilma_kosulu": "If asked about the scope of the load test",
+     "ipucu_kelimeler": [
+      "load test",
+      "scenario",
+      "whole day",
+      "sudden surge",
+      "spike"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The crash started on the home page and in the discount code service; the code written on the last day for the extra discount went live untested.",
+     "acilma_kosulu": "If asked where the crash started",
+     "ipucu_kelimeler": [
+      "which part",
+      "start",
+      "discount code",
+      "untested"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The team gathered immediately when the problem started.",
+     "acilma_kosulu": "If asked about the first response",
+     "ipucu_kelimeler": [
+      "first minutes",
+      "gathered"
+     ]
+    }
+   ],
+   "kok_neden": "The site crashed because of a last-minute change: the day before, the campaign was switched to a midnight launch with an extra first-hour discount, the sudden surge was never tested, and the discount code service written on the last day went live untested.",
+   "kok_neden_kelimeler": [
+    "last minute",
+    "change",
+    "test",
+    "sudden",
+    "discount code"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "No response plan: it wasn't clear who would do what",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "When the problem started, it wasn't clear who would decide; the team argued for 40 minutes between stopping the campaign, simplifying the page or waiting.",
+     "acilma_kosulu": "If asked about the first response",
+     "ipucu_kelimeler": [
+      "first minutes",
+      "40 minutes",
+      "argued"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The load test was realistic, but it wasn't decided what to do as the system approached its limit.",
+     "acilma_kosulu": "If asked about the scope of the load test",
+     "ipucu_kelimeler": [
+      "load test",
+      "scenario",
+      "limit",
+      "wasn't decided"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The crash started the moment traffic exceeded the tested limit by 15%; no protection such as a waiting room was switched on.",
+     "acilma_kosulu": "If asked where the crash started",
+     "ipucu_kelimeler": [
+      "which part",
+      "start",
+      "waiting room",
+      "15%"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The campaign scope was known weeks in advance.",
+     "acilma_kosulu": "If asked when the campaign scope was finalised",
+     "ipucu_kelimeler": [
+      "finalis",
+      "weeks"
+     ]
+    }
+   ],
+   "kok_neden": "The site stayed down for long because there was no response plan: traffic exceeded the tested limit by a small margin, no protection such as a waiting room was ready, and with nobody clearly in charge of deciding, the team argued for 40 minutes about what to do.",
+   "kok_neden_kelimeler": [
+    "response",
+    "decision",
+    "waiting room",
+    "plan",
+    "limit"
+   ]
+  }
+ ]
+}

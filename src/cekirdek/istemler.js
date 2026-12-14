@@ -6,10 +6,13 @@
 /** Karakter çağrısının sistem istemi */
 export function karakterIstemi(senaryo, acilanlar, dil = 'tr') {
   const k = senaryo.karakter;
-  // İngilizce oturum: senaryo bilgisi Türkçe kalır, karakter İngilizce konuşur. Türkçe istem değişmez.
-  const dilKurali = dil === 'en'
-    ? 'İngilizce. Karşındaki kişi İngilizce konuşuyor; yukarıdaki senaryo bilgileri Türkçe yazılmış olsa da sen yalnızca İngilizce cevap ver. Kişi, yer ve şirket adlarını olduğu gibi koru'
-    : 'Türkçe';
+  // İngilizce oturum: karakter İngilizce konuşur. Tam İngilizce senaryoda (icerik_dili: 'en') bilgiler de İngilizcedir;
+  // İngilizce dosyası olmayan senaryoda bilgiler Türkçe kalır. Türkçe istem değişmez.
+  const dilKurali = dil !== 'en'
+    ? 'Türkçe'
+    : senaryo.icerik_dili === 'en'
+      ? 'İngilizce. Karşındaki kişi İngilizce konuşuyor; yukarıdaki senaryo bilgileri de İngilizce. Kişi, yer ve şirket adlarını olduğu gibi koru'
+      : 'İngilizce. Karşındaki kişi İngilizce konuşuyor; yukarıdaki senaryo bilgileri Türkçe yazılmış olsa da sen yalnızca İngilizce cevap ver. Kişi, yer ve şirket adlarını olduğu gibi koru';
   const bilgiler = senaryo.gizli_bilgiler
     .map((b) => `- kimlik: ${b.id}\n  bilgi: ${b.bilgi}\n  ne zaman söylenir: ${b.acilma_kosulu}`)
     .join('\n');
@@ -130,8 +133,9 @@ export const DEGERLENDIRICI_ARACI = {
 
 /** Değerlendiriciye giden kullanıcı mesajı: senaryo anahtarı + numaralı konuşma kaydı + tahmin */
 export function degerlendirmeMesaji({ senaryo, gecmis, acilanlar, tahmin, dil = 'tr' }) {
-  const en = dil === 'en';
-  // İngilizce oturumda bilgiler kimlikleriyle verilir: "cevir.bilgiler" çevirileri kimlikle eşleştirir.
+  // Çeviri istenen İngilizce oturumda (senaryo Türkçe) bilgiler kimlikleriyle verilir: "cevir.bilgiler" çevirileri
+  // kimlikle eşleştirir. Tam İngilizce senaryoda çeviri istenmez; mesaj Türkçeyle aynı biçimdedir.
+  const en = dil === 'en' && senaryo.icerik_dili !== 'en';
   const bilgiler = senaryo.gizli_bilgiler
     .map((b) => `- ${en ? `(kimlik: ${b.id}) ` : ''}[${b.onem}] ${b.bilgi} (${acilanlar.includes(b.id) ? 'konuşmada ortaya çıktı' : 'ortaya çıkmadı'})`)
     .join('\n');
@@ -191,3 +195,11 @@ export const DEGERLENDIRICI_ARACI_EN = {
     required: [...DEGERLENDIRICI_ARACI.input_schema.required, 'cevir'],
   },
 };
+
+// Tam İngilizce senaryo (senaryolar-en/<id>.json): senaryo metinleri zaten İngilizce, çeviri istenmez.
+// Araç Türkçeyle aynı; istem yalnız yazım dilini değiştirir.
+export const DEGERLENDIRICI_ISTEMI_EN_TAM = DEGERLENDIRICI_ISTEMI.replace(
+  'Türkçe yaz;',
+  'İngilizce yaz (katılımcı uygulamayı İngilizce kullanıyor; senaryo bilgileri de İngilizce);',
+);
+export const DEGERLENDIRICI_ARACI_EN_TAM = DEGERLENDIRICI_ARACI;

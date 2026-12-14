@@ -1,0 +1,172 @@
+{
+ "tavir": "Sincere but tired; says \"we've been forgotten out here\". Opens up when she feels genuinely listened to.",
+ "yaniltici_ipuclari": [
+  "Small teams always feel like this.",
+  "It's because of the distance, nothing can be done."
+ ],
+ "ideal_sorular": [
+  "When and how were you last in touch with the main warehouse?",
+  "When a problem comes up, how do you get support from the main warehouse?",
+  "How do the team's development and promotion opportunities compare with those at the main warehouse?",
+  "What do you think the team misses out on most?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Invisibility: no visits and no information",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The last visit from the main warehouse was nine months ago; announcements come by email, but most of the team don't have email.",
+     "acilma_kosulu": "If asked about the last contact with the main warehouse",
+     "ipucu_kelimeler": [
+      "last in touch",
+      "visit",
+      "email"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The team mostly misses out on the main warehouse's meetings, celebrations and news of changes; they hear about changes afterwards.",
+     "acilma_kosulu": "If asked what the team misses out on",
+     "ipucu_kelimeler": [
+      "miss out",
+      "celebration",
+      "afterwards"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The remote warehouse is never mentioned in awards and recognition; the monthly achievement board only shows the main warehouse.",
+     "acilma_kosulu": "If asked about development and promotion opportunities",
+     "ipucu_kelimeler": [
+      "promotion opportunit",
+      "recognition",
+      "achievement board"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "When a problem comes up they can reach the main warehouse by phone.",
+     "acilma_kosulu": "If asked how support is obtained from the main warehouse",
+     "ipucu_kelimeler": [
+      "get support",
+      "by phone"
+     ]
+    }
+   ],
+   "kok_neden": "The disconnection comes from invisibility: there's been no visit from the main warehouse for nine months, announcements come by email that most of the team can't access, and the remote warehouse is never mentioned in recognition.",
+   "kok_neden_kelimeler": [
+    "invisible",
+    "visit",
+    "email",
+    "recognition",
+    "never mentioned"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Support is slow: problems wait for weeks",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "When a problem comes up they open a request with the main warehouse; a forklift breakdown or printer problem waits two weeks on average.",
+     "acilma_kosulu": "If asked how support is obtained from the main warehouse",
+     "ipucu_kelimeler": [
+      "get support",
+      "two weeks",
+      "request"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Contact with the main warehouse is mostly phone calls to chase open requests.",
+     "acilma_kosulu": "If asked about the last contact with the main warehouse",
+     "ipucu_kelimeler": [
+      "last in touch",
+      "chase"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "What the team misses most is the same-day support that teams at the main warehouse get; they feel \"second class\".",
+     "acilma_kosulu": "If asked what the team misses out on",
+     "ipucu_kelimeler": [
+      "miss out",
+      "same-day",
+      "second class"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Promotion opportunities are announced through the same process as at the main warehouse.",
+     "acilma_kosulu": "If asked about development and promotion opportunities",
+     "ipucu_kelimeler": [
+      "promotion opportunit",
+      "same process"
+     ]
+    }
+   ],
+   "kok_neden": "The disconnection comes from unequal support: the remote warehouse's breakdowns and requests wait for weeks while the main warehouse gets same-day support, and the team feels second class.",
+   "kok_neden_kelimeler": [
+    "support",
+    "two weeks",
+    "second class",
+    "request",
+    "unequal"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "The path is closed: promotion and training only at the main warehouse",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Promotion and training opportunities are at the main warehouse; applicants from the remote warehouse have to use leave to attend interviews, and travel isn't covered.",
+     "acilma_kosulu": "If asked about development and promotion opportunities",
+     "ipucu_kelimeler": [
+      "promotion opportunit",
+      "use leave",
+      "travel"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The team mostly misses out on development; nobody from the remote warehouse has been promoted in two years.",
+     "acilma_kosulu": "If asked what the team misses out on",
+     "ipucu_kelimeler": [
+      "miss out",
+      "development",
+      "promoted"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Contact with the main warehouse is limited to the monthly report meeting.",
+     "acilma_kosulu": "If asked about the last contact with the main warehouse",
+     "ipucu_kelimeler": [
+      "last in touch",
+      "monthly report"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "They mostly get fast support for their problems.",
+     "acilma_kosulu": "If asked how support is obtained from the main warehouse",
+     "ipucu_kelimeler": [
+      "get support",
+      "fast support"
+     ]
+    }
+   ],
+   "kok_neden": "The disconnection comes from having no future: promotion and training are only at the main warehouse, remote applicants use their own leave and pay their own travel, and nobody from the remote warehouse has been promoted in two years.",
+   "kok_neden_kelimeler": [
+    "promot",
+    "training",
+    "leave",
+    "travel",
+    "future"
+   ]
+  }
+ ]
+}

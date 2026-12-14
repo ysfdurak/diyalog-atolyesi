@@ -1,0 +1,186 @@
+{
+ "tavir": "Tired and caught in the middle; says \"the agency is slow\". Speaks honestly to someone who asks about the process step by step.",
+ "yaniltici_ipuclari": [
+  "The agency doesn't care about us.",
+  "Creative work always runs long like this."
+ ],
+ "ideal_sorular": [
+  "What kind of brief is the agency given for a job?",
+  "How many rounds of revisions does a job go through, and where do the revisions come from?",
+  "How does approval work internally?",
+  "What team and time does the agency set aside for us?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Vague brief: the agency relearns what is wanted in every round",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The brief is usually an email and an old presentation; the goal, the message and the must-haves are not written down.",
+     "acilma_kosulu": "If asked how the brief is given",
+     "ipucu_kelimeler": [
+      "brief",
+      "email",
+      "must-have",
+      "written"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Jobs go through five rounds of revisions on average; most revisions start with \"actually we wanted this\".",
+     "acilma_kosulu": "If asked about the number and source of revisions",
+     "ipucu_kelimeler": [
+      "how many rounds",
+      "revision",
+      "five rounds",
+      "actually we wanted"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The director who approves is not involved at the brief stage; they see the final designs for the first time and change the direction.",
+     "acilma_kosulu": "If asked about the internal approval process",
+     "ipucu_kelimeler": [
+      "approval",
+      "approve",
+      "brief stage",
+      "change the direction",
+      "director"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The agency set aside a separate team for this work.",
+     "acilma_kosulu": "If asked about the resources the agency sets aside",
+     "ipucu_kelimeler": [
+      "team and time",
+      "set aside",
+      "separate team"
+     ]
+    }
+   ],
+   "kok_neden": "Jobs end up at the last minute because the brief is vague: the goal and message are not written down, the approving director is absent from the brief and changes direction at the final design, and the agency learns what is wanted through five rounds of revisions.",
+   "kok_neden_kelimeler": [
+    "brief",
+    "revision",
+    "approv",
+    "vague",
+    "direction"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Long approval chain: five people, one after another",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Every design goes through the brand manager, product manager, legal, sales director and deputy general manager in turn; each approval takes two or three days.",
+     "acilma_kosulu": "If asked about the internal approval process",
+     "ipucu_kelimeler": [
+      "approval",
+      "approve",
+      "one after another",
+      "in turn",
+      "legal"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The revisions mostly come from different approvers asking for opposite things; it is not clear whose word counts.",
+     "acilma_kosulu": "If asked about the number and source of revisions",
+     "ipucu_kelimeler": [
+      "how many rounds",
+      "revision",
+      "opposite",
+      "whose word"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The agency spends half its time waiting for approval; as the deadline nears it squeezes the work.",
+     "acilma_kosulu": "If asked about the resources the agency sets aside",
+     "ipucu_kelimeler": [
+      "team and time",
+      "set aside",
+      "waiting for approval",
+      "squeeze"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Briefs are given with a detailed template.",
+     "acilma_kosulu": "If asked how the brief is given",
+     "ipucu_kelimeler": [
+      "brief",
+      "template"
+     ]
+    }
+   ],
+   "kok_neden": "Jobs end up at the last minute because the internal approval chain is long: designs pass through five approvers in turn, the approvers ask for opposite things, nobody knows who has the final say, and the agency spends half its time waiting for approval.",
+   "kok_neden_kelimeler": [
+    "approv",
+    "chain",
+    "in turn",
+    "final say",
+    "wait"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Agency capacity: a small client gets a small team",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "After the contract budget was cut, the agency assigns only one part-time designer to the brand; the designer drops this work when urgent jobs come in from big clients.",
+     "acilma_kosulu": "If asked about the resources the agency sets aside",
+     "ipucu_kelimeler": [
+      "team and time",
+      "set aside",
+      "part-time",
+      "big client"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The brief is given on time and clearly.",
+     "acilma_kosulu": "If asked how the brief is given",
+     "ipucu_kelimeler": [
+      "brief",
+      "on time",
+      "clear"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "There are few revisions, but the first draft arrives two days before the deadline.",
+     "acilma_kosulu": "If asked about the number and source of revisions",
+     "ipucu_kelimeler": [
+      "how many rounds",
+      "revision",
+      "first draft",
+      "two days before"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The approval process takes a day or two.",
+     "acilma_kosulu": "If asked about the internal approval process",
+     "ipucu_kelimeler": [
+      "approval",
+      "approve",
+      "a day or two"
+     ]
+    }
+   ],
+   "kok_neden": "Jobs end up at the last minute because the agency does not set aside capacity: once the contract budget shrank, only a part-time designer was left on the brand, the designer moves to big clients' urgent jobs, and the first draft arrives two days before the deadline.",
+   "kok_neden_kelimeler": [
+    "capacity",
+    "part-time",
+    "big client",
+    "contract",
+    "draft"
+   ]
+  }
+ ]
+}

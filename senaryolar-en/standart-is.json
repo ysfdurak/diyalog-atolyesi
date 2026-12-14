@@ -1,0 +1,173 @@
+{
+ "tavir": "Practical and outspoken; says \"it's like that on paper, but in reality...\". Explains to someone who values knowledge from the floor.",
+ "yaniltici_ipuclari": [
+  "Employees won't let go of their habits.",
+  "Nobody reads the instruction."
+ ],
+ "ideal_sorular": [
+  "Who was at the station when the instruction was prepared?",
+  "Why are the steps done differently from the instruction done that way?",
+  "Are there differences in equipment or materials between stations, and how?",
+  "What happens when an employee finds a better way?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Written in the office: from one station's video",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The instruction was written by an engineer in the office, from a video of a single sample station; team leaders and packers didn't take part.",
+     "acilma_kosulu": "If asked who prepared the instruction",
+     "ipucu_kelimeler": [
+      "instruction was prepared",
+      "office",
+      "video"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Most steps done differently are because the instruction assumes a material order that doesn't exist in reality; packers change the order to suit the materials.",
+     "acilma_kosulu": "If asked why steps are done differently",
+     "ipucu_kelimeler": [
+      "done differently",
+      "material order",
+      "assume"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Half the stations don't have the table layout in the instruction; the tape machine and printer are in different places.",
+     "acilma_kosulu": "If asked about equipment and material differences between stations",
+     "ipucu_kelimeler": [
+      "equipment or material",
+      "table layout",
+      "printer"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "An employee who finds a better way usually tells the team leader.",
+     "acilma_kosulu": "If asked what happens when a better way is found",
+     "ipucu_kelimeler": [
+      "better way",
+      "team leader"
+     ]
+    }
+   ],
+   "kok_neden": "The instruction was written in the office, not for the floor: it was prepared from a single sample station without packers taking part; half the stations don't have the layout and material order in the instruction, so everyone finds their own way.",
+   "kok_neden_kelimeler": [
+    "office",
+    "take part",
+    "station",
+    "layout",
+    "material"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "The stations aren't the same: different machine models",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The stations have different models of tape machine and two types of label printer; the instruction was written only for the new model.",
+     "acilma_kosulu": "If asked about equipment and material differences between stations",
+     "ipucu_kelimeler": [
+      "equipment or material",
+      "model",
+      "tape machine"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Steps done differently are at stations with old-model machines; the instruction's sequence can't be followed with those machines.",
+     "acilma_kosulu": "If asked why steps are done differently",
+     "ipucu_kelimeler": [
+      "done differently",
+      "old model"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The instruction was prepared at the one station with the new model; the other stations weren't looked at.",
+     "acilma_kosulu": "If asked who prepared the instruction",
+     "ipucu_kelimeler": [
+      "instruction was prepared",
+      "one station",
+      "weren't looked at"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Good ideas are sometimes discussed in team meetings.",
+     "acilma_kosulu": "If asked what happens when a better way is found",
+     "ipucu_kelimeler": [
+      "better way",
+      "team meeting"
+     ]
+    }
+   ],
+   "kok_neden": "The instruction can't be followed because the stations aren't the same: there are different models of tape machines and printers, the instruction was prepared only at the station with the new model, and its sequence doesn't work on the old machines.",
+   "kok_neden_kelimeler": [
+    "equipment",
+    "model",
+    "station",
+    "old",
+    "not standard"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "The instruction fell behind: no way to update it and no owner",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "When an employee finds a faster way, the others copy it; there's no way to update the instruction, and it has been the same for a year.",
+     "acilma_kosulu": "If asked what happens when a better way is found",
+     "ipucu_kelimeler": [
+      "better way",
+      "copy",
+      "update"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Most steps done differently are actually faster than the instruction; packers developed them among themselves.",
+     "acilma_kosulu": "If asked why steps are done differently",
+     "ipucu_kelimeler": [
+      "done differently",
+      "faster",
+      "developed"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The engineer who prepared the instruction moved to another project; the instruction has no owner.",
+     "acilma_kosulu": "If asked who prepared the instruction",
+     "ipucu_kelimeler": [
+      "instruction was prepared",
+      "engineer",
+      "owner"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The stations' equipment is identical.",
+     "acilma_kosulu": "If asked about equipment and material differences between stations",
+     "ipucu_kelimeler": [
+      "equipment or material",
+      "identical"
+     ]
+    }
+   ],
+   "kok_neden": "The instruction isn't followed because it fell behind: packers developed faster ways than the instruction and teach each other, but there's no way to update the instruction and it has no owner.",
+   "kok_neden_kelimeler": [
+    "update",
+    "owner",
+    "faster",
+    "fell behind",
+    "developed"
+   ]
+  }
+ ]
+}

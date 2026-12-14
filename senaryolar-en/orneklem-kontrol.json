@@ -1,0 +1,179 @@
+{
+ "tavir": "Trusts his method; says \"the sample is statistically sufficient\". Open with someone who asks about the selection method.",
+ "yaniltici_ipuclari": [
+  "Customers report damaged products as errors.",
+  "The courier makes mistakes."
+ ],
+ "ideal_sorular": [
+  "How are the 50 orders to be checked chosen?",
+  "Which features of an order are checked?",
+  "What do the errors in customer complaints have in common?",
+  "At what time of day is the check done?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Biased selection: easy, ready orders are chosen",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The checker takes the orders at the front of the line waiting in the packing area; usually small single-item orders.",
+     "acilma_kosulu": "If asked how the sample is chosen",
+     "ipucu_kelimeler": [
+      "how are the 50",
+      "chosen",
+      "front",
+      "single-item"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Most errors in complaints are in multi-line, large orders.",
+     "acilma_kosulu": "If asked what complaint errors have in common",
+     "ipucu_kelimeler": [
+      "complaint",
+      "in common",
+      "multi-line",
+      "large order"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The check looks at the accuracy of all lines, but because multi-line orders take long to open, in practice they aren't chosen.",
+     "acilma_kosulu": "If asked about the scope of the check",
+     "ipucu_kelimeler": [
+      "which features",
+      "take long to open",
+      "aren't chosen"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The check is spread across the day.",
+     "acilma_kosulu": "If asked about the timing of the check",
+     "ipucu_kelimeler": [
+      "what time of day",
+      "spread"
+     ]
+    }
+   ],
+   "kok_neden": "The check misses errors because the sample is biased: the checker picks single-item orders that are easy to open, while the errors are in large multi-line orders, which in practice are never sampled.",
+   "kok_neden_kelimeler": [
+    "bias",
+    "selection",
+    "multi-line",
+    "single-item",
+    "sample"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "The wrong time: the check is in the morning, the errors are in the evening",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The check is done every day between 09:00 and 11:00.",
+     "acilma_kosulu": "If asked about the timing of the check",
+     "ipucu_kelimeler": [
+      "what time of day",
+      "09:00",
+      "morning"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Most orders with complaints are prepared in the afternoon and evening, when volume is highest.",
+     "acilma_kosulu": "If asked what complaint errors have in common",
+     "ipucu_kelimeler": [
+      "complaint",
+      "in common",
+      "afternoon",
+      "evening"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Selection is random, but only among orders prepared during the check hours.",
+     "acilma_kosulu": "If asked how the sample is chosen",
+     "ipucu_kelimeler": [
+      "how are the 50",
+      "chosen",
+      "random",
+      "check hours"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The check looks at order lines and packaging.",
+     "acilma_kosulu": "If asked about the scope of the check",
+     "ipucu_kelimeler": [
+      "which features",
+      "packaging"
+     ]
+    }
+   ],
+   "kok_neden": "The check misses errors because it's done at the wrong time: sampling is only from orders prepared in two morning hours, while the errors are in afternoon and evening orders, when volume is highest.",
+   "kok_neden_kelimeler": [
+    "time",
+    "morning",
+    "evening",
+    "volume",
+    "sample"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Narrow scope: the check only counts product codes",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The check only looks at whether the product codes and quantities in the order are right; colour, size and labels aren't checked.",
+     "acilma_kosulu": "If asked about the scope of the check",
+     "ipucu_kelimeler": [
+      "which features",
+      "colour",
+      "size"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Most errors in complaints are the wrong colour or size of the same product code, and wrong address labels.",
+     "acilma_kosulu": "If asked what complaint errors have in common",
+     "ipucu_kelimeler": [
+      "complaint",
+      "in common",
+      "wrong colour",
+      "address label"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Selection is random and from all orders.",
+     "acilma_kosulu": "If asked how the sample is chosen",
+     "ipucu_kelimeler": [
+      "how are the 50",
+      "chosen",
+      "all orders"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The check is spread across the day.",
+     "acilma_kosulu": "If asked about the timing of the check",
+     "ipucu_kelimeler": [
+      "what time of day",
+      "across the day"
+     ]
+    }
+   ],
+   "kok_neden": "The check misses errors because its scope is narrow: only product code and quantity are checked, so wrong colour, size and address label errors, which make up most customer complaints, fall outside the check.",
+   "kok_neden_kelimeler": [
+    "scope",
+    "colour",
+    "size",
+    "label",
+    "product code"
+   ]
+  }
+ ]
+}

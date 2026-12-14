@@ -1,0 +1,181 @@
+{
+ "tavir": "Trusts his numbers; says \"the model is consistent\". Speaks openly to someone who asks about the assumptions.",
+ "yaniltici_ipuclari": [
+  "Departments got used to free service.",
+  "Everyone protects their own budget."
+ ],
+ "ideal_sorular": [
+  "What key is used to allocate the cost to departments?",
+  "Which item do the objecting departments object to most?",
+  "How were the departments involved when the model was prepared?",
+  "Why did the department that started using an outside provider make that decision?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "The wrong key: pallet count doesn't reflect labour",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The whole cost is allocated by the average number of pallets each department keeps in the warehouse.",
+     "acilma_kosulu": "If asked about the allocation key",
+     "ipucu_kelimeler": [
+      "key",
+      "allocat",
+      "pallet count",
+      "average"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The objectors aren't departments that keep few pallets and ship many orders; it's departments that keep many pallets and move little that pay most of the labour cost while hardly using the labour.",
+     "acilma_kosulu": "If asked which items are objected to",
+     "ipucu_kelimeler": [
+      "which item",
+      "object",
+      "labour",
+      "move little"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The department using an outside provider found the same storage 30% cheaper with only a space charge.",
+     "acilma_kosulu": "If asked why a department chose an outside provider",
+     "ipucu_kelimeler": [
+      "outside provider",
+      "space charge",
+      "30%"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The model was presented to and approved by the finance director.",
+     "acilma_kosulu": "If asked how the model was prepared",
+     "ipucu_kelimeler": [
+      "departments involved",
+      "prepared",
+      "finance director"
+     ]
+    }
+   ],
+   "kok_neden": "The objection comes from the wrong allocation key: the whole cost is allocated by pallet count, departments that barely use labour pay for it, and one found the same storage cheaper outside.",
+   "kok_neden_kelimeler": [
+    "key",
+    "pallet count",
+    "labour",
+    "allocat",
+    "activit"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "It arrived without discussion: the first invoice came mid-year",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The model was prepared without ever talking to the departments; they saw the first invoice in the middle of the year, after their budgets were fixed.",
+     "acilma_kosulu": "If asked how the model was prepared",
+     "ipucu_kelimeler": [
+      "departments involved",
+      "prepared",
+      "mid-year",
+      "without talking"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Most objections are to the total amount; the departments' budgets have no line for warehouse costs.",
+     "acilma_kosulu": "If asked which items are objected to",
+     "ipucu_kelimeler": [
+      "which item",
+      "object",
+      "total amount",
+      "budget line"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The department using an outside provider chose it because it could book the cost to another service line, since its budget has no warehouse line.",
+     "acilma_kosulu": "If asked why a department chose an outside provider",
+     "ipucu_kelimeler": [
+      "outside provider",
+      "service line"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The key takes space, movements and labour into account together.",
+     "acilma_kosulu": "If asked about the allocation key",
+     "ipucu_kelimeler": [
+      "key",
+      "allocat",
+      "together"
+     ]
+    }
+   ],
+   "kok_neden": "The objection comes from the method: the model was prepared without talking to the departments, the first invoice arrived mid-year after budgets were fixed, and departments without a warehouse budget line either objected or moved the cost to other lines.",
+   "kok_neden_kelimeler": [
+    "without talking",
+    "budget",
+    "mid-year",
+    "line",
+    "invoice"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "An invisible service: departments don't know what they're paying for",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Most objections are to the \"overheads\" item; it's half the invoice and doesn't say what it covers.",
+     "acilma_kosulu": "If asked which items are objected to",
+     "ipucu_kelimeler": [
+      "which item",
+      "object",
+      "overhead",
+      "half"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The key is reasonable, but the invoice is a single line; a department can't see what it pays for which service.",
+     "acilma_kosulu": "If asked about the allocation key",
+     "ipucu_kelimeler": [
+      "key",
+      "allocat",
+      "single line"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The department using an outside provider switched because it found the outside firm's itemised price list \"more transparent\".",
+     "acilma_kosulu": "If asked why a department chose an outside provider",
+     "ipucu_kelimeler": [
+      "outside provider",
+      "transparent",
+      "price list"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The model was explained to department managers in a meeting.",
+     "acilma_kosulu": "If asked how the model was prepared",
+     "ipucu_kelimeler": [
+      "departments involved",
+      "prepared",
+      "a meeting"
+     ]
+    }
+   ],
+   "kok_neden": "The objection comes from a lack of transparency: the invoice is a single line, half of it is \"overheads\" without saying what it covers, departments can't see what they're paying for, and the outside firm's itemised pricing was seen as more trustworthy.",
+   "kok_neden_kelimeler": [
+    "transparen",
+    "overhead",
+    "single line",
+    "item",
+    "price list"
+   ]
+  }
+ ]
+}

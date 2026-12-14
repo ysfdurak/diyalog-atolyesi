@@ -1,0 +1,188 @@
+{
+ "tavir": "Trusts his calculations but is shaken; says \"the offer met the specification\". Speaks openly to someone who asks about the total cost.",
+ "yaniltici_ipuclari": [
+  "The rental company was opportunistic.",
+  "Usage was higher than expected."
+ ],
+ "ideal_sorular": [
+  "By which criteria were the offers compared?",
+  "What extra items appeared on the invoices during the year?",
+  "How did the machines do in terms of breakdowns and maintenance?",
+  "Who prepared the tender specification, and how?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Total cost wasn't calculated: hour overruns and extra charges",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The offers were compared only on monthly rent; the total cost of ownership wasn't calculated.",
+     "acilma_kosulu": "If asked about the criteria used to compare the offers",
+     "ipucu_kelimeler": [
+      "compared",
+      "criteri",
+      "monthly rent",
+      "total cost"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The invoices included an hourly surcharge for usage above 200 hours a month; with two shifts in the warehouse, the limit was exceeded every month.",
+     "acilma_kosulu": "If asked about extra items on the invoices",
+     "ipucu_kelimeler": [
+      "extra items",
+      "invoice",
+      "200 hours",
+      "hourly"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Only purchasing prepared the specification; the warehouse never stated its actual usage hours.",
+     "acilma_kosulu": "If asked how the specification was prepared",
+     "ipucu_kelimeler": [
+      "specification",
+      "who prepared",
+      "only purchasing",
+      "usage hours"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The machines generally ran without problems.",
+     "acilma_kosulu": "If asked about breakdowns and maintenance",
+     "ipucu_kelimeler": [
+      "breakdown",
+      "maintenance",
+      "without problems"
+     ]
+    }
+   ],
+   "kok_neden": "The cheap offer turned out expensive because only monthly rent was compared: the specification was written without asking the warehouse, the real usage hours were unknown, and the hourly charges for exceeding the 200-hour limit every month on two shifts inflated the total cost.",
+   "kok_neden_kelimeler": [
+    "total cost",
+    "monthly rent",
+    "hour",
+    "usage",
+    "specification"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "The cost of downtime: the machines broke down often, replacements didn't come",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The machines were an old model and broke down often; the contract said a replacement machine would come within 72 hours.",
+     "acilma_kosulu": "If asked about breakdowns and maintenance",
+     "ipucu_kelimeler": [
+      "breakdown",
+      "maintenance",
+      "old model",
+      "72 hours"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "There are no extra items on the invoice, but on breakdown days there were overtime costs and the cost of renting forklifts by the day from outside.",
+     "acilma_kosulu": "If asked about extra items on the invoices",
+     "ipucu_kelimeler": [
+      "extra items",
+      "invoice",
+      "daily rental",
+      "by the day",
+      "overtime"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The offers were compared on price and number of machines; machine age and service time were not criteria.",
+     "acilma_kosulu": "If asked about the criteria used to compare the offers",
+     "ipucu_kelimeler": [
+      "compared",
+      "criteri",
+      "machine age",
+      "service time"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The specification was prepared jointly by the warehouse and purchasing.",
+     "acilma_kosulu": "If asked how the specification was prepared",
+     "ipucu_kelimeler": [
+      "specification",
+      "who prepared",
+      "jointly"
+     ]
+    }
+   ],
+   "kok_neden": "The cheap offer turned out expensive because of downtime: machine age and service time were not criteria, the old machines broke down often, the replacement came only after 72 hours, and the overtime and outside rental costs on breakdown days never showed on the invoice.",
+   "kok_neden_kelimeler": [
+    "breakdown",
+    "machine age",
+    "service time",
+    "downtime",
+    "replacement"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Needs outside the specification: extra attachments and damage invoices",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The invoices included rental for attachments (fork extensions, drum clamps) and, at the end of the period, a damage charge for \"abnormal wear\".",
+     "acilma_kosulu": "If asked about extra items on the invoices",
+     "ipucu_kelimeler": [
+      "extra items",
+      "invoice",
+      "attachment",
+      "damage"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The specification was copied from an old tender; the attachments needed for the warehouse's heavy and bulky products weren't written in.",
+     "acilma_kosulu": "If asked how the specification was prepared",
+     "ipucu_kelimeler": [
+      "specification",
+      "who prepared",
+      "copied",
+      "heavy",
+      "bulky"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The other offer had included attachments and normal wear in its price; this difference wasn't seen in the comparison.",
+     "acilma_kosulu": "If asked about the criteria used to compare the offers",
+     "ipucu_kelimeler": [
+      "compared",
+      "criteri",
+      "included",
+      "wasn't seen"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The machines went through maintenance on time.",
+     "acilma_kosulu": "If asked about breakdowns and maintenance",
+     "ipucu_kelimeler": [
+      "breakdown",
+      "maintenance",
+      "on time"
+     ]
+    }
+   ],
+   "kok_neden": "The cheap offer turned out expensive because of items outside the specification: the specification was copied from an old tender so the needed attachments weren't listed, those attachments and wear damage were invoiced separately, and the difference wasn't seen even though the other offer included them in its price.",
+   "kok_neden_kelimeler": [
+    "specification",
+    "attachment",
+    "cop",
+    "damage",
+    "includ"
+   ]
+  }
+ ]
+}

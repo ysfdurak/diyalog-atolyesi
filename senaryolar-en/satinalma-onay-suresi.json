@@ -1,0 +1,177 @@
+{
+ "tavir": "Tired and rule-bound; says \"everyone is in the approval chain\". Speaks openly to someone who asks about the flow.",
+ "yaniltici_ipuclari": [
+  "The purchasing team is slow.",
+  "Requesters leave it to the last minute."
+ ],
+ "ideal_sorular": [
+  "After a request is opened, how does it move through the approval chain, and who approves it?",
+  "What size are most requests in terms of amount?",
+  "Where does a pending request wait most?",
+  "How do approvers see requests, and when do they look at them?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "No distinction by amount: every request goes through four approvals",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Every request goes through four approvals regardless of amount: supervisor, warehouse manager, budget control and purchasing manager.",
+     "acilma_kosulu": "If asked about the approval chain",
+     "ipucu_kelimeler": [
+      "approval chain",
+      "four approvals",
+      "regardless of amount"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "70% of requests are below 5,000 TL: gloves, labels, small spare parts.",
+     "acilma_kosulu": "If asked about the size of requests",
+     "ipucu_kelimeler": [
+      "amount",
+      "70%",
+      "5",
+      "000"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Requests wait most at budget control; budget control reviews small requests in the same queue as big ones.",
+     "acilma_kosulu": "If asked where a request waits most",
+     "ipucu_kelimeler": [
+      "wait most",
+      "budget control",
+      "same queue"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Approvers see requests by email.",
+     "acilma_kosulu": "If asked how approvers see requests",
+     "ipucu_kelimeler": [
+      "how do approvers",
+      "see",
+      "email"
+     ]
+    }
+   ],
+   "kok_neden": "Requests wait because there's no distinction by amount: most requests are small, but all go through four approvals, and budget control holds small requests in the same queue as big ones.",
+   "kok_neden_kelimeler": [
+    "amount",
+    "four approvals",
+    "distinction",
+    "small",
+    "budget control"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "The approver doesn't see it: no notification, a separate system",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Approvers only see requests when they log into the purchasing system; no notification is sent, and the warehouse manager logs in once a week.",
+     "acilma_kosulu": "If asked how approvers see requests",
+     "ipucu_kelimeler": [
+      "how do approvers",
+      "see",
+      "once a week",
+      "notification"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Requests wait most at the warehouse manager's approval.",
+     "acilma_kosulu": "If asked where a request waits most",
+     "ipucu_kelimeler": [
+      "wait most",
+      "warehouse manager's approval"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The approval chain has two steps and is reasonable, but each link in the chain has to go and find the request themselves.",
+     "acilma_kosulu": "If asked about the approval chain",
+     "ipucu_kelimeler": [
+      "approval chain",
+      "two steps",
+      "find the request"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Requests are of various amounts.",
+     "acilma_kosulu": "If asked about the size of requests",
+     "ipucu_kelimeler": [
+      "amount",
+      "various"
+     ]
+    }
+   ],
+   "kok_neden": "Requests wait because approvers don't see them: the system sends no notifications, the warehouse manager logs in once a week, and at each link the request waits for someone to go and look.",
+   "kok_neden_kelimeler": [
+    "notification",
+    "don't see",
+    "once a week",
+    "system",
+    "warehouse manager"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Incomplete requests bounce back: quotes and descriptions are missing",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Requests wait most in purchasing for \"missing information\"; half arrive without a quote or technical description.",
+     "acilma_kosulu": "If asked where a request waits most",
+     "ipucu_kelimeler": [
+      "wait most",
+      "missing information",
+      "technical description"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "An incomplete request is noticed at the end of the approval chain and sent back to be reopened from scratch.",
+     "acilma_kosulu": "If asked about the approval chain",
+     "ipucu_kelimeler": [
+      "approval chain",
+      "end of the chain",
+      "from scratch"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The request form doesn't say which information is mandatory; approvers only see what's missing at the last step.",
+     "acilma_kosulu": "If asked how approvers see requests",
+     "ipucu_kelimeler": [
+      "how do approvers",
+      "see",
+      "mandatory",
+      "last step"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Requests are mostly mid-sized.",
+     "acilma_kosulu": "If asked about the size of requests",
+     "ipucu_kelimeler": [
+      "amount",
+      "mid-sized"
+     ]
+    }
+   ],
+   "kok_neden": "Requests wait because they arrive incomplete and it's noticed late: the form doesn't define mandatory information, requests are opened without quotes or descriptions, and when the gap is seen at the end of the chain the request is reopened from scratch.",
+   "kok_neden_kelimeler": [
+    "incomplete",
+    "mandatory",
+    "sent back",
+    "form",
+    "from scratch"
+   ]
+  }
+ ]
+}

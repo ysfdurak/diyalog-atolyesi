@@ -1,0 +1,187 @@
+{
+ "tavir": "Flustered and defensive; says \"if the machine stops, who is responsible?\". Speaks openly to someone who asks about planning.",
+ "yaniltici_ipuclari": [
+  "The equipment is old.",
+  "Purchasing is too slow."
+ ],
+ "ideal_sorular": [
+  "Which parts were the last few urgent requests for?",
+  "When do you realise a part will be needed?",
+  "How long does it take to buy a part the normal way, and where does it wait?",
+  "How is spare part stock kept in the warehouse?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Planned maintenance was dropped: needs are found when something breaks",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The need for a part is mostly discovered when something breaks; the planned maintenance schedule was dropped a year ago when staff numbers fell.",
+     "acilma_kosulu": "If asked when the need for a part is realised",
+     "ipucu_kelimeler": [
+      "when do you realise",
+      "realise",
+      "breakdown",
+      "break",
+      "planned maintenance"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Most of the recent urgent requests are forklift battery and brake parts; these have a known lifetime and could be replaced in advance.",
+     "acilma_kosulu": "If asked which parts the recent urgent requests were for",
+     "ipucu_kelimeler": [
+      "which parts",
+      "last few",
+      "recent request",
+      "battery",
+      "brake"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "No spare part stock is kept in the warehouse; every part is ordered when it is needed.",
+     "acilma_kosulu": "If asked how spare part stock is kept",
+     "ipucu_kelimeler": [
+      "spare part",
+      "stock",
+      "kept"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The normal purchasing process takes two weeks.",
+     "acilma_kosulu": "If asked how long normal purchasing takes",
+     "ipucu_kelimeler": [
+      "normal way",
+      "how long",
+      "two weeks"
+     ]
+    }
+   ],
+   "kok_neden": "The urgent purchases come from dropping planned maintenance: parts with a known lifetime are noticed only when they fail, the planned maintenance schedule was dropped when staff fell, and since no spare stock is kept, every failure becomes an urgent purchase.",
+   "kok_neden_kelimeler": [
+    "planned maintenance",
+    "breakdown",
+    "lifetime",
+    "spare",
+    "stock"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "The normal process is too slow: urgent became the shortcut",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Buying a part the normal way takes five weeks; the request waits at three approval steps.",
+     "acilma_kosulu": "If asked how long normal purchasing takes",
+     "ipucu_kelimeler": [
+      "normal way",
+      "how long",
+      "approval",
+      "five weeks"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "He often knows weeks in advance that a part is needed, but because it would arrive late through the normal route, he opens it as urgent straight away.",
+     "acilma_kosulu": "If asked when the need for a part is realised",
+     "ipucu_kelimeler": [
+      "when do you realise",
+      "realise",
+      "weeks in advance",
+      "weeks before"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The recent urgent requests also include non-urgent consumables such as filters, gloves and label rolls.",
+     "acilma_kosulu": "If asked which parts the recent urgent requests were for",
+     "ipucu_kelimeler": [
+      "which parts",
+      "last few",
+      "consumable",
+      "glove"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "There is a small spare parts cabinet in the warehouse.",
+     "acilma_kosulu": "If asked how spare part stock is kept",
+     "ipucu_kelimeler": [
+      "spare part",
+      "stock",
+      "cabinet"
+     ]
+    }
+   ],
+   "kok_neden": "The urgent request became a shortcut: the normal process takes five weeks with three approval steps, needs known in advance are opened as urgent because they would arrive late, and even non-urgent consumables are bought through the urgent route.",
+   "kok_neden_kelimeler": [
+    "approval",
+    "shortcut",
+    "five weeks",
+    "normal process",
+    "consumable"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Lost stock: the part is in the warehouse but cannot be found",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Spare parts are kept in three separate places with no records; because nobody knows whether a part is in stock, a new one is requested urgently.",
+     "acilma_kosulu": "If asked how spare part stock is kept",
+     "ipucu_kelimeler": [
+      "spare part",
+      "stock",
+      "record",
+      "three separate"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "For some of the recent urgent requests the part was already in the warehouse; it was later found on a shelf.",
+     "acilma_kosulu": "If asked which parts the recent urgent requests were for",
+     "ipucu_kelimeler": [
+      "which parts",
+      "last few",
+      "already",
+      "found"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The need is realised when something breaks, but most of the time goes into searching for the part; when nobody can find it, an urgent request is opened.",
+     "acilma_kosulu": "If asked when the need for a part is realised",
+     "ipucu_kelimeler": [
+      "when do you realise",
+      "realise",
+      "search",
+      "looking for"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The normal purchasing process runs in a reasonable time.",
+     "acilma_kosulu": "If asked how long normal purchasing takes",
+     "ipucu_kelimeler": [
+      "normal way",
+      "how long",
+      "reasonable"
+     ]
+    }
+   ],
+   "kok_neden": "The urgent purchases come from lost stock: spare parts are kept in three places without records, so even when a part is in the warehouse it cannot be found and a new one is requested urgently; some parts later turn up on a shelf.",
+   "kok_neden_kelimeler": [
+    "record",
+    "spare",
+    "found",
+    "stock",
+    "in the warehouse"
+   ]
+  }
+ ]
+}

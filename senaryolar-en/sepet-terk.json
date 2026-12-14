@@ -1,0 +1,175 @@
+{
+ "tavir": "On top of the data but defensive; says \"our prices are competitive\". Speaks openly to someone who asks about the flow step by step.",
+ "yaniltici_ipuclari": [
+  "Customers compare prices.",
+  "The economy is bad, everyone is saving."
+ ],
+ "ideal_sorular": [
+  "At which step of the checkout flow do customers drop out most?",
+  "What changed on the checkout pages three months ago?",
+  "What's the difference between those who abandon the basket and those who complete it?",
+  "What questions or complaints do customers raise during checkout?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "The shipping charge appears at the last step",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Most abandonment happens at the last step, on the screen where the total amount appears.",
+     "acilma_kosulu": "If asked at which step abandonment happens most",
+     "ipucu_kelimeler": [
+      "which step",
+      "last step",
+      "total amount"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Three months ago the free shipping threshold went from 250 TL to 500 TL; the shipping charge only appears at the last step, not on the product page.",
+     "acilma_kosulu": "If asked about changes three months ago",
+     "ipucu_kelimeler": [
+      "three months ago",
+      "free shipping",
+      "500"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The most common complaint in live chat is \"I only saw the shipping charge at the end\".",
+     "acilma_kosulu": "If asked about complaints during checkout",
+     "ipucu_kelimeler": [
+      "complaint",
+      "only saw",
+      "at the end"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Most abandoned baskets are between 250 and 500 TL.",
+     "acilma_kosulu": "If asked about the difference between abandoners and completers",
+     "ipucu_kelimeler": [
+      "abandon",
+      "250",
+      "500"
+     ]
+    }
+   ],
+   "kok_neden": "The abandonment comes from the shipping charge: the free shipping threshold went up and the shipping charge first appears at the last step; customers with 250-500 TL baskets give up when they see the total.",
+   "kok_neden_kelimeler": [
+    "shipping",
+    "last step",
+    "threshold",
+    "charge",
+    "total amount"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Mandatory sign-up: guest checkout was removed",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Three months ago guest checkout was removed; signing up became mandatory to pay.",
+     "acilma_kosulu": "If asked about changes three months ago",
+     "ipucu_kelimeler": [
+      "three months ago",
+      "guest",
+      "sign up"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Most abandonment happens at the step where the sign-up form opens; the form has nine mandatory fields.",
+     "acilma_kosulu": "If asked at which step abandonment happens most",
+     "ipucu_kelimeler": [
+      "which step",
+      "sign-up form",
+      "nine"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Most abandoners are first-time visitors; the abandonment rate hasn't changed among existing members.",
+     "acilma_kosulu": "If asked about the difference between abandoners and completers",
+     "ipucu_kelimeler": [
+      "abandon",
+      "first-time",
+      "existing member"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Complaints are mostly about delivery time.",
+     "acilma_kosulu": "If asked about complaints during checkout",
+     "ipucu_kelimeler": [
+      "complaint",
+      "delivery time"
+     ]
+    }
+   ],
+   "kok_neden": "The abandonment comes from mandatory sign-up: guest checkout was removed, first-time customers face a nine-field sign-up form to pay and give up; nothing changed for existing members.",
+   "kok_neden_kelimeler": [
+    "sign-up",
+    "guest",
+    "form",
+    "first-time",
+    "mandatory"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "A payment error: the new payment provider rejects some cards",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Three months ago the payment infrastructure was moved to a cheaper provider.",
+     "acilma_kosulu": "If asked about changes three months ago",
+     "ipucu_kelimeler": [
+      "three months ago",
+      "payment infrastructure",
+      "provider"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "\"My card was declined\" complaints in live chat tripled; especially for some banks' cards, the verification screen doesn't open.",
+     "acilma_kosulu": "If asked about complaints during checkout",
+     "ipucu_kelimeler": [
+      "complaint",
+      "card was declined",
+      "verification"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Most abandoners pressed the pay button but the transaction didn't complete; most use cards from the same few banks.",
+     "acilma_kosulu": "If asked about the difference between abandoners and completers",
+     "ipucu_kelimeler": [
+      "abandon",
+      "pressed the pay button",
+      "same few banks"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Abandonment is mostly at the payment step.",
+     "acilma_kosulu": "If asked at which step abandonment happens most",
+     "ipucu_kelimeler": [
+      "which step",
+      "payment step"
+     ]
+    }
+   ],
+   "kok_neden": "The abandonment comes from a technical error: the payment infrastructure moved to a new provider, the verification screen doesn't open for some banks' cards, and customers who press pay leave without completing the transaction.",
+   "kok_neden_kelimeler": [
+    "payment",
+    "provider",
+    "card",
+    "verification",
+    "bank"
+   ]
+  }
+ ]
+}

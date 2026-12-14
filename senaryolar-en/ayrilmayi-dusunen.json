@@ -1,0 +1,197 @@
+{
+ "tavir": "Polite and distant; wants to cut the conversation short by saying \"I have no problem with you\". Opens up when asked concretely about the daily work.",
+ "yaniltici_ipuclari": [
+  "She must have had a better salary offer.",
+  "If the relationship with the supervisor is good, there is no problem."
+ ],
+ "ideal_sorular": [
+  "How does a working day go for you these past months?",
+  "When did you first think about leaving, and what had happened that day?",
+  "What would need to change for you to stay?",
+  "Apart from your relationship with me, what wears you out most at work?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Workload: the leavers' work fell to her, the target stayed the same",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Two months ago the zone of two people who left was added to hers; the target line count did not change and her breaks are cut in half most days.",
+     "acilma_kosulu": "If asked how a working day goes",
+     "ipucu_kelimeler": [
+      "working day",
+      "a day go",
+      "zone",
+      "break",
+      "target"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "At month end she worked 11 hours three days in a row; she got home to find her child asleep and started looking for jobs that night.",
+     "acilma_kosulu": "If asked about the moment she first thought of leaving",
+     "ipucu_kelimeler": [
+      "first think",
+      "first thought",
+      "when did you",
+      "11 hours",
+      "month end"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "She would consider staying if someone is added to the team or the target is lowered to match the team size.",
+     "acilma_kosulu": "If asked what would need to change for her to stay",
+     "ipucu_kelimeler": [
+      "to stay",
+      "need to change",
+      "someone",
+      "another person",
+      "lower the target"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Her relationship with her supervisor is genuinely good; she didn't tell him about the problem because she thinks \"everyone is busy anyway\".",
+     "acilma_kosulu": "If asked about her relationship with the supervisor",
+     "ipucu_kelimeler": [
+      "relationship",
+      "wears you out",
+      "everyone is busy"
+     ]
+    }
+   ],
+   "kok_neden": "The thought of leaving comes from workload, not the supervisor: the zone of two leavers fell to her, the target did not change, her breaks disappear and long month-end days hit her family; an extra person or a target matched to team size would keep her.",
+   "kok_neden_kelimeler": [
+    "workload",
+    "leaver",
+    "target",
+    "break",
+    "extra person"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Rotating shift: night-day rotation",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The shift rotates every week: one week nights, one week days. A new week starts before her sleep settles.",
+     "acilma_kosulu": "If asked how a working day goes",
+     "ipucu_kelimeler": [
+      "working day",
+      "a day go",
+      "night",
+      "shift",
+      "sleep"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "In a night week she twice stepped absent-mindedly in front of a forklift; that day she said \"I have to leave before I have an accident\".",
+     "acilma_kosulu": "If asked about the moment she first thought of leaving",
+     "ipucu_kelimeler": [
+      "first think",
+      "first thought",
+      "when did you",
+      "night week",
+      "forklift",
+      "accident"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "She would stay with a fixed day shift or a rotation of at least two weeks; a neighbouring warehouse offered her a fixed shift.",
+     "acilma_kosulu": "If asked what would need to change for her to stay",
+     "ipucu_kelimeler": [
+      "to stay",
+      "need to change",
+      "fixed",
+      "two weeks",
+      "offer"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "No problem with her supervisor; she didn't mention it because she thinks the shift pattern is not in his hands.",
+     "acilma_kosulu": "If asked about her relationship with the supervisor",
+     "ipucu_kelimeler": [
+      "relationship",
+      "wears you out",
+      "not in his hands"
+     ]
+    }
+   ],
+   "kok_neden": "The thought of leaving comes from the weekly night-day rotation: her sleep is disrupted and the fatigue has turned into a safety risk; a fixed or less frequently rotating shift would keep her.",
+   "kok_neden_kelimeler": [
+    "shift",
+    "rotat",
+    "night",
+    "sleep",
+    "fixed"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Development: same job for four years, application unanswered",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "She has been picking in the same zone for four years; she trains newcomers, but this isn't recognised anywhere.",
+     "acilma_kosulu": "If asked how a working day goes",
+     "ipucu_kelimeler": [
+      "working day",
+      "a day go",
+      "four years",
+      "train"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Six months ago she applied for a team leader vacancy and nobody got back to her; last month she learned from the noticeboard that it was filled from outside.",
+     "acilma_kosulu": "If asked about the moment she first thought of leaving",
+     "ipucu_kelimeler": [
+      "first think",
+      "first thought",
+      "when did you",
+      "team leader",
+      "appl",
+      "outside"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "She would stay if a development path (trainer picker, team leader candidacy) is openly discussed; another warehouse offered her a team leader role.",
+     "acilma_kosulu": "If asked what would need to change for her to stay",
+     "ipucu_kelimeler": [
+      "to stay",
+      "need to change",
+      "development",
+      "career",
+      "trainer",
+      "candidate"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Her relationship with her supervisor is good; she applied directly to HR, so she thinks he doesn't know.",
+     "acilma_kosulu": "If asked about her relationship with the supervisor",
+     "ipucu_kelimeler": [
+      "relationship",
+      "wears you out",
+      "doesn't know"
+     ]
+    }
+   ],
+   "kok_neden": "The thought of leaving comes from the development path looking closed: four years in the same job, her training of newcomers isn't recognised, and her team leader application went unanswered and was filled from outside; a clear development path would keep her.",
+   "kok_neden_kelimeler": [
+    "development",
+    "team leader",
+    "appl",
+    "recognis",
+    "outside"
+   ]
+  }
+ ]
+}

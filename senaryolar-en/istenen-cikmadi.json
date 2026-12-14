@@ -1,0 +1,177 @@
+{
+ "tavir": "Meticulous and hurt; says \"there's a signed requirements document\". Honest with someone who asks how the process went.",
+ "yaniltici_ipuclari": [
+  "Users don't know what they want.",
+  "The planning team doesn't want to give up Excel."
+ ],
+ "ideal_sorular": [
+  "Who were the requirements gathered from, and how?",
+  "How does the planning team do its work in Excel today?",
+  "When did users see the screens during development?",
+  "What changed in the planning work after the document was signed?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Gathered from the wrong person: the manager asked, the users are different",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The requirements were gathered in two meetings with the planning manager; the planners who will use the screen every day didn't take part.",
+     "acilma_kosulu": "If asked how the requirements were gathered",
+     "ipucu_kelimeler": [
+      "who were the requirements",
+      "gathered",
+      "planning manager",
+      "didn't take part"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Planners plan in Excel by dragging and dropping trucks and using note columns; these needs aren't in the document.",
+     "acilma_kosulu": "If asked how the planning team works today",
+     "ipucu_kelimeler": [
+      "in excel",
+      "drag",
+      "note column"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Users first saw the screens in training a week before delivery.",
+     "acilma_kosulu": "If asked when users saw the screens",
+     "ipucu_kelimeler": [
+      "saw the screens",
+      "training",
+      "a week before"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The work didn't change much after the document was signed.",
+     "acilma_kosulu": "If asked what changed after the document",
+     "ipucu_kelimeler": [
+      "after the document was signed",
+      "didn't change much"
+     ]
+    }
+   ],
+   "kok_neden": "It didn't turn out as wanted because the requirements were gathered from the wrong person: only the planning manager shaped the document, the planners who will use the screen weren't interviewed, and the way they work in Excel never made it into the document; they first saw the screens at delivery.",
+   "kok_neden_kelimeler": [
+    "user",
+    "manager",
+    "not interviewed",
+    "way of working",
+    "excel"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "The requirements froze, the work changed: the process changed within six months",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "After the document was signed, a major customer was added and planning moved from daily to hourly waves; the document wasn't updated.",
+     "acilma_kosulu": "If asked what changed after the document",
+     "ipucu_kelimeler": [
+      "after the document was signed",
+      "hourly wave",
+      "not updated"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Today the planning team plans in Excel in hourly waves, several times a day.",
+     "acilma_kosulu": "If asked how the planning team works today",
+     "ipucu_kelimeler": [
+      "in excel",
+      "several times",
+      "during the day"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "No interim demos were held during development; the change request process wasn't run either, as changes were called \"out of scope\".",
+     "acilma_kosulu": "If asked when users saw the screens",
+     "ipucu_kelimeler": [
+      "saw the screens",
+      "demo",
+      "out of scope"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The requirements were gathered with users in workshops.",
+     "acilma_kosulu": "If asked how the requirements were gathered",
+     "ipucu_kelimeler": [
+      "who were the requirements",
+      "gathered",
+      "workshop"
+     ]
+    }
+   ],
+   "kok_neden": "It didn't turn out as wanted because the work changed and the document didn't: after signing, planning moved from daily to hourly waves, the document wasn't updated, there were no interim demos, and the changes were treated as out of scope.",
+   "kok_neden_kelimeler": [
+    "changed",
+    "not updated",
+    "wave",
+    "demo",
+    "out of scope"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "The document was open to interpretation: same words, different meanings",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The requirements were gathered in a written document; it contains unmeasurable phrases such as \"flexible planning\" and \"quick editing\".",
+     "acilma_kosulu": "If asked how the requirements were gathered",
+     "ipucu_kelimeler": [
+      "who were the requirements",
+      "gathered",
+      "flexible planning",
+      "unmeasur"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Users saw the screens in interim demos and said \"fine\", but the demos used sample data and a five-truck plan.",
+     "acilma_kosulu": "If asked when users saw the screens",
+     "ipucu_kelimeler": [
+      "saw the screens",
+      "sample data",
+      "five trucks"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The planning team edits a 60-truck plan in a few minutes every day; that's what they meant by \"quick editing\".",
+     "acilma_kosulu": "If asked how the planning team works today",
+     "ipucu_kelimeler": [
+      "in excel",
+      "60 trucks",
+      "few minutes"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The work didn't change after the document was signed.",
+     "acilma_kosulu": "If asked what changed after the document",
+     "ipucu_kelimeler": [
+      "after the document was signed",
+      "didn't change"
+     ]
+    }
+   ],
+   "kok_neden": "It didn't turn out as wanted because the document was open to interpretation: phrases like \"quick editing\" were written without measures, the team meant editing a 60-truck plan in minutes, and since the interim demos used five-truck sample data, the gap wasn't seen.",
+   "kok_neden_kelimeler": [
+    "unmeasur",
+    "interpret",
+    "sample data",
+    "60 trucks",
+    "phrase"
+   ]
+  }
+ ]
+}

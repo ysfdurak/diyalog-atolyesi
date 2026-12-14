@@ -1,0 +1,172 @@
+{
+ "tavir": "Calm, a man of few words, a bit sarcastic; says \"nobody asks me anyway\". Tells his story when he sees sincere curiosity.",
+ "yaniltici_ipuclari": [
+  "I'm too old, I don't bother with new things.",
+  "The young ones know about these things."
+ ],
+ "ideal_sorular": [
+  "What happened the last time you shared an idea?",
+  "What do you think goes to waste most in the warehouse?",
+  "What's it like to submit an idea to the suggestion system?",
+  "What would it take for an idea to be put into practice?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "His suggestion was rejected without reason, and nobody talked to him",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Two years ago he suggested spreading dock appointments across the day; a rejection note came back with no reason, and nobody talked to him.",
+     "acilma_kosulu": "If asked what happened when he last shared an idea",
+     "ipucu_kelimeler": [
+      "shared an idea",
+      "reject",
+      "reason"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "In his view, what goes to waste most is forklifts waiting because trucks all arrive at once in the morning; that was his suggestion.",
+     "acilma_kosulu": "If asked what goes to waste most in the warehouse",
+     "ipucu_kelimeler": [
+      "waste",
+      "truck",
+      "wait"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "He wants to know why his idea was rejected and to be able to explain it to the decision makers himself.",
+     "acilma_kosulu": "If asked what it would take for an idea to be put into practice",
+     "ipucu_kelimeler": [
+      "put into practice",
+      "decision maker"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The suggestion form is filled in on a computer.",
+     "acilma_kosulu": "If asked what submitting an idea to the suggestion system is like",
+     "ipucu_kelimeler": [
+      "suggestion system",
+      "computer"
+     ]
+    }
+   ],
+   "kok_neden": "Hasan doesn't offer ideas because his suggestion was rejected without a reason and nobody talked to him; he wants to know why it was rejected and to explain it himself.",
+   "kok_neden_kelimeler": [
+    "reject",
+    "reason",
+    "nobody talked",
+    "explain",
+    "decision"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "The system isn't built for him: only a computer form",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Suggestions can only be entered through the form on a computer; Hasan has no computer access in the warehouse and is uncomfortable writing.",
+     "acilma_kosulu": "If asked what submitting an idea to the suggestion system is like",
+     "ipucu_kelimeler": [
+      "suggestion system",
+      "form",
+      "computer"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "In his view, what wastes most time is the queue at the start of a shift because of the single forklift charging station; he's known this for years.",
+     "acilma_kosulu": "If asked what goes to waste most in the warehouse",
+     "ipucu_kelimeler": [
+      "waste",
+      "charging"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "He'd share his idea if there were a way to explain it verbally or have someone write it for him.",
+     "acilma_kosulu": "If asked what it would take for an idea to be put into practice",
+     "ipucu_kelimeler": [
+      "put into practice",
+      "verbally",
+      "for him"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "He used to tell his ideas to his fellow veterans.",
+     "acilma_kosulu": "If asked what happened when he last shared an idea",
+     "ipucu_kelimeler": [
+      "shared an idea",
+      "fellow"
+     ]
+    }
+   ],
+   "kok_neden": "Hasan doesn't offer ideas because the suggestion system isn't built for him: suggestions can only be entered through a computer form, he has no computer access in the warehouse and is uncomfortable writing, and there's no way to explain an idea verbally.",
+   "kok_neden_kelimeler": [
+    "form",
+    "computer",
+    "writ",
+    "verbal",
+    "access"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "His idea won an award under someone else's name",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Last year the aisle marking idea he shared was entered as a suggestion under his supervisor's name and won an award.",
+     "acilma_kosulu": "If asked what happened when he last shared an idea",
+     "ipucu_kelimeler": [
+      "shared an idea",
+      "award",
+      "supervisor"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "He thinks there's no point sharing if it isn't visible who the idea came from; he wants his name on it.",
+     "acilma_kosulu": "If asked what it would take for an idea to be put into practice",
+     "ipucu_kelimeler": [
+      "put into practice",
+      "came from",
+      "his name"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "He has an idea in mind to swap the locations of two aisles where pallets are moved often, but he isn't saying it.",
+     "acilma_kosulu": "If asked what goes to waste most in the warehouse",
+     "ipucu_kelimeler": [
+      "waste",
+      "aisle",
+      "pallet"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "In the suggestion system the award goes to whoever enters the suggestion.",
+     "acilma_kosulu": "If asked what submitting an idea to the suggestion system is like",
+     "ipucu_kelimeler": [
+      "suggestion system",
+      "enters"
+     ]
+    }
+   ],
+   "kok_neden": "Hasan doesn't offer ideas because one of them was once entered under someone else's name and won an award: in the suggestion system the award goes to whoever enters the idea, and it isn't visible who it came from.",
+   "kok_neden_kelimeler": [
+    "someone else's name",
+    "award",
+    "enters",
+    "came from",
+    "name"
+   ]
+  }
+ ]
+}

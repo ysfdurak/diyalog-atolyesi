@@ -1,0 +1,177 @@
+{
+ "tavir": "Experienced and a bit fed up; says \"customers look here and buy online\". Open with someone who asks what happens in the store.",
+ "yaniltici_ipuclari": [
+  "Customers find it cheaper online.",
+  "The economy is bad."
+ ],
+ "ideal_sorular": [
+  "Where in the store do customers who leave without buying spend most time?",
+  "What happens when a customer asks for help?",
+  "What changed in the store's layout or products over the last year?",
+  "What do customers give as the reason for not buying?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "No help: sales staff are at the tills and in the stockroom",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "A customer asking for help often can't find anyone; half the sales advisers were moved to the tills and the stockroom.",
+     "acilma_kosulu": "If asked what happens when a customer asks for help",
+     "ipucu_kelimeler": [
+      "asks for help",
+      "tills",
+      "stockroom",
+      "can't find anyone"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Customers who leave without buying spend most time in departments that need advice, such as furniture and white goods.",
+     "acilma_kosulu": "If asked where non-buyers spend time in the store",
+     "ipucu_kelimeler": [
+      "without buying",
+      "furniture",
+      "white goods"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Customers say \"there was nobody to ask\" and \"I couldn't find out the dimensions\".",
+     "acilma_kosulu": "If asked what reason customers give",
+     "ipucu_kelimeler": [
+      "reason for not buying",
+      "nobody to ask",
+      "dimension"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The store layout is the same as last year.",
+     "acilma_kosulu": "If asked about layout and product changes",
+     "ipucu_kelimeler": [
+      "layout",
+      "products",
+      "same as last year"
+     ]
+    }
+   ],
+   "kok_neden": "Sales are falling because there's nobody to help: half the sales advisers were moved to the tills and stockroom, and in departments that need advice, such as furniture and white goods, customers can't find anyone to ask and leave.",
+   "kok_neden_kelimeler": [
+    "adviser",
+    "help",
+    "moved",
+    "nobody to ask",
+    "department"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "No stock: there's a display but no product",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "What customers say most often is \"I liked the display model but it's out of stock\".",
+     "acilma_kosulu": "If asked what reason customers give",
+     "ipucu_kelimeler": [
+      "reason for not buying",
+      "display",
+      "out of stock"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Over the last year more models were put in the store, but less stock was set aside for each; many products are only on display.",
+     "acilma_kosulu": "If asked about layout and product changes",
+     "ipucu_kelimeler": [
+      "layout",
+      "products",
+      "more models",
+      "less stock"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "When a customer asks for help, the adviser says \"you can order online\"; the customer usually doesn't buy there either.",
+     "acilma_kosulu": "If asked what happens when a customer asks for help",
+     "ipucu_kelimeler": [
+      "asks for help",
+      "order online"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Customers walk around all parts of the store.",
+     "acilma_kosulu": "If asked where non-buyers spend time in the store",
+     "ipucu_kelimeler": [
+      "without buying",
+      "all parts"
+     ]
+    }
+   ],
+   "kok_neden": "Sales are falling because the product is out of stock: the number of models in the store went up but stock per model went down, customers can't buy the product they liked on display, and the adviser's online suggestion rarely turns into a sale.",
+   "kok_neden_kelimeler": [
+    "stock",
+    "display",
+    "model",
+    "online",
+    "out of stock"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "The price isn't visible: labels are missing, customers hesitate to ask",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Over the last year shelf labels were switched to digital screens; some of the screens don't work or show the wrong product.",
+     "acilma_kosulu": "If asked about layout and product changes",
+     "ipucu_kelimeler": [
+      "layout",
+      "products",
+      "digital screen",
+      "don't work"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Non-buyers are mostly in departments where the label screens don't work; they turn the product over in their hands and put it down.",
+     "acilma_kosulu": "If asked where non-buyers spend time in the store",
+     "ipucu_kelimeler": [
+      "without buying",
+      "turn over",
+      "put it down"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Customers say \"I couldn't tell the price, and I felt awkward asking\".",
+     "acilma_kosulu": "If asked what reason customers give",
+     "ipucu_kelimeler": [
+      "reason for not buying",
+      "couldn't tell the price",
+      "awkward"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "A customer asking for help is quickly sent an adviser.",
+     "acilma_kosulu": "If asked what happens when a customer asks for help",
+     "ipucu_kelimeler": [
+      "asks for help",
+      "quickly"
+     ]
+    }
+   ],
+   "kok_neden": "Sales are falling because the price isn't visible: shelf labels moved to digital screens, some screens don't work or show the wrong product, and customers who can't see the price feel awkward asking and put the product down.",
+   "kok_neden_kelimeler": [
+    "price",
+    "label",
+    "digital screen",
+    "not visible",
+    "awkward"
+   ]
+  }
+ ]
+}

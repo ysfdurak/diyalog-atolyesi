@@ -1,0 +1,182 @@
+{
+ "tavir": "Practical and a bit fed up; says \"nobody wants to stay anymore\". Explains to someone who is genuinely curious.",
+ "yaniltici_ipuclari": [
+  "The new generation doesn't want overtime.",
+  "Employees are tired."
+ ],
+ "ideal_sorular": [
+  "When and how is overtime announced?",
+  "How and when is overtime paid?",
+  "What work are employees given during overtime?",
+  "What changed about overtime three months ago?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Payment is late and short: a payroll problem",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "When the payroll system changed three months ago, overtime pay started coming a month late; it was calculated short twice.",
+     "acilma_kosulu": "If asked about overtime payment",
+     "ipucu_kelimeler": [
+      "how and when",
+      "paid",
+      "pay",
+      "a month late",
+      "short"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Three months ago they moved to a new payroll system; overtime hours are taken from the card reader instead of the supervisor's approval, and break times are deducted.",
+     "acilma_kosulu": "If asked what changed three months ago",
+     "ipucu_kelimeler": [
+      "three months ago",
+      "payroll system",
+      "card reader"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Overtime is still announced the same way, posted on the noticeboard when the day comes.",
+     "acilma_kosulu": "If asked how overtime is announced",
+     "ipucu_kelimeler": [
+      "when and how",
+      "announced",
+      "noticeboard"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Overtime usually means picking work.",
+     "acilma_kosulu": "If asked what work is given during overtime",
+     "ipucu_kelimeler": [
+      "what work",
+      "during overtime",
+      "picking"
+     ]
+    }
+   ],
+   "kok_neden": "Volunteers dropped because overtime pay became unreliable: when the payroll system changed, payment started arriving a month late, hours were calculated short from the card reader with breaks deducted, and employees think they won't be paid for their effort.",
+   "kok_neden_kelimeler": [
+    "payment",
+    "payroll",
+    "late",
+    "short",
+    "unreliable"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Last-minute announcement: they can't plan",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "For three months overtime has been announced at noon on the same day; employees can't cancel their evening plans.",
+     "acilma_kosulu": "If asked how overtime is announced",
+     "ipucu_kelimeler": [
+      "when and how",
+      "announced",
+      "same day",
+      "noon"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Three months ago the weekly overtime plan was scrapped; decisions are made on the daily order status instead of the sales forecast.",
+     "acilma_kosulu": "If asked what changed three months ago",
+     "ipucu_kelimeler": [
+      "three months ago",
+      "weekly plan",
+      "daily order"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Those who stayed for overtime used to know a few days ahead, so they could arrange childcare and transport.",
+     "acilma_kosulu": "If asked what work is given during overtime",
+     "ipucu_kelimeler": [
+      "what work",
+      "during overtime",
+      "childcare",
+      "few days ahead"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The pay is on time.",
+     "acilma_kosulu": "If asked about overtime payment",
+     "ipucu_kelimeler": [
+      "how and when",
+      "paid",
+      "on time"
+     ]
+    }
+   ],
+   "kok_neden": "Volunteers dropped because overtime became last-minute: the weekly plan was scrapped, overtime is announced at noon on the same day, and employees can't arrange childcare and transport at such short notice.",
+   "kok_neden_kelimeler": [
+    "last minute",
+    "same day",
+    "plan",
+    "childcare",
+    "weekly"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Overtime became a punishment: the heaviest jobs go to volunteers",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "During overtime, volunteers are given the heaviest jobs the shift left behind: sorting returns, the cold room, unloading.",
+     "acilma_kosulu": "If asked what work is given during overtime",
+     "ipucu_kelimeler": [
+      "what work",
+      "during overtime",
+      "returns",
+      "heaviest"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Three months ago volunteers lost the option of staying in their own department during overtime; they are sent wherever there is a need.",
+     "acilma_kosulu": "If asked what changed three months ago",
+     "ipucu_kelimeler": [
+      "three months ago",
+      "own department",
+      "removed"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Overtime is announced a few days in advance, but what work will be done isn't said.",
+     "acilma_kosulu": "If asked how overtime is announced",
+     "ipucu_kelimeler": [
+      "when and how",
+      "announced",
+      "what work"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The pay is paid regularly.",
+     "acilma_kosulu": "If asked about overtime payment",
+     "ipucu_kelimeler": [
+      "how and when",
+      "paid",
+      "regularly"
+     ]
+    }
+   ],
+   "kok_neden": "Volunteers dropped because overtime turned into the heaviest jobs: volunteers are taken out of their own departments and given the heaviest work, such as sorting returns, the cold room and unloading, and they aren't told in advance what they will do.",
+   "kok_neden_kelimeler": [
+    "heavy",
+    "volunteer",
+    "own department",
+    "not told",
+    "punish"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,178 @@
+{
+ "tavir": "Meticulous and fed up; says \"I send it out once\". Explains to someone curious about the report's journey.",
+ "yaniltici_ipuclari": [
+  "People change the report to suit themselves.",
+  "Excel can't be trusted."
+ ],
+ "ideal_sorular": [
+  "After the report is prepared, who does it go to, and how?",
+  "Where are the differences between the versions mostly?",
+  "Why and how do recipients change the report?",
+  "Which system, and at what time, is the report data taken from?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Distribution by email: every recipient fixes their own copy",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The report goes by email as an Excel file to 40 people; it isn't kept in a shared place.",
+     "acilma_kosulu": "If asked how the report is distributed",
+     "ipucu_kelimeler": [
+      "who does it go to",
+      "how",
+      "email",
+      "40 people"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Departments fix the rows they think are wrong in their own copies and forward the file to others; the fixes never go back to the analyst.",
+     "acilma_kosulu": "If asked why the report gets changed",
+     "ipucu_kelimeler": [
+      "why and how",
+      "fix",
+      "forward"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Most differences between versions are in rows departments corrected by hand.",
+     "acilma_kosulu": "If asked where the differences between versions are",
+     "ipucu_kelimeler": [
+      "differences",
+      "mostly",
+      "corrected by hand"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The data is taken from the WMS on the last day of the month.",
+     "acilma_kosulu": "If asked about the data source and timing",
+     "ipucu_kelimeler": [
+      "which system",
+      "last day"
+     ]
+    }
+   ],
+   "kok_neden": "The versions multiply because of email distribution: the report isn't in a shared place but goes to 40 people as a file, departments fix what they think is wrong in their own copies and forward them, and the fixes never go back to the source.",
+   "kok_neden_kelimeler": [
+    "email",
+    "copy",
+    "fix",
+    "shared",
+    "source"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "The cut-off time is undefined: everyone pulls the data at a different time",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The report is pulled from the WMS, but the time the data is cut off isn't defined; month-end stock keeps changing during the day.",
+     "acilma_kosulu": "If asked about the data source and timing",
+     "ipucu_kelimeler": [
+      "which system",
+      "cut off",
+      "during the day"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The differences are mostly in the month-end stock figure; each department rerunning the report itself gets data from a different time.",
+     "acilma_kosulu": "If asked where the differences between versions are",
+     "ipucu_kelimeler": [
+      "differences",
+      "mostly",
+      "rerun",
+      "different time"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The analyst shares the report as a template; departments run the template themselves to refresh the figures.",
+     "acilma_kosulu": "If asked how the report is distributed",
+     "ipucu_kelimeler": [
+      "who does it go to",
+      "how",
+      "template"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Departments usually change the report for formatting.",
+     "acilma_kosulu": "If asked why the report gets changed",
+     "ipucu_kelimeler": [
+      "why and how",
+      "formatting"
+     ]
+    }
+   ],
+   "kok_neden": "The versions multiply because the cut-off time is undefined: month-end stock changes during the day, each department reruns the report at its own time, and which time gives the official figure isn't defined.",
+   "kok_neden_kelimeler": [
+    "cut-off",
+    "time",
+    "defined",
+    "rerun",
+    "official"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "One report doesn't fit everyone: each department adds its own definition",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Finance wants to see stock at cost, sales as sellable units, the warehouse as physical units; each department changes the report to its own definition.",
+     "acilma_kosulu": "If asked why the report gets changed",
+     "ipucu_kelimeler": [
+      "why and how",
+      "at cost",
+      "sellable"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The differences are mostly in the \"stock\" column; in some versions reserved and damaged items are deducted, in others not.",
+     "acilma_kosulu": "If asked where the differences between versions are",
+     "ipucu_kelimeler": [
+      "differences",
+      "mostly",
+      "reserved",
+      "damaged"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The report goes to everyone as the same single page; there are no separate views by department.",
+     "acilma_kosulu": "If asked how the report is distributed",
+     "ipucu_kelimeler": [
+      "who does it go to",
+      "how",
+      "single page",
+      "separate view"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The data is cut off automatically at midnight.",
+     "acilma_kosulu": "If asked about the data source and timing",
+     "ipucu_kelimeler": [
+      "which system",
+      "midnight"
+     ]
+    }
+   ],
+   "kok_neden": "The versions multiply because one report doesn't fit everyone: finance, sales and the warehouse want to see stock with different definitions, the report goes out in a single view, and each department adds or removes reserved and damaged items according to its own definition.",
+   "kok_neden_kelimeler": [
+    "definition",
+    "department",
+    "view",
+    "reserved",
+    "one report"
+   ]
+  }
+ ]
+}

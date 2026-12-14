@@ -1,0 +1,189 @@
+{
+ "tavir": "Wants to be seen as having done the job; says \"we filled in the form\". Speaks openly to someone who asks how they worked.",
+ "yaniltici_ipuclari": [
+  "The team leaders don't take the A3 seriously.",
+  "These problems come from people anyway."
+ ],
+ "ideal_sorular": [
+  "How much time did you spend on the floor while preparing the A3, and what did you see?",
+  "Who did you do the root cause analysis with?",
+  "How much time did you have for the A3, and how was it handed in?",
+  "What is expected from an A3 in the review?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Written at a desk: no floor visit and no data",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The A3 was prepared in a meeting room in a two-hour session; nobody went to the floor and no data was collected.",
+     "acilma_kosulu": "If asked how much time was spent on the floor",
+     "ipucu_kelimeler": [
+      "on the floor",
+      "how much time",
+      "meeting room",
+      "data",
+      "gemba"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Only the team leaders did the root cause analysis; the operators who live with the problem did not take part.",
+     "acilma_kosulu": "If asked who did the analysis",
+     "ipucu_kelimeler": [
+      "who did",
+      "analysis with",
+      "operator",
+      "take part",
+      "involved"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The review checks that every box on the form is filled in and that it is handed in on time; verifying the root cause is not required.",
+     "acilma_kosulu": "If asked what is expected from an A3 in the review",
+     "ipucu_kelimeler": [
+      "review",
+      "expected",
+      "box",
+      "verif"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "They were given one week for the A3.",
+     "acilma_kosulu": "If asked how much time there was for the A3",
+     "ipucu_kelimeler": [
+      "how much time",
+      "one week",
+      "deadline"
+     ]
+    }
+   ],
+   "kok_neden": "The A3s are written at a desk: nobody goes to the floor or collects data, the operators who live with the problem are not part of the analysis, and the review asks for a filled-in form, not a verified root cause.",
+   "kok_neden_kelimeler": [
+    "floor",
+    "data",
+    "operator",
+    "verif",
+    "desk"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "A safe root cause: pointing at management is risky",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "They did the analysis with the team and the responsible manager; when causes related to management decisions came up, the manager said \"let's not write that\".",
+     "acilma_kosulu": "If asked who did the analysis",
+     "ipucu_kelimeler": [
+      "who did",
+      "analysis with",
+      "manager",
+      "not write"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "In the review the A3 is presented to senior management; a root cause that points at management decisions or other departments is seen as risky.",
+     "acilma_kosulu": "If asked what is expected from an A3 in the review",
+     "ipucu_kelimeler": [
+      "review",
+      "expected",
+      "senior management",
+      "risky"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "On the floor they saw that the real cause was understaffing in the shift plan; this did not go into the A3.",
+     "acilma_kosulu": "If asked how much time was spent on the floor",
+     "ipucu_kelimeler": [
+      "on the floor",
+      "how much time",
+      "understaff",
+      "staff",
+      "left out"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The A3 was handed in on time.",
+     "acilma_kosulu": "If asked how much time there was for the A3",
+     "ipucu_kelimeler": [
+      "how much time",
+      "on time",
+      "handed in"
+     ]
+    }
+   ],
+   "kok_neden": "The A3s stop at a safe root cause: on the floor they saw the real cause (an understaffed shift plan), but writing a cause that points at management decisions or other departments was seen as risky; \"lack of training\" bothers nobody.",
+   "kok_neden_kelimeler": [
+    "risk",
+    "management",
+    "understaff",
+    "safe",
+    "other department"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "A numbers target: copy, edit, hand in",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "They were given three days for the A3; to fit it in alongside daily work, one of the earlier A3s was copied and edited.",
+     "acilma_kosulu": "If asked how much time there was for the A3",
+     "ipucu_kelimeler": [
+      "how much time",
+      "three days",
+      "cop"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The review has a target of at least four A3s a month; once the number is reached, quality is not questioned.",
+     "acilma_kosulu": "If asked what is expected from an A3 in the review",
+     "ipucu_kelimeler": [
+      "review",
+      "expected",
+      "four",
+      "number",
+      "target"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "He did the root cause analysis alone, looking at the sample answers in the template.",
+     "acilma_kosulu": "If asked who did the analysis",
+     "ipucu_kelimeler": [
+      "who did",
+      "analysis with",
+      "alone",
+      "template"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "He went to the floor once and took photos.",
+     "acilma_kosulu": "If asked how much time was spent on the floor",
+     "ipucu_kelimeler": [
+      "on the floor",
+      "how much time",
+      "photo"
+     ]
+    }
+   ],
+   "kok_neden": "The A3s are produced for a numbers target: there is a target of four A3s a month, earlier A3s are copied to finish in time, and the analysis is done alone using the sample answers in the template.",
+   "kok_neden_kelimeler": [
+    "number",
+    "target",
+    "cop",
+    "template",
+    "alone"
+   ]
+  }
+ ]
+}

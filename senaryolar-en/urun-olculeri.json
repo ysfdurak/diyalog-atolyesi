@@ -1,0 +1,171 @@
+{
+ "tavir": "Busy and a bit fed up; says \"the data comes from the supplier like this\". Speaks openly to someone who asks how the process works.",
+ "yaniltici_ipuclari": [
+  "The packing team uses the old cases out of habit.",
+  "The system is new, it takes time to settle in."
+ ],
+ "ideal_sorular": [
+  "How do a product's dimensions get into the system?",
+  "What do the wrong dimensions have in common?",
+  "What happens when a dimension turns out to be wrong?",
+  "How is the master data team's success measured?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "The source is wrong: outer case dimensions instead of the single item",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Dimensions are bulk-loaded from the Excel list the supplier sends; in the list, item dimensions and case dimensions aren't in separate columns.",
+     "acilma_kosulu": "If asked how dimensions get into the system",
+     "ipucu_kelimeler": [
+      "into the system",
+      "supplier",
+      "bulk"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "For most wrong dimensions, the system holds the dimensions of the outer case of six or ten, not the item.",
+     "acilma_kosulu": "If asked what the wrong dimensions have in common",
+     "ipucu_kelimeler": [
+      "in common",
+      "outer case"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The master data team is measured by number of records loaded and the rate of empty fields; the accuracy of dimensions is never measured.",
+     "acilma_kosulu": "If asked how the master data team is measured",
+     "ipucu_kelimeler": [
+      "master data team",
+      "number of records",
+      "empty field"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "There's a form for reporting wrong dimensions.",
+     "acilma_kosulu": "If asked what happens when a dimension turns out wrong",
+     "ipucu_kelimeler": [
+      "turns out to be wrong",
+      "form"
+     ]
+    }
+   ],
+   "kok_neden": "The dimensions are wrong at the source: the supplier list is bulk-loaded without checks, many products hold the outer case dimensions instead of the single item, and the master data team is measured on record count rather than accuracy.",
+   "kok_neden_kelimeler": [
+    "supplier",
+    "outer case",
+    "bulk",
+    "accuracy",
+    "record count"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "No correction loop: packing knows, the system doesn't",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "When packers notice a wrong dimension, they change the case themselves; the correction never goes back to the system.",
+     "acilma_kosulu": "If asked what happens when a dimension turns out wrong",
+     "ipucu_kelimeler": [
+      "turns out to be wrong",
+      "notice",
+      "never goes back"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Correction requests can only go to the master data team by email; packers don't have email addresses.",
+     "acilma_kosulu": "If asked how the master data team is measured",
+     "ipucu_kelimeler": [
+      "master data team",
+      "email"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The wrong dimensions are always on the same 200 products; the packing team has put a list of them up on the wall.",
+     "acilma_kosulu": "If asked what the wrong dimensions have in common",
+     "ipucu_kelimeler": [
+      "in common",
+      "same 200",
+      "wall"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Dimensions are entered once, when the product is set up in the system.",
+     "acilma_kosulu": "If asked how dimensions get into the system",
+     "ipucu_kelimeler": [
+      "into the system",
+      "once"
+     ]
+    }
+   ],
+   "kok_neden": "The error is permanent because there's no correction loop: packers know the 200 products with wrong dimensions and change the case themselves, but the correction never goes back to the system; requests can only go by email, and they have no email.",
+   "kok_neden_kelimeler": [
+    "correction",
+    "loop",
+    "back to the system",
+    "email",
+    "packer"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "The packaging changed, the item card wasn't updated",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "All the wrong dimensions are on products whose packaging was redesigned in the last six months.",
+     "acilma_kosulu": "If asked what the wrong dimensions have in common",
+     "ipucu_kelimeler": [
+      "in common",
+      "packaging"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Dimensions are entered only when a product is first set up; when packaging changes, the product code doesn't change, so the card is never updated.",
+     "acilma_kosulu": "If asked how dimensions get into the system",
+     "ipucu_kelimeler": [
+      "into the system",
+      "first set up",
+      "code"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Products can be measured at receiving, but the measuring device is only used for new products; there's no step to report a difference to the system.",
+     "acilma_kosulu": "If asked what happens when a dimension turns out wrong",
+     "ipucu_kelimeler": [
+      "turns out to be wrong",
+      "measuring device",
+      "receiving"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The master data team works with a monthly checklist.",
+     "acilma_kosulu": "If asked how the master data team is measured",
+     "ipucu_kelimeler": [
+      "master data team",
+      "checklist"
+     ]
+    }
+   ],
+   "kok_neden": "The dimensions are out of date: products whose packaging changed keep the same code, so their cards aren't updated, dimensions are only entered at first setup, and the measuring device at receiving can't catch and report the difference to the system.",
+   "kok_neden_kelimeler": [
+    "packaging",
+    "updat",
+    "first",
+    "receiving",
+    "measuring device"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,180 @@
+{
+ "tavir": "Creative and hurt; says \"the idea was really good\". Speaks openly to someone who asks about the decisions.",
+ "yaniltici_ipuclari": [
+  "Young audiences aren't loyal to brands.",
+  "The competitors are very strong."
+ ],
+ "ideal_sorular": [
+  "How was the target audience defined, and how were they spoken to?",
+  "Which channels was the launch budget spent on?",
+  "When and where was the product available on shelves and online?",
+  "What did people who tried the brand say afterwards?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "The audience was defined by assumption: no research",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The target audience was defined in a meeting as \"18-25, urban, trend followers\"; no research or interviews were done with this audience.",
+     "acilma_kosulu": "If asked how the target audience was defined",
+     "ipucu_kelimeler": [
+      "target audience",
+      "defined",
+      "research",
+      "meeting"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "People who tried the product liked it but said \"the price is high for a student\" and \"the brand is trying to talk like us\".",
+     "acilma_kosulu": "If asked what people who tried it said",
+     "ipucu_kelimeler": [
+      "tried",
+      "student",
+      "talk like us"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Most of the budget went to TV and outdoor advertising; a small share was left for the channels where this audience spends most time.",
+     "acilma_kosulu": "If asked how the budget was split across channels",
+     "ipucu_kelimeler": [
+      "which channels",
+      "tv",
+      "television",
+      "outdoor"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The product was in all stores on launch day.",
+     "acilma_kosulu": "If asked about product availability",
+     "ipucu_kelimeler": [
+      "shelves",
+      "online",
+      "launch day"
+     ]
+    }
+   ],
+   "kok_neden": "The launch was done without knowing the audience: the target audience was defined by assumption in a meeting and never spoken to; the price and tone didn't fit them, and the budget was spent on channels where they don't spend time.",
+   "kok_neden_kelimeler": [
+    "audience",
+    "research",
+    "assumption",
+    "channel",
+    "price"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "The product couldn't be found: there were ads but no shelves",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "On launch day the product was only in 40 stores in big cities; distribution deals were delayed, and the online product page opened two months later.",
+     "acilma_kosulu": "If asked about product availability",
+     "ipucu_kelimeler": [
+      "shelves",
+      "online",
+      "40 stores",
+      "two months later"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The budget was spent on nationwide advertising; most people who saw the ads weren't anywhere they could find the product.",
+     "acilma_kosulu": "If asked how the budget was split across channels",
+     "ipucu_kelimeler": [
+      "which channels",
+      "nationwide",
+      "find the product"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "People who tried it are happy, but most comments are the question \"where can I find it\".",
+     "acilma_kosulu": "If asked what people who tried it said",
+     "ipucu_kelimeler": [
+      "tried",
+      "where can i find"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The target audience was tested in focus groups.",
+     "acilma_kosulu": "If asked how the target audience was defined",
+     "ipucu_kelimeler": [
+      "target audience",
+      "defined",
+      "focus group"
+     ]
+    }
+   ],
+   "kok_neden": "The launch didn't take off because the product couldn't be found: the advertising was nationwide but the product was only in 40 stores and online sales started two months later; interested people couldn't find it.",
+   "kok_neden_kelimeler": [
+    "availab",
+    "store",
+    "distribution",
+    "advertis",
+    "online"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "A one-off burst: nothing after the launch",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "85% of the budget went on a big event in launch week and a celebrity collaboration; almost no budget was left for the next five months.",
+     "acilma_kosulu": "If asked how the budget was split across channels",
+     "ipucu_kelimeler": [
+      "which channels",
+      "85%",
+      "celebrity"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "People who tried it liked it, but say they never saw anything reminding them of the brand a second time.",
+     "acilma_kosulu": "If asked what people who tried it said",
+     "ipucu_kelimeler": [
+      "tried",
+      "second time",
+      "remind"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The audience was defined correctly, but the fact that this audience needs repeated contact to get to know a brand didn't make it into the plan.",
+     "acilma_kosulu": "If asked how the target audience was defined",
+     "ipucu_kelimeler": [
+      "target audience",
+      "defined",
+      "repeated contact",
+      "plan"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The product was available everywhere.",
+     "acilma_kosulu": "If asked about product availability",
+     "ipucu_kelimeler": [
+      "shelves",
+      "online",
+      "everywhere"
+     ]
+    }
+   ],
+   "kok_neden": "The launch ended with a single burst: almost the whole budget went on the launch-week event and the celebrity collaboration, nothing reminded people of the brand in the following months, and no awareness was built.",
+   "kok_neden_kelimeler": [
+    "budget",
+    "launch week",
+    "repeat",
+    "contact",
+    "continu"
+   ]
+  }
+ ]
+}

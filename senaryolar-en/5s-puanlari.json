@@ -1,0 +1,194 @@
+{
+ "tavir": "Rule-bound; says \"I score against the checklist\". Speaks openly to someone who asks how the audit is done.",
+ "yaniltici_ipuclari": [
+  "The customer visit fell on a bad day.",
+  "The floor team is undisciplined."
+ ],
+ "ideal_sorular": [
+  "When and how is the audit done?",
+  "What items are on the checklist?",
+  "What is different on the floor on audit day compared with other days?",
+  "How are the scores used afterwards?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "It measures audit day: the schedule is known in advance",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The audit is held on the first Tuesday of every month and the schedule is shared with departments in advance.",
+     "acilma_kosulu": "If asked when and how the audit is done",
+     "ipucu_kelimeler": [
+      "when",
+      "how is the audit",
+      "first tuesday",
+      "in advance",
+      "schedule"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The day before the audit, teams stay for overtime and tidy the area; on other days temporary pallets stand in the aisles.",
+     "acilma_kosulu": "If asked about the difference between audit day and other days",
+     "ipucu_kelimeler": [
+      "audit day",
+      "day before",
+      "other days",
+      "tidy",
+      "differen"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The scores feed into the department managers' monthly bonus.",
+     "acilma_kosulu": "If asked how the scores are used",
+     "ipucu_kelimeler": [
+      "scores used",
+      "used afterwards",
+      "bonus",
+      "what happens to the score"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "There are 25 items on the checklist.",
+     "acilma_kosulu": "If asked about the items on the checklist",
+     "ipucu_kelimeler": [
+      "checklist",
+      "items",
+      "25 items"
+     ]
+    }
+   ],
+   "kok_neden": "The score measures audit day, not the work: the audit schedule is known in advance, teams tidy the area the day before, and because the score feeds into the managers' bonus, preparing for audit day is rewarded.",
+   "kok_neden_kelimeler": [
+    "in advance",
+    "audit day",
+    "bonus",
+    "schedule",
+    "tidy"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "The checklist asks about fixed items: signs, lines, labels",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Most checklist items are like \"is there a sign, is there a floor line, is there a label\"; how the area is actually used is not asked.",
+     "acilma_kosulu": "If asked about the items on the checklist",
+     "ipucu_kelimeler": [
+      "checklist",
+      "items",
+      "sign",
+      "floor line",
+      "label"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The mess comes from temporary pallets left in the aisles at peak hours; the audit is done in the morning, before the peak starts.",
+     "acilma_kosulu": "If asked about the difference between audit day and other days",
+     "ipucu_kelimeler": [
+      "audit day",
+      "other days",
+      "peak",
+      "busy hours",
+      "morning"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The scores are only posted on the board; no actions are opened for low-scoring items.",
+     "acilma_kosulu": "If asked how the scores are used",
+     "ipucu_kelimeler": [
+      "scores used",
+      "used afterwards",
+      "board",
+      "action"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "A different auditor does the audit each month.",
+     "acilma_kosulu": "If asked when and how the audit is done",
+     "ipucu_kelimeler": [
+      "when",
+      "how is the audit",
+      "auditor",
+      "different"
+     ]
+    }
+   ],
+   "kok_neden": "The checklist measures the wrong thing: its items ask about fixed elements such as signs, lines and labels, the real source of the mess (temporary pallets at peak hours) is not visible in the morning audit, and the scores never turn into actions.",
+   "kok_neden_kelimeler": [
+    "sign",
+    "fixed",
+    "peak",
+    "temporary pallet",
+    "action"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Not discipline but capacity: the warehouse is 95% full",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "There is no difference between audit day and other days; the area is equally full every day and pallets have to be put in the aisles.",
+     "acilma_kosulu": "If asked about the difference between audit day and other days",
+     "ipucu_kelimeler": [
+      "audit day",
+      "other days",
+      "no difference",
+      "every day",
+      "same"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "An aisle pallet is a single item on the checklist; the auditor looks at whether there are pallets, not how many, and does not deduct points if the area is marked as a \"temporary area\".",
+     "acilma_kosulu": "If asked about the items on the checklist",
+     "ipucu_kelimeler": [
+      "checklist",
+      "items",
+      "temporary area",
+      "marked"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The scores go to the managers, but warehouse occupancy is 95% and this is not in the 5S report.",
+     "acilma_kosulu": "If asked how the scores are used",
+     "ipucu_kelimeler": [
+      "scores used",
+      "used afterwards",
+      "occupancy",
+      "95%",
+      "full"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The audit is unannounced.",
+     "acilma_kosulu": "If asked when and how the audit is done",
+     "ipucu_kelimeler": [
+      "when",
+      "how is the audit",
+      "unannounced",
+      "surprise"
+     ]
+    }
+   ],
+   "kok_neden": "The mess is a capacity problem, not a discipline problem: the warehouse is 95% full and the aisles have to hold pallets every day; the 5S checklist does not deduct for marked temporary areas, and because occupancy is not in the 5S report, people try to solve the problem with 5S.",
+   "kok_neden_kelimeler": [
+    "capacity",
+    "occupancy",
+    "temporary area",
+    "aisle",
+    "95%"
+   ]
+  }
+ ]
+}

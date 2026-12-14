@@ -1,0 +1,172 @@
+{
+ "tavir": "Looking for solutions but stuck; says \"the rules tie my hands\". Open with someone who asks about the difficulties of planning.",
+ "yaniltici_ipuclari": [
+  "Employees don't want to work evenings.",
+  "There aren't enough staff."
+ ],
+ "ideal_sorular": [
+  "How is the shift plan prepared, and what rules does it have to follow?",
+  "What are the employees' contracts and working hours like?",
+  "How is customer footfall taken into account when planning?",
+  "What's the situation with people who do or don't want to work the evening shift?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Contract structure: everyone is full-time on fixed shifts",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "All employees are full-time on fixed 09:00-18:00 or 12:00-21:00 shifts; there are no part-time or evening contracts.",
+     "acilma_kosulu": "If asked about contracts and hours",
+     "ipucu_kelimeler": [
+      "contracts",
+      "full-time",
+      "part-time"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The plan is just spreading two fixed shifts across the week; there's no option to cover the three busiest hours of the day with extra people.",
+     "acilma_kosulu": "If asked about the planning rules",
+     "ipucu_kelimeler": [
+      "what rules",
+      "two fixed shifts",
+      "extra people"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Footfall doesn't enter the plan; headcount is the same for every hour.",
+     "acilma_kosulu": "If asked how footfall is taken into account",
+     "ipucu_kelimeler": [
+      "customer footfall",
+      "same for every hour"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Some people prefer the evening shift.",
+     "acilma_kosulu": "If asked about evening shift preferences",
+     "ipucu_kelimeler": [
+      "evening shift",
+      "prefer"
+     ]
+    }
+   ],
+   "kok_neden": "There's nobody at peak hours because the contract structure isn't flexible: everyone is full-time on one of two fixed shifts, there are no part-time or evening contracts, and the plan can't cover the day's busiest hours with extra people.",
+   "kok_neden_kelimeler": [
+    "contract",
+    "full-time",
+    "part-time",
+    "fixed shift",
+    "flexib"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "No data: the plan follows habit, not footfall",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Footfall data isn't used when planning; the footfall counter data stays at head office and never reaches the store.",
+     "acilma_kosulu": "If asked how footfall is taken into account",
+     "ipucu_kelimeler": [
+      "customer footfall",
+      "counter data",
+      "head office"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The plan is made by copying last month's plan; the rules are flexible but nobody knows the hourly footfall.",
+     "acilma_kosulu": "If asked about the planning rules",
+     "ipucu_kelimeler": [
+      "what rules",
+      "copying",
+      "hourly footfall"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "There are students who want to work evenings, but since nobody knows which hours are busy, they aren't offered shifts.",
+     "acilma_kosulu": "If asked about evening shift preferences",
+     "ipucu_kelimeler": [
+      "evening shift",
+      "student",
+      "offered"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Part-time contracts are possible.",
+     "acilma_kosulu": "If asked about contracts and hours",
+     "ipucu_kelimeler": [
+      "contracts",
+      "possible"
+     ]
+    }
+   ],
+   "kok_neden": "There's nobody at peak hours because the plan rests on habit, not data: footfall counter data stays at head office, the plan is copied from last month, and even though there are people wanting part-time evening work, they aren't used because nobody knows which hours are busy.",
+   "kok_neden_kelimeler": [
+    "data",
+    "footfall",
+    "copy",
+    "counter",
+    "habit"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Nobody wants evenings: no transport and no extra pay",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Nobody wants the evening shift; public transport is sparse after 21:30, and there's no extra pay or staff bus for the evening shift.",
+     "acilma_kosulu": "If asked about evening shift preferences",
+     "ipucu_kelimeler": [
+      "evening shift",
+      "public transport",
+      "bus"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Employees' contracts allow rotating shifts, but when evening shifts were spread evenly, the most experienced threatened to resign.",
+     "acilma_kosulu": "If asked about contracts and hours",
+     "ipucu_kelimeler": [
+      "contracts",
+      "rotating",
+      "resign"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The plan puts on the evening shift only as many people as can be found as volunteers.",
+     "acilma_kosulu": "If asked about the planning rules",
+     "ipucu_kelimeler": [
+      "what rules",
+      "volunteers"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Footfall data feeds into the plan.",
+     "acilma_kosulu": "If asked how footfall is taken into account",
+     "ipucu_kelimeler": [
+      "customer footfall",
+      "feeds into the plan"
+     ]
+    }
+   ],
+   "kok_neden": "There's nobody at peak hours because the evening shift isn't attractive: transport is hard after 21:30, there's no extra pay or staff bus for evenings, an attempt to spread evenings evenly was reversed after resignation threats, and the plan is limited to the number of volunteers.",
+   "kok_neden_kelimeler": [
+    "evening",
+    "transport",
+    "extra pay",
+    "bus",
+    "volunteer"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,180 @@
+{
+ "tavir": "Respectful and cautious. When a question sounds like criticism he says \"you're right, I'll be careful\" and closes up; explains to someone who is genuinely curious.",
+ "yaniltici_ipuclari": [
+  "I'm a bit of a shy person.",
+  "I'm just afraid of getting it wrong, that's all."
+ ],
+ "ideal_sorular": [
+  "The last time you called me to ask about a decision, what was going through your mind?",
+  "What happened when you made a decision on your own before?",
+  "How do you know which decisions you can make yourself?",
+  "What would it take for you to make the decision yourself?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "The manager taught him that: a decision was reversed in front of the team",
+   "gizli_bilgiler": [
+    {
+     "id": "geri-alindi",
+     "bilgi": "Two months ago Ozan changed the dock order himself; the manager reversed the decision in front of the team. Since then he doesn't decide without asking.",
+     "acilma_kosulu": "If asked what happened when he made a decision on his own before",
+     "ipucu_kelimeler": [
+      "before",
+      "on your own",
+      "what happened"
+     ]
+    },
+    {
+     "id": "hemen-cevap",
+     "bilgi": "The manager gives the answer straight away on every call and never asks Ozan what he thinks; asking has become the fastest and safest way.",
+     "acilma_kosulu": "If asked what went through his mind in the last decision he asked about",
+     "ipucu_kelimeler": [
+      "your mind",
+      "going through",
+      "last time"
+     ]
+    },
+    {
+     "id": "sinir",
+     "bilgi": "Which decisions belong to him was never discussed; he tries to guess the boundary from the manager's reactions.",
+     "acilma_kosulu": "If asked how he knows which decisions he can make himself",
+     "ipucu_kelimeler": [
+      "which decisions",
+      "how do you know",
+      "boundar",
+      "authority"
+     ]
+    },
+    {
+     "id": "istiyor",
+     "bilgi": "He wants to make decisions on his own; he thinks he has enough knowledge.",
+     "acilma_kosulu": "If asked what it would take for him to decide himself",
+     "ipucu_kelimeler": [
+      "what would it take",
+      "need",
+      "want"
+     ]
+    }
+   ],
+   "kok_neden": "Decisions come to the manager because the manager taught it that way: Ozan's decision was reversed in front of the team, the manager answers every question straight away without asking what Ozan thinks, and the boundaries of decision-making were never discussed.",
+   "kok_neden_kelimeler": [
+    "revers",
+    "answer",
+    "boundar",
+    "manager",
+    "never asks"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Making decisions is punished: written warnings and bonus cuts",
+   "gizli_bilgiler": [
+    {
+     "id": "tutanak",
+     "bilgi": "Last year another shift lead got a written warning and a bonus cut over a dock decision he made himself.",
+     "acilma_kosulu": "If asked what happened when decisions were made independently before",
+     "ipucu_kelimeler": [
+      "before",
+      "on your own",
+      "what happened"
+     ]
+    },
+    {
+     "id": "kim-sorumlu",
+     "bilgi": "What always goes through his mind is \"if it goes wrong, who will be responsible?\"; asking the manager moves the responsibility to the manager.",
+     "acilma_kosulu": "If asked what went through his mind in the last decision he asked about",
+     "ipucu_kelimeler": [
+      "your mind",
+      "going through",
+      "last time"
+     ]
+    },
+    {
+     "id": "yetki-tanimi",
+     "bilgi": "There's no written definition of authority; incident reports have a \"who made the decision\" field, and if the outcome is bad, that person is held responsible.",
+     "acilma_kosulu": "If asked how he knows which decisions he can make, or about authority",
+     "ipucu_kelimeler": [
+      "which decisions",
+      "how do you know",
+      "authority",
+      "rule"
+     ]
+    },
+    {
+     "id": "yazili-yetki",
+     "bilgi": "He would feel at ease if decision authority were given in writing.",
+     "acilma_kosulu": "If asked what it would take for him to decide himself",
+     "ipucu_kelimeler": [
+      "what would it take",
+      "need"
+     ]
+    }
+   ],
+   "kok_neden": "Decisions come to the manager because making them is punished: the previous lead got a written warning over his own decision, there's no written definition of authority, and if the outcome is bad, the person who decided is held solely responsible.",
+   "kok_neden_kelimeler": [
+    "punish",
+    "written warning",
+    "authority",
+    "responsib",
+    "bonus"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "The information sits with the manager: no access to the priority list or reports",
+   "gizli_bilgiler": [
+    {
+     "id": "oncelik-listesi",
+     "bilgi": "The customer priority list that sets the dock order only goes to the manager's email; Ozan doesn't see this list.",
+     "acilma_kosulu": "If asked how he knows which decisions he can make or what information he relies on",
+     "ipucu_kelimeler": [
+      "which decisions",
+      "how do you know",
+      "list",
+      "information"
+     ]
+    },
+    {
+     "id": "tahmin",
+     "bilgi": "On the last call, what went through his mind was not knowing which truck belonged to the priority customer; instead of guessing, he asked.",
+     "acilma_kosulu": "If asked what went through his mind in the last decision he asked about",
+     "ipucu_kelimeler": [
+      "your mind",
+      "going through",
+      "last time"
+     ]
+    },
+    {
+     "id": "erisim",
+     "bilgi": "Ozan has no access to the truck arrival and order reports in the system; an access request was opened two months ago and is still pending.",
+     "acilma_kosulu": "If asked what it would take for him to decide himself",
+     "ipucu_kelimeler": [
+      "what would it take",
+      "need",
+      "access",
+      "permission"
+     ]
+    },
+    {
+     "id": "dogru-cikti",
+     "bilgi": "Most of the decisions he made on his own turned out right.",
+     "acilma_kosulu": "If asked what happened when he made a decision on his own before",
+     "ipucu_kelimeler": [
+      "before",
+      "on your own",
+      "what happened"
+     ]
+    }
+   ],
+   "kok_neden": "Decisions come to the manager because the information needed to decide sits with the manager: the customer priority list goes only to the manager, Ozan has no access to the reports, and he has to ask instead of guessing.",
+   "kok_neden_kelimeler": [
+    "information",
+    "access",
+    "priority list",
+    "permission",
+    "report"
+   ]
+  }
+ ]
+}

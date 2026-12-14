@@ -1,0 +1,176 @@
+{
+ "tavir": "Target-driven; says \"that was the sales forecast\". Speaks openly to someone who asks how decisions are made.",
+ "yaniltici_ipuclari": [
+  "The sales team inflates the forecast.",
+  "Customer tastes change very fast."
+ ],
+ "ideal_sorular": [
+  "What do the products that don't move have in common?",
+  "How is it decided how much to buy of a product?",
+  "What is done when a product that isn't selling is noticed?",
+  "How is purchasing's success measured?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "The price of buying cheap: minimum orders and volume discounts",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Suppliers require minimum order quantities and give extra discounts for large purchases; most products are bought above a year's need.",
+     "acilma_kosulu": "If asked how the purchase quantity is decided",
+     "ipucu_kelimeler": [
+      "how much to buy",
+      "minimum",
+      "discount"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Purchasing is measured on savings in unit price; the cost of goods sitting in stock isn't counted.",
+     "acilma_kosulu": "If asked how purchasing is measured",
+     "ipucu_kelimeler": [
+      "purchasing's success",
+      "unit price",
+      "saving"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Most products that don't move are low sellers bought in large lots.",
+     "acilma_kosulu": "If asked what non-moving products have in common",
+     "ipucu_kelimeler": [
+      "don't move",
+      "in common",
+      "large lot",
+      "low sell"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "A discount campaign for unsold products is run once a year.",
+     "acilma_kosulu": "If asked what is done when an unsold product is noticed",
+     "ipucu_kelimeler": [
+      "isn't selling",
+      "campaign"
+     ]
+    }
+   ],
+   "kok_neden": "The dead stock is the price of buying cheap: purchasing is measured on unit price savings, low sellers are bought above a year's need because of minimum orders and volume discounts, and the cost of holding stock isn't counted.",
+   "kok_neden_kelimeler": [
+    "unit price",
+    "saving",
+    "minimum",
+    "volume discount",
+    "holding cost"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Model changeover: the old model came off sale but stayed in stock",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Most non-moving products are old models that have been replaced by new ones; the sales system now suggests the new product code.",
+     "acilma_kosulu": "If asked what non-moving products have in common",
+     "ipucu_kelimeler": [
+      "don't move",
+      "in common",
+      "old model",
+      "new model"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "There's no process to put an unsold product back into a sales channel; the products show as \"active\" in the system but aren't listed in any channel.",
+     "acilma_kosulu": "If asked what is done when an unsold product is noticed",
+     "ipucu_kelimeler": [
+      "isn't selling",
+      "listed",
+      "active"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "How much to buy is decided from the sales team's annual forecast; model changeovers aren't reflected in the forecast.",
+     "acilma_kosulu": "If asked how the purchase quantity is decided",
+     "ipucu_kelimeler": [
+      "how much to buy",
+      "annual forecast",
+      "changeover"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Purchasing is measured on lead time and price.",
+     "acilma_kosulu": "If asked how purchasing is measured",
+     "ipucu_kelimeler": [
+      "purchasing's success",
+      "lead time"
+     ]
+    }
+   ],
+   "kok_neden": "The dead stock comes from model changeovers: when a new model arrives, old models come off the sales channels but stay \"active\" in stock, the forecast doesn't see changeovers, and there's no process to put old stock back on sale.",
+   "kok_neden_kelimeler": [
+    "changeover",
+    "old model",
+    "listed",
+    "active",
+    "forecast"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Returns aren't classified: there's no decision owner",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Most of the non-moving products are customer returns; because their packaging is opened or they're slightly damaged, they don't go back into sellable stock.",
+     "acilma_kosulu": "If asked what non-moving products have in common",
+     "ipucu_kelimeler": [
+      "don't move",
+      "in common",
+      "return",
+      "damage"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "There's no decision owner for unsold returned products; sales says \"let the warehouse decide\", the warehouse says \"let sales decide\".",
+     "acilma_kosulu": "If asked what is done when an unsold product is noticed",
+     "ipucu_kelimeler": [
+      "isn't selling",
+      "decision owner"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "When calculating how much to buy, returned products in the warehouse aren't counted as stock; the same product is bought again.",
+     "acilma_kosulu": "If asked how the purchase quantity is decided",
+     "ipucu_kelimeler": [
+      "how much to buy",
+      "counted as stock",
+      "bought again"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Stock turnover is among purchasing's targets.",
+     "acilma_kosulu": "If asked how purchasing is measured",
+     "ipucu_kelimeler": [
+      "purchasing's success",
+      "turnover"
+     ]
+    }
+   ],
+   "kok_neden": "The dead stock comes from returns: opened or slightly damaged returns don't go back into sellable stock, there's no owner deciding what to do with them, and since they aren't counted in the order calculation, the same product is bought again.",
+   "kok_neden_kelimeler": [
+    "return",
+    "damage",
+    "decision",
+    "owner",
+    "bought again"
+   ]
+  }
+ ]
+}

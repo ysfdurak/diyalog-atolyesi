@@ -1,0 +1,173 @@
+{
+ "tavir": "Keen but battered; says \"the team is testing me\". Talks when she feels she isn't being judged.",
+ "yaniltici_ipuclari": [
+  "The team is closed to change.",
+  "They really loved their old supervisor."
+ ],
+ "ideal_sorular": [
+  "How did your first week go, and how did you get to know the team?",
+  "On what topics does the team still consult the old supervisor?",
+  "What did you change in your first three months?",
+  "When a problem comes up, who supports you, and how?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Changes too fast: rules changed without listening",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "In her first two weeks she changed break times, rotation and the start-of-shift meeting; she didn't explain why to the team.",
+     "acilma_kosulu": "If asked what was changed in the first three months",
+     "ipucu_kelimeler": [
+      "change",
+      "break",
+      "rotation"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "In the first week she didn't meet the team one by one; in the first meeting she explained the new rules.",
+     "acilma_kosulu": "If asked how the first week went",
+     "ipucu_kelimeler": [
+      "first week",
+      "one by one",
+      "new rules"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The team asks the old supervisor why the rules changed and whether they can keep the old way.",
+     "acilma_kosulu": "If asked what the team consults the old supervisor about",
+     "ipucu_kelimeler": [
+      "old supervisor",
+      "old way",
+      "why the rules changed"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "She meets her manager once a week.",
+     "acilma_kosulu": "If asked who supports Sena",
+     "ipucu_kelimeler": [
+      "supports you",
+      "once a week"
+     ]
+    }
+   ],
+   "kok_neden": "Sena isn't accepted because she made changes without listening: in her first week she changed the rules without getting to know the team, didn't explain why, and the team goes to the old supervisor to keep their own ways.",
+   "kok_neden_kelimeler": [
+    "without listening",
+    "chang",
+    "get to know",
+    "why",
+    "rule"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "The old supervisor is still there: no role handover",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The old supervisor was promoted and works in another role in the same building; the team still goes to him on things like the shift plan and leave, and he answers.",
+     "acilma_kosulu": "If asked what the team consults the old supervisor about",
+     "ipucu_kelimeler": [
+      "old supervisor",
+      "promoted",
+      "same building"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "When a problem comes up, the old supervisor can give the team instructions directly; Sena's authority hasn't been defined in writing.",
+     "acilma_kosulu": "If asked who supports Sena",
+     "ipucu_kelimeler": [
+      "supports you",
+      "authority",
+      "instructions"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "In the first week there was no joint handover meeting with the old supervisor; the team wasn't told who decides what.",
+     "acilma_kosulu": "If asked how the first week went",
+     "ipucu_kelimeler": [
+      "first week",
+      "handover meeting"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "She didn't change much in the first three months.",
+     "acilma_kosulu": "If asked what was changed in the first three months",
+     "ipucu_kelimeler": [
+      "change",
+      "not much"
+     ]
+    }
+   ],
+   "kok_neden": "Sena isn't accepted because the role was never handed over: the old supervisor is in the same building and still gives the team instructions, there was no handover meeting, and since Sena's authority isn't defined in writing, the team takes decisions to the old supervisor.",
+   "kok_neden_kelimeler": [
+    "handover",
+    "old supervisor",
+    "authority",
+    "instruction",
+    "defined"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Missing floor knowledge: she doesn't know the warehouse work and doesn't ask",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The team mostly consults the old supervisor on technical matters, machine breakdowns and how to pick difficult orders.",
+     "acilma_kosulu": "If asked what the team consults the old supervisor about",
+     "ipucu_kelimeler": [
+      "old supervisor",
+      "technical",
+      "difficult order"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "In her first month she changed the picking route; because the new route went through the cold room door, it had to be reversed two days later.",
+     "acilma_kosulu": "If asked what was changed in the first three months",
+     "ipucu_kelimeler": [
+      "change",
+      "picking route",
+      "reversed"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Sena doesn't ask the team for help so as not to show she doesn't know the warehouse work; no mentor was assigned to guide her either.",
+     "acilma_kosulu": "If asked who supports Sena",
+     "ipucu_kelimeler": [
+      "supports you",
+      "ask for help",
+      "mentor"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "She met everyone in the first week.",
+     "acilma_kosulu": "If asked how the first week went",
+     "ipucu_kelimeler": [
+      "first week",
+      "met everyone"
+     ]
+    }
+   ],
+   "kok_neden": "Sena isn't accepted because she tries to look knowledgeable instead of asking: not knowing the warehouse work, she made a route decision that had to be reversed, the team goes to the old supervisor on technical matters, and nobody was assigned to guide her.",
+   "kok_neden_kelimeler": [
+    "floor knowledge",
+    "doesn't ask",
+    "help",
+    "route",
+    "mentor"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,173 @@
+{
+ "tavir": "Talks fast, puts the problem down to the haulier. Honest with someone who asks for details.",
+ "yaniltici_ipuclari": [
+  "Drivers always arrive early.",
+  "The haulage company is opportunistic."
+ ],
+ "ideal_sorular": [
+  "What happens after a truck docks until loading starts?",
+  "At what times and for which trucks does the waiting happen most?",
+  "When is the order to be loaded ready?",
+  "How are trucks' arrival times set?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "The order isn't ready: truck times are fixed to an old plan",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Picking of the orders starts when the noon wave finishes; when the truck arrives, half the order hasn't been picked yet.",
+     "acilma_kosulu": "If asked when the order is ready",
+     "ipucu_kelimeler": [
+      "order ready",
+      "picked",
+      "wave"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Truck times were fixed with the haulage company a year ago; the picking plan changed later, but the truck times weren't updated.",
+     "acilma_kosulu": "If asked how truck arrival times are set",
+     "ipucu_kelimeler": [
+      "arrival time",
+      "fixed",
+      "updated"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "At the dock the truck isn't loaded until the whole order is ready; everyone waits until the missing line arrives.",
+     "acilma_kosulu": "If asked what happens after docking until loading starts",
+     "ipucu_kelimeler": [
+      "docks",
+      "missing line",
+      "whole order"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The waiting happens mostly with afternoon trucks.",
+     "acilma_kosulu": "If asked at what times and for which trucks the waiting happens",
+     "ipucu_kelimeler": [
+      "which trucks",
+      "afternoon"
+     ]
+    }
+   ],
+   "kok_neden": "Trucks wait because the order isn't ready: the picking plan changed but truck times stayed fixed to a year-old plan, the order isn't picked yet when the truck arrives, and loading doesn't start until the missing line comes.",
+   "kok_neden_kelimeler": [
+    "order",
+    "picking",
+    "truck time",
+    "ready",
+    "fixed"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "A paperwork bottleneck: one clerk issues the delivery notes",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Before loading starts, the delivery note must be printed and signed; only the one shipping clerk on the shift can issue delivery notes.",
+     "acilma_kosulu": "If asked what happens after docking until loading starts",
+     "ipucu_kelimeler": [
+      "docks",
+      "delivery note",
+      "clerk"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The waiting happens mostly at shift change and lunchtime; at those times the clerk isn't at the desk.",
+     "acilma_kosulu": "If asked at what times and for which trucks the waiting happens",
+     "ipucu_kelimeler": [
+      "which trucks",
+      "shift change",
+      "lunch"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Orders are usually ready on time; the pallets wait on the dock for paperwork.",
+     "acilma_kosulu": "If asked when the order is ready",
+     "ipucu_kelimeler": [
+      "order ready",
+      "pallet",
+      "paperwork"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Truck times are set by a weekly plan with the haulier.",
+     "acilma_kosulu": "If asked how truck arrival times are set",
+     "ipucu_kelimeler": [
+      "arrival time",
+      "weekly plan"
+     ]
+    }
+   ],
+   "kok_neden": "Trucks wait for paperwork: the orders are ready, but loading doesn't start until the delivery note is issued, only one clerk can issue it, and a queue forms when the clerk is away at shift change and lunch.",
+   "kok_neden_kelimeler": [
+    "delivery note",
+    "paperwork",
+    "clerk",
+    "single",
+    "shift"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Shared equipment: the forklift needed for the truck is at receiving",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The waiting happens mostly with big trucks; one of the two forklifts needed to load a truck is given to receiving in the mornings.",
+     "acilma_kosulu": "If asked at what times and for which trucks the waiting happens",
+     "ipucu_kelimeler": [
+      "which trucks",
+      "big truck",
+      "forklift"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "After the truck docks, they wait for the forklift to come back from receiving; the loading team is ready but the equipment isn't there.",
+     "acilma_kosulu": "If asked what happens after docking until loading starts",
+     "ipucu_kelimeler": [
+      "docks",
+      "equipment"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Truck times are planned without looking at equipment availability; receiving and shipping don't talk to each other about forklift use.",
+     "acilma_kosulu": "If asked how truck arrival times are set",
+     "ipucu_kelimeler": [
+      "arrival time",
+      "equipment availability",
+      "talk"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Orders are mostly ready on time.",
+     "acilma_kosulu": "If asked when the order is ready",
+     "ipucu_kelimeler": [
+      "order ready",
+      "on time"
+     ]
+    }
+   ],
+   "kok_neden": "Trucks wait for equipment: one of the forklifts needed to load a truck is given to receiving in the mornings, the two departments don't plan forklift sharing, and truck times are set without looking at equipment availability.",
+   "kok_neden_kelimeler": [
+    "forklift",
+    "equipment",
+    "receiving",
+    "shar",
+    "truck"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,183 @@
+{
+ "tavir": "Thinks he's strict but fair; says \"whoever makes a mistake takes responsibility\". Opens up when he sees the questions aren't accusing.",
+ "yaniltici_ipuclari": [
+  "This generation doesn't take responsibility.",
+  "The pickers are careless."
+ ],
+ "ideal_sorular": [
+  "What happens after an error is reported?",
+  "Who can someone who made an error tell, and how?",
+  "How does the error count affect the team's evaluation these days?",
+  "What happened last month when an error was reported in time?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Reporting is punished: written warnings and bonus cuts",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "A written warning is issued for every reported error; three warnings mean a bonus cut.",
+     "acilma_kosulu": "If asked what happens when an error is reported",
+     "ipucu_kelimeler": [
+      "after an error is reported",
+      "reported",
+      "written warning",
+      "bonus cut"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Last month a picker reported his error immediately; he got a written warning and was used as an example in the team meeting.",
+     "acilma_kosulu": "If asked what happened when an error was reported in time",
+     "ipucu_kelimeler": [
+      "reported in time",
+      "in time",
+      "example",
+      "immediately"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The team is evaluated on its error count; a reported error drops the team's ranking.",
+     "acilma_kosulu": "If asked how errors affect the evaluation",
+     "ipucu_kelimeler": [
+      "evaluation",
+      "ranking",
+      "error count"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Errors can be reported verbally to the supervisor.",
+     "acilma_kosulu": "If asked how an error can be reported",
+     "ipucu_kelimeler": [
+      "who can",
+      "how",
+      "verbal"
+     ]
+    }
+   ],
+   "kok_neden": "Errors are hidden because reporting is punished: every report brings a written warning and a bonus cut, the person who reported his error was made an example in the meeting, and since the team is evaluated on error count, reporting also hurts the team.",
+   "kok_neden_kelimeler": [
+    "punish",
+    "written warning",
+    "bonus",
+    "report",
+    "error count"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "There's no way to report: the supervisor is never on the floor",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "To report an error you have to tell the supervisor face to face; the supervisor is in the office or in meetings all day and can't be found on the floor.",
+     "acilma_kosulu": "If asked how an error can be reported",
+     "ipucu_kelimeler": [
+      "who can",
+      "how",
+      "face to face",
+      "in the office"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "There's no form for reported errors; the supervisor makes a verbal note and it's often forgotten.",
+     "acilma_kosulu": "If asked what happens when an error is reported",
+     "ipucu_kelimeler": [
+      "after an error is reported",
+      "reported",
+      "no form",
+      "forgotten"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Last month a picker looked for the supervisor for half an hour to report an error; meanwhile the truck left.",
+     "acilma_kosulu": "If asked what happened when an error was reported in time",
+     "ipucu_kelimeler": [
+      "reported in time",
+      "in time",
+      "half an hour",
+      "truck left"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The error count plays a small part in the team's evaluation.",
+     "acilma_kosulu": "If asked how errors affect the evaluation",
+     "ipucu_kelimeler": [
+      "evaluation",
+      "small part"
+     ]
+    }
+   ],
+   "kok_neden": "Errors go unreported because there's no way to report them: reporting can only be done face to face with the supervisor, the supervisor isn't on the floor, and with no form or record even reported errors are forgotten; by the time someone gets through, the truck has left.",
+   "kok_neden_kelimeler": [
+    "way",
+    "face to face",
+    "not on the floor",
+    "form",
+    "record"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Speaking up changes nothing: no correction is made",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Nothing was done after any of the reported errors; the misplaced product is still on the same shelf.",
+     "acilma_kosulu": "If asked what happens when an error is reported",
+     "ipucu_kelimeler": [
+      "after an error is reported",
+      "reported",
+      "nothing was done",
+      "same shelf"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Last month an error was reported in time, but the shipment still wasn't stopped; they said \"the truck has to go\".",
+     "acilma_kosulu": "If asked what happened when an error was reported in time",
+     "ipucu_kelimeler": [
+      "reported in time",
+      "in time",
+      "wasn't stopped",
+      "has to go"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "An error can be reported to the supervisor, but the supervisor has no authority to stop or correct a shipment.",
+     "acilma_kosulu": "If asked how an error can be reported",
+     "ipucu_kelimeler": [
+      "who can",
+      "how",
+      "no authority",
+      "stop"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Errors don't count in the team's evaluation.",
+     "acilma_kosulu": "If asked how errors affect the evaluation",
+     "ipucu_kelimeler": [
+      "evaluation",
+      "don't count"
+     ]
+    }
+   ],
+   "kok_neden": "Errors are hidden because speaking up changes nothing: no correction follows a report, the supervisor has no authority to stop a shipment, and even an error reported in time was shipped because \"the truck has to go\".",
+   "kok_neden_kelimeler": [
+    "changes nothing",
+    "correction",
+    "authority",
+    "stop",
+    "pointless"
+   ]
+  }
+ ]
+}

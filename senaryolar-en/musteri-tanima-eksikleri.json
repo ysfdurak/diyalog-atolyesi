@@ -1,0 +1,176 @@
+{
+ "tavir": "Rule-bound and worried; says \"the branches know the rule but don't apply it\". Speaks openly to someone who asks about the process.",
+ "yaniltici_ipuclari": [
+  "The branches don't care about the rules.",
+  "New employees are careless."
+ ],
+ "ideal_sorular": [
+  "In which documents and which account types do the gaps show up most?",
+  "How does the system check for missing documents when an account is opened?",
+  "What was done after last year's finding?",
+  "What kind of time pressure is a branch employee under when opening an account?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "The system allows it: an account can be opened with missing documents",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The system allows the account to be opened before documents are uploaded; it's marked \"documents to be completed later\" and passed through.",
+     "acilma_kosulu": "If asked about the system check",
+     "ipucu_kelimeler": [
+      "system check",
+      "missing document",
+      "completed later",
+      "allows"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Most gaps are in income documents and address verification, in accounts opened through campaigns.",
+     "acilma_kosulu": "If asked where the gaps are concentrated",
+     "ipucu_kelimeler": [
+      "which documents",
+      "income document",
+      "campaign"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Last year only training was given; adding a mandatory field check in the system was recommended, but the IT request is still pending.",
+     "acilma_kosulu": "If asked about last year's actions",
+     "ipucu_kelimeler": [
+      "last year's finding",
+      "mandatory field",
+      "it request"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Opening an account takes 20 minutes on average.",
+     "acilma_kosulu": "If asked about time pressure when opening an account",
+     "ipucu_kelimeler": [
+      "time pressure",
+      "20 minutes"
+     ]
+    }
+   ],
+   "kok_neden": "The gaps repeat because the system allows them: an account can be opened before documents are uploaded, \"to be completed later\" gets forgotten, and while last year's recommended mandatory field check waits in the IT queue, only training was given.",
+   "kok_neden_kelimeler": [
+    "system",
+    "allow",
+    "mandatory field",
+    "training",
+    "it"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Time pressure: campaign targets and fast accounts",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "During account-opening campaigns branch employees are expected to open 15 accounts a day; a full customer due diligence interview takes 25 minutes.",
+     "acilma_kosulu": "If asked about time pressure when opening an account",
+     "ipucu_kelimeler": [
+      "time pressure",
+      "15 accounts",
+      "25 minutes"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Most gaps are in accounts opened during campaign periods.",
+     "acilma_kosulu": "If asked where the gaps are concentrated",
+     "ipucu_kelimeler": [
+      "which documents",
+      "campaign period"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Training was given last year; meanwhile the campaign targets were set without consulting the compliance unit.",
+     "acilma_kosulu": "If asked about last year's actions",
+     "ipucu_kelimeler": [
+      "last year's finding",
+      "without consulting",
+      "campaign target"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The system checks mandatory documents.",
+     "acilma_kosulu": "If asked about the system check",
+     "ipucu_kelimeler": [
+      "system check",
+      "missing document",
+      "checks"
+     ]
+    }
+   ],
+   "kok_neden": "The gaps repeat because of time pressure: during campaigns employees are expected to open 15 accounts a day, a full due diligence interview doesn't fit that pace, and since targets are set without consulting compliance, training alone doesn't work.",
+   "kok_neden_kelimeler": [
+    "time",
+    "campaign",
+    "target",
+    "without consulting",
+    "pace"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "An unclear rule: which document is needed when isn't clear",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Most gaps are in accounts of foreign nationals and companies; the documents required for these accounts change often.",
+     "acilma_kosulu": "If asked where the gaps are concentrated",
+     "ipucu_kelimeler": [
+      "which documents",
+      "foreign national",
+      "company account"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Last year's training covered general rules; a document list by account type was never handed out in writing.",
+     "acilma_kosulu": "If asked about last year's actions",
+     "ipucu_kelimeler": [
+      "last year's finding",
+      "document list",
+      "in writing"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The system checks the basic documents but doesn't recognise the extra documents that vary by account type.",
+     "acilma_kosulu": "If asked about the system check",
+     "ipucu_kelimeler": [
+      "system check",
+      "missing document",
+      "extra document",
+      "by account type"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Employees don't rush when opening accounts.",
+     "acilma_kosulu": "If asked about time pressure when opening an account",
+     "ipucu_kelimeler": [
+      "time pressure",
+      "don't rush"
+     ]
+    }
+   ],
+   "kok_neden": "The gaps repeat because the rule is unclear: the documents required for foreign national and company accounts change often, no written document list by account type was handed out, and since the system doesn't recognise the extra documents, missing ones slip through.",
+   "kok_neden_kelimeler": [
+    "unclear",
+    "document list",
+    "account type",
+    "change",
+    "written"
+   ]
+  }
+ ]
+}

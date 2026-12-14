@@ -1,0 +1,181 @@
+{
+ "tavir": "Observant and meticulous; says \"I just record it\". Gives photos and examples to someone who asks for details.",
+ "yaniltici_ipuclari": [
+  "The hauliers are careless.",
+  "The supplier must have switched to cheap materials."
+ ],
+ "ideal_sorular": [
+  "Which products, and which part of the pallet, get damaged most?",
+  "What changed in shipping or packaging before the damage increased?",
+  "What happens while the truck is being unloaded?",
+  "When a damaged product is found, how does the record proceed?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Palletising changed: more layers, the bottom layers get crushed",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Three months ago the supplier increased pallet height to cut transport costs; pallets are now six layers instead of four.",
+     "acilma_kosulu": "If asked what changed before the damage increased",
+     "ipucu_kelimeler": [
+      "before the damage",
+      "what changed",
+      "pallet height",
+      "six layers"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The damage is mostly on cases in the bottom layers, in the form of crushing.",
+     "acilma_kosulu": "If asked which products and which part of the pallet get damaged",
+     "ipucu_kelimeler": [
+      "which part of the pallet",
+      "which products",
+      "bottom layer",
+      "crush"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The damage record only says \"damaged\"; the type of damage and its position on the pallet aren't recorded, so no evidence can be given to the supplier.",
+     "acilma_kosulu": "If asked how the damage record proceeds",
+     "ipucu_kelimeler": [
+      "is found",
+      "record",
+      "type",
+      "evidence"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Trucks are unloaded properly with forklifts.",
+     "acilma_kosulu": "If asked what happens during unloading",
+     "ipucu_kelimeler": [
+      "unload",
+      "properly"
+     ]
+    }
+   ],
+   "kok_neden": "The damage comes from palletising: the supplier raised pallet height to cut transport costs, the cases in the bottom layers are crushed, and since the record doesn't say the type and position of damage, it can't be shown to the supplier.",
+   "kok_neden_kelimeler": [
+    "pallet",
+    "layer",
+    "crush",
+    "record",
+    "height"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Our own unloading: a gap between the new dock and the truck",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "For two months trucks have been unloaded at the newly built dock; there's a height difference between the dock and the truck, and pallets get jolted as the pallet jack crosses it.",
+     "acilma_kosulu": "If asked what happens during unloading",
+     "ipucu_kelimeler": [
+      "unload",
+      "dock",
+      "pallet jack"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "There's no change in the supplier's packaging; what changed is on our side: the new dock came into use.",
+     "acilma_kosulu": "If asked what changed before the damage increased or about packaging",
+     "ipucu_kelimeler": [
+      "before the damage",
+      "what changed",
+      "new dock"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Regardless of product, the damage is on the cases at the front edge of the pallet.",
+     "acilma_kosulu": "If asked which products and which part of the pallet get damaged",
+     "ipucu_kelimeler": [
+      "which part of the pallet",
+      "which products",
+      "front edge"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Damaged products are photographed and reported to the supplier.",
+     "acilma_kosulu": "If asked how the damage record proceeds",
+     "ipucu_kelimeler": [
+      "is found",
+      "record",
+      "photo"
+     ]
+    }
+   ],
+   "kok_neden": "The damage comes from our own unloading: there's a height difference between the new dock and the truck, and the cases at the front edge of the pallet get damaged as the pallet jack crosses it; the supplier's packaging hasn't changed.",
+   "kok_neden_kelimeler": [
+    "dock",
+    "height",
+    "pallet jack",
+    "unload",
+    "front edge"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "The transport chain changed: a cross-dock warehouse",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Three months ago the supplier changed its haulier; the new company transfers the load onto other trucks at its own cross-dock warehouse.",
+     "acilma_kosulu": "If asked what changed before the damage increased",
+     "ipucu_kelimeler": [
+      "before the damage",
+      "what changed",
+      "haulier",
+      "cross-dock",
+      "transfer"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The damage is mostly on pallets that arrive on mixed-load trucks with their stretch wrap re-wrapped.",
+     "acilma_kosulu": "If asked which products and which part of the pallet get damaged",
+     "ipucu_kelimeler": [
+      "which part of the pallet",
+      "which products",
+      "stretch",
+      "mixed load"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "During unloading it can be seen that some pallets were re-wrapped with a different stretch film; this isn't recorded.",
+     "acilma_kosulu": "If asked what happens during unloading",
+     "ipucu_kelimeler": [
+      "unload",
+      "re-wrap"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The records are sent to purchasing weekly.",
+     "acilma_kosulu": "If asked how the damage record proceeds",
+     "ipucu_kelimeler": [
+      "is found",
+      "record",
+      "weekly"
+     ]
+    }
+   ],
+   "kok_neden": "The damage comes from the transport chain: the supplier changed haulier, the new company transfers the load onto other trucks at a cross-dock warehouse, and pallets arrive re-wrapped and in mixed loads.",
+   "kok_neden_kelimeler": [
+    "haulier",
+    "transfer",
+    "stretch",
+    "mixed",
+    "changed"
+   ]
+  }
+ ]
+}

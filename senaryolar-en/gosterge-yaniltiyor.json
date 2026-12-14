@@ -1,0 +1,175 @@
+{
+ "tavir": "Proud of his metric; says \"numbers don't lie\". Is honest with someone who asks about the details of the calculation.",
+ "yaniltici_ipuclari": [
+  "The complaints come from the courier.",
+  "Customers are more demanding than before."
+ ],
+ "ideal_sorular": [
+  "How is the productivity metric calculated?",
+  "How did the way people work on the floor change while the metric improved?",
+  "Which work do complaints and returns mostly come from?",
+  "Who is rewarded based on the metric?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "The metric measures speed, not quality",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The metric is lines picked per hour; wrongly picked lines also count.",
+     "acilma_kosulu": "If asked how the metric is calculated",
+     "ipucu_kelimeler": [
+      "calculated",
+      "lines",
+      "per hour",
+      "wrong"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Pickers in the top 20% of the metric get a bonus every month.",
+     "acilma_kosulu": "If asked who is rewarded based on the metric",
+     "ipucu_kelimeler": [
+      "reward",
+      "bonus"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Most returns come from wrongly picked or short orders; error checking isn't part of the metric.",
+     "acilma_kosulu": "If asked which work complaints and returns come from",
+     "ipucu_kelimeler": [
+      "return",
+      "wrong",
+      "short",
+      "missing"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Pickers walk faster and cut short their checking steps.",
+     "acilma_kosulu": "If asked how the way of working on the floor changed",
+     "ipucu_kelimeler": [
+      "way people work",
+      "faster"
+     ]
+    }
+   ],
+   "kok_neden": "The metric rewards speed, not quality: lines per hour also counts wrong picks, the top 20% get a bonus, and the wrong and short picks driving up returns don't show in the metric.",
+   "kok_neden_kelimeler": [
+    "speed",
+    "quality",
+    "bonus",
+    "wrong",
+    "return"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Hard work escapes the metric: orders aren't weighted",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Pickers choose easy single-line orders; multi-line and heavy orders are left until the end of the day.",
+     "acilma_kosulu": "If asked how the way of working on the floor changed",
+     "ipucu_kelimeler": [
+      "way people work",
+      "easy order",
+      "choose",
+      "pick and choose"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The metric isn't weighted by order difficulty; a heavy line and a light line count the same.",
+     "acilma_kosulu": "If asked how the metric is calculated",
+     "ipucu_kelimeler": [
+      "calculated",
+      "weight"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Most complaints come from big orders that are left until the end of the day and slip into the next day.",
+     "acilma_kosulu": "If asked which work complaints and returns come from",
+     "ipucu_kelimeler": [
+      "complaint",
+      "big order",
+      "slip"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The reward is given per person, not per team.",
+     "acilma_kosulu": "If asked who is rewarded based on the metric",
+     "ipucu_kelimeler": [
+      "reward",
+      "per person"
+     ]
+    }
+   ],
+   "kok_neden": "The metric punishes hard work: because it isn't weighted by order difficulty, pickers choose easy orders, heavy and multi-line orders slip, and the complaints come from those orders.",
+   "kok_neden_kelimeler": [
+    "weight",
+    "easy",
+    "difficult",
+    "slip",
+    "choose"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "The improvement comes from the denominator: hours are shifted to indirect work",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The metric divides lines picked by hours worked; hours worked come from the plan the shift supervisor enters.",
+     "acilma_kosulu": "If asked how the metric is calculated",
+     "ipucu_kelimeler": [
+      "calculated",
+      "hours worked",
+      "divid",
+      "plan"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Supervisors started separating waiting and training hours as \"indirect work\" and taking them out of the metric; in the same period indirect hours doubled.",
+     "acilma_kosulu": "If asked how the way of working on the floor changed",
+     "ipucu_kelimeler": [
+      "way people work",
+      "indirect"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Supervisors are assessed on their teams' ranking on the metric.",
+     "acilma_kosulu": "If asked who is rewarded based on the metric",
+     "ipucu_kelimeler": [
+      "reward",
+      "supervisor",
+      "ranking"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Returns come from various kinds of work, with no clear concentration.",
+     "acilma_kosulu": "If asked which work complaints and returns come from",
+     "ipucu_kelimeler": [
+      "return",
+      "concentrat"
+     ]
+    }
+   ],
+   "kok_neden": "The improvement isn't real, it comes from the denominator: the metric divides lines by hours worked, and supervisors, who are assessed on it, take waiting and training hours out as indirect work; the work stayed the same, the number improved.",
+   "kok_neden_kelimeler": [
+    "denominator",
+    "hours",
+    "indirect",
+    "supervisor",
+    "assess"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,176 @@
+{
+ "tavir": "Trusts her method; says \"sales per square metre is the industry standard\". Open with someone who asks about the assumptions.",
+ "yaniltici_ipuclari": [
+  "Weak stores always find excuses.",
+  "Managers don't accept the ranking."
+ ],
+ "ideal_sorular": [
+  "Which areas of the store go into the square metre calculation?",
+  "Which sales are included in the sales figure?",
+  "What do the bottom stores have in common?",
+  "What period does the report cover, and what happened in the stores in that period?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Area definition: stockroom and collection areas counted as sales space",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The store's total area goes into the square metres; a third of the bottom stores' area is a collection point for online orders and a stockroom.",
+     "acilma_kosulu": "If asked what the square metre calculation covers",
+     "ipucu_kelimeler": [
+      "which areas",
+      "total area",
+      "collection point"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The bottom three stores were all chosen as the region's online order collection points because they are close to the central warehouse.",
+     "acilma_kosulu": "If asked what the bottom stores have in common",
+     "ipucu_kelimeler": [
+      "bottom stores",
+      "in common",
+      "collection point",
+      "close to the central warehouse"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Only store till sales go into the sales figure; online orders handed over from these stores aren't counted.",
+     "acilma_kosulu": "If asked what the sales figure covers",
+     "ipucu_kelimeler": [
+      "which sales",
+      "till",
+      "not counted"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The report covers the last 12 months.",
+     "acilma_kosulu": "If asked about the report period",
+     "ipucu_kelimeler": [
+      "what period",
+      "12 months"
+     ]
+    }
+   ],
+   "kok_neden": "The report misleads because area and sales are defined differently: a third of the bottom stores' area is used as an online collection point and stockroom, this area counts in the square metres, but the sales handed over from there don't go into the store's turnover.",
+   "kok_neden_kelimeler": [
+    "area",
+    "collection point",
+    "online",
+    "defin",
+    "turnover"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Period effect: refurbishment and roadworks",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The report covers the last 12 months; two of the bottom three stores were partly closed for two months for refurbishment, and one had roadworks outside for six months.",
+     "acilma_kosulu": "If asked about the report period",
+     "ipucu_kelimeler": [
+      "what period",
+      "refurbish",
+      "roadworks"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The bottom stores are the ones that had external disruptions in the period; before the disruption they were mid-ranking.",
+     "acilma_kosulu": "If asked what the bottom stores have in common",
+     "ipucu_kelimeler": [
+      "bottom stores",
+      "in common",
+      "external disruption",
+      "mid-rank"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Square metres are correctly calculated on the sales area.",
+     "acilma_kosulu": "If asked what the square metre calculation covers",
+     "ipucu_kelimeler": [
+      "which areas",
+      "sales area"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The sales figure includes all channels.",
+     "acilma_kosulu": "If asked what the sales figure covers",
+     "ipucu_kelimeler": [
+      "which sales",
+      "all channels"
+     ]
+    }
+   ],
+   "kok_neden": "The report misleads because it doesn't filter out period effects: the bottom stores had external disruptions such as refurbishment and roadworks during the year, they were mid-ranking before the disruption, and the report looks at a 12-month average without separating those months.",
+   "kok_neden_kelimeler": [
+    "period",
+    "refurbish",
+    "external",
+    "filter",
+    "disruption"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Location difference: mall and high street stores measured the same way",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The bottom three stores are all high street stores; the top ranks are mall stores.",
+     "acilma_kosulu": "If asked what the bottom stores have in common",
+     "ipucu_kelimeler": [
+      "bottom stores",
+      "in common",
+      "high street",
+      "mall"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The square metres are right, but mall stores get three times the footfall of high street stores and have a different rent model.",
+     "acilma_kosulu": "If asked what the square metre calculation covers",
+     "ipucu_kelimeler": [
+      "which areas",
+      "footfall",
+      "rent model"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The sales figure is right, but profit and rent aren't considered: high street stores are among the most profitable because their rent is low.",
+     "acilma_kosulu": "If asked what the sales figure covers",
+     "ipucu_kelimeler": [
+      "which sales",
+      "profit",
+      "most profitable"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Nothing unusual happened during the period.",
+     "acilma_kosulu": "If asked about the report period",
+     "ipucu_kelimeler": [
+      "what period",
+      "unusual"
+     ]
+    }
+   ],
+   "kok_neden": "The report misleads because it compares different store types with one measure: the bottom stores are all low-footfall high street stores that can't compete with malls on sales per square metre, but they are among the most profitable because their rent is low.",
+   "kok_neden_kelimeler": [
+    "store type",
+    "high street",
+    "mall",
+    "profit",
+    "one measure"
+   ]
+  }
+ ]
+}

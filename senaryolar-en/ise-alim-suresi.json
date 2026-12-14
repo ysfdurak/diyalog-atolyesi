@@ -1,0 +1,178 @@
+{
+ "tavir": "Busy and defensive; says \"finding candidates is hard\". Speaks openly to someone who asks about the steps of the process.",
+ "yaniltici_ipuclari": [
+  "Nobody wants to work in a warehouse.",
+  "There are no candidates in the area."
+ ],
+ "ideal_sorular": [
+  "What steps are there from the day a position opens until the candidate starts?",
+  "At which step of this time is there the most waiting?",
+  "How many of the candidates who enter the process drop out, and where?",
+  "How do other warehouses get candidates started so quickly?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "The approval chain: three levels of approval even for a vacated position",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Before a position opens, headcount approval goes through the regional manager, the HR director and finance; even a vacated position needs re-approval.",
+     "acilma_kosulu": "If asked about the steps of the process",
+     "ipucu_kelimeler": [
+      "what steps",
+      "position opens",
+      "headcount approval",
+      "finance"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "About 25 of the 60 days go into waiting for headcount approval before the ad is published.",
+     "acilma_kosulu": "If asked at which step there is the most waiting",
+     "ipucu_kelimeler": [
+      "most waiting",
+      "which step",
+      "before the ad"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Other warehouses advertise a vacated position directly, without sending it back for approval.",
+     "acilma_kosulu": "If asked how other warehouses hire quickly",
+     "ipucu_kelimeler": [
+      "other warehouses",
+      "re-approval",
+      "directly"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Most candidates complete the process.",
+     "acilma_kosulu": "If asked where candidates drop out",
+     "ipucu_kelimeler": [
+      "drop out",
+      "complete"
+     ]
+    }
+   ],
+   "kok_neden": "The time comes from approval, not a lack of candidates: even a vacated position needs three levels of re-approval, and about 25 days pass before the ad goes out; other warehouses advertise vacated positions directly.",
+   "kok_neden_kelimeler": [
+    "approv",
+    "headcount",
+    "ad",
+    "re-approval",
+    "level"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Candidates get lost in the process: two weeks of silence after the interview",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Half of the candidates who come to interview drop out before the offer stage; most have started at another warehouse in the meantime.",
+     "acilma_kosulu": "If asked where candidates drop out",
+     "ipucu_kelimeler": [
+      "drop out",
+      "half",
+      "another warehouse"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The longest wait is getting back to the candidate after the interview; the warehouse manager's approval takes two weeks on average.",
+     "acilma_kosulu": "If asked at which step there is the most waiting",
+     "ipucu_kelimeler": [
+      "most waiting",
+      "which step",
+      "after the interview",
+      "get back"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Other warehouses decide on interview day and make the offer the same day.",
+     "acilma_kosulu": "If asked how other warehouses hire quickly",
+     "ipucu_kelimeler": [
+      "other warehouses",
+      "same day"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The ad is published on job sites and at the municipal employment office.",
+     "acilma_kosulu": "If asked about the steps of the process",
+     "ipucu_kelimeler": [
+      "what steps",
+      "position opens",
+      "employment office"
+     ]
+    }
+   ],
+   "kok_neden": "Candidates get lost in the process: the decision and reply after the interview take two weeks, half the candidates start at another warehouse meanwhile; competitors make an offer the same day.",
+   "kok_neden_kelimeler": [
+    "get back",
+    "decision",
+    "lost",
+    "same day",
+    "interview"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Onboarding steps: documents requested piecemeal, no doctor's appointment",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "After the offer is accepted, the candidate collects documents such as a health report, criminal record and diploma themselves; the list is given to the candidate piece by piece.",
+     "acilma_kosulu": "If asked about the steps of the process",
+     "ipucu_kelimeler": [
+      "what steps",
+      "position opens",
+      "document",
+      "health report"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "About three of the 60 days' weeks go between the offer and the start date, completing documents.",
+     "acilma_kosulu": "If asked at which step there is the most waiting",
+     "ipucu_kelimeler": [
+      "most waiting",
+      "which step",
+      "offer",
+      "document"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "A third of candidates drop out at the document stage, especially when they can't get an appointment with the occupational doctor.",
+     "acilma_kosulu": "If asked where candidates drop out",
+     "ipucu_kelimeler": [
+      "drop out",
+      "occupational doctor",
+      "appointment"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Other warehouses advertise higher pay.",
+     "acilma_kosulu": "If asked how other warehouses hire quickly",
+     "ipucu_kelimeler": [
+      "other warehouses",
+      "pay"
+     ]
+    }
+   ],
+   "kok_neden": "The time comes from the onboarding steps: after the offer the documents are requested piece by piece, collecting documents and the health report takes three weeks, and candidates who can't get an occupational doctor's appointment drop out.",
+   "kok_neden_kelimeler": [
+    "document",
+    "health report",
+    "occupational doctor",
+    "piece by piece",
+    "drop out"
+   ]
+  }
+ ]
+}

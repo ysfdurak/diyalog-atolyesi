@@ -3,9 +3,9 @@
 import { dilleCalistir } from './i18n.js';
 import { createHash, timingSafeEqual } from 'node:crypto';
 import { readFileSync, readdirSync } from 'node:fs';
-import { extname, join } from 'node:path';
+import { dirname, extname, join } from 'node:path';
 import { gercekIp } from './gercek-ip.js';
-import { gununSenaryosu, ingilizceOzetYukle, senaryolariYukle } from '../src/cekirdek/senaryolar.js';
+import { gununSenaryosu, ingilizceOzetYukle, ingilizceSenaryolariYukle, senaryolariYukle } from '../src/cekirdek/senaryolar.js';
 import { KuralHatasi, oturumServisi, SORU_UZUNLUGU, TAHMIN_UZUNLUGU } from '../src/cekirdek/oturum.js';
 import { ModelHatasi } from '../src/cekirdek/model.js';
 import { createMcpHandler } from './mcp.js';
@@ -32,8 +32,10 @@ const KAPALI_MESAJI = {
 
 export function createApp({ config, store, model: hamModel, bildirim = { gonder: () => false }, log = () => {}, simdi = Date.now, varyantSec }) {
   const senaryolar = senaryolariYukle(config.senaryoDir);
-  // İngilizce (beta): senaryoların başlık, açılış, rol ve ilk söz çevirileri; senaryo dosyaları Türkçe kalır.
+  // İngilizce: başlık, açılış, rol ve ilk söz özet dosyasında; gizli bilgiler, kök neden, ipuçları ve ideal sorular
+  // senaryo başına senaryolar-en/<id>.json'da. Türkçe senaryo dosyaları değişmez; yapı alanları onlardan gelir.
   const ingilizce = config.senaryoEnDosyasi ? ingilizceOzetYukle(config.senaryoEnDosyasi) : {};
+  const ingilizceTam = config.senaryoEnDosyasi ? ingilizceSenaryolariYukle(dirname(config.senaryoEnDosyasi), senaryolar, ingilizce) : new Map();
   const tuz = store.tuz();
   const ozet = (v) => createHash('sha256').update(String(v)).digest();
   const mcpAnahtarlari = config.mcpAnahtarlari.map(ozet);
@@ -132,7 +134,7 @@ export function createApp({ config, store, model: hamModel, bildirim = { gonder:
   }
 
   const servis = oturumServisi({
-    senaryolar, ingilizce, model, limit, simdi, log, varyantSec, azamiAcik: config.azamiAcikOturum,
+    senaryolar, ingilizce, ingilizceTam, model, limit, simdi, log, varyantSec, azamiAcik: config.azamiAcikOturum,
     kaydet: (o) => {
       store.oturumKaydet(istanbulGunu(simdi()), o);
       krediKontrol();

@@ -1,0 +1,173 @@
+{
+ "tavir": "Curious but cautious; says \"the tool was interesting\". Says what she really thinks when she feels she isn't being judged.",
+ "yaniltici_ipuclari": [
+  "Planners are closed to innovation.",
+  "AI can't be trusted."
+ ],
+ "ideal_sorular": [
+  "When the tool gave a forecast, what did you do?",
+  "Could you understand why the forecast gave that number, and how?",
+  "During the pilot, if the plan had turned out wrong, who would have been responsible, as you saw it?",
+  "How did the tool fit into your daily work?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "A black box: nobody knows why that number",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The tool only gave a number; it didn't show which factor pushed the forecast up.",
+     "acilma_kosulu": "If asked about the forecast's explainability",
+     "ipucu_kelimeler": [
+      "that number",
+      "factor",
+      "only gave a number"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "When the forecast differed from her own spreadsheet, she couldn't tell which was right, so she trusted her spreadsheet.",
+     "acilma_kosulu": "If asked what she did when a forecast came",
+     "ipucu_kelimeler": [
+      "gave a forecast",
+      "own spreadsheet",
+      "differed"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "If the plan turns out wrong, the planner is still responsible; she doesn't think she could explain it with \"the tool said so\".",
+     "acilma_kosulu": "If asked about responsibility for the plan",
+     "ipucu_kelimeler": [
+      "who would have been responsible",
+      "still responsible",
+      "explain"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The tool opened on a separate screen.",
+     "acilma_kosulu": "If asked how the tool fitted into daily work",
+     "ipucu_kelimeler": [
+      "daily work",
+      "separate screen"
+     ]
+    }
+   ],
+   "kok_neden": "The tool wasn't used because it was a black box: it didn't show what drove the forecast, when it contradicted her own spreadsheet the planner couldn't tell which was right, and since she'd still be responsible if the plan went wrong, she didn't trust a number she didn't understand.",
+   "kok_neden_kelimeler": [
+    "black box",
+    "explain",
+    "factor",
+    "trust",
+    "responsib"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "It didn't enter the workflow: a separate screen, a separate login",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The tool was on a separate web page with its own password, and forecasts had to be copied into the planning spreadsheet by hand.",
+     "acilma_kosulu": "If asked how the tool fitted into daily work",
+     "ipucu_kelimeler": [
+      "daily work",
+      "separate password",
+      "copied by hand"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "To see the forecast she had to log into a separate system every morning; on busy mornings she skipped it.",
+     "acilma_kosulu": "If asked what she did when a forecast came",
+     "ipucu_kelimeler": [
+      "gave a forecast",
+      "every morning",
+      "skipped"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The forecast was understandable; the factors were shown on screen too.",
+     "acilma_kosulu": "If asked about the forecast's explainability",
+     "ipucu_kelimeler": [
+      "that number",
+      "factors were shown"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Responsibility for the plan lay with the team leader.",
+     "acilma_kosulu": "If asked about responsibility for the plan",
+     "ipucu_kelimeler": [
+      "who would have been responsible",
+      "team leader"
+     ]
+    }
+   ],
+   "kok_neden": "The tool wasn't used because it never entered the workflow: it opened on a separate page with a separate password, forecasts had to be copied into the planning spreadsheet by hand, and on busy mornings that extra step was skipped.",
+   "kok_neden_kelimeler": [
+    "workflow",
+    "separate",
+    "by hand",
+    "password",
+    "extra step"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "The pilot design: the tool and the old method were never compared",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Throughout the pilot, planners were asked to use the tool, but not to record which number they used in their decisions.",
+     "acilma_kosulu": "If asked about responsibility for the plan",
+     "ipucu_kelimeler": [
+      "who would have been responsible",
+      "record",
+      "which number"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Nobody told her she was expected to do anything with the forecast when it came; the purpose of the pilot wasn't explained to her.",
+     "acilma_kosulu": "If asked what she did when a forecast came",
+     "ipucu_kelimeler": [
+      "gave a forecast",
+      "purpose",
+      "wasn't explained"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The tool never settled into daily work; during the pilot nobody asked about it and nobody asked for results.",
+     "acilma_kosulu": "If asked how the tool fitted into daily work",
+     "ipucu_kelimeler": [
+      "daily work",
+      "nobody asked",
+      "results"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The reasoning behind the forecast was shown on screen.",
+     "acilma_kosulu": "If asked about the forecast's explainability",
+     "ipucu_kelimeler": [
+      "that number",
+      "reasoning"
+     ]
+    }
+   ],
+   "kok_neden": "The tool wasn't used because the pilot wasn't designed: planners weren't told its purpose or what was expected of them, they weren't asked to compare the tool with their own spreadsheets or record their decisions, and nobody asked for results throughout.",
+   "kok_neden_kelimeler": [
+    "pilot",
+    "purpose",
+    "compar",
+    "record",
+    "result"
+   ]
+  }
+ ]
+}

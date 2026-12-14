@@ -1,0 +1,170 @@
+{
+ "tavir": "On top of the numbers and proud; says \"we beat the click target\". Honest with someone who asks about the journey.",
+ "yaniltici_ipuclari": [
+  "The product is expensive.",
+  "The sales team didn't follow up."
+ ],
+ "ideal_sorular": [
+  "Which page does someone who clicks land on, and what do they see there?",
+  "Who was the campaign shown to, and how was the target audience chosen?",
+  "What indicator is the campaign's success measured by?",
+  "How long do clickers stay on the page, and what do they do next?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "The wrong audience: clicks came from a cheap audience",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The ad platform was set to bring the cheapest clicks; most clicks came from young users and gaming apps who won't buy the product.",
+     "acilma_kosulu": "If asked how the target audience was chosen",
+     "ipucu_kelimeler": [
+      "target audience",
+      "cheapest",
+      "gaming app"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The agency's and the specialist's success is measured by number of clicks and cost per click.",
+     "acilma_kosulu": "If asked about the success indicator",
+     "ipucu_kelimeler": [
+      "what indicator",
+      "number of clicks",
+      "cost per click"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "80% of clickers stay on the page less than five seconds.",
+     "acilma_kosulu": "If asked about behaviour on the page",
+     "ipucu_kelimeler": [
+      "how long",
+      "five seconds"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Clickers land on the product's promotion page.",
+     "acilma_kosulu": "If asked which page the click lands on",
+     "ipucu_kelimeler": [
+      "which page",
+      "promotion page"
+     ]
+    }
+   ],
+   "kok_neden": "Clicks don't turn into sales because they come from the wrong audience: the campaign was set to bring the cheapest clicks, most came from users who won't buy and from in-app ads, and success is measured by clicks rather than sales.",
+   "kok_neden_kelimeler": [
+    "audience",
+    "cheap",
+    "click",
+    "measur",
+    "sales"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "The page is disconnected: the ad says one thing, the page another",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The ad shows a specific product and discount; someone who clicks lands on the brand's general home page and has to search for the product.",
+     "acilma_kosulu": "If asked which page the click lands on",
+     "ipucu_kelimeler": [
+      "which page",
+      "home page",
+      "search for"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Most clickers stay a few seconds on the home page and leave without finding the product.",
+     "acilma_kosulu": "If asked about behaviour on the page",
+     "ipucu_kelimeler": [
+      "how long",
+      "leave without finding"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The target audience was chosen correctly; the clickers' profile resembles existing customers.",
+     "acilma_kosulu": "If asked how the target audience was chosen",
+     "ipucu_kelimeler": [
+      "target audience",
+      "existing customer"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Success is measured by sales.",
+     "acilma_kosulu": "If asked about the success indicator",
+     "ipucu_kelimeler": [
+      "what indicator",
+      "by sales"
+     ]
+    }
+   ],
+   "kok_neden": "Clicks don't turn into sales because the ad and page are disconnected: the ad shows a specific product and discount, but the clicker lands on the general home page, can't find the product and leaves; the right audience is wasted.",
+   "kok_neden_kelimeler": [
+    "page",
+    "home page",
+    "disconnect",
+    "product",
+    "without finding"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Stock and delivery: the product wasn't ready",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Most clickers leave when they see \"pre-order, delivery in 6 weeks\" on the product page.",
+     "acilma_kosulu": "If asked about behaviour on the page",
+     "ipucu_kelimeler": [
+      "how long",
+      "pre-order",
+      "6 weeks"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The clicker lands on the right product page, but the product isn't in stock yet.",
+     "acilma_kosulu": "If asked which page the click lands on",
+     "ipucu_kelimeler": [
+      "which page",
+      "not in stock"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The campaign date was fixed to the product launch plan; when production slipped, the campaign wasn't postponed because the media space had already been bought.",
+     "acilma_kosulu": "If asked about the success indicator",
+     "ipucu_kelimeler": [
+      "what indicator",
+      "media space",
+      "postponed"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The audience was chosen from existing customers.",
+     "acilma_kosulu": "If asked how the target audience was chosen",
+     "ipucu_kelimeler": [
+      "target audience",
+      "from existing customers"
+     ]
+    }
+   ],
+   "kok_neden": "Clicks don't turn into sales because the product isn't ready: production slipped but the campaign wasn't postponed because the media space had been bought in advance; interested customers give up when they see \"delivery in 6 weeks\".",
+   "kok_neden_kelimeler": [
+    "stock",
+    "pre-order",
+    "slip",
+    "postpone",
+    "delivery"
+   ]
+  }
+ ]
+}

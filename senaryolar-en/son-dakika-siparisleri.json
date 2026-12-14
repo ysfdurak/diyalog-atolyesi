@@ -1,0 +1,173 @@
+{
+ "tavir": "Flustered but honest; says \"the last hour is always chaos\". Explains to someone curious about the flow.",
+ "yaniltici_ipuclari": [
+  "Customers leave it to the last minute.",
+  "The evening team is slow."
+ ],
+ "ideal_sorular": [
+  "What happens to an order that arrives at 16:00 until it's on the truck?",
+  "When does the last truck leave the warehouse, and how was that time set?",
+  "What do the orders arriving in the last hour have in common?",
+  "How is the order flow spread across the day?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "The promise and the truck time don't match: the last carrier truck is at 17:00",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The carrier's last truck leaves at 17:00; the time was set with the carrier two years ago, when the order cut-off was 15:00.",
+     "acilma_kosulu": "If asked when the last truck leaves",
+     "ipucu_kelimeler": [
+      "last truck",
+      "17:00",
+      "carrier"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Once an order drops into the system, it takes 20 minutes to enter picking; picking, packing and loading take over an hour.",
+     "acilma_kosulu": "If asked about the flow of a last-hour order",
+     "ipucu_kelimeler": [
+      "on the truck",
+      "20 minutes",
+      "picking"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Two years ago sales moved the order cut-off from 15:00 to 16:00; warehouse and carrier timings weren't changed to match.",
+     "acilma_kosulu": "If asked how orders are spread across the day",
+     "ipucu_kelimeler": [
+      "across the day",
+      "15:00",
+      "sales"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Last-hour orders are usually single-item.",
+     "acilma_kosulu": "If asked what last-hour orders have in common",
+     "ipucu_kelimeler": [
+      "in common",
+      "single-item"
+     ]
+    }
+   ],
+   "kok_neden": "The promise and capacity don't match: sales moved the order cut-off to 16:00 but the carrier's last truck is still at 17:00, picking and loading an order takes over an hour, and warehouse and carrier timings weren't changed for the new promise.",
+   "kok_neden_kelimeler": [
+    "cut-off",
+    "carrier",
+    "17:00",
+    "sales",
+    "promise"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Wave planning: orders are released in bulk once an hour",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Orders are released to picking in hourly waves; an order arriving at 16:00 waits for the 17:00 wave.",
+     "acilma_kosulu": "If asked about the flow of a last-hour order",
+     "ipucu_kelimeler": [
+      "on the truck",
+      "wave",
+      "hourly"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "40% of the day's orders arrive in the last two hours; the wave plan assumes an even flow throughout the day.",
+     "acilma_kosulu": "If asked how orders are spread across the day",
+     "ipucu_kelimeler": [
+      "across the day",
+      "last two hours",
+      "even"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The last truck leaves at 17:30, but the 17:00 wave doesn't make it.",
+     "acilma_kosulu": "If asked when the last truck leaves",
+     "ipucu_kelimeler": [
+      "last truck",
+      "17:30"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Last-hour orders come from various product groups.",
+     "acilma_kosulu": "If asked what last-hour orders have in common",
+     "ipucu_kelimeler": [
+      "in common",
+      "product group"
+     ]
+    }
+   ],
+   "kok_neden": "Orders get stuck in wave planning: picking is released in hourly waves, an order arriving at 16:00 waits for the 17:00 wave and misses the last truck; nearly half the orders arrive in the last two hours, but the plan assumes an even flow.",
+   "kok_neden_kelimeler": [
+    "wave",
+    "hourly",
+    "even",
+    "last two hours",
+    "plan"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "Payment approval: orders wait in the system",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Orders not paid on delivery first go through finance approval; approval for orders after 16:00 is left until the next morning.",
+     "acilma_kosulu": "If asked about the flow of a last-hour order",
+     "ipucu_kelimeler": [
+      "on the truck",
+      "finance approval",
+      "next morning"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Most orders missed in the last hour are corporate customers' orders on payment terms; they wait for a credit limit check.",
+     "acilma_kosulu": "If asked what last-hour orders have in common",
+     "ipucu_kelimeler": [
+      "in common",
+      "credit limit",
+      "payment terms"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The last truck leaves at 18:00; the problem isn't in the warehouse, the order never reaches the warehouse.",
+     "acilma_kosulu": "If asked when the last truck leaves",
+     "ipucu_kelimeler": [
+      "last truck",
+      "18:00",
+      "never reaches"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Orders arrive evenly throughout the day.",
+     "acilma_kosulu": "If asked how orders are spread across the day",
+     "ipucu_kelimeler": [
+      "across the day",
+      "evenly"
+     ]
+    }
+   ],
+   "kok_neden": "The orders never reach the warehouse: corporate orders on payment terms wait for finance's credit limit approval, and approvals after 16:00 are left until the next morning; the warehouse and truck times would actually make it.",
+   "kok_neden_kelimeler": [
+    "finance",
+    "approval",
+    "credit limit",
+    "never reach",
+    "payment terms"
+   ]
+  }
+ ]
+}

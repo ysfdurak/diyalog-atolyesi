@@ -1,0 +1,181 @@
+{
+ "tavir": "Tired and a bit sarcastic; says \"we fix it but it comes back\". Shuts down at questions that blame his team, explains to someone who asks how the work runs.",
+ "yaniltici_ipuclari": [
+  "Users handle the devices carelessly.",
+  "The equipment is old now."
+ ],
+ "ideal_sorular": [
+  "When a call comes in, what happens until it's closed?",
+  "What do the repeat calls have in common?",
+  "Where is it written how a problem was solved?",
+  "At what times, and from whom, do these calls come most?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Temporary fixes are rewarded: a 30-minute closing target",
+   "gizli_bilgiler": [
+    {
+     "id": "yeniden-baslat",
+     "bilgi": "Most calls are closed within 30 minutes by restarting the device; no permanent fix is sought.",
+     "acilma_kosulu": "If asked how a call progresses until it's closed",
+     "ipucu_kelimeler": [
+      "closed",
+      "what happens",
+      "call comes in"
+     ]
+    },
+    {
+     "id": "tekrar-yeni",
+     "bilgi": "A repeat call from the same device is opened as a new call; the system doesn't link the two.",
+     "acilma_kosulu": "If asked what repeat calls have in common or how they're recorded",
+     "ipucu_kelimeler": [
+      "in common",
+      "repeat",
+      "same"
+     ]
+    },
+    {
+     "id": "hedef",
+     "bilgi": "The team's target is to close calls within 30 minutes; looking for the root cause exceeds that time and lowers performance.",
+     "acilma_kosulu": "If asked where fixes are written or how the team is measured",
+     "ipucu_kelimeler": [
+      "written",
+      "target",
+      "measur",
+      "performance"
+     ]
+    },
+    {
+     "id": "vardiya-basi",
+     "bilgi": "Calls come most at the start of shifts.",
+     "acilma_kosulu": "If asked at what times and from whom calls come",
+     "ipucu_kelimeler": [
+      "what times",
+      "from whom",
+      "time"
+     ]
+    }
+   ],
+   "kok_neden": "The same problems come back because calls are closed with temporary fixes: the team is measured on a 30-minute closing target, root causes aren't sought, and since a repeat call counts as a new one, the repetition isn't visible.",
+   "kok_neden_kelimeler": [
+    "temporary",
+    "target",
+    "root cause",
+    "repeat",
+    "30 minutes"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Knowledge sits with one person: only Nihat knows the fix",
+   "gizli_bilgiler": [
+    {
+     "id": "yazilmiyor",
+     "bilgi": "Only Nihat knows the permanent fix for label printer and terminal problems; fixes aren't written down anywhere.",
+     "acilma_kosulu": "If asked where fixes are written or how they're shared",
+     "ipucu_kelimeler": [
+      "written",
+      "how a problem was solved",
+      "record"
+     ]
+    },
+    {
+     "id": "gece",
+     "bilgi": "Most repeat calls are opened on the night shift, when Nihat doesn't work; the other technicians get round the problem temporarily.",
+     "acilma_kosulu": "If asked at what times and from whom calls come",
+     "ipucu_kelimeler": [
+      "what times",
+      "from whom",
+      "night"
+     ]
+    },
+    {
+     "id": "diger",
+     "bilgi": "Half the calls are categorised as \"other\", so which problem keeps repeating doesn't show up in the lists.",
+     "acilma_kosulu": "If asked what repeat calls have in common or their categories",
+     "ipucu_kelimeler": [
+      "in common",
+      "repeat",
+      "categor"
+     ]
+    },
+    {
+     "id": "istege-bagli",
+     "bilgi": "Writing the fix on the call form is an optional field.",
+     "acilma_kosulu": "If asked how a call progresses until it's closed or about the call form",
+     "ipucu_kelimeler": [
+      "closed",
+      "what happens",
+      "form"
+     ]
+    }
+   ],
+   "kok_neden": "The knowledge of the fix sits with one person: only Nihat knows the permanent fix and it isn't written anywhere; when he's not there, others apply temporary fixes, and since calls go into the \"other\" category, the repetition isn't visible.",
+   "kok_neden_kelimeler": [
+    "one person",
+    "not written",
+    "knowledge",
+    "nihat",
+    "categor"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "The source is the environment: aisles with no signal and a cheap label roll",
+   "gizli_bilgiler": [
+    {
+     "id": "wifi",
+     "bilgi": "Most terminal freeze calls come from two aisles behind the newly installed high racks; there's no wireless signal there.",
+     "acilma_kosulu": "If asked what repeat calls have in common or where they come from",
+     "ipucu_kelimeler": [
+      "in common",
+      "repeat",
+      "where",
+      "which zone"
+     ]
+    },
+    {
+     "id": "yetki-yok",
+     "bilgi": "The support team has no authority over the network infrastructure or purchasing; they can only fix problems at device level, and there's no way to pass the root cause to the relevant department.",
+     "acilma_kosulu": "If asked how a call progresses until it's closed or where fixes are passed on",
+     "ipucu_kelimeler": [
+      "closed",
+      "what happens",
+      "written",
+      "pass"
+     ]
+    },
+    {
+     "id": "rulo",
+     "bilgi": "The \"label won't print\" calls started when purchasing switched to a cheaper label roll three months ago; the roll jams in the printer.",
+     "acilma_kosulu": "If asked from whom and since when calls come, or about label problems",
+     "ipucu_kelimeler": [
+      "from whom",
+      "since when",
+      "roll",
+      "label"
+     ]
+    },
+    {
+     "id": "cihaz-saglam",
+     "bilgi": "The devices are actually sound; no problems appear when they're tested in the workshop.",
+     "acilma_kosulu": "If asked about the state of the devices or tests",
+     "ipucu_kelimeler": [
+      "device",
+      "old",
+      "test"
+     ]
+    }
+   ],
+   "kok_neden": "The source of the problem isn't the devices but the environment: there's no wireless signal behind the new racks, the cheap label roll jams in the printer, and the support team has no way to pass these root causes to the relevant department.",
+   "kok_neden_kelimeler": [
+    "wireless",
+    "network",
+    "roll",
+    "root cause",
+    "purchasing"
+   ]
+  }
+ ]
+}

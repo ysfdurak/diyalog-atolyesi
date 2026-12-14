@@ -1,0 +1,173 @@
+{
+ "tavir": "Overwhelmed but solution-focused; says \"orders always drop in at the last minute\". Speaks concretely to someone who asks about the flow.",
+ "yaniltici_ipuclari": [
+  "Customers come too early.",
+  "The store team doesn't care about online orders."
+ ],
+ "ideal_sorular": [
+  "After an online order drops into the store, how is it prepared?",
+  "When and how is the customer told the order is ready?",
+  "What do the orders that aren't ready have in common?",
+  "What happens at the collection point when the customer arrives?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "Preparation is nobody's job: a person is pulled from the sales team",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "To prepare the order, a sales assistant is pulled from the shop floor; at busy times nobody can be spared and orders wait.",
+     "acilma_kosulu": "If asked how the order is prepared",
+     "ipucu_kelimeler": [
+      "drops into the store",
+      "sales assistant",
+      "busy times"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Most orders that aren't ready are placed in the afternoon and at weekends, the store's busiest hours.",
+     "acilma_kosulu": "If asked what orders that aren't ready have in common",
+     "ipucu_kelimeler": [
+      "aren't ready",
+      "busiest",
+      "weekend"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The system automatically sends the customer a \"ready\" notification an hour after the order drops into the store.",
+     "acilma_kosulu": "If asked about the ready notification",
+     "ipucu_kelimeler": [
+      "order is ready",
+      "an hour after",
+      "automatically"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "At the collection point the customer shows ID.",
+     "acilma_kosulu": "If asked about the moment of handover",
+     "ipucu_kelimeler": [
+      "customer arrives",
+      "id"
+     ]
+    }
+   ],
+   "kok_neden": "The service stalls because preparation is nobody's job: someone is pulled from the shop floor to prepare orders, nobody can be spared at busy times, and since the system sends an automatic \"ready\" message after an hour, customers arrive for orders that haven't been prepared.",
+   "kok_neden_kelimeler": [
+    "preparation",
+    "person",
+    "busy",
+    "automatic",
+    "ready notification"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "Stock doesn't match: in the system, not on the shelf",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Most orders that aren't ready are for products the site shows as in stock at the store but aren't on the shelf; store stock is transferred to the site once a day.",
+     "acilma_kosulu": "If asked what orders that aren't ready have in common",
+     "ipucu_kelimeler": [
+      "aren't ready",
+      "once a day",
+      "in stock"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "When the person preparing it can't find the product on the shelf, they look in the stockroom, and if they can't find it they leave the order incomplete.",
+     "acilma_kosulu": "If asked how the order is prepared",
+     "ipucu_kelimeler": [
+      "drops into the store",
+      "incomplete",
+      "stockroom"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The missing product is discovered when the customer arrives; there's no rule on what to do (cancel, swap, deliver), and the manager is called every time.",
+     "acilma_kosulu": "If asked about the moment of handover",
+     "ipucu_kelimeler": [
+      "customer arrives",
+      "missing product",
+      "manager is called"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The ready notification goes to the customer when the order is complete.",
+     "acilma_kosulu": "If asked about the ready notification",
+     "ipucu_kelimeler": [
+      "order is ready",
+      "complete"
+     ]
+    }
+   ],
+   "kok_neden": "The service stalls because site and store stock don't match: store stock is transferred to the site once a day, the site sells products that aren't on the shelf, and when the customer arrives there's no rule for missing items, so the manager is called every time.",
+   "kok_neden_kelimeler": [
+    "stock",
+    "once a day",
+    "missing",
+    "rule",
+    "match"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "The collection point is in the wrong place: the customer waits, nobody sees them",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The collection point is at the very back of the store, next to the stockroom door; usually nobody's there and the customer walks round the store looking for someone.",
+     "acilma_kosulu": "If asked about the moment of handover",
+     "ipucu_kelimeler": [
+      "customer arrives",
+      "very back",
+      "nobody's there"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Notifications go out at the right time; orders are usually ready.",
+     "acilma_kosulu": "If asked about the ready notification",
+     "ipucu_kelimeler": [
+      "order is ready",
+      "right time"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "Most waiting complaints are about orders that are ready; the product is in the cabinet but there's nobody to hand it over.",
+     "acilma_kosulu": "If asked what orders that aren't ready have in common",
+     "ipucu_kelimeler": [
+      "aren't ready",
+      "cabinet",
+      "hand it over"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "Orders are prepared in two rounds, morning and afternoon.",
+     "acilma_kosulu": "If asked how the order is prepared",
+     "ipucu_kelimeler": [
+      "drops into the store",
+      "two rounds"
+     ]
+    }
+   ],
+   "kok_neden": "The service stalls because the handover wasn't designed: orders are usually ready but the collection point is at the very back of the store with nobody there; the customer walks round the store looking for someone and waits.",
+   "kok_neden_kelimeler": [
+    "collection point",
+    "nobody",
+    "wait",
+    "location",
+    "back"
+   ]
+  }
+ ]
+}

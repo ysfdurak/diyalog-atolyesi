@@ -1,0 +1,173 @@
+{
+ "tavir": "Technical and cautious; says \"the layout makes sense\". Speaks openly to someone who asks with data.",
+ "yaniltici_ipuclari": [
+  "Pickers don't follow the route.",
+  "The warehouse is very big."
+ ],
+ "ideal_sorular": [
+  "How are products' shelf locations decided?",
+  "What changed in the order profile over the last year?",
+  "How is the route a picker follows formed?",
+  "Which products are in the most-walked aisles?"
+ ],
+ "varyantlar": [
+  {
+   "id": "v1",
+   "not": "The layout is out of date: fast movers changed, locations didn't",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "Locations were set a year ago based on the sales velocity at the time; they haven't been updated since.",
+     "acilma_kosulu": "If asked how product locations are decided",
+     "ipucu_kelimeler": [
+      "shelf locations",
+      "sales velocity",
+      "updated"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "In the last year half of the top 100 best sellers changed; the new fast movers are in the back aisles of the warehouse.",
+     "acilma_kosulu": "If asked how the order profile changed",
+     "ipucu_kelimeler": [
+      "order profile",
+      "best seller",
+      "back aisle"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The most-walked aisles are the ones at the far end of the warehouse where the new products are.",
+     "acilma_kosulu": "If asked which products are in the most-walked aisles",
+     "ipucu_kelimeler": [
+      "most-walked",
+      "far end",
+      "new product"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The route is given by the system on the terminal.",
+     "acilma_kosulu": "If asked how the picking route is formed",
+     "ipucu_kelimeler": [
+      "route formed",
+      "terminal"
+     ]
+    }
+   ],
+   "kok_neden": "The walking comes from an outdated layout: locations were set by sales velocity a year ago and never updated, half the fast sellers changed, and the new fast movers ended up in the farthest aisles.",
+   "kok_neden_kelimeler": [
+    "layout",
+    "updat",
+    "sales velocity",
+    "far",
+    "fast mover"
+   ]
+  },
+  {
+   "id": "v2",
+   "not": "The order profile changed: single-line orders",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "E-commerce orders increased; 70% of orders now have one or two lines.",
+     "acilma_kosulu": "If asked how the order profile changed",
+     "ipucu_kelimeler": [
+      "order profile",
+      "one or two lines",
+      "e-commerce"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "Each order is picked separately; the picker walks the whole warehouse for a single line, and orders aren't batch-picked.",
+     "acilma_kosulu": "If asked how the picking route is formed",
+     "ipucu_kelimeler": [
+      "route formed",
+      "picked separately",
+      "batch"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The layout was built with product families side by side, for the multi-line structure of store orders.",
+     "acilma_kosulu": "If asked how product locations are decided",
+     "ipucu_kelimeler": [
+      "shelf locations",
+      "product famil",
+      "store order"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The most-walked aisles have mixed products.",
+     "acilma_kosulu": "If asked which products are in the most-walked aisles",
+     "ipucu_kelimeler": [
+      "most-walked",
+      "mixed"
+     ]
+    }
+   ],
+   "kok_neden": "The walking comes from the order profile: most orders now have one or two lines, each order is picked separately, and since the layout was built for multi-line store orders, the picker walks the whole warehouse for a single line.",
+   "kok_neden_kelimeler": [
+    "single line",
+    "picked separately",
+    "batch",
+    "order profile",
+    "store"
+   ]
+  },
+  {
+   "id": "v3",
+   "not": "The routing isn't used: terminal order isn't location order",
+   "gizli_bilgiler": [
+    {
+     "id": "b1",
+     "bilgi": "The terminal shows lines in order sequence, not location sequence; the picker goes back to the same aisle again and again.",
+     "acilma_kosulu": "If asked how the picking route is formed",
+     "ipucu_kelimeler": [
+      "route formed",
+      "order sequence",
+      "location sequence"
+     ]
+    },
+    {
+     "id": "b2",
+     "bilgi": "The layout is done correctly; fast movers are in the front aisles.",
+     "acilma_kosulu": "If asked how product locations are decided",
+     "ipucu_kelimeler": [
+      "shelf locations",
+      "front aisle"
+     ]
+    },
+    {
+     "id": "b3",
+     "bilgi": "The most-walked places are the main aisles; pickers go back and forth along the same aisle.",
+     "acilma_kosulu": "If asked which products are in the most-walked aisles",
+     "ipucu_kelimeler": [
+      "most-walked",
+      "back and forth",
+      "main aisle"
+     ]
+    },
+    {
+     "id": "b4",
+     "bilgi": "The order profile hasn't changed much in the last year.",
+     "acilma_kosulu": "If asked how the order profile changed",
+     "ipucu_kelimeler": [
+      "order profile",
+      "hasn't changed much"
+     ]
+    }
+   ],
+   "kok_neden": "The walking comes from the route: the layout is right, but the terminal shows lines in order sequence instead of location sequence, so pickers return to the same aisle again and again.",
+   "kok_neden_kelimeler": [
+    "route",
+    "location sequence",
+    "order sequence",
+    "terminal",
+    "again"
+   ]
+  }
+ ]
+}
