@@ -198,7 +198,9 @@ textarea:focus-visible { outline-offset: 0; border-radius: 10px; }
 h1[tabindex]:focus { outline: none; }
 .marka, .ust nav a { white-space: nowrap; }
 .liste .etiket { margin-left: 0.4rem; }
-@media (max-width: 420px) { .ust nav a:first-child { display: none; } }
+/* Telefonda üst çubuk taşmasın (390 px'de dil düğmesi ekran dışına taşıyordu, görsel fark izleme 10-13 Aralık 2026):
+   bağlantılar gizlenir; ysfdurak.com ve kaynak kod bağlantıları alt bilgide de var */
+@media (max-width: 420px) { .ust nav a { display: none; } .ust nav { gap: 0.5rem; } .ust-ic { gap: 0.5rem; } }
 
 /* Bu soruyu yeniden dene */
 .yeniden-dene { margin-top: 10px; }
