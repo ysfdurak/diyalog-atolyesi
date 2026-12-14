@@ -346,7 +346,10 @@ def tara(kok='.'):
     harici = list(ayar.get('harici_metin', []))
     for desen in ayar.get('harici_json', []):
         for yol in glob.glob(os.path.join(kok, desen)):
-            harici += [x.strip() for x in json_dizeleri(json.load(open(yol, encoding='utf-8'))) if arayuz_metni(x.strip(), ayar)]
+            # Alanlar açıkça verildiyse değerler arayüz verisidir: tahmine sokulmaz ("E-ticaret" tire yüzünden CSS sınıfı sanılıp
+            # denetimden kaçıyordu, Diyalog Aralık 2026). Alan verilmediyse her dize için arayuz_metni tahmini geçerli.
+            harici += [x.strip() for x in json_dizeleri(json.load(open(yol, encoding='utf-8')))
+                       if ((HARF.search(x) and len(x.strip()) >= 2) if alanlar else arayuz_metni(x.strip(), ayar))]
     for msg in harici:
         kullanilan.add(msg)
         if msg not in kat and not any(re.search(d, msg) for d in ayar['dokunma_desen']):
