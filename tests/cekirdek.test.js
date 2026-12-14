@@ -353,7 +353,7 @@ test('oturum: açık oturum sınırı ayarlanabilir; dolunca 503 yoğun, biten o
   assert.ok(servis.baslat({ senaryoId: 'depo-verim-dususu' }).oturumId, 'biten oturumun yeri açıldı');
 });
 
-// --- İngilizce (beta) --------------------------------------------------------------------
+// --- İngilizce ----------------------------------------------------------------------------
 const ingilizce = ingilizceOzetYukle(join(kok, 'senaryolar-en', 'ozet.json'));
 
 test('ingilizce: her senaryonun İngilizce özeti eksiksiz; fazlalık yok', () => {

@@ -1,4 +1,4 @@
-"""Diyalog İngilizce (beta) tarayıcı testi (sahte model, yapay zekâ çağrısı yok).
+"""Diyalog İngilizce tarayıcı testi (sahte model, yapay zekâ çağrısı yok).
 ?lang=en ile ana sayfa, bir oturum, rapor ve örnek rapor açılır; her ekranda i18nEksik() boş olmalı ve görünen
 metinde Türkçe kalmamalı (kullanıcı ve sunucu içeriği translate="no" ile ayrılır; sahte model senaryo bilgisini
 Türkçe döndürebildiği için o alanlar sayılmaz). Ekran görüntüleri: docs/ekranlar/*-en.png (--ekran ile).
@@ -101,7 +101,7 @@ try:
 
         pg.goto(URL + '?lang=tr'); pg.wait_for_timeout(1200)
         ok('Türkçeye dönüş: arayüz ve başlıklar Türkçe', pg.evaluate('window.DIL') == 'tr' and pg.get_by_role('button', name='Başla').count() > 0
-           and 'English (beta)' == pg.locator('#dil').inner_text())
+           and 'English' == pg.locator('#dil').inner_text())
         ok('sayfa hatası yok', not hatalar, hatalar[:3])
         b.close()
 finally:

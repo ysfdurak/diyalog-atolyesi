@@ -42,8 +42,8 @@ Gerçek modelle çalıştırmak için `.env.example` dosyasını `.env` olarak k
 
 ## Dil / Language
 
-Arayüzün İngilizcesi **beta** durumunda: sağ üstteki **English (beta)** düğmesi ya da adresin sonuna `?lang=en`.
-The English interface is in **beta**: use the **English (beta)** button at the top right, or add `?lang=en` to the address.
+Uygulama İngilizce de kullanılır: sağ üstteki **English** düğmesi ya da adresin sonuna `?lang=en`. Arayüz, 166 senaryonun tamamı ve rapor İngilizcedir.
+The app is available in English: use the **English** button at the top right, or add `?lang=en` to the address. The interface, all 166 scenarios and the report are in English.
 
 Nasıl çalışır:
 
