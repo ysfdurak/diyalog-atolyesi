@@ -45,6 +45,7 @@ window.I18N_EN = {
  "Deneme modu: yapay zekâ kapalı, karakter basit kurallarla cevap veriyor.": "Trial mode: AI is off; the character answers with simple rules.",
  "Deneme modu: yapay zekâ kapalı, sorun bu sunucudan dışarı gönderilmez. Konuşma kaydedilmez.": "Trial mode: AI is off; your question is not sent outside this server. The conversation is not stored.",
  "Depo ve lojistik": "Warehousing and logistics",
+ "E-ticaret": "E-commerce",
  "Derinleşme": "Follow-through",
  "Değerlendir": "Assess",
  "Değerlendirme için en az bir soru sormalısın.": "You need to ask at least one question before the assessment.",
