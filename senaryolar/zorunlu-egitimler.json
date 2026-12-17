@@ -6,7 +6,7 @@
   "zorluk": 1,
   "alan": "İK ve işe alım",
   "sure_dk": 6,
-  "acilis": "Depo çalışanlarının yıllık zorunlu eğitimlerini (iş güvenliği, yangın, forklift kuralları) tamamlama oranı %41. Denetimde bulgu çıktı. Eğitimleri planlayan eğitim uzmanıyla konuşuyorsun.",
+  "acilis": "Depo çalışanlarının zorunlu eğitimlerinde (iş güvenliği, yangın, forklift kuralları) bu dönemki tamamlama oranı %41. Denetimde bulgu çıktı. Eğitimleri planlayan eğitim uzmanıyla konuşuyorsun.",
   "rolun": "Depo müdürüsün. Amacın çalışanları zorlamak değil, eğitimlerin neden tamamlanmadığını anlamak.",
   "karakter": {
     "ad": "Mine",
@@ -80,7 +80,11 @@
         "bilgisayar",
         "çevrim içi",
         "ulaşam"
-      ]
+      ],
+      "mevzuat_notu": {
+        "metin": "Bu senaryodaki eğitim düzeni mevzuata aykırı: eğitimlerin tamamı çevrim içi veriliyor. Depolama işyerlerinin çoğu \"tehlikeli\" sınıftadır (kesin sınıf, işyerinin NACE koduna göre İşyeri Tehlike Sınıfları Tebliği'nden bakılır). Tehlikeli işyerinde İSG tekrar eğitimi 2 yılda bir verilir (çok tehlikelide yılda bir, az tehlikelide 3 yılda bir) ve en az 8 ders saati sürer; bir ders saati 45 dakika ders + 15 dakika aradır, yani en az 8 saatlik bir program. Eğitimin \"işe ve işyerine özgü riskler\" bölümü tehlikeli ve çok tehlikeli işyerinde yüz yüze verilmek zorundadır; yalnız genel, sağlık ve teknik konular çevrim içi verilebilir. Yani toplayıcılar eğitime ulaşabilse bile işyerine özgü riskler bölümü çevrim içi verildiği için eğitim yönetmeliğe uygun sayılmaz; erişim sorunu çözülürken bu bölüm vardiya içinde yüz yüze planlanmalı. Yangın ve forklift eğitimlerinin süresi ve sıklığı başka mevzuattan ve kurum kuralından gelir; bu not yalnız çalışanların İSG eğitimini kapsar.",
+        "kaynak": "Çalışanların İş Sağlığı ve Güvenliği Eğitimlerinin Usul ve Esasları Hakkında Yönetmelik (Resmî Gazete 02.04.2026, sayı 33212): m. 4 (ders saati), m. 12 (yüz yüze zorunluluğu), m. 14 (tekrar periyodu ve süresi). Uygulama: ÇSGB, Çalışanların İSG Eğitimleri Uygulama Rehberi (Nisan 2026)."
+      }
     },
     {
       "id": "v2",
@@ -136,7 +140,11 @@
         "mesai",
         "baştan",
         "ayrılmadı"
-      ]
+      ],
+      "mevzuat_notu": {
+        "metin": "Bu senaryodaki eğitim düzeni üç yönden mevzuata aykırı. (1) Eğitim süresi çalışma süresinden sayılır ve maliyeti çalışana yansıtılamaz; molada ya da evde yapılmasını beklemek bu kurala aykırıdır. (2) Toplam dört saatlik içerik tekrar eğitiminin alt sınırının altında kalıyor. (3) Eğitim tamamen çevrim içi. Depolama işyerlerinin çoğu \"tehlikeli\" sınıftadır (kesin sınıf, işyerinin NACE koduna göre İşyeri Tehlike Sınıfları Tebliği'nden bakılır). Tehlikeli işyerinde İSG tekrar eğitimi 2 yılda bir verilir (çok tehlikelide yılda bir, az tehlikelide 3 yılda bir) ve en az 8 ders saati sürer; bir ders saati 45 dakika ders + 15 dakika aradır, yani en az 8 saatlik bir program. Eğitimin \"işe ve işyerine özgü riskler\" bölümü tehlikeli ve çok tehlikeli işyerinde yüz yüze verilmek zorundadır; yalnız genel, sağlık ve teknik konular çevrim içi verilebilir. Yani doğru çözüm yalnız \"dört saate vardiyada yer açmak\" değil: mesaiden sayılan, en az 8 ders saatlik ve işyerine özgü riskler bölümü yüz yüze olan bir plan. Yangın ve forklift eğitimlerinin süresi ve sıklığı başka mevzuattan ve kurum kuralından gelir; bu not yalnız çalışanların İSG eğitimini kapsar.",
+        "kaynak": "Çalışanların İş Sağlığı ve Güvenliği Eğitimlerinin Usul ve Esasları Hakkında Yönetmelik (Resmî Gazete 02.04.2026, sayı 33212): m. 4 (ders saati), m. 5–6 (eğitim maliyeti ve süresi), m. 12 (yüz yüze zorunluluğu), m. 14 (tekrar periyodu ve süresi); 6331 sayılı İş Sağlığı ve Güvenliği Kanunu md. 17. Uygulama: ÇSGB, Çalışanların İSG Eğitimleri Uygulama Rehberi (Nisan 2026)."
+      }
     },
     {
       "id": "v3",
@@ -193,7 +201,11 @@
         "liste",
         "denetim",
         "amir"
-      ]
+      ],
+      "mevzuat_notu": {
+        "metin": "Şirketin eğitimi her yıl yenilemesi mevzuata aykırı değil: yasal alt sınırdan daha sık. Ama eğitimin vardiya içinde açılan kısa çevrim içi modüllerle verilmesi iki yönden eksik. Depolama işyerlerinin çoğu \"tehlikeli\" sınıftadır (kesin sınıf, işyerinin NACE koduna göre İşyeri Tehlike Sınıfları Tebliği'nden bakılır). Tehlikeli işyerinde İSG tekrar eğitimi 2 yılda bir verilir (çok tehlikelide yılda bir, az tehlikelide 3 yılda bir) ve en az 8 ders saati sürer; bir ders saati 45 dakika ders + 15 dakika aradır, yani en az 8 saatlik bir program. Eğitimin \"işe ve işyerine özgü riskler\" bölümü tehlikeli ve çok tehlikeli işyerinde yüz yüze verilmek zorundadır; yalnız genel, sağlık ve teknik konular çevrim içi verilebilir. Yani takip sorunu çözülse bile modüllerin toplamı en az 8 ders saatini tutmalı ve işyerine özgü riskler bölümü yüz yüze verilmeli. Yangın ve forklift eğitimlerinin süresi ve sıklığı başka mevzuattan ve kurum kuralından gelir; bu not yalnız çalışanların İSG eğitimini kapsar.",
+        "kaynak": "Çalışanların İş Sağlığı ve Güvenliği Eğitimlerinin Usul ve Esasları Hakkında Yönetmelik (Resmî Gazete 02.04.2026, sayı 33212): m. 4 (ders saati), m. 12 (yüz yüze zorunluluğu), m. 14 (tekrar periyodu ve süresi). Uygulama: ÇSGB, Çalışanların İSG Eğitimleri Uygulama Rehberi (Nisan 2026)."
+      }
     }
   ]
 }

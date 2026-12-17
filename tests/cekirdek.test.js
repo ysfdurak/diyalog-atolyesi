@@ -536,3 +536,109 @@ test('Ö-026 çalışana yaklaşım: yalnız Ekip yönetimi, üç davranış sor
   await servis.soruSor({ oturumId: d.oturumId, soru: 'Ne değişti?' });
   assert.equal((await servis.degerlendir({ oturumId: d.oturumId, tahmin: 'x' })).yaklasim, null);
 });
+
+// --- Mevzuat notu (zorunlu-egitimler, İSG eğitim yönetmeliği RG 02.04.2026 sayı 33212) -----------------------
+// Kullanıcı kararı (17 Aralık 2026): senaryodaki yanlış pratik (karakterin anlattığı, şirketin uyguladığı) kalır,
+// ama raporda mevzuata aykırı olduğu doğru kuralla ve kaynağıyla yazılır; anlatıcının kural gibi sunduğu cümle düzeltilir.
+// Kurallar (m. 4, 12, 14): tehlikeli sınıfta tekrar eğitimi 2 yılda bir, en az 8 ders saati (1 ders saati = 45 dk
+// ders + 15 dk ara), işe ve işyerine özgü riskler bölümü yüz yüze. v2'de ayrıca m. 5–6 / 6331 md. 17 (süre mesaiden sayılır).
+const zorunlu = senaryolar.get('zorunlu-egitimler');
+
+test('mevzuat notu: anlatıcı "yıllık" demez; her varyantın raporunda doğru kural ve kaynak var (TR)', () => {
+  assert.ok(!/yıllık/i.test(zorunlu.acilis), `açılış metni kural gibi "yıllık" diyor: ${zorunlu.acilis}`);
+  for (const v of zorunlu.varyantlar) {
+    const n = v.mevzuat_notu;
+    assert.ok(n, `${v.id}: mevzuat notu yok`);
+    for (const k of ['2 yılda bir', 'en az 8 ders saati', '45 dakika ders + 15 dakika ara', 'yüz yüze', 'tehlikeli']) assert.ok(n.metin.includes(k), `${v.id}: "${k}" yok`);
+    for (const k of ['Eğitimlerinin Usul ve Esasları', '33212', '02.04.2026', 'm. 4', 'm. 12', 'm. 14']) assert.ok(n.kaynak.includes(k), `${v.id} kaynak: "${k}" yok`);
+  }
+  const v2 = zorunlu.varyantlar.find((v) => v.id === 'v2').mevzuat_notu;
+  assert.ok(v2.metin.includes('çalışma süresinden sayılır') && v2.metin.includes('dört saat'), 'v2: mesai ve 4 saat aykırılığı');
+  assert.ok(v2.kaynak.includes('m. 5–6') && v2.kaynak.includes('6331'), 'v2: m. 5–6 ve 6331 md. 17');
+  // Karakterin anlattığı yanlış pratik (dramatik gerilim) yerinde durur
+  assert.ok(zorunlu.varyantlar.find((v) => v.id === 'v2').gizli_bilgiler.some((b) => b.bilgi.includes('dört saat')));
+});
+
+test('mevzuat notu: İngilizcesi de var ve Türkçe değil; özet "annual" demez', () => {
+  const en = ingilizceTam.get('zorunlu-egitimler');
+  assert.ok(!/annual/i.test(ingilizce['zorunlu-egitimler'].acilis));
+  for (const v of en.varyantlar) {
+    const n = v.mevzuat_notu;
+    for (const k of ['every 2 years', 'at least 8 lesson hours', '45 minutes of teaching + a 15-minute break', 'face to face']) assert.ok(n.metin.includes(k), `${v.id}: "${k}" yok`);
+    assert.ok(n.kaynak.includes('No. 33212') && n.kaynak.includes('Art. 12') && n.kaynak.includes('Art. 14'), v.id);
+    assert.ok(!turkceGibi(n.metin) && !turkceGibi(n.kaynak), `${v.id}: Türkçe görünüyor`);
+  }
+});
+
+test('mevzuat notu: doğrulama kaynaksız notu reddeder; İngilizcesi eksikse yükleyici durur', () => {
+  const { varyantlar, ...temel } = zorunlu;
+  const v = varyantlar[0];
+  assert.deepEqual(senaryoDogrula(zorunlu), []);
+  assert.match(senaryoDogrula({ ...temel, varyantlar: [{ ...v, mevzuat_notu: { metin: 'kural' } }] }).join(' '), /"mevzuat_notu".*kaynak/);
+  assert.match(senaryoDogrula({ ...temel, varyantlar: [{ ...v, mevzuat_notu: 'düz metin' }] }).join(' '), /"mevzuat_notu"/);
+  assert.match(senaryoDogrula({ ...temel, varyantlar: [{ ...v, mevzuat_notu: null }] }).join(' '), /"mevzuat_notu"/);
+  assert.deepEqual(senaryoDogrula({ ...temel, varyantlar: [notsuz(zorunlu).varyantlar[0]] }), [], 'not isteğe bağlı');
+  const klasor = mkdtempSync(join(tmpdir(), 'dy-mevzuat-'));
+  const dogru = JSON.parse(readFileSync(join(kok, 'senaryolar-en', 'zorunlu-egitimler.json'), 'utf8'));
+  delete dogru.varyantlar[1].mevzuat_notu;
+  writeFileSync(join(klasor, 'zorunlu-egitimler.json'), JSON.stringify(dogru));
+  assert.throws(() => ingilizceSenaryolariYukle(klasor, senaryolar, ingilizce), /v2\.mevzuat_notu" yok/);
+});
+
+// Oturum: sahte modelle v2'yi sonuna kadar oyna, aynı sorularla notsuz kopyasını da oyna; puan birebir aynı olmalı.
+async function zorunluOyna(kaynak, dil = 'tr') {
+  const tumu = new Map(senaryolar);
+  tumu.set('zorunlu-egitimler', kaynak);
+  const tamEn = new Map(ingilizceTam);
+  if (dil === 'en') tamEn.set('zorunlu-egitimler', kaynak);
+  const servis = oturumServisi({ varyantSec: (a) => (a.includes('v2') ? 'v2' : a[0]), senaryolar: tumu, ingilizce, ingilizceTam: tamEn, model: sahteModel(), limit: serbest });
+  const { oturumId } = servis.baslat({ senaryoId: 'zorunlu-egitimler', dil });
+  const sorular = dil === 'en'
+    ? ['How is training time planned against working hours?', 'What do those who complete it do differently?', 'Where and how is the training delivered?', 'How do employees find out about it?']
+    : ['Eğitim süresi çalışma saatinden mi düşülüyor, nasıl planlanıyor?', 'Eğitimi tamamlayanlarla tamamlamayanlar arasında ne fark var?', 'Eğitimler nerede, nasıl veriliyor?', 'Çalışanlar eğitimden nasıl haberdar oluyor?'];
+  for (const soru of sorular) await servis.soruSor({ oturumId, soru });
+  return servis.degerlendir({ oturumId, tahmin: dil === 'en' ? 'No time was set aside in the shift; it starts over.' : 'Zaman ayrılmadı: vardiyada yeri yok, yarıda kalınca baştan başlıyor.' });
+}
+const notsuz = (s) => ({ ...s, varyantlar: s.varyantlar.map(({ mevzuat_notu, ...v }) => v) });
+
+test('mevzuat notu: rapora girer, puanı değiştirmez (aynı oturum notlu ve notsuz, TR ve EN)', async () => {
+  for (const dil of ['tr', 'en']) {
+    const kaynak = dil === 'en' ? ingilizceTam.get('zorunlu-egitimler') : zorunlu;
+    const notlu = await zorunluOyna(kaynak, dil);
+    const sade = await zorunluOyna(notsuz(kaynak), dil);
+    assert.equal(notlu.senaryo.varyant, 'v2');
+    assert.deepEqual(notlu.mevzuatNotu, kaynak.varyantlar[1].mevzuat_notu, `${dil}: rapor notu taşır`);
+    assert.equal(sade.mevzuatNotu, null);
+    assert.equal(notlu.kritikAcilan ?? notlu.acilanlar.length, sade.kritikAcilan ?? sade.acilanlar.length);
+    assert.equal(notlu.toplam, sade.toplam, `${dil}: toplam puan değişmemeli`);
+    assert.deepEqual(notlu.boyutlar.map((b) => b.puan), sade.boyutlar.map((b) => b.puan), `${dil}: boyut puanları değişmemeli`);
+    assert.ok(notlu.toplam >= 80, `${dil}: iyi oynanan oturum yüksek puan alır (${notlu.toplam})`);
+  }
+});
+
+test('mevzuat notu: karakter istemine, değerlendiriciye ve API isteğine gitmez; sürüm özeti aynı', async () => {
+  for (const kaynak of [zorunlu, ingilizceTam.get('zorunlu-egitimler')]) {
+    for (const v of kaynak.varyantlar) {
+      const s = varyantCozumle(kaynak, v.id);
+      const dil = kaynak.icerik_dili === 'en' ? 'en' : 'tr';
+      const metinler = [karakterIstemi(s, [], dil), degerlendirmeMesaji({ senaryo: s, gecmis: [{ soru: 'S', cevap: 'C' }], acilanlar: [], tahmin: 't', dil })];
+      for (const m of metinler) {
+        assert.ok(!m.includes(v.mevzuat_notu.metin.slice(0, 40)) && !m.includes('33212'), `${dil}/${v.id}: not isteme sızdı`);
+      }
+    }
+  }
+  const govdeler = [];
+  const sahteFetch = async (url, o) => {
+    govdeler.push(o.body);
+    const name = JSON.parse(o.body).tool_choice.name;
+    return { ok: true, status: 200, json: async () => ({ usage: { input_tokens: 1, output_tokens: 1 }, content: [{ type: 'tool_use', name, input: { cevap: 'Tamam.', acilan_bilgiler: [], sorular: [], derinlesme: { puan: 3, yorum: '', dayanak_sorular: [] }, sonuc: { puan: 3, yorum: '', dayanak: '' }, ozet: '' } }] }) };
+  };
+  const model = anthropicModel({ apiKey: 'k', karakterModeli: 'a', degerlendiriciModeli: 'b', fetch: sahteFetch });
+  const s = varyantCozumle(zorunlu, 'v2');
+  await model.karakter({ senaryo: s, gecmis: [], soru: 'Eğitimler nerede veriliyor?', acilanlar: [] });
+  await model.degerlendir({ senaryo: s, gecmis: [{ soru: 'S', cevap: 'C' }], acilanlar: [], tahmin: 't' });
+  assert.equal(govdeler.length, 2);
+  for (const g of govdeler) assert.ok(!g.includes('33212') && !g.includes('mevzuat_notu'), 'API isteğinde mevzuat notu var');
+  const surum = JSON.parse(readFileSync(join(kok, 'degerlendirme', 'surum.json'), 'utf8'));
+  assert.equal(ICERIK_OZETI, surum.ozet, 'değerlendirme sürümü (GH-035) değişmedi');
+});

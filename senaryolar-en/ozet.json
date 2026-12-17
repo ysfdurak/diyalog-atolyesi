@@ -1156,7 +1156,7 @@
  },
  "zorunlu-egitimler": {
   "baslik": "Why is the completion rate for mandatory training low?",
-  "acilis": "The completion rate for warehouse employees' annual mandatory training (occupational safety, fire, forklift rules) is 41%. It was flagged in an audit. You are talking to the training specialist who plans the training.",
+  "acilis": "The completion rate for warehouse employees' mandatory training (occupational safety, fire, forklift rules) this period is 41%. It was flagged in an audit. You are talking to the training specialist who plans the training.",
   "rolun": "You are the warehouse manager. Your goal is not to force employees but to understand why the training isn't completed.",
   "karakter_rol": "Training specialist",
   "ilk_soz": "All the training is in the system and I announced it to everyone by email. Very few click."

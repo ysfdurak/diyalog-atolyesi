@@ -14,7 +14,7 @@ Ticari olmayan bir portföy projesidir. Arayüz Türkçedir.
 ## Genel bir sohbet botundan farkı
 
 - **Bilgi kazanılır.** Karakterin gizli bilgileri vardır ve her birinin bir açılma koşulu vardır. Evet/hayır sorusu kısa cevap alır, suçlayan soru savunma alır.
-- **Her oturum aynı rubrikle puanlanır.** Beş boyut: açık uçlu soru, derinleşme, varsayımsız soru, bilgi keşfi, sonuç. Üçü kodla hesaplanır, ikisini model yazılı ölçütlere göre puanlar. Ekip yönetimi senaryolarında rapora ayrıca puana girmeyen bir "Çalışana yaklaşım" notu eklenir: gerekçe verdin mi, soru sormaya davet ettin mi, seçenek sundun mu.
+- **Her oturum aynı rubrikle puanlanır.** Beş boyut: açık uçlu soru, derinleşme, varsayımsız soru, bilgi keşfi, sonuç. Üçü kodla hesaplanır, ikisini model yazılı ölçütlere göre puanlar. Ekip yönetimi senaryolarında rapora ayrıca puana girmeyen bir "Çalışana yaklaşım" notu eklenir: gerekçe verdin mi, soru sormaya davet ettin mi, seçenek sundun mu. Senaryodaki uygulama mevzuata aykırıysa rapor bunu doğru kural ve kaynağıyla bir "Mevzuat notu"nda yazar (puana girmez).
 - **Ezber işe yaramaz.** Senaryoların farklı kök nedenleri (varyantları) var; tekrar oynayınca oynamadığın biri gelir. Öğrenilen şey cevap değil, soru kalıbı olur.
 - **Gelişim görünür.** Her varyantın ilk denemesi grafiğe girer; tekrar oynanan senaryo skoru şişirmez.
 

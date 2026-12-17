@@ -9,7 +9,13 @@ const metin = (v) => typeof v === 'string' && v.trim().length > 0;
 // Varyant: aynı durum (açılış, karakter, rol) ama farklı kök neden. Oturum başlarken biri seçilir;
 // böylece rapor bir senaryoyu "yakmaz", tekrar oynayan kişi cevabı değil soru kalıbını kullanır.
 // Varyanta özel alanlar: gizli_bilgiler, kok_neden, kok_neden_kelimeler.
-// Ortak ya da varyanta özel olabilenler: yaniltici_ipuclari, ideal_sorular (varyanttaki önceliklidir).
+// Ortak ya da varyanta özel olabilenler: yaniltici_ipuclari, ideal_sorular, mevzuat_notu (varyanttaki önceliklidir).
+//
+// mevzuat_notu (isteğe bağlı): { metin, kaynak }. Senaryoda bir karakterin anlattığı ya da şirketin uyguladığı
+// pratik mevzuata aykırıysa, dramatik gerilim korunur ama aykırılık raporda doğru kuralla ve kaynağıyla yazılır.
+// Not yalnız rapora gider: karakter istemine ve değerlendiriciye gönderilmez, yani puanı etkilemez
+// (oyuncudan mevzuat bilgisi beklenmez; ölçülen şey soru sorma becerisi). İlk kullanım: zorunlu-egitimler
+// (Çalışanların İSG Eğitimlerinin Usul ve Esasları Hakkında Yönetmelik, RG 02.04.2026, sayı 33212).
 // "varyantlar" olmayan eski biçimdeki dosyalar tek varyantlı ("v1") sayılır.
 const VARYANT_ALANLARI = ['gizli_bilgiler', 'kok_neden', 'kok_neden_kelimeler'];
 
@@ -21,6 +27,7 @@ function varyantIcerigi(s, v) {
     kok_neden_kelimeler: v.kok_neden_kelimeler || [],
     yaniltici_ipuclari: v.yaniltici_ipuclari ?? s.yaniltici_ipuclari,
     ideal_sorular: v.ideal_sorular ?? s.ideal_sorular,
+    mevzuat_notu: 'mevzuat_notu' in v ? v.mevzuat_notu : s.mevzuat_notu, // null da doğrulamaya gider
   };
 }
 
@@ -38,6 +45,9 @@ function icerikDogrula(x, onEk) {
   }
   if (!Array.isArray(x.ideal_sorular) || !x.ideal_sorular.length) h.push(`${onEk}"ideal_sorular" en az bir soru içermeli.`);
   if (!Array.isArray(x.yaniltici_ipuclari)) h.push(`${onEk}"yaniltici_ipuclari" bir liste olmalı.`);
+  if (x.mevzuat_notu !== undefined && (!x.mevzuat_notu || typeof x.mevzuat_notu !== 'object' || !metin(x.mevzuat_notu.metin) || !metin(x.mevzuat_notu.kaynak))) {
+    h.push(`${onEk}"mevzuat_notu" bir nesne olmalı ve hem "metin" hem "kaynak" dolu olmalı (kural kaynaksız yazılmaz).`);
+  }
   return h;
 }
 
@@ -168,6 +178,11 @@ export function ingilizceSenaryolariYukle(klasor, senaryolar, ozet = {}) {
         return { ...b, bilgi: eb.bilgi, acilma_kosulu: eb.acilma_kosulu, ipucu_kelimeler: eb.ipucu_kelimeler || [] };
       });
       const yeni = { ...v, not: ev.not ?? v.not, gizli_bilgiler: bilgiler, kok_neden: ev.kok_neden, kok_neden_kelimeler: ev.kok_neden_kelimeler || [] };
+      // Mevzuat notu: Türkçesinde varsa İngilizcesi de olmalı (İngilizce raporda Türkçe not kalmasın).
+      if (v.mevzuat_notu !== undefined) {
+        if (ev.mevzuat_notu === undefined) h.push(`"${v.id}.mevzuat_notu" yok.`);
+        else yeni.mevzuat_notu = ev.mevzuat_notu;
+      }
       for (const alan of ['yaniltici_ipuclari', 'ideal_sorular']) {
         if (v[alan] !== undefined) {
           if (!Array.isArray(ev[alan]) || ev[alan].length !== v[alan].length) h.push(`"${v.id}.${alan}" Türkçesiyle aynı sayıda değil.`);
@@ -179,12 +194,14 @@ export function ingilizceSenaryolariYukle(klasor, senaryolar, ozet = {}) {
     for (const alan of ['yaniltici_ipuclari', 'ideal_sorular']) {
       if (!Array.isArray(en[alan]) || en[alan].length !== tr[alan].length) h.push(`"${alan}" Türkçesiyle aynı sayıda değil.`);
     }
+    if (tr.mevzuat_notu !== undefined && en.mevzuat_notu === undefined) h.push('"mevzuat_notu" yok.');
     const birlesik = {
       ...tr,
       icerik_dili: 'en',
       baslik: o.baslik || tr.baslik, acilis: o.acilis || tr.acilis, rolun: o.rolun || tr.rolun,
       karakter: { ...tr.karakter, rol: o.karakter_rol || tr.karakter.rol, ilk_soz: o.ilk_soz || tr.karakter.ilk_soz, tavir: en.tavir },
       yaniltici_ipuclari: en.yaniltici_ipuclari, ideal_sorular: en.ideal_sorular, varyantlar,
+      ...(tr.mevzuat_notu !== undefined && { mevzuat_notu: en.mevzuat_notu }),
     };
     h.push(...senaryoDogrula(birlesik));
     if (h.length) hatalar.push(`${dosya}: ${h.join(' ')}`);

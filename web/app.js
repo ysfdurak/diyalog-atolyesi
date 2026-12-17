@@ -570,6 +570,12 @@ function raporEkrani(rapor, { ornek = false } = {}) {
         el('div', {}, el('h3', {}, __('Senin tahminin')), rapor.tahmin ? icerik('p', {}, rapor.tahmin) : el('p', {}, __('Tahmin yazmadın.'))),
         el('div', { class: 'dogru' }, el('h3', {}, __('Senaryonun kök nedeni')), icerik('p', {}, rapor.kokNeden)))),
 
+    // Senaryodaki pratik mevzuata aykırıysa doğru kural ve kaynağı (senaryo dosyasındaki mevzuat_notu). Puana girmez.
+    rapor.mevzuatNotu && el('section', { class: 'bolum mevzuat-notu' }, el('h2', {}, __('Mevzuat notu')),
+      el('p', { class: 'kucuk soluk' }, __('Senaryodaki uygulama mevzuata aykırı. Konuşmada bunu bilmen beklenmiyordu; puanına etkisi yok.')),
+      el('div', { class: 'kutu bilgi uyari' }, icerik('p', {}, rapor.mevzuatNotu.metin),
+        el('p', { class: 'kucuk' }, el('b', {}, __('Kaynak:') + ' '), icerik('span', {}, rapor.mevzuatNotu.kaynak)))),
+
     el('section', { class: 'bolum' }, el('h2', {}, __('Ortaya çıkardığın bilgiler')),
       rapor.acilanlar.length
         ? el('ul', { class: 'liste acilan' }, rapor.acilanlar.map((b) => el('li', {}, el('span', {}, icerik('span', {}, b.bilgi), b.onem === 'kritik' ? el('span', { class: 'etiket vurgu' }, __('Kritik')) : null))))
