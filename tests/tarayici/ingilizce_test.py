@@ -90,6 +90,24 @@ try:
         ok('yeniden dene İngilizce kalıpla açık uçlu buldu', 'Open' in pg.locator('.yeniden-sonuc .etiketler').nth(1).inner_text())
         denetle(pg, 'rapor')
 
+        # Regulation note (İSG training regulation, 2 April 2026, No. 33212): English report shows it in English.
+        pg.goto(URL + '?lang=en'); pg.wait_for_timeout(1500)
+        kart = pg.locator('article.kart', has_text='Why is the completion rate for mandatory training low?')
+        while not kart.is_visible() and pg.locator('#daha-fazla').is_visible():
+            pg.locator('#daha-fazla').click(); pg.wait_for_timeout(300)
+        kart.get_by_role('button', name='Start').click(); pg.wait_for_timeout(1500)
+        ok('zorunlu eğitimler açılışı "annual" demiyor', 'annual' not in pg.locator('main').inner_text().lower())
+        for soru in ['Where, when and how is the training delivered?', 'How do employees find out about the training?']:
+            pg.fill('#soru', soru); pg.locator('button[type=submit]').first.click(); pg.wait_for_timeout(1200)
+        pg.get_by_role('button', name="I'm done asking").click(); pg.wait_for_timeout(500)
+        pg.fill('#tahmin', 'Employees cannot reach the training.')
+        pg.locator('button[type=submit]').first.click(); pg.wait_for_timeout(2500)
+        m = pg.locator('section.mevzuat-notu')
+        mt = m.inner_text() if m.count() else ''
+        ok('İngilizce raporda mevzuat notu', m.count() == 1 and 'Regulation note' in mt and 'at least 8 lesson hours' in mt and 'No. 33212' in mt and 'Source:' in mt, mt[:200])
+        ok('mevzuat notu Türkçe değil', not TURKCE.search(re.sub(r'\b[A-ZÇĞİÖŞÜ][\wçğıöşüÇĞİÖŞÜ]*', '', mt)), TURKCE.findall(mt)[:5])
+        denetle(pg, 'mevzuat notlu rapor')
+
         pg.goto(URL + '?lang=en#ornek'); pg.wait_for_timeout(1500)
         ok('örnek rapor İngilizce', 'sample report' in pg.locator('.ustbaslik').text_content().lower() and 'Why' in pg.locator('h1').text_content())
         for d in pg.locator('details.dayanak').all(): d.locator('summary').click()

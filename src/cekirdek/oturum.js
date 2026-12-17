@@ -183,6 +183,8 @@ export function oturumServisi({ senaryolar, ingilizce = {}, ingilizceTam = new M
           acilanlar: o.senaryo.gizli_bilgiler.filter((b) => o.acilanlar.includes(b.id)).map(bilgi),
           kacirilanlar: o.senaryo.gizli_bilgiler.filter((b) => !o.acilanlar.includes(b.id)).map(bilgi),
           idealSorular: cv?.idealSorular || o.senaryo.ideal_sorular,
+          // Senaryodaki pratik mevzuata aykırıysa doğru kural ve kaynağı (senaryolar.js → mevzuat_notu). Puana girmez.
+          mevzuatNotu: o.senaryo.mevzuat_notu ? { metin: o.senaryo.mevzuat_notu.metin, kaynak: o.senaryo.mevzuat_notu.kaynak } : null,
           // Ö-026: Ekip yönetimi senaryolarında gerekçe / soru davet / seçenek notu; puana girmez (yaklasim.js).
           yaklasim: yaklasimNotu({ senaryo: o.senaryo, gecmis: o.gecmis, dil: o.dil }),
           // GH-035: hangi model + istem + rubrikle puanlandı (sahte modelde model 'sahte').

@@ -22,6 +22,7 @@ En kolay yol: var olan bir dosyayı kopyalayıp değiştirmek.
 | `kok_neden_kelimeler` | Yalnızca yapay zekâsız deneme modu için. |
 | `soru_hakki` | 2-10; alışılmış değer 5. |
 | `ideal_sorular` | Raporda "işe yarayan sorular" olarak görünür. |
+| `mevzuat_notu` | İsteğe bağlı: `{ "metin": "…", "kaynak": "…" }`. Karakterin anlattığı ya da şirketin uyguladığı pratik mevzuata aykırıysa yazılır; raporda "Mevzuat notu" bölümünde doğru kural ve kaynağıyla görünür. Karaktere ve değerlendiriciye gönderilmez, puanı etkilemez. `kaynak` boş olamaz (mevzuat adı, Resmî Gazete tarihi ve sayısı, madde). Türkçede varsa `senaryolar-en/<id>.json`'da da olmalı. |
 
 `ipucu_kelimeler` ve `kok_neden_kelimeler` yalnızca yapay zekâsız deneme modunda (`MODEL_MODE=mock`) kullanılır; gerçek model `acilma_kosulu` metnine bakar.
 
@@ -43,7 +44,9 @@ Rapor kök nedeni ve kaçırılan bilgileri gösterdiği için tek kök nedenli 
 ```
 
 - **Varyanta özel:** `gizli_bilgiler`, `kok_neden`, `kok_neden_kelimeler`. `varyantlar` kullanılıyorsa bunlar en üstte olamaz.
-- **Ortak, isteğe bağlı olarak varyantta değiştirilebilir:** `yaniltici_ipuclari`, `ideal_sorular`.
+- **Ortak, isteğe bağlı olarak varyantta değiştirilebilir:** `yaniltici_ipuclari`, `ideal_sorular`, `mevzuat_notu`.
+
+**Mevzuata aykırı pratik.** Senaryodaki sorun bir yanlış uygulamadan doğabilir (ör. İSG eğitiminin tamamen çevrim içi verilmesi). Bu gerilim kalabilir; ama karakterin sözü olmayan, anlatıcının kural gibi sunduğu cümle (`acilis`, `rolun`) mevzuata uymalı. Yanlış pratik varyantın `mevzuat_notu`'nda doğru kuralla ve kaynağıyla yazılır. Örnek: `senaryolar/zorunlu-egitimler.json` (İSG eğitim yönetmeliği, RG 02.04.2026, sayı 33212: tehlikeli sınıfta tekrar eğitimi 2 yılda bir, en az 8 ders saati, 1 ders saati = 45 dakika ders + 15 dakika ara, işyerine özgü riskler bölümü yüz yüze).
 - **Kimlik:** `v1`, `v2`… Ziyaretçi yalnızca kimliği görür, içeriği rapora kadar görmez. Yayındaki bir varyantın kimliğini değiştirme; tarayıcılardaki gelişim kaydı bu kimliğe bağlı.
 - `varyantlar` olmayan dosyalar tek varyantlı (`v1`) sayılır.
 

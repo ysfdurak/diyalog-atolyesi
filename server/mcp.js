@@ -38,14 +38,14 @@ export function createMcpHandler({ servis, log = () => {} }) {
     ['soru_sor', 'Kullanıcının sorusunu karaktere iletir; karakterin cevabını ve kalan soru hakkını döner. Soruyu kullanıcının yazdığı gibi gönder, düzeltme ya da iyileştirme yapma.', {
       oturum, soru: z.string().min(1).max(SORU_UZUNLUGU).describe('Kullanıcının karaktere sorduğu soru, kendi sözleriyle.'),
     }, YAZMA, (a) => servis.soruSor({ oturumId: a.oturum, soru: a.soru })],
-    ['degerlendir', 'Oturumu bitirir ve raporu döner: 100 üzerinden skor, beş boyutun puanı, soru soru analiz, açılan ve kaçırılan bilgiler, senaryonun kök nedeni. En az bir soru sorulmuş olmalı.', {
+    ['degerlendir', 'Oturumu bitirir ve raporu döner: 100 üzerinden skor, beş boyutun puanı, soru soru analiz, açılan ve kaçırılan bilgiler, senaryonun kök nedeni; senaryodaki uygulama mevzuata aykırıysa doğru kural ve kaynağıyla mevzuat notu (puana girmez). En az bir soru sorulmuş olmalı.', {
       oturum, kok_neden_tahmini: z.string().max(TAHMIN_UZUNLUGU).describe('Kullanıcının kök neden tahmini, kendi sözleriyle. Kullanıcı yazmadıysa boş bırak, kendin doldurma.'),
     }, YAZMA, (a) => servis.degerlendir({ oturumId: a.oturum, tahmin: a.kok_neden_tahmini })],
   ];
 
   /** Her istek için yeni sunucu: istekler arasında MCP durumu tutulmaz (stateless). Oturum, çekirdekte oturumId ile yaşar. */
   function buildServer() {
-    const server = new McpServer({ name: 'diyalog-atolyesi', version: '0.1.4' }, { instructions: TALIMAT });
+    const server = new McpServer({ name: 'diyalog-atolyesi', version: '0.1.5' }, { instructions: TALIMAT });
     for (const [name, description, inputSchema, annotations, calistir] of ARACLAR) {
       server.registerTool(name, { description, inputSchema: z.object(inputSchema), annotations }, async (args) => {
         try {

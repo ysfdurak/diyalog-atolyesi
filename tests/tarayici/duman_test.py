@@ -53,6 +53,26 @@ try:
         ok('ekip yönetimi raporunda yaklaşım notu ve "Puana girmez" etiketi', y.count() == 1 and 'Puana girmez' in y.inner_text())
         ok('yaklaşım notu kullanıcının sorusunu gösterir', 'bana neler sormak istersin' in (y.inner_text() if y.count() else ''))
         ok('rapor yine beş boyutlu', pg.locator('details.dayanak').count() == 5)
+        ok('mevzuat notu olmayan senaryoda bölüm yok', pg.locator('section.mevzuat-notu').count() == 0)
+        # İSG eğitim yönetmeliği (RG 02.04.2026, sayı 33212): "Zorunlu eğitimler" sonuna kadar oynanır; rapor
+        # yanlış pratiğin doğrusunu kaynağıyla gösterir (varyant rastgele; üçünde de not var).
+        pg.goto(URL); pg.wait_for_timeout(1500)
+        kart = pg.locator('article.kart', has_text='Zorunlu eğitimlerin tamamlanma oranı neden düşük?')
+        while not kart.is_visible() and pg.locator('#daha-fazla').is_visible():
+            pg.locator('#daha-fazla').click(); pg.wait_for_timeout(300)
+        kart.get_by_role('button', name='Başla').click(); pg.wait_for_timeout(1500)
+        ok('zorunlu eğitimler açılışı "yıllık" demiyor', 'yıllık' not in pg.locator('main').inner_text())
+        for soru in ['Eğitimler nerede, ne zaman ve nasıl veriliyor?', 'Çalışanlar eğitimden nasıl haberdar oluyor?', 'Eğitimi tamamlayanlarla tamamlamayanlar arasında ne fark var?', 'Eğitim süresi çalışma saatinden mi düşülüyor, nasıl planlanıyor?', 'Bunu en çok hangi vardiyada görüyorsun?']:
+            pg.fill('#soru', soru); pg.locator('button[type=submit]').first.click(); pg.wait_for_timeout(1200)
+        if pg.get_by_role('button', name='Sorularım bitti').count(): pg.get_by_role('button', name='Sorularım bitti').click(); pg.wait_for_timeout(500)
+        pg.fill('#tahmin', 'Çalışanlar eğitime ulaşamıyor ya da vardiyada zaman ayrılmıyor; takip de yok.')
+        pg.locator('button[type=submit]').first.click(); pg.wait_for_timeout(2500)
+        m = pg.locator('section.mevzuat-notu')
+        mt = m.inner_text() if m.count() else ''
+        ok('raporda mevzuat notu: 8 ders saati, 45+15 dk, yüz yüze', m.count() == 1 and all(k in mt for k in ['en az 8 ders saati', '45 dakika ders + 15 dakika ara', 'yüz yüze', '2 yılda bir']))
+        ok('mevzuat notunda kaynak ve madde', 'Kaynak:' in mt and '33212' in mt and 'm. 12' in mt and 'm. 14' in mt)
+        ok('mevzuat notu puana girmez yazıyor', 'puanına etkisi yok' in mt)
+        ok('zorunlu eğitimler raporu yine beş boyutlu', pg.locator('details.dayanak').count() == 5)
         pg.goto(URL + 'gizlilik.html'); pg.wait_for_timeout(500)
         ok('gizlilik sayfası açılıyor', 'Gizlilik ve veri' in pg.locator('h1').inner_text())
         ok('sayfa hatası yok', not hatalar)

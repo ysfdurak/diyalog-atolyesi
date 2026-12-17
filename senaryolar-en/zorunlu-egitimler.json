@@ -61,7 +61,11 @@
     "computer",
     "online",
     "can't reach"
-   ]
+   ],
+   "mevzuat_notu": {
+    "metin": "The training set-up in this scenario breaks the regulation: all of the training is delivered online. Most warehousing workplaces are in the \"hazardous\" class (the exact class follows the workplace's NACE code in the Communique on Workplace Hazard Classes). In a hazardous workplace, OHS refresher training is given every 2 years (every year in very hazardous, every 3 years in less hazardous workplaces) and lasts at least 8 lesson hours; one lesson hour is 45 minutes of teaching + a 15-minute break, so at least an 8-hour programme. The \"job- and workplace-specific risks\" part of the training must be delivered face to face in hazardous and very hazardous workplaces; only the general, health and technical topics may be delivered online. So even if pickers could reach it, the training would not comply, because the workplace-specific risks part is delivered online; while fixing access, that part should be planned face to face within the shift. The length and frequency of fire and forklift training come from other rules and company policy; this note covers employees' OHS training only.",
+    "kaynak": "Regulation on the Procedures and Principles of Employees' Occupational Health and Safety Training (Official Gazette of Türkiye, 2 April 2026, No. 33212): Art. 4 (lesson hour), Art. 12 (face-to-face requirement), Art. 14 (refresher period and length). Guidance: Ministry of Labour and Social Security, Implementation Guide on Employees' OHS Training (April 2026)."
+   }
   },
   {
    "id": "v2",
@@ -113,7 +117,11 @@
     "working hours",
     "start over",
     "set aside"
-   ]
+   ],
+   "mevzuat_notu": {
+    "metin": "The training set-up in this scenario breaks the regulation in three ways. (1) Training time counts as working time and its cost can't be passed on to employees; expecting it to be done on breaks or at home breaks this rule. (2) Four hours of content in total is below the minimum for refresher training. (3) The training is entirely online. Most warehousing workplaces are in the \"hazardous\" class (the exact class follows the workplace's NACE code in the Communique on Workplace Hazard Classes). In a hazardous workplace, OHS refresher training is given every 2 years (every year in very hazardous, every 3 years in less hazardous workplaces) and lasts at least 8 lesson hours; one lesson hour is 45 minutes of teaching + a 15-minute break, so at least an 8-hour programme. The \"job- and workplace-specific risks\" part of the training must be delivered face to face in hazardous and very hazardous workplaces; only the general, health and technical topics may be delivered online. So the right fix is not only \"making room for four hours in the shift\": it is a plan that counts as working time, lasts at least 8 lesson hours and delivers the workplace-specific risks part face to face. The length and frequency of fire and forklift training come from other rules and company policy; this note covers employees' OHS training only.",
+    "kaynak": "Regulation on the Procedures and Principles of Employees' Occupational Health and Safety Training (Official Gazette of Türkiye, 2 April 2026, No. 33212): Art. 4 (lesson hour), Art. 5–6 (training cost and time), Art. 12 (face-to-face requirement), Art. 14 (refresher period and length); Occupational Health and Safety Law No. 6331, Art. 17. Guidance: Ministry of Labour and Social Security, Implementation Guide on Employees' OHS Training (April 2026)."
+   }
   },
   {
    "id": "v3",
@@ -166,7 +174,11 @@
     "list",
     "audit",
     "supervisor"
-   ]
+   ],
+   "mevzuat_notu": {
+    "metin": "The company renewing the training every year does not break the regulation: it is more frequent than the legal minimum. But delivering it as short online modules opened during the shift falls short in two ways. Most warehousing workplaces are in the \"hazardous\" class (the exact class follows the workplace's NACE code in the Communique on Workplace Hazard Classes). In a hazardous workplace, OHS refresher training is given every 2 years (every year in very hazardous, every 3 years in less hazardous workplaces) and lasts at least 8 lesson hours; one lesson hour is 45 minutes of teaching + a 15-minute break, so at least an 8-hour programme. The \"job- and workplace-specific risks\" part of the training must be delivered face to face in hazardous and very hazardous workplaces; only the general, health and technical topics may be delivered online. So even once follow-up is fixed, the modules must add up to at least 8 lesson hours and the workplace-specific risks part must be delivered face to face. The length and frequency of fire and forklift training come from other rules and company policy; this note covers employees' OHS training only.",
+    "kaynak": "Regulation on the Procedures and Principles of Employees' Occupational Health and Safety Training (Official Gazette of Türkiye, 2 April 2026, No. 33212): Art. 4 (lesson hour), Art. 12 (face-to-face requirement), Art. 14 (refresher period and length). Guidance: Ministry of Labour and Social Security, Implementation Guide on Employees' OHS Training (April 2026)."
+   }
   }
  ]
 }
