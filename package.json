@@ -1,6 +1,6 @@
 {
   "name": "diyalog-atolyesi",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "private": true,
   "type": "module",
   "description": "Diyalog Atölyesi: doğru soru sorma pratiği. Senaryo + yapay zekâ karakteri + rubrikle puanlama (web + MCP)",
