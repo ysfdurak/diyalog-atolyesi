@@ -73,7 +73,7 @@ export function puanla({ senaryo, acilanlar, degerlendirme, gecmis = [], tahmin 
     derinlesme: degerlendirme.derinlesme,
     varsayimsiz: {
       puan: n ? orandanPuana((n - yonlendiriciSayisi) / n) : 1,
-      yorum: yonlendiriciSayisi ? __('{0} sorudan {1} tanesi yönlendiriciydi.', [n, yonlendiriciSayisi]) : __('Hiçbir soru cevabı içinde taşımıyordu.'),
+      yorum: yonlendiriciSayisi ? __('{0} sorudan {1} tanesi yönlendiriciydi.', [n, yonlendiriciSayisi]) : __('Hiçbir soru yönlendirici olarak işaretlenmedi.'),
     },
     kesif: { puan: orandanPuana(kritikAcilan / kritikler.length), yorum: __('{0} kritik bilgiden {1} tanesi ortaya çıktı.', [kritikler.length, kritikAcilan]) },
     sonuc: degerlendirme.sonuc,

@@ -129,7 +129,7 @@ export function sahteModel() {
   // senaryoda (Türkçe ipuçları) açmaz.
   const EN = {
     belirsiz: "Maybe, I'm not really sure.", bilmiyorum: "I don't know; I can't say anything specific.",
-    acikNot: 'An open question that gets the other person talking.', kapaliNot: 'This question can be brushed off with a short answer.',
+    acikNot: 'An open question with none of the known leading patterns.', belirsizNot: 'Open. A "why" aimed at a person can sound like curiosity or like blame; this rule cannot tell which.', kapaliNot: 'This question can be brushed off with a short answer.',
     varsayimNot: 'This question supplies the reason itself; the other person only agrees or disagrees.', suclamaNot: 'This question carries blame; the other person gets defensive instead of explaining.',
     derinlesme: 'You followed up on some answers; others were left hanging.', tekSoru: 'You asked only one question; there was no second question to follow up with.',
     sonuc5: 'Your guess matches the root cause.', sonuc3: 'You caught one of the main causes.', sonuc1: 'Your guess stayed on the surface.',
@@ -160,12 +160,13 @@ export function sahteModel() {
       const en = dil === 'en';
       const kk = en ? kucukEn : kucuk;
       const sorular = gecmis.map((t, i) => {
-        const { acik, yonlendirici, suclama } = soruBicimi(t.soru, dil);
+        const { acik, yonlendirici, suclama, belirsiz } = soruBicimi(t.soru, dil);
         const not = suclama
           ? (en ? EN.suclamaNot : 'Bu soru suçlama taşıyor; karşındaki anlatmak yerine savunmaya geçer.')
           : yonlendirici ? (en ? EN.varsayimNot : 'Bu soru nedeni kendisi söylüyor; karşındakine yalnızca onaylamak ya da karşı çıkmak kalıyor.')
-            : acik ? (en ? EN.acikNot : 'Karşı tarafı konuşturan açık bir soru.')
-              : (en ? EN.kapaliNot : 'Bu soru kısa bir cevapla geçiştirilebiliyor.');
+            : !acik ? (en ? EN.kapaliNot : 'Bu soru kısa bir cevapla geçiştirilebiliyor.')
+              : belirsiz ? (en ? EN.belirsizNot : 'Açık uçlu. Kişiye yönelen "neden" merak gibi de hesap sorma gibi de duyulabilir; bu kural ikisini ayıramaz.')
+                : (en ? EN.acikNot : 'Açık uçlu bir soru; bilinen yönlendirme kalıplarını taşımıyor.');
         return {
           no: i + 1,
           tur: acik ? 'acik' : 'kapali',

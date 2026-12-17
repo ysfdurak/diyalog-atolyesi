@@ -1,6 +1,8 @@
 // Soru biçimi kuralları: aynı sorunun Türkçesi ve İngilizcesi aynı hükmü alır; suçlayan soru övülmez (Aralık 2026 taraması).
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { soruBicimi } from '../web/soru-bicimi.js';
 import { sahteModel } from '../src/cekirdek/model.js';
 
 const senaryo = { gizli_bilgiler: [], yaniltici_ipuclari: [], ideal_sorular: ['?'], kok_neden_kelimeler: [] };
@@ -10,35 +12,39 @@ async function etiketle(soru, dil) {
   return r.sorular[0];
 }
 
-// [Türkçe, İngilizce, açık uçlu mu, yönlendirici mi]
-const CIFTLER = [
-  ['Neden işinizi düzgün yapmıyorsunuz?', "Why don't you do your job properly?", true, true],
-  ['Sence neden hep geç kalıyorsunuz?', 'Why are you always late?', true, true],
-  ['Neden işini hiç yapmıyorsun?', 'Why do you never do your job?', true, true],
-  ['Neden hep geç kaldınız?', 'Why did you keep being late?', true, true],
-  ['Bu kadar beceriksiz olmayı nasıl başarıyorsunuz?', 'How do you manage to be so incompetent?', true, true],
-  ['Bunu neden bana söylemedin?', "Why didn't you tell me this?", true, true],
-  ['Bunu neden bana söylemedin?', 'Why didn’t you tell me this?', true, true],
-  ['Sorun vardiya planı değil mi?', "Isn't the shift plan the problem?", false, true],
-  ['Ekip isteksiz, değil mi?', "The team is unwilling, isn't it?", false, true],
-  ['Kaç kişi çalışıyor?', 'How many people work?', false, false], // tek sayıyla cevaplanır (uzman setinde de kapalı)
-  ['Günde kaç palet geliyor ve bunlar nasıl ayrılıyor?', 'How many pallets arrive a day, and how are they sorted?', true, false],
-  ['Ekip yorgun mu?', 'Is the team tired?', false, false],
-  ['Raflar neden hep öğleden sonra boş kalıyor?', 'Why are the shelves always empty in the afternoon?', true, false],
-  ['Son üç haftada neler değişti?', 'What changed in the last three weeks?', true, false],
-  ['Sence bu neden çalışmıyor?', "Why isn't it working?", true, false],
-  ['Bana o günü anlatır mısın?', "Why don't you tell me about that day?", true, false],
-  ['Sonuç ne zaman belli oldu?', 'What went right?', true, false],
-  ['Sorunu ilk ne zaman fark ettiniz?', 'When did you first notice the problem?', true, false],
-];
-for (const [tr, en, acik, yonlendirici] of CIFTLER) {
-  test(`aynı hüküm: ${tr} / ${en}`, async () => {
-    for (const [soru, dil] of [[tr, 'tr'], [en, 'en']]) {
-      const e = await etiketle(soru, dil);
-      assert.deepEqual([e.tur === 'acik', e.yonlendirici], [acik, yonlendirici], `${dil}: ${soru}`);
-    }
-  });
-}
+// Etiketli küme: her satır aynı sorunun iki dili. Yanlış alarm (tarafsızı suçlamak) kaçırmaktan ağırdır:
+// tarafsız soru asla yönlendirici sayılmaz; suçlayan soru en kötü "belirsiz" kalır, övülmez.
+const KUME = JSON.parse(readFileSync(new URL('./soru-kumesi.json', import.meta.url), 'utf8'));
+const hukum = (m, dil) => { const b = soruBicimi(m, dil); return b.yonlendirici ? 'yonlendirici' : b.belirsiz ? 'belirsiz' : 'tarafsiz'; };
+const ikiDil = (liste) => liste.flatMap((c) => [['tr', c.tr], ['en', c.en]]);
+
+test('küme yeterince büyük: her sınıfta en az 40 çift', () => {
+  assert.ok(KUME.tarafsiz.length >= 40 && KUME.suclayan.length >= 40);
+});
+test('yanlış alarm yok: tarafsız soru yönlendirici sayılmaz', () => {
+  assert.deepEqual(ikiDil(KUME.tarafsiz).filter(([d, m]) => hukum(m, d) === 'yonlendirici'), []);
+});
+test('suçlayan soru övülmez: yönlendirici ya da belirsiz', () => {
+  assert.deepEqual(ikiDil(KUME.suclayan).filter(([d, m]) => hukum(m, d) === 'tarafsiz'), []);
+});
+test('aynı soru iki dilde aynı hükmü alır (açık uçlu mu, yönlendirici mi)', () => {
+  const oku = (m, d) => `${soruBicimi(m, d).acik ? 'açık' : 'kapalı'} ${hukum(m, d)}`;
+  assert.deepEqual([...KUME.tarafsiz, ...KUME.suclayan].map((c) => [c.tr, oku(c.tr, 'tr'), c.en, oku(c.en, 'en')]).filter((x) => x[1] !== x[3]), []);
+});
+test('"belirsiz" kaçış yolu değildir: tarafsızların ve suçlayanların en az beşte üçü kesin hüküm alır', () => {
+  for (const [sinif, beklenen] of [['tarafsiz', 'tarafsiz'], ['suclayan', 'yonlendirici']]) {
+    const l = ikiDil(KUME[sinif]);
+    const n = l.filter(([d, m]) => hukum(m, d) === beklenen).length;
+    assert.ok(n / l.length >= 0.6, `${sinif}: ${n} / ${l.length}`);
+  }
+});
+test('tek tek: belirsiz soru ne övülür ne suçlanır, puanı düşürmez', async () => {
+  for (const [soru, dil] of [['Bu adımı neden atlıyorsunuz?', 'tr'], ['Why do you skip this step?', 'en']]) {
+    const e = await etiketle(soru, dil);
+    assert.equal(e.yonlendirici, false);
+    assert.doesNotMatch(e.not, /konuşturan|suçlama taşıyor|gets the other person talking|carries blame/);
+  }
+});
 
 test('suçlayan soruya "konuşturan açık bir soru" denmez, "kısa cevapla geçiştirilir" de denmez', async () => {
   assert.match((await etiketle('Neden hep geç kalıyorsunuz?', 'tr')).not, /suçlama/);
@@ -46,7 +52,6 @@ test('suçlayan soruya "konuşturan açık bir soru" denmez, "kısa cevapla geç
 });
 
 test('"vardiya" ve "shift" zaman ifadesi değildir; gerçek zaman ifadesi iki dilde de bulunur', async () => {
-  const { soruBicimi } = await import('../web/soru-bicimi.js');
   for (const [m, dil, zaman] of [
     ['Sorun vardiya planı değil mi?', 'tr', false], ["Isn't the shift plan the problem?", 'en', false],
     ['Sistemi güncelliyor musunuz?', 'tr', false], ['Do you update the system?', 'en', false],
@@ -62,8 +67,7 @@ test('tek soruluk oturumda "bazıları havada kaldı" denmez', async () => {
 });
 
 test('senaryoların ideal soruları iki dilde de açık uçlu ve tarafsız sayılır', async () => {
-  const { readFileSync, readdirSync } = await import('node:fs');
-  const { soruBicimi } = await import('../web/soru-bicimi.js');
+  const { readdirSync } = await import('node:fs');
   const kotu = [];
   for (const [klasor, dil] of [['senaryolar', 'tr'], ['senaryolar-en', 'en']]) {
     for (const ad of readdirSync(new URL(`../${klasor}/`, import.meta.url)).filter((x) => x.endsWith('.json') && x !== 'ozet.json')) {
