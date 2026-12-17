@@ -9,11 +9,6 @@
   740
  ],
  "bekle_ms": 900,
- "hoyrat": {
-  "cift_olur": [
-   "/api/oturum"
-  ]
- },
  "hazirla": [
   {
    "js": "async () => { const B=async(f,ne)=>{for(let i=0;i<120;i++){const v=f();if(v)return v;await new Promise(r=>setTimeout(r,50))}throw new Error('gelmedi: '+ne)};const $$=(q)=>[...document.querySelectorAll(q)];const dug=(re)=>$$('button').find(x=>re.test(x.innerText)&&!x.disabled);await B(()=>document.querySelector('.senaryo-kartlari .kart'),'ana sayfa');if(!$$('.senaryo-kartlari .kart button').some(b=>!b.disabled))throw new Error('oturum hakkı dolu: denetim boşa koşar'); }"
@@ -209,7 +204,7 @@
        "js": "async () => { const B=async(f,ne)=>{for(let i=0;i<120;i++){const v=f();if(v)return v;await new Promise(r=>setTimeout(r,50))}throw new Error('gelmedi: '+ne)};const $$=(q)=>[...document.querySelectorAll(q)];const dug=(re)=>$$('button').find(x=>re.test(x.innerText)&&!x.disabled);(await B(()=>dug(/^(Bu soruyu yeniden dene|Retry this question)$/),'yeniden dene')).click();const a=document.querySelector('.yeniden textarea');a.value=\"Neden işinizi düzgün yapmıyorsunuz?\";dug(/^(Kontrol et|Check)$/).click();await B(()=>document.querySelector('.yeniden-sonuc .once-sonra'),'sonuç'); }"
       }
      ],
-     "js": "async () => { const B=async(f,ne)=>{for(let i=0;i<120;i++){const v=f();if(v)return v;await new Promise(r=>setTimeout(r,50))}throw new Error('gelmedi: '+ne)};const $$=(q)=>[...document.querySelectorAll(q)];const dug=(re)=>$$('button').find(x=>re.test(x.innerText)&&!x.disabled);return (/Yönlendirici/.test($$('.yeniden-sonuc .etiketler')[1].innerText) && !/İyi bir soru|Biçimi iyi/.test(document.querySelector('.yeniden-sonuc').innerText)) ? 1 : 0; }"
+     "js": "async () => { const B=async(f,ne)=>{for(let i=0;i<120;i++){const v=f();if(v)return v;await new Promise(r=>setTimeout(r,50))}throw new Error('gelmedi: '+ne)};const $$=(q)=>[...document.querySelectorAll(q)];const dug=(re)=>$$('button').find(x=>re.test(x.innerText)&&!x.disabled);return (/Yönlendirici/.test($$('.yeniden-sonuc .etiketler')[1].innerText) && !/İyi bir soru|Biçimi iyi|davet ettin/.test(document.querySelector('.yeniden-sonuc').innerText)) ? 1 : 0; }"
     },
     {
      "ad": "beklenen",
@@ -237,6 +232,138 @@
       }
      ],
      "js": "async () => { const B=async(f,ne)=>{for(let i=0;i<120;i++){const v=f();if(v)return v;await new Promise(r=>setTimeout(r,50))}throw new Error('gelmedi: '+ne)};const $$=(q)=>[...document.querySelectorAll(q)];const dug=(re)=>$$('button').find(x=>re.test(x.innerText)&&!x.disabled);return (/Leading/.test($$('.yeniden-sonuc .etiketler')[1].innerText)) ? 1 : 0; }"
+    },
+    {
+     "ad": "beklenen",
+     "js": "() => 1"
+    }
+   ]
+  },
+  {
+   "ad": "Süreç sorusu suçlama sayılmaz, övülmez de (N1)",
+   "kaynaklar": [
+    {
+     "ad": "ekran",
+     "adimlar": [
+      {
+       "js": "() => { location.href = '/?lang=en' }"
+      },
+      {
+       "bekle": 900
+      },
+      {
+       "js": "async () => { const B=async(f,ne)=>{for(let i=0;i<120;i++){const v=f();if(v)return v;await new Promise(r=>setTimeout(r,50))}throw new Error('gelmedi: '+ne)};const $$=(q)=>[...document.querySelectorAll(q)];const dug=(re)=>$$('button').find(x=>re.test(x.innerText)&&!x.disabled);(await B(()=>dug(/^(Başla|Start)$/),'başla düğmesi')).click();await B(()=>document.querySelector('#soru'),'soru alanı');const sor=async(t)=>{const n=$$('.mesaj.karakter:not(.yaziyor)').length;const a=document.querySelector('#soru');a.value=t;a.form.requestSubmit();await B(()=>$$('.mesaj.karakter:not(.yaziyor)').length>n&&document.querySelector('#soru,#tahmin')!==a,'cevap')};const bitir=async(t)=>{if(!document.querySelector('#tahmin'))(await B(()=>dug(/^(Sorularım bitti|I'm done asking)$/),'bitir')).click();const a=await B(()=>document.querySelector('#tahmin'),'tahmin');a.value=t;a.form.requestSubmit();await B(()=>document.querySelector('details.dayanak'),'rapor')};await sor(\"Is the team tired?\");await bitir(\"Plan eksik\");document.querySelectorAll('details').forEach(d=>d.open=true); }"
+      },
+      {
+       "js": "async () => { const B=async(f,ne)=>{for(let i=0;i<120;i++){const v=f();if(v)return v;await new Promise(r=>setTimeout(r,50))}throw new Error('gelmedi: '+ne)};const $$=(q)=>[...document.querySelectorAll(q)];const dug=(re)=>$$('button').find(x=>re.test(x.innerText)&&!x.disabled);(await B(()=>dug(/^(Bu soruyu yeniden dene|Retry this question)$/),'yeniden dene')).click();const a=document.querySelector('.yeniden textarea');a.value=\"Why do you keep returned products in the cabinet?\";dug(/^(Kontrol et|Check)$/).click();await B(()=>document.querySelector('.yeniden-sonuc .once-sonra'),'sonuç'); }"
+      }
+     ],
+     "js": "async () => { const B=async(f,ne)=>{for(let i=0;i<120;i++){const v=f();if(v)return v;await new Promise(r=>setTimeout(r,50))}throw new Error('gelmedi: '+ne)};const $$=(q)=>[...document.querySelectorAll(q)];const dug=(re)=>$$('button').find(x=>re.test(x.innerText)&&!x.disabled);return (!/Leading|Neutral/.test($$('.yeniden-sonuc .etiketler')[1].innerText) && !/Good form|carries blame|removed the assumption/.test(document.querySelector('.yeniden-sonuc').innerText)) ? 1 : 0; }"
+    },
+    {
+     "ad": "beklenen",
+     "js": "() => 1"
+    }
+   ]
+  },
+  {
+   "ad": "Suçlayan sorudan belirsiz soruya geçince 'suçlamayı çıkardın' denmez (N4)",
+   "kaynaklar": [
+    {
+     "ad": "ekran",
+     "adimlar": [
+      {
+       "js": "async () => { const B=async(f,ne)=>{for(let i=0;i<120;i++){const v=f();if(v)return v;await new Promise(r=>setTimeout(r,50))}throw new Error('gelmedi: '+ne)};const $$=(q)=>[...document.querySelectorAll(q)];const dug=(re)=>$$('button').find(x=>re.test(x.innerText)&&!x.disabled);(await B(()=>dug(/^(Başla|Start)$/),'başla düğmesi')).click();await B(()=>document.querySelector('#soru'),'soru alanı');const sor=async(t)=>{const n=$$('.mesaj.karakter:not(.yaziyor)').length;const a=document.querySelector('#soru');a.value=t;a.form.requestSubmit();await B(()=>$$('.mesaj.karakter:not(.yaziyor)').length>n&&document.querySelector('#soru,#tahmin')!==a,'cevap')};const bitir=async(t)=>{if(!document.querySelector('#tahmin'))(await B(()=>dug(/^(Sorularım bitti|I'm done asking)$/),'bitir')).click();const a=await B(()=>document.querySelector('#tahmin'),'tahmin');a.value=t;a.form.requestSubmit();await B(()=>document.querySelector('details.dayanak'),'rapor')};await sor(\"Ekip tembel mi?\");await bitir(\"Plan eksik\");document.querySelectorAll('details').forEach(d=>d.open=true); }"
+      },
+      {
+       "js": "async () => { const B=async(f,ne)=>{for(let i=0;i<120;i++){const v=f();if(v)return v;await new Promise(r=>setTimeout(r,50))}throw new Error('gelmedi: '+ne)};const $$=(q)=>[...document.querySelectorAll(q)];const dug=(re)=>$$('button').find(x=>re.test(x.innerText)&&!x.disabled);(await B(()=>dug(/^(Bu soruyu yeniden dene|Retry this question)$/),'yeniden dene')).click();const a=document.querySelector('.yeniden textarea');a.value=\"Neden bu kadar kötü çalışıyorsunuz?\";dug(/^(Kontrol et|Check)$/).click();await B(()=>document.querySelector('.yeniden-sonuc .once-sonra'),'sonuç'); }"
+      }
+     ],
+     "js": "async () => { const B=async(f,ne)=>{for(let i=0;i<120;i++){const v=f();if(v)return v;await new Promise(r=>setTimeout(r,50))}throw new Error('gelmedi: '+ne)};const $$=(q)=>[...document.querySelectorAll(q)];const dug=(re)=>$$('button').find(x=>re.test(x.innerText)&&!x.disabled);return (!/çıkardın|Biçimi iyi/.test(document.querySelector('.yeniden-sonuc').innerText)) ? 1 : 0; }"
+    },
+    {
+     "ad": "beklenen",
+     "js": "() => 1"
+    }
+   ]
+  },
+  {
+   "ad": "İki soru da yönlendiriciyse övgü yok (N2)",
+   "kaynaklar": [
+    {
+     "ad": "ekran",
+     "adimlar": [
+      {
+       "js": "async () => { const B=async(f,ne)=>{for(let i=0;i<120;i++){const v=f();if(v)return v;await new Promise(r=>setTimeout(r,50))}throw new Error('gelmedi: '+ne)};const $$=(q)=>[...document.querySelectorAll(q)];const dug=(re)=>$$('button').find(x=>re.test(x.innerText)&&!x.disabled);(await B(()=>dug(/^(Başla|Start)$/),'başla düğmesi')).click();await B(()=>document.querySelector('#soru'),'soru alanı');const sor=async(t)=>{const n=$$('.mesaj.karakter:not(.yaziyor)').length;const a=document.querySelector('#soru');a.value=t;a.form.requestSubmit();await B(()=>$$('.mesaj.karakter:not(.yaziyor)').length>n&&document.querySelector('#soru,#tahmin')!==a,'cevap')};const bitir=async(t)=>{if(!document.querySelector('#tahmin'))(await B(()=>dug(/^(Sorularım bitti|I'm done asking)$/),'bitir')).click();const a=await B(()=>document.querySelector('#tahmin'),'tahmin');a.value=t;a.form.requestSubmit();await B(()=>document.querySelector('details.dayanak'),'rapor')};await sor(\"Ekip tembel mi?\");await bitir(\"Plan eksik\");document.querySelectorAll('details').forEach(d=>d.open=true); }"
+      },
+      {
+       "js": "async () => { const B=async(f,ne)=>{for(let i=0;i<120;i++){const v=f();if(v)return v;await new Promise(r=>setTimeout(r,50))}throw new Error('gelmedi: '+ne)};const $$=(q)=>[...document.querySelectorAll(q)];const dug=(re)=>$$('button').find(x=>re.test(x.innerText)&&!x.disabled);(await B(()=>dug(/^(Bu soruyu yeniden dene|Retry this question)$/),'yeniden dene')).click();const a=document.querySelector('.yeniden textarea');a.value=\"Geçen hafta neden işinizi yapmadınız?\";dug(/^(Kontrol et|Check)$/).click();await B(()=>document.querySelector('.yeniden-sonuc .once-sonra'),'sonuç'); }"
+      }
+     ],
+     "js": "async () => { const B=async(f,ne)=>{for(let i=0;i<120;i++){const v=f();if(v)return v;await new Promise(r=>setTimeout(r,50))}throw new Error('gelmedi: '+ne)};const $$=(q)=>[...document.querySelectorAll(q)];const dug=(re)=>$$('button').find(x=>re.test(x.innerText)&&!x.disabled);return (!/davet ettin|belirttin|istedin/.test(document.querySelector('.yeniden-sonuc').innerText)) ? 1 : 0; }"
+    },
+    {
+     "ad": "beklenen",
+     "js": "() => 1"
+    }
+   ]
+  },
+  {
+   "ad": "Bırakılan oturumun geciken raporu yeni oturumu kapatmaz, puanı kayda geçer (N5)",
+   "kaynaklar": [
+    {
+     "ad": "ekran",
+     "adimlar": [
+      {
+       "js": "async () => { const B=async(f,ne)=>{for(let i=0;i<120;i++){const v=f();if(v)return v;await new Promise(r=>setTimeout(r,50))}throw new Error('gelmedi: '+ne)};const $$=(q)=>[...document.querySelectorAll(q)];const dug=(re)=>$$('button').find(x=>re.test(x.innerText)&&!x.disabled);window.confirm=()=>true;const f=window.fetch;window.fetch=async function(u,a){const y=await f.call(this,u,a);if(String(u).endsWith('/degerlendir'))await new Promise(r=>setTimeout(r,1800));return y};(await B(()=>dug(/^(Başla|Start)$/),'başla düğmesi')).click();await B(()=>document.querySelector('#soru'),'soru alanı');const sor=async(t)=>{const n=$$('.mesaj.karakter:not(.yaziyor)').length;const a=document.querySelector('#soru');a.value=t;a.form.requestSubmit();await B(()=>$$('.mesaj.karakter:not(.yaziyor)').length>n&&document.querySelector('#soru,#tahmin')!==a,'cevap')};await sor('Ne oldu?');dug(/^Sorularım bitti$/).click();const t=await B(()=>document.querySelector('#tahmin'),'tahmin');t.value='x';t.form.requestSubmit();await new Promise(r=>setTimeout(r,200));document.querySelector('a.geri').click();await B(()=>document.querySelector('.senaryo-kartlari .kart'),'ana sayfa');(await B(()=>dug(/^(Başla|Start)$/),'başla düğmesi')).click();await B(()=>document.querySelector('#soru'),'soru alanı');document.querySelector('#soru').value='yarım soru'; }"
+      },
+      {
+       "bekle": 2500
+      }
+     ],
+     "js": "async () => { const B=async(f,ne)=>{for(let i=0;i<120;i++){const v=f();if(v)return v;await new Promise(r=>setTimeout(r,50))}throw new Error('gelmedi: '+ne)};const $$=(q)=>[...document.querySelectorAll(q)];const dug=(re)=>$$('button').find(x=>re.test(x.innerText)&&!x.disabled);return (document.querySelector('#soru')?.value==='yarım soru' && location.hash==='#oturum' && JSON.parse(localStorage.getItem('diyalog.v1')).gecmis.length===1) ? 1 : 0; }"
+    },
+    {
+     "ad": "beklenen",
+     "js": "() => 1"
+    }
+   ]
+  },
+  {
+   "ad": "25 denemede grafik son 10'u gösterdiğini söyler, sıra 16-25 (N6)",
+   "kaynaklar": [
+    {
+     "ad": "ekran",
+     "adimlar": [
+      {
+       "js": "() => { localStorage.setItem('diyalog.v1', JSON.stringify({gecmis:Array.from({length:25},(_,i)=>({t:i,senaryoId:'bos-raflar',varyant:'v'+i,ilk:true,toplam:40+i,boyutlar:{acik:3,derinlesme:3,varsayimsiz:3,kesif:3,sonuc:3}}))})); location.reload(); }"
+      },
+      {
+       "bekle": 900
+      }
+     ],
+     "js": "async () => { const B=async(f,ne)=>{for(let i=0;i<120;i++){const v=f();if(v)return v;await new Promise(r=>setTimeout(r,50))}throw new Error('gelmedi: '+ne)};const $$=(q)=>[...document.querySelectorAll(q)];const dug=(re)=>$$('button').find(x=>re.test(x.innerText)&&!x.disabled);return (/Son 10 deneme çizilir/.test(document.querySelector('main').innerText) && $$('svg.grafik text').filter(x=>x.getAttribute('text-anchor')==='middle'&&!x.classList.contains('deger')).map(x=>x.textContent).join()==='16,17,18,19,20,21,22,23,24,25') ? 1 : 0; }"
+    },
+    {
+     "ad": "beklenen",
+     "js": "() => 1"
+    }
+   ]
+  },
+  {
+   "ad": "Bozuk kayıt uygulamayı durdurmaz (N7)",
+   "kaynaklar": [
+    {
+     "ad": "ekran",
+     "adimlar": [
+      {
+       "js": "() => { localStorage.setItem('diyalog.v1', JSON.stringify({gecmis:[null,5,{},{senaryoId:'bos-raflar',toplam:'x'},{t:1,senaryoId:'bos-raflar',varyant:'v1',ilk:true,toplam:50}]})); location.reload(); }"
+      },
+      {
+       "bekle": 900
+      }
+     ],
+     "js": "async () => { const B=async(f,ne)=>{for(let i=0;i<120;i++){const v=f();if(v)return v;await new Promise(r=>setTimeout(r,50))}throw new Error('gelmedi: '+ne)};const $$=(q)=>[...document.querySelectorAll(q)];const dug=(re)=>$$('button').find(x=>re.test(x.innerText)&&!x.disabled);return ($$('.senaryo-kartlari .kart').length>0 && $$('svg.grafik rect').length===1) ? 1 : 0; }"
     },
     {
      "ad": "beklenen",

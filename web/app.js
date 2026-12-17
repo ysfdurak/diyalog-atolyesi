@@ -58,7 +58,9 @@ let bellek = { gecmis: [] };
 function gecmisiOku() {
   try {
     const v = JSON.parse(localStorage.getItem(DEPO) || 'null');
-    if (v && Array.isArray(v.gecmis)) bellek = v;
+    // Bozuk satır (elle değişmiş, yarım yazılmış kayıt) açılışı durdurmasın: okunurken elenir.
+    const saglam = (g) => g && typeof g === 'object' && typeof g.senaryoId === 'string' && Number.isFinite(g.toplam);
+    if (v && Array.isArray(v.gecmis)) bellek = { ...v, gecmis: v.gecmis.filter(saglam) };
   } catch { /* yok say */ }
   return bellek.gecmis;
 }
@@ -320,7 +322,7 @@ function gelisimBolumu(gecmis, senaryolar) {
   // Etiket sütununa sığdığı kadar yazılır, kesilince üç nokta; hiç sığmıyorsa deneme sırası (tam adlar aria-label'da)
   const etiket = (id, i) => {
     const sigan = Math.floor(adim / 6.4);
-    return sigan < 7 ? String(i + 1) : ad(id).length <= sigan ? ad(id) : ad(id).slice(0, sigan - 1).trim() + '…';
+    return sigan < 7 ? String(sayilan.length - ilkler.length + i + 1) : ad(id).length <= sigan ? ad(id) : ad(id).slice(0, sigan - 1).trim() + '…';
   };
   const y = (v) => ust + (Y - ust - alt) * (1 - v / 100);
   const ad = (id) => window.__d(senaryolar.find((s) => s.id === id)?.alan || id);   // alan adı veridir: katalogdan
@@ -341,7 +343,8 @@ function gelisimBolumu(gecmis, senaryolar) {
   const ortalama = (anahtar) => sayilan.reduce((t, g) => t + (g.boyutlar?.[anahtar] || 0), 0) / sayilan.length;
   const zayif = Object.keys(BOYUT_ADLARI).sort((a, b) => ortalama(a) - ortalama(b))[0];
   return el('section', { class: 'bolum', 'aria-labelledby': 'b-gelisim' }, baslik,
-    el('p', { class: 'soluk kucuk' }, __('Grafikte ve ortalamalarda her kök nedenin yalnızca ilk denemesi yer alır; aynı kök nedeni tekrar oynamak skoru şişirmez.')),
+    el('p', { class: 'soluk kucuk' }, __('Grafikte ve ortalamalarda her kök nedenin yalnızca ilk denemesi yer alır; aynı kök nedeni tekrar oynamak skoru şişirmez.'),
+      sayilan.length > ilkler.length && [' ', __('Son {0} deneme çizilir; ortalamalar {1} denemenin hepsinden.', [ilkler.length, sayilan.length])]),
     grafik,
     el('ul', { class: 'boyutlar' }, Object.entries(BOYUT_ADLARI).map(([anahtar, adi]) => {
       const o = ortalama(anahtar);
@@ -420,7 +423,7 @@ function oturumEkrani() {
         await gonder(alan.value.trim());
       } catch (err) {
         hata.replaceChildren(hataKutusu(err.message));
-        if (err.kod === 'oturum-yok') durum.oturum = null; // sunucuda kalmadı: çıkarken hak sorusu sorulmaz
+        if (err.kod === 'oturum-yok' && durum.oturum === o) durum.oturum = null; // sunucuda kalmadı: çıkarken hak sorusu sorulmaz
         if (err.kod === 'oturum-yok' || err.kod === 'kapali') hata.append(el('p', { class: 'uyari' }, el('button', { class: 'dugme', type: 'button', onclick: anaSayfa }, __('Ana sayfaya dön'))));
       } finally {
         dugme.disabled = false;
@@ -480,6 +483,8 @@ function oturumEkrani() {
         try {
           const rapor = await istek('/api/oturum/degerlendir', { oturumId: o.id, tahmin: metin });
           gecmiseEkle(rapor);
+          // Beklerken oturumdan çıkıldıysa puan kayda geçer ama rapor, açık olan ekranın (belki yeni bir oturumun) yerine geçmez.
+          if (durum.oturum !== o) return;
           durum.rapor = rapor;
           durum.oturum = null;
           history.replaceState(null, '', '#rapor');
@@ -622,13 +627,19 @@ function yaklasimBolumu(rapor) {
 // karakterin cevabını ve rapordaki puanı değiştirmez. Kurallar sahte modelle ortak: web/soru-bicimi.js.
 // İki soru arasında değişen tek davranışı seçer: önce varsayım ve kapalılık, sonra ayrıntı (zaman, ölçü, örnek), en son çoklu soru.
 function degisenDavranis(once, sonra) {
-  if (once.yonlendirici && !sonra.yonlendirici) return __('İkinci sorunda varsayımı ya da suçlamayı çıkardın; nedeni karşı tarafa bıraktın.');
+  // Önce suçlama: "Neden işinizi yapmıyorsunuz?" açık uçludur ama "anlatmaya davet ettin" diye övülmez.
+  if (sonra.yonlendirici) {
+    return once.yonlendirici ? __('Varsayım ya da suçlama ikinci soruda da duruyor; önce onu çıkar.')
+      : __('İkinci soru bir varsayım ya da suçlama ekledi; ilk sorudaki tarafsızlığı geri getir.');
+  }
+  // Emin olunmayan soru ne övülür ne suçlanır.
+  if (sonra.belirsiz) return __('Bu kontrol ikinci sorunun nasıl duyulacağını ayırt edemiyor; aşağıdaki nota bak.');
+  if (once.yonlendirici) return __('İkinci sorunda varsayımı ya da suçlamayı çıkardın; nedeni karşı tarafa bıraktın.');
   if (!once.acik && sonra.acik) return __('İkinci sorunda evet/hayır yerine anlatmaya davet ettin.');
   if (!once.zaman && sonra.zaman) return __('İkinci sorunda zaman aralığını belirttin; cevap belli bir döneme bağlanacak.');
   if (!once.olcu && sonra.olcu) return __('İkinci sorunda ölçülebilir bir ayrıntı istedin (kaç, ne kadar, ne sıklıkta).');
   if (!once.ornek && sonra.ornek) return __('İkinci sorunda somut bir örnek istedin.');
   if (once.coklu && !sonra.coklu) return __('İkinci sorunda tek bir şey sordun; cevap dağılmayacak.');
-  if (!once.yonlendirici && sonra.yonlendirici) return __('İkinci soru bir varsayım ekledi; ilk sorudaki tarafsızlığı geri getir.');
   if (once.acik && !sonra.acik) return __('İkinci soru kapalı hâle geldi; yeniden anlatmaya davet et.');
   return __('İki soru aynı davranışı gösteriyor. Bir şeyi değiştir: zaman aralığı, somut örnek ya da ölçü iste.');
 }
@@ -638,7 +649,7 @@ function yenidenDene(s) {
   const sonuc = el('div', { class: 'yeniden-sonuc', 'aria-live': 'polite' });
   const etiketler = (b) => [
     el('span', { class: 'etiket' + (b.acik ? ' vurgu' : '') }, b.acik ? __('Açık uçlu') : __('Kapalı')),
-    b.yonlendirici ? el('span', { class: 'etiket uyari' }, __('Yönlendirici')) : el('span', { class: 'etiket' }, __('Tarafsız')),
+    b.yonlendirici ? el('span', { class: 'etiket uyari' }, __('Yönlendirici')) : !b.belirsiz && el('span', { class: 'etiket' }, __('Tarafsız')),
   ];
   const kontrol = () => {
     const metin = alan.value.trim();
@@ -649,7 +660,8 @@ function yenidenDene(s) {
     if (!sonra.acik) notlar.push(__('Hâlâ tek sözcükle (evet, hayır, bir sayı) cevaplanabilir. "Ne", "nasıl", "hangi" ya da "anlatır mısın" ile başlamayı dene.'));
     if (sonra.suclama) notlar.push(__('Soru suçlama taşıyor; karşındaki anlatmak yerine savunmaya geçer. Kişiyi değil olayı sor: ne oldu, ne zaman başladı?'));
     else if (sonra.yonlendirici) notlar.push(__('Soru bir varsayım taşıyor (ör. "değil mi", "motivasyon"). Nedeni sen söyleme, ona sor.'));
-    if (sonra.acik && !sonra.yonlendirici) notlar.push(__('Biçimi iyi: açık uçlu ve bilinen yönlendirme kalıplarını taşımıyor. Gerçek oturumda bu soruyu, bir önceki cevabın ayrıntısına bağlayarak sor.'));
+    if (sonra.belirsiz) notlar.push(__('Kişiye yönelen "neden" ya da olumsuz soru merak gibi de hesap sorma gibi de duyulabilir. Emin değilsen olayı sor: ne oldu, nasıl işliyor, ne engelliyor?'));
+    if (sonra.acik && !sonra.yonlendirici && !sonra.belirsiz) notlar.push(__('Biçimi iyi: açık uçlu ve bilinen yönlendirme kalıplarını taşımıyor. Gerçek oturumda bu soruyu, bir önceki cevabın ayrıntısına bağlayarak sor.'));
     sonuc.append(
       el('div', { class: 'once-sonra iki' },
         el('div', {}, el('b', {}, __('İlk soru')), icerik('q', {}, s.soru || ''), el('div', { class: 'etiketler' }, ...etiketler(once))),

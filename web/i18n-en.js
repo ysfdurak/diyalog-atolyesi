@@ -74,7 +74,7 @@ window.I18N_EN = {
  "Her senaryo aynı rubrikle puanlanır. Bilgi keşfi oturum kaydından, açık uçluluk ve varsayımsızlık soru etiketlerinden hesaplanır; derinleşme ve sonucu yapay zekâ yazılı ölçütlere göre puanlar.": "Every scenario is scored with the same rubric. Discovery is calculated from the session log, and openness and freedom from assumptions from the question labels; AI scores follow-through and the conclusion against written criteria.",
  "Her senaryonun {0} farklı kök nedeni var.": "Every scenario has {0} different root causes.",
  "Hiç oynamadıklarım": "Not played yet",
- "Hiçbir soru cevabı içinde taşımıyordu.": "No question had the answer built in.",
+ "Hiçbir soru yönlendirici olarak işaretlenmedi.": "No question was marked as leading.",
  "Hâlâ tek sözcükle (evet, hayır, bir sayı) cevaplanabilir. \"Ne\", \"nasıl\", \"hangi\" ya da \"anlatır mısın\" ile başlamayı dene.": "It can still be answered in one word (yes, no, a number). Try starting with \"what\", \"how\", \"which\" or \"tell me about\".",
  "Kalite ve iyileştirme": "Quality and improvement",
  "Kapalı": "Closed",
@@ -181,7 +181,7 @@ window.I18N_EN = {
  "İK ve işe alım": "HR and recruitment",
  "İki soru aynı davranışı gösteriyor. Bir şeyi değiştir: zaman aralığı, somut örnek ya da ölçü iste.": "Both questions show the same behaviour. Change one thing: ask for a time frame, a concrete example or a measure.",
  "İkinci soru": "Second question",
- "İkinci soru bir varsayım ekledi; ilk sorudaki tarafsızlığı geri getir.": "The second question added an assumption; bring back the neutrality of the first.",
+ "İkinci soru bir varsayım ya da suçlama ekledi; ilk sorudaki tarafsızlığı geri getir.": "The second question added an assumption or blame; bring back the neutrality of the first.",
  "İkinci soru kapalı hâle geldi; yeniden anlatmaya davet et.": "The second question became closed; invite them to explain again.",
  "İkinci sorunda evet/hayır yerine anlatmaya davet ettin.": "In your second question you invited them to explain instead of answering yes/no.",
  "İkinci sorunda somut bir örnek istedin.": "In your second question you asked for a concrete example.",
@@ -221,5 +221,9 @@ window.I18N_EN = {
  "Bu puan, ortaya çıkan kritik bilgi sayısından kodla hesaplanır: hiçbiri çıkmadıysa 1, hepsi çıktıysa 5; arası tam puana yuvarlanır.": "This score is calculated by code from the number of critical facts uncovered: 1 if none came out, 5 if all did, rounded to a whole score in between.",
  "Deneme modu: bu boyut yapay zekâ yerine basit kuralla puanlandı.": "Trial mode: this dimension was scored with a simple rule instead of AI.",
  "Deneme modunda her senaryo aynı rubrikle, yapay zekâ olmadan puanlanır: bilgi keşfi oturum kaydından, öteki boyutlar basit kurallarla hesaplanır.": "In trial mode every scenario is scored with the same rubric, without AI: discovery is calculated from the session log, the other dimensions with simple rules.",
- "Konuşmaların sunucuda saklanmaz; yalnızca anonim özet (senaryo, soru sayısı, skor) tutulur. Gelişimin bu tarayıcıda durur. Deneme modunda karakterler ve değerlendirme basit kurallarla çalışır; yapay zekâ kullanılmaz.": "Your conversations are not stored on the server; only an anonymous summary (scenario, number of questions, score) is kept. Your progress stays in this browser. In trial mode, characters and assessments run on simple rules; no AI is used."
+ "Konuşmaların sunucuda saklanmaz; yalnızca anonim özet (senaryo, soru sayısı, skor) tutulur. Gelişimin bu tarayıcıda durur. Deneme modunda karakterler ve değerlendirme basit kurallarla çalışır; yapay zekâ kullanılmaz.": "Your conversations are not stored on the server; only an anonymous summary (scenario, number of questions, score) is kept. Your progress stays in this browser. In trial mode, characters and assessments run on simple rules; no AI is used.",
+ "Varsayım ya da suçlama ikinci soruda da duruyor; önce onu çıkar.": "The assumption or blame is still there in the second question; remove it first.",
+ "Bu kontrol ikinci sorunun nasıl duyulacağını ayırt edemiyor; aşağıdaki nota bak.": "This check cannot tell how the second question will sound; see the note below.",
+ "Kişiye yönelen \"neden\" ya da olumsuz soru merak gibi de hesap sorma gibi de duyulabilir. Emin değilsen olayı sor: ne oldu, nasıl işliyor, ne engelliyor?": "A \"why\" aimed at a person, or a negative question, can sound like curiosity or like blame. If in doubt, ask about the event: what happened, how does it work, what gets in the way?",
+ "Son {0} deneme çizilir; ortalamalar {1} denemenin hepsinden.": "The last {0} attempts are drawn; the averages use all {1} attempts."
 };
