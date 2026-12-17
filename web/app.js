@@ -2,6 +2,8 @@
 // Üç ekran: ana sayfa → oturum (soru + tahmin) → rapor. Kural içermez; her şey /api üzerinden çekirdekten gelir.
 // Güvenlik: kullanıcıdan ve modelden gelen her metin textContent ile yazılır, innerHTML kullanılmaz.
 
+import { soruBicimi } from './soru-bicimi.js';
+
 const kok = document.getElementById('uygulama');
 const SVG = 'http://www.w3.org/2000/svg';
 const DEPO = 'diyalog.v1';
@@ -20,7 +22,8 @@ function el(etiket, ozellikler = {}, ...cocuklar) {
   }
   // Sunucu iletisi (yazma isteği Türkçe çalışır) İngilizcede __d() ile katalogdan çevrilir; icerik() translate="no"
   const cevir = ozellikler.translate === 'no' ? (x) => x : (x) => (typeof x === 'string' ? window.__d(x) : x);
-  for (const c of cocuklar.flat()) if (c != null && c !== false) e.append(cevir(c));
+  // Derinlik sınırsız: grafik iç içe diziyle kurulur; tek kat açılınca iç diziler metne çevriliyor, grafik boş kalıyordu.
+  for (const c of cocuklar.flat(Infinity)) if (c != null && c !== false) e.append(cevir(c));
   return e;
 }
 
@@ -29,13 +32,21 @@ const icerik = (etiket, ozellikler, ...cocuklar) => el(etiket, { ...ozellikler, 
 
 const durum = { sunucu: null, oturum: null, rapor: null, ornek: null };
 
+/** Açık oturumdan çıkış onayı: dil düğmesi, "← Senaryolar", marka bağlantısı ve tarayıcının Geri tuşu aynı soruyu sorar.
+ *  Hak oturum başlarken düşer, bu yüzden henüz soru sorulmamışken de sorulur. */
+const cikabilir = () => !durum.oturum || confirm(__('Oturumdan çıkarsan bu oturum hakkın geri gelmez. Çıkılsın mı?'));
+/** Bir ondalıklı sayı: Türkçede virgül, İngilizcede nokta */
+const ondalik = (n) => (DIL === 'en' ? n.toFixed(1) : n.toFixed(1).replace('.', ','));
+const GIZLILIK = DIL === 'en' ? '/gizlilik.html#en' : '/gizlilik.html';
+for (const a of document.querySelectorAll('a[href="/gizlilik.html"]')) a.setAttribute('href', GIZLILIK);
+
 // Dil düğmesi: Türkçedeyken İngilizceye, İngilizcedeyken Türkçeye geçer. Yarım oturum varsa önce sorar.
 const dilDugmesi = document.getElementById('dil');
 if (dilDugmesi) {
   dilDugmesi.textContent = DIL === 'en' ? 'Türkçe' : 'English';
   dilDugmesi.lang = DIL === 'en' ? 'tr' : 'en';
   dilDugmesi.addEventListener('click', () => {
-    if (durum.oturum?.mesajlar.length && !confirm(__('Oturumdan çıkarsan bu oturum hakkın geri gelmez. Çıkılsın mı?'))) return;
+    if (!cikabilir()) return;
     durum.oturum = null;
     window.dilDegistir?.(DIL === 'en' ? 'tr' : 'en');
   });
@@ -47,7 +58,9 @@ let bellek = { gecmis: [] };
 function gecmisiOku() {
   try {
     const v = JSON.parse(localStorage.getItem(DEPO) || 'null');
-    if (v && Array.isArray(v.gecmis)) bellek = v;
+    // Bozuk satır (elle değişmiş, yarım yazılmış kayıt) açılışı durdurmasın: okunurken elenir.
+    const saglam = (g) => g && typeof g === 'object' && typeof g.senaryoId === 'string' && Number.isFinite(g.toplam);
+    if (v && Array.isArray(v.gecmis)) bellek = { ...v, gecmis: v.gecmis.filter(saglam) };
   } catch { /* yok say */ }
   return bellek.gecmis;
 }
@@ -127,15 +140,23 @@ function sayfala() {
 function filtreler(senaryolar, durumu) {
   const secim = { sektor: '', alan: '', durum: '' };
   const satirlar = []; // her biri { anahtar, dugum }
-  const uygula = () => {
-    let gorunen = 0;
-    for (const k of document.querySelectorAll('.senaryo-kartlari .kart')) {
-      const suz = (secim.sektor && k.dataset.sektor !== secim.sektor)
-        || (secim.alan && k.dataset.alan !== secim.alan)
-        || (secim.durum && k.dataset.durum !== secim.durum);
-      k.dataset.suz = suz ? '1' : '';
-      if (!suz) gorunen += 1;
+  const cipler = []; // her biri { anahtar, deger, metin(n), d }
+  const uyar = (sn, haric) => ['sektor', 'alan', 'durum'].every((k) => k === haric || !secim[k] || (k === 'durum' ? durumu(sn) : sn[k]) === secim[k]);
+  // Düğmedeki sayı, öteki satırlardaki seçimle birlikte basınca kaç senaryo çıkacağıdır ("İK (19)" yazıp 1 kart vermesin).
+  const sayilariYaz = () => {
+    for (const { anahtar, deger, metin, d } of cipler) {
+      const n = senaryolar.filter((sn) => uyar(sn, anahtar) && (!deger || (anahtar === 'durum' ? durumu(sn) : sn[anahtar]) === deger)).length;
+      d.textContent = window.__d(metin(n));
     }
+  };
+  const uygula = () => {
+    const gorunen = senaryolar.filter((sn) => uyar(sn)).length;
+    for (const k of document.querySelectorAll('.senaryo-kartlari .kart')) {
+      k.dataset.suz = (secim.sektor && k.dataset.sektor !== secim.sektor)
+        || (secim.alan && k.dataset.alan !== secim.alan)
+        || (secim.durum && k.dataset.durum !== secim.durum) ? '1' : '';
+    }
+    sayilariYaz();
     gosterilecek = SAYFA;
     sayfala();
     const bos = document.getElementById('filtre-bos');
@@ -143,7 +164,8 @@ function filtreler(senaryolar, durumu) {
   };
   const satir = (anahtar, etiket, secenekler) => {
     const dugmeler = secenekler.map(([deger, metin]) => {
-      const d = el('button', { type: 'button', class: 'cip', 'aria-pressed': String(deger === '') }, metin);
+      const d = el('button', { type: 'button', class: 'cip', 'aria-pressed': String(deger === '') });
+      cipler.push({ anahtar, deger, metin, d });
       d.onclick = () => {
         secim[anahtar] = deger;
         for (const x of dugmeler) x.setAttribute('aria-pressed', String(x === d));
@@ -159,19 +181,20 @@ function filtreler(senaryolar, durumu) {
     for (const s of senaryolar) n[s[alan]] = (n[s[alan]] || 0) + 1;
     // Depo ve lojistik ana içerik olduğu için sektörler arasında başa gelir; gerisi alfabetik.
     const once = (k) => (alan === 'sektor' && k === VARSAYILAN_SEKTOR ? 0 : 1);
-    return Object.keys(n).sort((a, b) => once(a) - once(b) || a.localeCompare(b, 'tr')).map((k) => [k, `${k} (${n[k]})`]);
+    return Object.keys(n).sort((a, b) => once(a) - once(b) || a.localeCompare(b, 'tr')).map((k) => [k, (adet) => `${k} (${adet})`]);
   };
   const sektorler = say('sektor');
-  if (sektorler.length > 1) satir('sektor', __('Sektöre göre süz'), [['', __('Bütün sektörler ({0})', [senaryolar.length])], ...sektorler]);
+  if (sektorler.length > 1) satir('sektor', __('Sektöre göre süz'), [['', (n) => __('Bütün sektörler ({0})', [n])], ...sektorler]);
   const alanlar = say('alan');
-  if (alanlar.length > 1) satir('alan', __('Alana göre süz'), [['', __('Bütün alanlar ({0})', [senaryolar.length])], ...alanlar]);
+  if (alanlar.length > 1) satir('alan', __('Alana göre süz'), [['', (n) => __('Bütün alanlar ({0})', [n])], ...alanlar]);
   // Durum satırı yalnızca bu tarayıcıda en az bir oturum oynandıysa görünür; oynanmadıysa hepsi zaten "yeni".
   const durumSayisi = {};
   for (const s of senaryolar) durumSayisi[durumu(s)] = (durumSayisi[durumu(s)] || 0) + 1;
   if (durumSayisi.devam || durumSayisi.bitti) {
-    satir('durum', __('Oynama durumuna göre süz'), DURUMLAR.map(([d, m]) => [d, d ? `${m} (${durumSayisi[d] || 0})` : m]));
+    satir('durum', __('Oynama durumuna göre süz'), DURUMLAR.map(([d, m]) => [d, (n) => (d ? `${m} (${n})` : m)]));
   }
   if (!satirlar.length) return null;
+  sayilariYaz();
   // Sektör satırı hep açık; alan ve durum satırları katlanır kutuda (mobilde ekranı kaplamasın).
   const ust = satirlar.filter((x) => x.anahtar === 'sektor').map((x) => x.dugum);
   const alt = satirlar.filter((x) => x.anahtar !== 'sektor').map((x) => x.dugum);
@@ -196,6 +219,8 @@ async function anaSayfa() {
     return goster(el('h1', { tabindex: '-1' }, __('Diyalog Atölyesi')), hataKutusu(err.message), el('p', { class: 'uyari' }, el('button', { class: 'dugme', onclick: anaSayfa }, __('Tekrar dene'))));
   }
   const s = durum.sunucu;
+  // Altbilgi de kipe uyar: üstte "yapay zekâ kapalı" yazarken altta "yapay zekâ ile üretilir" demesin.
+  if (!s.yapayZeka) document.getElementById('alt-not').textContent = __('Konuşmaların sunucuda saklanmaz; yalnızca anonim özet (senaryo, soru sayısı, skor) tutulur. Gelişimin bu tarayıcıda durur. Deneme modunda karakterler ve değerlendirme basit kurallarla çalışır; yapay zekâ kullanılmaz.');
   const gecmis = gecmisiOku();
   const gunun = s.senaryolar.find((x) => x.id === s.gununSenaryosu) || s.senaryolar[0];
   const oynanabilir = s.kalanOturum > 0 && s.siteAcik && !s.kapaliMesaji;
@@ -261,9 +286,11 @@ async function anaSayfa() {
     el('section', { class: 'bolum', 'aria-labelledby': 'b-rubrik' },
       el('h2', { id: 'b-rubrik' }, __('Nasıl puanlanır')),
       el('ul', { class: 'boyutlar' }, RUBRIK.map((b) => el('li', { class: 'boyut' },
-        el('div', { class: 'boyut-ust' }, b.ad, el('small', {}, `%${b.agirlik}`)),
+        el('div', { class: 'boyut-ust' }, b.ad, el('small', {}, __('%{0}', [b.agirlik]))),
         el('p', {}, b.aciklama)))),
-      el('p', { class: 'kucuk soluk uyari' }, __('Her senaryo aynı rubrikle puanlanır. Bilgi keşfi oturum kaydından, açık uçluluk ve varsayımsızlık soru etiketlerinden hesaplanır; derinleşme ve sonucu yapay zekâ yazılı ölçütlere göre puanlar.'))),
+      el('p', { class: 'kucuk soluk uyari' }, !s.yapayZeka
+        ? __('Deneme modunda her senaryo aynı rubrikle, yapay zekâ olmadan puanlanır: bilgi keşfi oturum kaydından, öteki boyutlar basit kurallarla hesaplanır.')
+        : __('Her senaryo aynı rubrikle puanlanır. Bilgi keşfi oturum kaydından, açık uçluluk ve varsayımsızlık soru etiketlerinden hesaplanır; derinleşme ve sonucu yapay zekâ yazılı ölçütlere göre puanlar.'))),
   );
   gosterilecek = SAYFA;
   sayfala();
@@ -279,17 +306,24 @@ const RUBRIK = [
 const BOYUT_ADLARI = { acik: __('Açık uçlu soru'), derinlesme: __('Derinleşme'), varsayimsiz: __('Varsayımsız soru'), kesif: __('Bilgi keşfi'), sonuc: __('Sonuç') };
 
 function gelisimBolumu(gecmis, senaryolar) {
-  const ilkler = gecmis.filter((g) => g.ilk).slice(-10);
+  const sayilan = gecmis.filter((g) => g.ilk);
+  const ilkler = sayilan.slice(-10);
   const baslik = el('h2', { id: 'b-gelisim' }, __('Gelişimin'));
   if (!ilkler.length) {
     return el('section', { class: 'bolum', 'aria-labelledby': 'b-gelisim' }, baslik,
       el('p', { class: 'soluk' }, __('İlk oturumundan sonra skorların ve boyut ortalamaların burada görünür. Kayıt yalnızca bu tarayıcıda durur.')));
   }
-  // Sütun grafik: her senaryonun ilk denemesi, eskiden yeniye
-  const G = 600, Y = 190, sol = 30, alt = 34, ust = 18;
+  // Sütun grafik: her kök nedenin ilk denemesi, eskiden yeniye
+  // Çizim genişliği ekranınki kadar: 600 birimlik çizim telefonda yarıya küçülünce yazılar okunmuyordu.
+  const G = Math.max(280, Math.min(600, kok.clientWidth - 32)), Y = 190, sol = 30, alt = 34, ust = 18;
   const alan = G - sol - 8;
   const adim = alan / ilkler.length;
   const en = Math.min(46, adim * 0.6);
+  // Etiket sütununa sığdığı kadar yazılır, kesilince üç nokta; hiç sığmıyorsa deneme sırası (tam adlar aria-label'da)
+  const etiket = (id, i) => {
+    const sigan = Math.floor(adim / 6.4);
+    return sigan < 7 ? String(sayilan.length - ilkler.length + i + 1) : ad(id).length <= sigan ? ad(id) : ad(id).slice(0, sigan - 1).trim() + '…';
+  };
   const y = (v) => ust + (Y - ust - alt) * (1 - v / 100);
   const ad = (id) => window.__d(senaryolar.find((s) => s.id === id)?.alan || id);   // alan adı veridir: katalogdan
   // Grafik etiketleri ad() ile zaten çevrilmiş olarak yazılır (kısaltma çeviriden sonra); çevirmen grafiğe dokunmaz.
@@ -303,27 +337,31 @@ function gelisimBolumu(gecmis, senaryolar) {
       return [
         el('rect', { svg: true, class: 'sutun', x, y: y(g.toplam), width: en, height: Math.max(1, y(0) - y(g.toplam)), rx: 4 }),
         el('text', { svg: true, class: 'deger', x: x + en / 2, y: y(g.toplam) - 5, 'text-anchor': 'middle' }, String(g.toplam)),
-        el('text', { svg: true, x: x + en / 2, y: Y - 14, 'text-anchor': 'middle' }, ad(g.senaryoId).slice(0, 14)),
+        el('text', { svg: true, x: x + en / 2, y: Y - 14, 'text-anchor': 'middle' }, etiket(g.senaryoId, i)),
       ];
     }));
-  const ortalama = (anahtar) => gecmis.reduce((t, g) => t + (g.boyutlar?.[anahtar] || 0), 0) / gecmis.length;
+  const ortalama = (anahtar) => sayilan.reduce((t, g) => t + (g.boyutlar?.[anahtar] || 0), 0) / sayilan.length;
   const zayif = Object.keys(BOYUT_ADLARI).sort((a, b) => ortalama(a) - ortalama(b))[0];
   return el('section', { class: 'bolum', 'aria-labelledby': 'b-gelisim' }, baslik,
-    el('p', { class: 'soluk kucuk' }, __('Grafikte her senaryonun yalnızca ilk denemesi yer alır; tekrar oynanan senaryo skoru şişirmez.')),
+    el('p', { class: 'soluk kucuk' }, __('Grafikte ve ortalamalarda her kök nedenin yalnızca ilk denemesi yer alır; aynı kök nedeni tekrar oynamak skoru şişirmez.'),
+      sayilan.length > ilkler.length && [' ', __('Son {0} deneme çizilir; ortalamalar {1} denemenin hepsinden.', [ilkler.length, sayilan.length])]),
     grafik,
     el('ul', { class: 'boyutlar' }, Object.entries(BOYUT_ADLARI).map(([anahtar, adi]) => {
       const o = ortalama(anahtar);
       const cubuk = el('i');
       cubuk.style.width = `${(o / 5) * 100}%`;
       return el('li', { class: 'boyut' },
-        el('div', { class: 'boyut-ust' }, adi, el('small', {}, `${o.toFixed(1)} / 5`)),
+        el('div', { class: 'boyut-ust' }, adi, el('small', {}, `${ondalik(o)} / 5`)),
         el('div', { class: 'cubuk' }, cubuk));
     })),
-    el('p', { class: 'kucuk uyari' }, el('strong', {}, (__('Bir sonraki oturumda:') + ' ')), __('{0} boyutuna odaklan ({1} oturumun ortalaması {2}).', [BOYUT_ADLARI[zayif], gecmis.length, ortalama(zayif).toFixed(1)])));
+    el('p', { class: 'kucuk uyari' }, el('strong', {}, (__('Bir sonraki oturumda:') + ' ')), __('{0} boyutuna odaklan ({1} oturumun ortalaması {2}).', [BOYUT_ADLARI[zayif], sayilan.length, ondalik(ortalama(zayif))])));
 }
 
 // --- Oturum ------------------------------------------------------------------------
+let baslatiliyor = false; // iki karta art arda basmak iki oturum hakkı yakmasın
 async function oturumBaslat(senaryoId, dugme) {
+  if (baslatiliyor) return;
+  baslatiliyor = true;
   if (dugme) dugme.disabled = true;
   try {
     const y = await istek('/api/oturum', { senaryoId, oynananVaryantlar: oynananVaryantlar(senaryoId), dil: DIL });
@@ -335,6 +373,8 @@ async function oturumBaslat(senaryoId, dugme) {
     kok.querySelector('.kutu.hata')?.remove();
     kok.querySelector('.kahraman')?.append(hataKutusu(err.message));
     kok.querySelector('.kutu.hata')?.scrollIntoView({ block: 'center' });
+  } finally {
+    baslatiliyor = false;
   }
 }
 
@@ -355,7 +395,7 @@ function oturumEkrani() {
   const haklar = el('span', { class: 'haklar', 'aria-hidden': 'true' });
   const sayacMetni = el('span');
   const sayac = el('p', { class: 'sayac' }, sayacMetni, haklar);
-  const formAlani = el('div');
+  const formAlani = el('div', { class: 'form-alani' });
   const sayaciCiz = () => {
     const sorulan = sn.soruHakki - o.kalan;
     sayacMetni.textContent = o.asama === 'soru' ? __('Soru {0} / {1}', [Math.min(sorulan + 1, sn.soruHakki), sn.soruHakki]) : __('{0} soru sordun', [sorulan]);
@@ -383,6 +423,7 @@ function oturumEkrani() {
         await gonder(alan.value.trim());
       } catch (err) {
         hata.replaceChildren(hataKutusu(err.message));
+        if (err.kod === 'oturum-yok' && durum.oturum === o) durum.oturum = null; // sunucuda kalmadı: çıkarken hak sorusu sorulmaz
         if (err.kod === 'oturum-yok' || err.kod === 'kapali') hata.append(el('p', { class: 'uyari' }, el('button', { class: 'dugme', type: 'button', onclick: anaSayfa }, __('Ana sayfaya dön'))));
       } finally {
         dugme.disabled = false;
@@ -393,10 +434,13 @@ function oturumEkrani() {
     return { form, alan };
   }
 
+  // Telefonda yeni cevap alt kenara gelince yazı kutusu ekranın altında kalıyordu: kutu ve düğmesi de görünür tutulur.
+  const formuGoster = () => formAlani.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+
   function soruFormu() {
     const { form, alan } = metinAlani({
       id: 'soru', etiket: [icerik('span', {}, sn.karakter.ad), el('span', {}, (' ' + __('için sorun')))], sinir: durum.sunucu.sinirlar.soru, yer: __('Sorunu yaz…'), gonderMetni: __('Sor'),
-      ikincil: o.mesajlar.length ? el('button', { class: 'dugme', type: 'button', onclick: tahmineGec }, __('Sorularım bitti')) : null,
+      ikincil: o.mesajlar.length ? el('button', { class: 'dugme', type: 'button', onclick: () => { tahmineGec(); formuGoster(); } }, __('Sorularım bitti')) : null,
       gonder: async (metin) => {
         if (!metin) throw new Error(__('Önce bir soru yaz.'));
         const benim = mesajEkle('ben', metin);
@@ -407,9 +451,10 @@ function oturumEkrani() {
           mesajEkle('karakter', y.cevap);
           o.mesajlar.push({ kim: 'ben', metin }, { kim: 'karakter', metin: y.cevap });
           o.kalan = y.kalanSoru;
-          if (o.kalan <= 0) return tahmineGec();
+          if (o.kalan <= 0) { tahmineGec(); formuGoster(); return; }
           sayaciCiz();
           soruFormu();
+          formuGoster();
         } catch (err) {
           yaziyor.remove();
           benim.remove();
@@ -422,7 +467,7 @@ function oturumEkrani() {
     if (!o.mesajlar.length) form.append(el('p', { class: 'soluk kucuk veri-notu', id: 'veri-notu' }, durum.sunucu.yapayZeka
       ? (__('Yazdıkların (sorular ve sondaki tahminin), karakterin cevabı ve değerlendirme için Anthropic’in yapay zekâ servisine (Claude) gönderilir. Gerçek kişi, müşteri ya da şirket bilgisi yazma. Konuşma kaydedilmez; oturum 45 dakika işlem olmazsa silinir.') + ' ')
       : (__('Deneme modu: yapay zekâ kapalı, sorun bu sunucudan dışarı gönderilmez. Konuşma kaydedilmez.') + ' '),
-    el('a', { href: '/gizlilik.html' }, __('Gizlilik ve veri'))));
+    el('a', { href: GIZLILIK }, __('Gizlilik ve veri'))));
     if (!o.mesajlar.length) alan.setAttribute('aria-describedby', 'veri-notu');
     alan.focus({ preventScroll: true });
   }
@@ -438,6 +483,8 @@ function oturumEkrani() {
         try {
           const rapor = await istek('/api/oturum/degerlendir', { oturumId: o.id, tahmin: metin });
           gecmiseEkle(rapor);
+          // Beklerken oturumdan çıkıldıysa puan kayda geçer ama rapor, açık olan ekranın (belki yeni bir oturumun) yerine geçmez.
+          if (durum.oturum !== o) return;
           durum.rapor = rapor;
           durum.oturum = null;
           history.replaceState(null, '', '#rapor');
@@ -453,7 +500,7 @@ function oturumEkrani() {
   }
 
   goster(
-    el('a', { class: 'geri', href: '#', onclick: (e) => { e.preventDefault(); if (!o.mesajlar.length || confirm(__('Oturumdan çıkarsan bu oturum hakkın geri gelmez. Çıkılsın mı?'))) anaSayfa(); } }, __('← Senaryolar')),
+    el('a', { class: 'geri', href: '#', onclick: (e) => { e.preventDefault(); if (cikabilir()) anaSayfa(); } }, __('← Senaryolar')),
     icerik('h1', { tabindex: '-1' }, sn.baslik),
     el('dl', { class: 'brifing' },
       el('dt', {}, __('Durum')), icerik('dd', {}, sn.acilis),
@@ -475,13 +522,15 @@ function skorHalkasi(toplam) {
 
 /** "Neden bu puan?": puanın kullanıcının hangi sorusuna ya da tahminindeki hangi ifadeye dayandığı.
  *  Soru metinleri oturum kaydından gelir; model yalnız numara seçer. Puana katılmayan kullanıcı somut dayanağı görür. */
-function dayanakKutusu(b) {
+function dayanakKutusu(b, deneme = false) {
   const d = b.dayanak || [];
-  const kaynak = b.kaynak === 'model' ? __('Bu boyutu yapay zekâ değerlendiricisi puanlar.') : __('Bu puan soruların etiketlerinden kodla hesaplanır.');
+  const kaynak = b.anahtar === 'kesif' ? __('Bu puan, ortaya çıkan kritik bilgi sayısından kodla hesaplanır: hiçbiri çıkmadıysa 1, hepsi çıktıysa 5; arası tam puana yuvarlanır.')
+    : b.kaynak !== 'model' ? __('Bu puan soruların etiketlerinden kodla hesaplanır.')
+      : deneme ? __('Deneme modu: bu boyut yapay zekâ yerine basit kuralla puanlandı.') : __('Bu boyutu yapay zekâ değerlendiricisi puanlar.');
   if (!d.length) return el('details', { class: 'dayanak' }, el('summary', {}, __('Neden bu puan?')), el('p', { class: 'kucuk soluk' }, kaynak + (b.anahtar === 'kesif' ? (' ' + __('Hangi bilgilerin açıldığı aşağıdaki "Ortaya çıkardığın bilgiler" bölümünde.')) : '')));
   return el('details', { class: 'dayanak' }, el('summary', {}, __('Neden bu puan? Senin sorundan dayanak')),
     el('ul', { class: 'liste duz' }, d.map((x) => el('li', {}, x.alinti
-      ? el('span', {}, 'Tahmininden: ', icerik('q', {}, x.alinti))
+      ? el('span', {}, __('Tahmininden:'), ' ', icerik('q', {}, x.alinti))
       : el('span', {}, el('b', {}, __('Soru {0}', [x.no])), x.etiket ? [' (', el('span', {}, x.etiket), ')'] : '', ': ', icerik('q', {}, x.soru))))),
     el('p', { class: 'kucuk soluk' }, __('{0} Katılmıyorsan aşağıda "Soru soru" bölümündeki notlara bak; aynı soruyu yeniden deneyebilirsin.', [kaynak])));
 }
@@ -500,7 +549,7 @@ function raporEkrani(rapor, { ornek = false } = {}) {
     el('div', { class: 'skor' }, skorHalkasi(rapor.toplam),
       el('div', {}, el('h2', {}, seviye), rapor.ozet && icerik('p', { class: 'soluk' }, rapor.ozet))),
     tekrar && el('p', { class: 'kucuk soluk' }, __('Bu kök nedenle daha önce karşılaşmıştın; gelişim grafiğinde yalnızca ilk denemen sayılır.')),
-    varyantSayisi > 1 && el('p', { class: 'kutu bilgi uyari' }, __('Bu senaryonun {0} farklı kök nedeni var; bu oynayışta {1}. kök nedenle karşılaştın. {2}', [varyantSayisi, rapor.senaryo.varyantNo, kalanVaryant > 0 ? __('Tekrar oynarsan oynamadığın bir kök neden gelir: aşağıdaki soru kalıpları orada da işe yarar, cevaplar yaramaz.') : __('Hepsini oynadın.')])),
+    !ornek && varyantSayisi > 1 && el('p', { class: 'kutu bilgi uyari' }, __('Bu senaryonun {0} farklı kök nedeni var; bu oynayışta {1}. kök nedenle karşılaştın. {2}', [varyantSayisi, rapor.senaryo.varyantNo, kalanVaryant > 0 ? __('Tekrar oynarsan oynamadığın bir kök neden gelir: aşağıdaki soru kalıpları orada da işe yarar, cevaplar yaramaz.') : __('Hepsini oynadın.')])),
 
     el('section', { class: 'bolum' }, el('h2', {}, __('Beş boyutta puanın')),
       el('ul', { class: 'boyutlar' }, rapor.boyutlar.map((b) => {
@@ -511,7 +560,7 @@ function raporEkrani(rapor, { ornek = false } = {}) {
           el('div', { class: 'cubuk' }, cubuk),
           // Model yorumu içeriktir (rapor dilinde yazılır); kod yorumu arayüz kalıbıdır, çevrilir.
           b.yorum && (b.kaynak === 'model' ? icerik : el)('p', {}, b.yorum),
-          dayanakKutusu(b));
+          dayanakKutusu(b, rapor.surum?.model === 'sahte'));
       }))),
 
     yaklasimBolumu(rapor),
@@ -544,7 +593,7 @@ function raporEkrani(rapor, { ornek = false } = {}) {
 
     el('div', { class: 'dugmeler bolum' },
       el('button', { class: 'dugme ana', onclick: anaSayfa }, ornek ? __('Kendin dene') : __('Başka bir senaryo')),
-      !ornek && el('button', { class: 'dugme', onclick: () => anaSayfa().then(() => oturumBaslat(rapor.senaryo.id)) }, kalanVaryant > 0 ? __('Başka bir kök nedenle tekrar oyna') : __('Aynı senaryoyu tekrar oyna'))),
+      !ornek && el('button', { class: 'dugme', onclick: (e) => { e.currentTarget.disabled = true; anaSayfa().then(() => oturumBaslat(rapor.senaryo.id)); } }, kalanVaryant > 0 ? __('Başka bir kök nedenle tekrar oyna') : __('Aynı senaryoyu tekrar oyna'))),
   );
 }
 
@@ -575,41 +624,22 @@ function yaklasimBolumu(rapor) {
 
 // --- Bu soruyu yeniden dene: tüm oturumu baştan oynamadan zayıf bir soruyu düzeltip farkı görmek ---
 // Hızlı kontrol soru biçimine bakar (açık uçlu mu, varsayım ya da suçlama taşıyor mu). Yapay zekâ çağrısı yok;
-// karakterin cevabını ve rapordaki puanı değiştirmez. Kurallar sahte modeldeki (src/cekirdek/model.js) ile aynı.
-const ACIK_SORU = /(^|\s)(ne|neler|nasıl|neden|niçin|hangi|kim|kimler|nerede|ne zaman)(\s|\?|$)|anlat|bahseder|açıklar/;
-const YONLENDIRICI_SORU = /değil mi|öyle değil|isteksiz|tembel|motivasyon|suç|yüzünden mi|fiyat(tan)? mı/;
-// İngilizce arayüzde aynı kontroller İngilizce kalıplarla yapılır (src/cekirdek/model.js sahte modeliyle aynı).
-const ACIK_SORU_EN = /(^|\s)(what|how|why|which|who|where|when)(\s|\?|$|')|tell me|describe|explain|walk me/;
-const YONLENDIRICI_SORU_EN = /isn't it|aren't they|don't you think|right\?|lazy|motivation|fault|because of|is it the price/;
-function soruBicimi(metin) {
-  if (DIL === 'en') {
-    const k = String(metin).toLowerCase();
-    return {
-      acik: ACIK_SORU_EN.test(k), yonlendirici: YONLENDIRICI_SORU_EN.test(k),
-      zaman: /\bwhen\b|date|week|day|month|yesterday|last (\d+|few|two|three)|before|ago|shift|hour/.test(k),
-      olcu: /how (many|much|often|long)|percent|%|rate|number|count|time it takes/.test(k),
-      ornek: /example|specific|concrete|last time|once|tell me about|walk me/.test(k),
-      coklu: (k.match(/\?/g) || []).length > 1,
-    };
-  }
-  const k = String(metin).toLocaleLowerCase('tr');
-  return {
-    acik: ACIK_SORU.test(k), yonlendirici: YONLENDIRICI_SORU.test(k),
-    zaman: /ne zaman|tarih|hafta|gün|\bay(dan|da|ın|lar)?\b|dün|geçen|son (\d+|birkaç|iki|üç)|önce(si)?\b|vardiya|saat/.test(k),
-    olcu: /kaç|ne kadar|yüzde|oran|sayı|adet|süre/.test(k),
-    ornek: /örnek|somut|en son|bir kez|anlatır mısın|anlatabilir/.test(k),
-    coklu: (k.match(/\?/g) || []).length > 1,
-  };
-}
+// karakterin cevabını ve rapordaki puanı değiştirmez. Kurallar sahte modelle ortak: web/soru-bicimi.js.
 // İki soru arasında değişen tek davranışı seçer: önce varsayım ve kapalılık, sonra ayrıntı (zaman, ölçü, örnek), en son çoklu soru.
 function degisenDavranis(once, sonra) {
-  if (once.yonlendirici && !sonra.yonlendirici) return __('İkinci sorunda varsayımı ya da suçlamayı çıkardın; nedeni karşı tarafa bıraktın.');
+  // Önce suçlama: "Neden işinizi yapmıyorsunuz?" açık uçludur ama "anlatmaya davet ettin" diye övülmez.
+  if (sonra.yonlendirici) {
+    return once.yonlendirici ? __('Varsayım ya da suçlama ikinci soruda da duruyor; önce onu çıkar.')
+      : __('İkinci soru bir varsayım ya da suçlama ekledi; ilk sorudaki tarafsızlığı geri getir.');
+  }
+  // Emin olunmayan soru ne övülür ne suçlanır.
+  if (sonra.belirsiz) return __('Bu kontrol ikinci sorunun nasıl duyulacağını ayırt edemiyor; aşağıdaki nota bak.');
+  if (once.yonlendirici) return __('İkinci sorunda varsayımı ya da suçlamayı çıkardın; nedeni karşı tarafa bıraktın.');
   if (!once.acik && sonra.acik) return __('İkinci sorunda evet/hayır yerine anlatmaya davet ettin.');
   if (!once.zaman && sonra.zaman) return __('İkinci sorunda zaman aralığını belirttin; cevap belli bir döneme bağlanacak.');
   if (!once.olcu && sonra.olcu) return __('İkinci sorunda ölçülebilir bir ayrıntı istedin (kaç, ne kadar, ne sıklıkta).');
   if (!once.ornek && sonra.ornek) return __('İkinci sorunda somut bir örnek istedin.');
   if (once.coklu && !sonra.coklu) return __('İkinci sorunda tek bir şey sordun; cevap dağılmayacak.');
-  if (!once.yonlendirici && sonra.yonlendirici) return __('İkinci soru bir varsayım ekledi; ilk sorudaki tarafsızlığı geri getir.');
   if (once.acik && !sonra.acik) return __('İkinci soru kapalı hâle geldi; yeniden anlatmaya davet et.');
   return __('İki soru aynı davranışı gösteriyor. Bir şeyi değiştir: zaman aralığı, somut örnek ya da ölçü iste.');
 }
@@ -619,17 +649,19 @@ function yenidenDene(s) {
   const sonuc = el('div', { class: 'yeniden-sonuc', 'aria-live': 'polite' });
   const etiketler = (b) => [
     el('span', { class: 'etiket' + (b.acik ? ' vurgu' : '') }, b.acik ? __('Açık uçlu') : __('Kapalı')),
-    b.yonlendirici ? el('span', { class: 'etiket uyari' }, __('Yönlendirici')) : el('span', { class: 'etiket' }, __('Tarafsız')),
+    b.yonlendirici ? el('span', { class: 'etiket uyari' }, __('Yönlendirici')) : !b.belirsiz && el('span', { class: 'etiket' }, __('Tarafsız')),
   ];
   const kontrol = () => {
     const metin = alan.value.trim();
     sonuc.replaceChildren();
     if (!metin) { sonuc.append(el('p', { class: 'soluk' }, __('Önce yeni sorunu yaz.'))); return; }
-    const once = { ...soruBicimi(s.soru || ''), acik: s.tur === 'acik', yonlendirici: !!s.yonlendirici }, sonra = soruBicimi(metin);
+    const once = { ...soruBicimi(s.soru || '', DIL), acik: s.tur === 'acik', yonlendirici: !!s.yonlendirici }, sonra = soruBicimi(metin, DIL);
     const notlar = [];
-    if (!sonra.acik) notlar.push(__('Hâlâ evet/hayırla cevaplanabilir. "Ne", "nasıl", "hangi" ya da "anlatır mısın" ile başlamayı dene.'));
-    if (sonra.yonlendirici) notlar.push(__('Soru hâlâ bir varsayım taşıyor (ör. "değil mi", "motivasyon", "suç"). Nedeni sen söyleme, ona sor.'));
-    if (sonra.acik && !sonra.yonlendirici) notlar.push(__('İyi bir soru. Gerçek oturumda bu soruyu, bir önceki cevabın ayrıntısına bağlayarak sor.'));
+    if (!sonra.acik) notlar.push(__('Hâlâ tek sözcükle (evet, hayır, bir sayı) cevaplanabilir. "Ne", "nasıl", "hangi" ya da "anlatır mısın" ile başlamayı dene.'));
+    if (sonra.suclama) notlar.push(__('Soru suçlama taşıyor; karşındaki anlatmak yerine savunmaya geçer. Kişiyi değil olayı sor: ne oldu, ne zaman başladı?'));
+    else if (sonra.yonlendirici) notlar.push(__('Soru bir varsayım taşıyor (ör. "değil mi", "motivasyon"). Nedeni sen söyleme, ona sor.'));
+    if (sonra.belirsiz) notlar.push(__('Kişiye yönelen "neden" ya da olumsuz soru merak gibi de hesap sorma gibi de duyulabilir. Emin değilsen olayı sor: ne oldu, nasıl işliyor, ne engelliyor?'));
+    if (sonra.acik && !sonra.yonlendirici && !sonra.belirsiz) notlar.push(__('Biçimi iyi: açık uçlu ve bilinen yönlendirme kalıplarını taşımıyor. Gerçek oturumda bu soruyu, bir önceki cevabın ayrıntısına bağlayarak sor.'));
     sonuc.append(
       el('div', { class: 'once-sonra iki' },
         el('div', {}, el('b', {}, __('İlk soru')), icerik('q', {}, s.soru || ''), el('div', { class: 'etiketler' }, ...etiketler(once))),
@@ -656,17 +688,27 @@ async function ornekGoster(gecmiseYaz = true) {
 // --- Geçişler ----------------------------------------------------------------------
 document.querySelector('[data-git="ana"]').addEventListener('click', (e) => {
   e.preventDefault();
-  if (!durum.oturum?.mesajlar.length || confirm(__('Oturumdan çıkarsan bu oturum hakkın geri gelmez. Çıkılsın mı?'))) anaSayfa();
+  if (cikabilir()) anaSayfa();
+});
+// "İçeriğe geç" adresi değiştirmez: değiştirseydi popstate açık oturumu bırakıp ana sayfayı açardı.
+document.querySelector('.atla')?.addEventListener('click', (e) => {
+  e.preventDefault();
+  document.getElementById('icerik')?.focus();
 });
 window.addEventListener('popstate', () => {
-  if (location.hash === '#oturum' && durum.oturum) oturumEkrani();
-  else if (location.hash === '#rapor' && durum.rapor) raporEkrani(durum.rapor);
+  if (durum.oturum) {
+    if (location.hash === '#oturum') return; // ekran yerinde duruyor (aşağıdaki ileri dönüş); yazılan metin kaybolmasın
+    // Geri tuşu: "Hayır" denirse ileri gidilir, oturum ve yazılmakta olan soru olduğu gibi kalır.
+    if (!cikabilir()) return history.forward();
+  }
+  durum.oturum = null;
+  if (location.hash === '#rapor' && durum.rapor) raporEkrani(durum.rapor);
   else if (location.hash === '#ornek') ornekGoster(false);
   else anaSayfa();
 });
 // Yarım oturum varken sekme kapanırsa tarayıcı onay sorar (oturum hakkı geri gelmez).
 window.addEventListener('beforeunload', (e) => {
-  if (durum.oturum?.mesajlar.length) e.preventDefault();
+  if (durum.oturum) e.preventDefault();
 });
 
 if (location.hash === '#ornek') anaSayfa().then(() => ornekGoster()); else anaSayfa();

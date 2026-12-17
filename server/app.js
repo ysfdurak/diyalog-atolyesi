@@ -148,7 +148,7 @@ export function createApp({ config, store, model: hamModel, bildirim = { gonder:
     return ozet(tuz + ip).toString('base64url').slice(0, 22);
   }
 
-  // Basit hız sınırı: ziyaretçi başına dakikada 40 API isteği (bellekte; limit sayaçlarından bağımsız).
+  // Basit hız sınırı: ziyaretçi başına dakikada DAKIKALIK_ISTEK (varsayılan 40) API isteği (bellekte; limit sayaçlarından bağımsız).
   const istekler = new Map();
   function hizSiniri(kim) {
     const an = simdi();
@@ -157,7 +157,7 @@ export function createApp({ config, store, model: hamModel, bildirim = { gonder:
       istekler.set(kim, { baslangic: an, sayi: 1 });
       return true;
     }
-    return ++k.sayi <= 40;
+    return ++k.sayi <= config.dakikalikIstek;
   }
 
   function basliklar(res) {

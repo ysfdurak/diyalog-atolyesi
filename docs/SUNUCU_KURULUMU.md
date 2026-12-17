@@ -68,7 +68,7 @@ Kredi bittiği için kapanmış oturumlar, yüklemeden sonra en geç 30 dakikada
 
 | Ayar | Ne sınırlar | Varsayılan | Ne zaman değiştirilir |
 |---|---|---|---|
-| `SITE_GUNLUK_OTURUM`, `ZIYARETCI_GUNLUK_OTURUM` | Günde kaç oturum (yapay zekâ maliyeti) | 30 / 3 | Kurum kendi anahtarıyla kullanıyorsa yükseltir (en çok 10.000 / 100) |
+| `SITE_GUNLUK_OTURUM`, `ZIYARETCI_GUNLUK_OTURUM` | Günde kaç oturum (yapay zekâ maliyeti) | 30 / 3 | Kurum kendi anahtarıyla kullanıyorsa yükseltir (en çok 10.000 / 10.000) |
 | `AZAMI_ACIK_OTURUM` | Aynı anda açık oturum (bellek, eşzamanlı model çağrısı) | 500 | Aynı anda 500'den fazla kişi pratik yapacaksa |
 
 Ölçüm (ortak yük testi, 1000 sanal kullanıcı, sahte model, Aralık 2026): 500 açık oturumda kap belleği **≈ 225 MB**. Kural:

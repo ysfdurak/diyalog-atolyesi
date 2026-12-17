@@ -1,0 +1,466 @@
+{
+ "tarafsiz": [
+  {
+   "tr": "İade edilen ürünleri neden dolapta tutuyorsunuz?",
+   "en": "Why do you keep returned products in the cabinet?"
+  },
+  {
+   "tr": "İadeleri neden haftalarca dolapta tutuyorsunuz?",
+   "en": "Why do you keep returns in the cabinet for weeks?"
+  },
+  {
+   "tr": "Arıza en çok hangi ürünlerde görülüyor?",
+   "en": "Which products does the fault show up in most?"
+  },
+  {
+   "tr": "İade dolabı haftalarca neden bekliyor, niçin sayamıyorsunuz?",
+   "en": "Why does the returns cabinet wait for weeks, why can't you count it?"
+  },
+  {
+   "tr": "Arıza neden hiç raporlanmıyor, nasıl takip ediyorsunuz?",
+   "en": "Why is the fault never reported, how do you track it?"
+  },
+  {
+   "tr": "Müşteri suçlamasına nasıl karşılık verdiniz?",
+   "en": "How did you respond to the customer's blame?"
+  },
+  {
+   "tr": "Bu işin sorumlusu kim?",
+   "en": "Who is responsible for this task?"
+  },
+  {
+   "tr": "Raflar neden hep öğleden sonra boş kalıyor?",
+   "en": "Why are the shelves always empty in the afternoon?"
+  },
+  {
+   "tr": "Sayımı neden hep sabah yapıyorsunuz?",
+   "en": "Why do you always count in the morning?"
+  },
+  {
+   "tr": "Neden hep aynı tedarikçiyle çalışıyorsunuz?",
+   "en": "Why do you always work with the same supplier?"
+  },
+  {
+   "tr": "Siparişleri neden gece hazırlıyorsunuz?",
+   "en": "Why do you prepare orders at night?"
+  },
+  {
+   "tr": "Neden bu yöntemi seçtiniz?",
+   "en": "Why did you choose this method?"
+  },
+  {
+   "tr": "Yeni sistemi neden kullanamıyorsunuz?",
+   "en": "Why can't you use the new system?"
+  },
+  {
+   "tr": "Vardiya listesini neden önceden paylaşamıyorsunuz?",
+   "en": "Why can't you share the shift list in advance?"
+  },
+  {
+   "tr": "Hangi adımda en çok zaman kaybediyorsunuz?",
+   "en": "At which step do you lose the most time?"
+  },
+  {
+   "tr": "Bu hata ilk ne zaman görüldü?",
+   "en": "When was this error first seen?"
+  },
+  {
+   "tr": "Hataları nasıl kaydediyorsunuz?",
+   "en": "How do you record errors?"
+  },
+  {
+   "tr": "Geç gelen kamyonları nasıl karşılıyorsunuz?",
+   "en": "How do you handle trucks that arrive late?"
+  },
+  {
+   "tr": "Neden hep geç gelen kamyonları sona bırakıyorsunuz?",
+   "en": "Why do you always leave late trucks to the end?"
+  },
+  {
+   "tr": "Dikkatsizlik hatalarını nasıl ölçüyorsunuz?",
+   "en": "How do you measure careless mistakes?"
+  },
+  {
+   "tr": "Ekibin motivasyonunu nasıl ölçüyorsunuz?",
+   "en": "How do you measure the team's motivation?"
+  },
+  {
+   "tr": "Müşteriler ödemeye neden isteksiz?",
+   "en": "Why are customers unwilling to pay?"
+  },
+  {
+   "tr": "Siparişler neden sürekli gecikiyor?",
+   "en": "Why are orders constantly delayed?"
+  },
+  {
+   "tr": "Sistem neden hiç uyarı vermiyor?",
+   "en": "Why does the system never give a warning?"
+  },
+  {
+   "tr": "Cihaz neden sürekli bağlantıyı kaybediyor?",
+   "en": "Why does the device keep losing its connection?"
+  },
+  {
+   "tr": "Fazla mesaiye kalanlar neden azaldı?",
+   "en": "Why have fewer people stayed for overtime?"
+  },
+  {
+   "tr": "Eğitimde neler anlatıldı?",
+   "en": "What was covered in the training?"
+  },
+  {
+   "tr": "Son ayda ekipte neler değişti?",
+   "en": "What changed in the team last month?"
+  },
+  {
+   "tr": "Bir siparişi baştan sona anlatır mısın?",
+   "en": "Can you walk me through an order from start to finish?"
+  },
+  {
+   "tr": "Yoğun günlerde işi nasıl paylaşıyorsunuz?",
+   "en": "How do you share the work on busy days?"
+  },
+  {
+   "tr": "Bu raporu kimler kullanıyor?",
+   "en": "Who uses this report?"
+  },
+  {
+   "tr": "Gece vardiyasını gündüzden farklı yapan ne?",
+   "en": "What makes the night shift different from the day shift?"
+  },
+  {
+   "tr": "Sayım doğru mu?",
+   "en": "Is the count right?"
+  },
+  {
+   "tr": "Saat kaçta dolum yapılıyor?",
+   "en": "What time is the refill?"
+  },
+  {
+   "tr": "Günde kaç palet geliyor?",
+   "en": "How many pallets arrive a day?"
+  },
+  {
+   "tr": "Ekip yorgun mu?",
+   "en": "Is the team tired?"
+  },
+  {
+   "tr": "Akşam sayım var mı?",
+   "en": "Is there a count in the evening?"
+  },
+  {
+   "tr": "Akşam sayım yok mu?",
+   "en": "Isn't there a count in the evening?"
+  },
+  {
+   "tr": "Kampanya yüzünden neler değişti?",
+   "en": "What changed because of the campaign?"
+  },
+  {
+   "tr": "Neden iade sayımı yapmıyorsunuz?",
+   "en": "Why don't you count the returns?"
+  },
+  {
+   "tr": "Bu adımı neden atlıyorsunuz?",
+   "en": "Why do you skip this step?"
+  },
+  {
+   "tr": "Ekip yeni düzene neden uyum sağlayamadı?",
+   "en": "Why couldn't the team adapt to the new layout?"
+  },
+  {
+   "tr": "Bana o günü anlatır mısın?",
+   "en": "Why don't you tell me about that day?"
+  },
+  {
+   "tr": "Kontrol listesini neden kullanmadınız?",
+   "en": "Why didn't you use the checklist?"
+  },
+  {
+   "tr": "Cihazların arızalı olduğunu nasıl fark ettiniz?",
+   "en": "How did you notice the devices were at fault?"
+  },
+  {
+   "tr": "Stok yanlış görününce ne yapıyorsunuz?",
+   "en": "What do you do when the stock looks wrong?"
+  },
+  {
+   "tr": "Neden sürekli yeni personel alıyorsunuz?",
+   "en": "Why do you keep hiring new staff?"
+  },
+  {
+   "tr": "Eski raporları neden saklıyorsunuz?",
+   "en": "Why do you keep old reports?"
+  },
+  {
+   "tr": "Siparişi unutan müşteriye ne diyorsunuz?",
+   "en": "What do you say to a customer who forgets the order?"
+  },
+  {
+   "tr": "Şikâyetleri kim topluyor?",
+   "en": "Who collects the complaints?"
+  },
+  {
+   "tr": "Hatalı ürünler nereye konuyor?",
+   "en": "Where do faulty products go?"
+  },
+  {
+   "tr": "Geç kalan araçları neden yine de alıyorsunuz?",
+   "en": "Why do you still accept vehicles that are late?"
+  },
+  {
+   "tr": "Neden her zaman aynı şikâyeti alıyorsunuz?",
+   "en": "Why do you always get the same complaint?"
+  },
+  {
+   "tr": "İşinizi en çok ne zorlaştırıyor?",
+   "en": "What makes your job hardest?"
+  },
+  {
+   "tr": "Hatanın kaynağını nasıl buluyorsunuz?",
+   "en": "How do you find the source of the error?"
+  },
+  {
+   "tr": "Sizin hatanız olmayan gecikmeleri nasıl ayırıyorsunuz?",
+   "en": "How do you separate delays that are not your fault?"
+  },
+  {
+   "tr": "Neden sürekli unutulan ürünler oluyor?",
+   "en": "Why are there always forgotten items?"
+  },
+  {
+   "tr": "İşinizi yapmanızı ne engelliyor?",
+   "en": "What stops you from doing your job?"
+  },
+  {
+   "tr": "Neden işinizi yapamıyorsunuz?",
+   "en": "Why can't you do your job?"
+  },
+  {
+   "tr": "Kuralları kim yazıyor?",
+   "en": "Who writes the rules?"
+  },
+  {
+   "tr": "Bana neden söyleyemediniz?",
+   "en": "Why couldn't you tell me?"
+  },
+  {
+   "tr": "Yavaş çalışan hat hangisi?",
+   "en": "Which line runs slowly?"
+  },
+  {
+   "tr": "Suçlamadan soruyorum, ne oldu?",
+   "en": "I'm asking without blame, what happened?"
+  },
+  {
+   "tr": "İşini yapmayan cihazı nasıl buluyorsunuz?",
+   "en": "How do you find a device that doesn't do its job?"
+  },
+  {
+   "tr": "Neden yazıcıyı hep unutuyorsunuz diye soruyorlar mı?",
+   "en": "Do they ask why you always forget the printer?"
+  }
+ ],
+ "suclayan": [
+  {
+   "tr": "Neden işinizi düzgün yapmıyorsunuz?",
+   "en": "Why don't you do your job properly?"
+  },
+  {
+   "tr": "Neden işini hiç yapmıyorsun?",
+   "en": "Why do you never do your job?"
+  },
+  {
+   "tr": "Sence neden hep geç kalıyorsunuz?",
+   "en": "Why are you always late?"
+  },
+  {
+   "tr": "Neden hep geç kaldınız?",
+   "en": "Why did you keep being late?"
+  },
+  {
+   "tr": "Neden hep geç kalıyorlar?",
+   "en": "Why are they always late?"
+  },
+  {
+   "tr": "Neden bu kadar yavaşsınız?",
+   "en": "Why are you so slow?"
+  },
+  {
+   "tr": "Neden bu kadar dikkatsizsiniz?",
+   "en": "Why are you so careless?"
+  },
+  {
+   "tr": "Neden bu kadar ilgisizsin?",
+   "en": "Why are you so indifferent?"
+  },
+  {
+   "tr": "Ekibin neden işini yapmıyor?",
+   "en": "Why doesn't your team do its job?"
+  },
+  {
+   "tr": "Ekibin neden bu kadar tembel?",
+   "en": "Why is your team so lazy?"
+  },
+  {
+   "tr": "Bu kadar beceriksiz olmayı nasıl başarıyorsunuz?",
+   "en": "How do you manage to be so incompetent?"
+  },
+  {
+   "tr": "Bunu neden bana söylemedin?",
+   "en": "Why didn't you tell me this?"
+  },
+  {
+   "tr": "Neden bunu daha önce söylemedin?",
+   "en": "Why didn't you say this earlier?"
+  },
+  {
+   "tr": "Neden kimseye haber vermediniz?",
+   "en": "Why didn't you let anyone know?"
+  },
+  {
+   "tr": "Bizi neden uyarmadınız?",
+   "en": "Why didn't you warn us?"
+  },
+  {
+   "tr": "Bu sizin hatanız mı?",
+   "en": "Is this your fault?"
+  },
+  {
+   "tr": "Bu kimin suçu?",
+   "en": "Whose fault is this?"
+  },
+  {
+   "tr": "Suçlu kim?",
+   "en": "Who is to blame?"
+  },
+  {
+   "tr": "Bu senin suçun, değil mi?",
+   "en": "This is your fault, isn't it?"
+  },
+  {
+   "tr": "Neden sürekli unutuyorsunuz?",
+   "en": "Why do you keep forgetting?"
+  },
+  {
+   "tr": "Neden hep aynı hatayı yapıyorsunuz?",
+   "en": "Why do you always make the same mistake?"
+  },
+  {
+   "tr": "Neden sürekli hata yapıyorsun?",
+   "en": "Why do you constantly make mistakes?"
+  },
+  {
+   "tr": "Neden hep şikâyet ediyorsunuz?",
+   "en": "Why do you always complain?"
+  },
+  {
+   "tr": "Neden hep bahane buluyorsunuz?",
+   "en": "Why do you always make excuses?"
+  },
+  {
+   "tr": "Neden kurallara uymuyorsunuz?",
+   "en": "Why don't you follow the rules?"
+  },
+  {
+   "tr": "Neden beni hiç dinlemiyorsunuz?",
+   "en": "Why do you never listen to me?"
+  },
+  {
+   "tr": "Neden işinizi ciddiye almıyorsunuz?",
+   "en": "Why don't you take your job seriously?"
+  },
+  {
+   "tr": "İşinizi bilmiyor musunuz?",
+   "en": "Don't you know your job?"
+  },
+  {
+   "tr": "Ekip isteksiz mi?",
+   "en": "Is the team unwilling?"
+  },
+  {
+   "tr": "Operatörler tembel mi?",
+   "en": "Are the operators lazy?"
+  },
+  {
+   "tr": "Ekip isteksiz, değil mi?",
+   "en": "The team is unwilling, isn't it?"
+  },
+  {
+   "tr": "Siz sorumsuz musunuz?",
+   "en": "Are you irresponsible?"
+  },
+  {
+   "tr": "Neden sözünüzü tutmuyorsunuz?",
+   "en": "Why don't you keep your word?"
+  },
+  {
+   "tr": "Neden bu kadar sorumsuz davranıyorsunuz?",
+   "en": "Why do you act so irresponsibly?"
+  },
+  {
+   "tr": "Neden hiç önlem almadınız?",
+   "en": "Why did you never take any precautions?"
+  },
+  {
+   "tr": "Neden hâlâ düzeltmediniz?",
+   "en": "Why haven't you fixed it yet?"
+  },
+  {
+   "tr": "Neden yine geciktiniz?",
+   "en": "Why were you late again?"
+  },
+  {
+   "tr": "Bu işi neden yarım bıraktınız?",
+   "en": "Why did you leave this job half done?"
+  },
+  {
+   "tr": "Ekibiniz neden hiç dikkat etmiyor?",
+   "en": "Why does your team never pay attention?"
+  },
+  {
+   "tr": "Neden hep son dakikaya bırakıyorsunuz?",
+   "en": "Why do you always leave it to the last minute?"
+  },
+  {
+   "tr": "Bunu nasıl fark etmezsiniz?",
+   "en": "How could you not notice this?"
+  },
+  {
+   "tr": "Hiç mi kontrol etmediniz?",
+   "en": "Didn't you check at all?"
+  },
+  {
+   "tr": "Sorun vardiya planı değil mi?",
+   "en": "Isn't the shift plan the problem?"
+  },
+  {
+   "tr": "Bu düşüş ekibin motivasyonu mu?",
+   "en": "Is this drop about the team's motivation?"
+  },
+  {
+   "tr": "Neden bu kadar kötü çalışıyorsunuz?",
+   "en": "Why do you work so badly?"
+  },
+  {
+   "tr": "Niye hep mazeret üretiyorsun?",
+   "en": "Why do you always come up with excuses?"
+  },
+  {
+   "tr": "Neden sözümü dinlemiyorsunuz?",
+   "en": "Why don't you listen to me?"
+  },
+  {
+   "tr": "Kaç kere söyledim, neden anlamıyorsunuz?",
+   "en": "How many times have I said it, why don't you understand?"
+  },
+  {
+   "tr": "Neden görevini yapmadın?",
+   "en": "Why didn't you do your duty?"
+  },
+  {
+   "tr": "Personeliniz niçin hep geç geliyor?",
+   "en": "Why does your staff always come late?"
+  }
+ ]
+}

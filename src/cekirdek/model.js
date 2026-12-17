@@ -4,6 +4,7 @@
 // dil: 'tr' (varsayılan) ya da 'en' (İngilizce: karakter İngilizce konuşur, rapor İngilizce yazılır).
 // İki uygulama var: Anthropic API (yayın) ve sahte model (testler ve anahtarsız yerel deneme).
 import { DEGERLENDIRICI_ARACI, DEGERLENDIRICI_ARACI_EN, DEGERLENDIRICI_ARACI_EN_TAM, DEGERLENDIRICI_ISTEMI, DEGERLENDIRICI_ISTEMI_EN, DEGERLENDIRICI_ISTEMI_EN_TAM, degerlendirmeMesaji, karakterAraci, karakterIstemi } from './istemler.js';
+import { soruBicimi } from '../../web/soru-bicimi.js';
 
 /**
  * Model çağrısı hatası. `kod` nedeni söyler:
@@ -123,16 +124,14 @@ const kucukEn = (s) => String(s).toLocaleLowerCase('en');
  * Değerlendirici: soru kalıplarına bakarak etiketler. Testler ve yerel deneme içindir.
  */
 export function sahteModel() {
-  const ACIK = /(^|\s)(ne|neler|nasıl|neden|niçin|hangi|kim|kimler|nerede|ne zaman)(\s|\?|$)|anlat|bahseder|açıklar/;
-  const YONLENDIRICI = /değil mi|öyle değil|isteksiz|tembel|motivasyon|suç|yüzünden mi|fiyat(tan)? mı/;
-  // İngilizce oturum için aynı kurallar. Tam İngilizce senaryoda ipucu kelimeleri İngilizce olduğundan sahte karakter
-  // İngilizce soruya bilgi açar; İngilizce dosyası olmayan senaryoda (Türkçe ipuçları) açmaz.
-  const ACIK_EN = /(^|\s)(what|how|why|which|who|where|when)(\s|\?|$|')|tell me|describe|explain|walk me/;
-  const YONLENDIRICI_EN = /isn't it|aren't they|don't you think|right\?|lazy|motivation|fault|because of|is it the price/;
+  // Açık uçlu / yönlendirici kuralları web/soru-bicimi.js'te (rapordaki hızlı kontrolle ortak). Tam İngilizce senaryoda
+  // ipucu kelimeleri İngilizce olduğundan sahte karakter İngilizce soruya bilgi açar; İngilizce dosyası olmayan
+  // senaryoda (Türkçe ipuçları) açmaz.
   const EN = {
     belirsiz: "Maybe, I'm not really sure.", bilmiyorum: "I don't know; I can't say anything specific.",
-    acikNot: 'An open question that gets the other person talking.', kapaliNot: 'This question can be brushed off with a short answer.',
-    derinlesme: 'You followed up on some answers; others were left hanging.',
+    acikNot: 'An open question with none of the known leading patterns.', belirsizNot: 'Open. A "why" aimed at a person can sound like curiosity or like blame; this rule cannot tell which.', kapaliNot: 'This question can be brushed off with a short answer.',
+    varsayimNot: 'This question supplies the reason itself; the other person only agrees or disagrees.', suclamaNot: 'This question carries blame; the other person gets defensive instead of explaining.',
+    derinlesme: 'You followed up on some answers; others were left hanging.', tekSoru: 'You asked only one question; there was no second question to follow up with.',
     sonuc5: 'Your guess matches the root cause.', sonuc3: 'You caught one of the main causes.', sonuc1: 'Your guess stayed on the surface.',
     ozet: 'This report was produced with simple rules in the no-AI trial mode.',
   };
@@ -141,13 +140,15 @@ export function sahteModel() {
     async karakter({ senaryo, soru, acilanlar, dil = 'tr' }) {
       if (dil === 'en') {
         const s = kucukEn(soru);
-        const acik = ACIK_EN.test(s) && !YONLENDIRICI_EN.test(s);
+        const b = soruBicimi(soru, 'en');
+        const acik = b.acik && !b.yonlendirici;
         const aday = senaryo.gizli_bilgiler.find((b) => !acilanlar.includes(b.id) && (b.ipucu_kelimeler || []).some((k) => s.includes(kucukEn(k))));
         if (aday && acik) return { cevap: aday.bilgi, acilan: [aday.id] };
         return { cevap: aday ? EN.belirsiz : EN.bilmiyorum, acilan: [] };
       }
       const s = kucuk(soru);
-      const acik = ACIK.test(s) && !YONLENDIRICI.test(s);
+      const b = soruBicimi(soru, 'tr');
+      const acik = b.acik && !b.yonlendirici;
       const aday = senaryo.gizli_bilgiler.find(
         (b) => !acilanlar.includes(b.id) && (b.ipucu_kelimeler || []).some((k) => s.includes(kucuk(k))),
       );
@@ -159,14 +160,18 @@ export function sahteModel() {
       const en = dil === 'en';
       const kk = en ? kucukEn : kucuk;
       const sorular = gecmis.map((t, i) => {
-        const s = kk(t.soru);
-        const yonlendirici = (en ? YONLENDIRICI_EN : YONLENDIRICI).test(s);
-        const acik = (en ? ACIK_EN : ACIK).test(s);
+        const { acik, yonlendirici, suclama, belirsiz } = soruBicimi(t.soru, dil);
+        const not = suclama
+          ? (en ? EN.suclamaNot : 'Bu soru suçlama taşıyor; karşındaki anlatmak yerine savunmaya geçer.')
+          : yonlendirici ? (en ? EN.varsayimNot : 'Bu soru nedeni kendisi söylüyor; karşındakine yalnızca onaylamak ya da karşı çıkmak kalıyor.')
+            : !acik ? (en ? EN.kapaliNot : 'Bu soru kısa bir cevapla geçiştirilebiliyor.')
+              : belirsiz ? (en ? EN.belirsizNot : 'Açık uçlu. Kişiye yönelen "neden" merak gibi de hesap sorma gibi de duyulabilir; bu kural ikisini ayıramaz.')
+                : (en ? EN.acikNot : 'Açık uçlu bir soru; bilinen yönlendirme kalıplarını taşımıyor.');
         return {
           no: i + 1,
           tur: acik ? 'acik' : 'kapali',
           yonlendirici,
-          not: en ? (acik && !yonlendirici ? EN.acikNot : EN.kapaliNot) : acik && !yonlendirici ? 'Karşı tarafı konuşturan açık bir soru.' : 'Bu soru kısa bir cevapla geçiştirilebiliyor.',
+          not,
           daha_iyi: acik && !yonlendirici ? '' : senaryo.ideal_sorular[i % senaryo.ideal_sorular.length],
         };
       });
@@ -175,7 +180,7 @@ export function sahteModel() {
       const ham = {
         sorular,
         derinlesme: {
-          puan: gecmis.length > 1 ? 3 : 2, yorum: 'Bazı cevapların peşine düştün, bazıları havada kaldı.',
+          puan: gecmis.length > 1 ? 3 : 2, yorum: gecmis.length > 1 ? 'Bazı cevapların peşine düştün, bazıları havada kaldı.' : 'Tek soru sordun; aldığın cevabın peşine düşecek ikinci bir soru olmadı.',
           // Önceki cevaptan en az bir kelimeyi (5+ harf) kullanan sorular derinleşme dayanağıdır.
           dayanak_sorular: gecmis.map((t, i) => (i && kk(gecmis[i - 1].cevap).split(/[^\p{L}]+/u).filter((w) => w.length >= 5).some((w) => kk(t.soru).includes(w)) ? i + 1 : 0)).filter(Boolean).slice(0, 3),
         },
@@ -189,7 +194,7 @@ export function sahteModel() {
       if (!en) return ham;
       // İngilizce: sabit metinler İngilizce; "cevir" verilmez (sahte model çeviremez). Tam İngilizce senaryoda
       // gerek de yok; İngilizce dosyası olmayan senaryoda rapor Türkçe senaryo metnine düşer.
-      ham.derinlesme.yorum = EN.derinlesme;
+      ham.derinlesme.yorum = gecmis.length > 1 ? EN.derinlesme : EN.tekSoru;
       ham.sonuc.yorum = { 5: EN.sonuc5, 3: EN.sonuc3, 1: EN.sonuc1 }[ham.sonuc.puan];
       ham.ozet = EN.ozet;
       return ham;
