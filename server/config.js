@@ -59,7 +59,9 @@ export function loadConfig(env = process.env) {
     karakterModeli: env.KARAKTER_MODELI || 'claude-haiku-5-5',
     degerlendiriciModeli: env.DEGERLENDIRICI_MODELI || 'claude-haiku-5-5',
     // Kullanım limitleri: maliyetin üst sınırını bunlar belirler (docs/NASIL_CALISIR.md → Maliyet)
-    ziyaretciGunluk: sayi(env.ZIYARETCI_GUNLUK_OTURUM, 3, 1, 100),
+    ziyaretciGunluk: sayi(env.ZIYARETCI_GUNLUK_OTURUM, 3, 1, 10000),
+    // Ziyaretçi başına dakikadaki API isteği (ekran ve hoyrat testleri yükseltir)
+    dakikalikIstek: sayi(env.DAKIKALIK_ISTEK, 40, 1, 1_000_000),
     siteGunluk: sayi(env.SITE_GUNLUK_OTURUM, 30, 1, 10000),
     bildirimUrl,
     krediUsd: Number.isFinite(krediUsd) ? krediUsd : 0,
