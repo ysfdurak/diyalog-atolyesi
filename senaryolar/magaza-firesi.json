@@ -143,17 +143,17 @@
     },
     {
       "id": "v3",
-      "not": "İade süreci açık: iade edilen ürün stoka geri girmiyor",
+      "not": "İade süreci açık: iade edilen ürün sistemde stokta görünüyor ama rafa dönmüyor",
       "gizli_bilgiler": [
         {
           "id": "b1",
           "onem": "kritik",
-          "bilgi": "Müşteri iadeleri kasada para iadesiyle kapatılıyor; ürün iade dolabına konuyor ama sisteme stok olarak geri girilmiyor ve dolap haftalarca sayılmıyor.",
+          "bilgi": "Kasada para iadesi yapılınca ürün sistemde hemen satılabilir stoka geri giriyor; ama kendisi iade dolabında haftalarca bekliyor, satılamayacak olanlar kayıt düşülmeden atılıyor ve dolap sayıma girmiyor.",
           "acilma_kosulu": "Hasarlı ve iade ürün süreci sorulursa",
           "ipucu_kelimeler": [
             "hasarlı ve iade",
             "iade dolabı",
-            "geri girilmiyor"
+            "stoka geri gir"
           ]
         },
         {
@@ -189,10 +189,10 @@
           ]
         }
       ],
-      "kok_neden": "Fire iade sürecinden: iade süresi uzayınca iadeler ikiye katlandı, kasada para iadesi yapılan ürünler sisteme stok olarak geri girilmiyor ve iade dolabı haftalarca sayılmadığı için ürünler kayıp görünüyor.",
+      "kok_neden": "Fire iade sürecinden: iade süresi uzayınca iadeler ikiye katlandı, iade edilen ürün sistemde hemen stoka giriyor ama iade dolabında kalıyor ya da kayıt düşülmeden atılıyor; dolap sayıma girmediği için sistemde görünen ürünler sayımda kayıp çıkıyor.",
       "kok_neden_kelimeler": [
         "iade",
-        "stoka geri",
+        "kayıt düş",
         "dolap",
         "sistem",
         "süre"

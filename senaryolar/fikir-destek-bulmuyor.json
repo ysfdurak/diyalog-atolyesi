@@ -6,7 +6,7 @@
   "zorluk": 2,
   "alan": "İş geliştirme",
   "sure_dk": 7,
-  "acilis": "Depoda iki istasyonu birleştirip günde 40 iş saati kazandıracak bir öneri hazırladın. İki kez yönetim toplantısında sundun; ikisinde de \"güzel fikir, sonra konuşalım\" denildi. Toplantıya katılan operasyon direktörünün asistanıyla konuşuyorsun.",
+  "acilis": "Depoda iki istasyonu birleştirip günde 16 iş saati kazandıracak bir öneri hazırladın. İki kez yönetim toplantısında sundun; ikisinde de \"güzel fikir, sonra konuşalım\" denildi. Toplantıya katılan operasyon direktörünün asistanıyla konuşuyorsun.",
   "rolun": "Öneriyi hazırlayan iş geliştirme yöneticisisin. Amacın öneriyi yeniden anlatmak değil, neden destek bulmadığını anlamak.",
   "karakter": {
     "ad": "Esin",
@@ -157,7 +157,7 @@
         {
           "id": "b2",
           "onem": "kritik",
-          "bilgi": "Direktörün aklındaki soru, 40 saatlik kazancın gerçek olup olmadığı; hesap yalnızca tahmine dayanıyor, deneme yapılmadı.",
+          "bilgi": "Direktörün aklındaki soru, 16 saatlik kazancın gerçek olup olmadığı; hesap yalnızca tahmine dayanıyor, deneme yapılmadı.",
           "acilma_kosulu": "Direktörün o dönemki önceliği sorulursa",
           "ipucu_kelimeler": [
             "direktörün aklında",

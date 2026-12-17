@@ -122,11 +122,11 @@
   },
   {
    "id": "v3",
-   "not": "The returns process leaks: returned products don't go back into stock",
+   "not": "The returns process leaks: returned products show as stock in the system but never reach the shelf",
    "gizli_bilgiler": [
     {
      "id": "b1",
-     "bilgi": "Customer returns are closed at the till with a refund; the product goes into the returns cabinet but isn't booked back into stock, and the cabinet isn't counted for weeks.",
+     "bilgi": "When a refund is made at the till, the system books the product straight back into sellable stock; but the product itself sits in the returns cabinet for weeks, unsellable items are thrown away without being written off, and the cabinet is left out of the count.",
      "acilma_kosulu": "If asked about the damaged and returned product process",
      "ipucu_kelimeler": [
       "damaged",
@@ -165,10 +165,10 @@
      ]
     }
    ],
-   "kok_neden": "The shrinkage comes from the returns process: when the return period was extended, returns doubled, products refunded at the till aren't booked back into stock, and since the returns cabinet isn't counted for weeks, the products show as lost.",
+   "kok_neden": "The shrinkage comes from the returns process: when the return period was extended, returns doubled, the system books returned products straight back into stock while they stay in the returns cabinet or are thrown away without being written off; since the cabinet is left out of the count, products the system shows in stock come up as missing.",
    "kok_neden_kelimeler": [
     "return",
-    "back into stock",
+    "thrown away",
     "cabinet",
     "system",
     "period"

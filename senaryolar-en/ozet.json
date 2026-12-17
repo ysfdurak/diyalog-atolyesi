@@ -235,11 +235,11 @@
   "acilis": "Forty people used to sign up for the overtime list; in the last three months the number fell to 12 and on busy days the work doesn't get done. You are talking to the shift supervisor who plans overtime.",
   "rolun": "You are the warehouse manager. Your goal is not to make overtime mandatory but to understand why volunteers have dropped.",
   "karakter_rol": "Shift supervisor",
-  "ilk_soz": "Nobody wants to stay anymore. I put up the list and two or three names go on it."
+  "ilk_soz": "Nobody wants to stay anymore. I put up the list and I barely get twelve names."
  },
  "fikir-destek-bulmuyor": {
   "baslik": "Why doesn't your improvement proposal get support from management?",
-  "acilis": "You prepared a proposal to merge two stations in the warehouse, saving 40 labour hours a day. You presented it twice at the management meeting; both times you heard \"nice idea, let's talk later\". You are talking to the assistant of the operations director who attends the meeting.",
+  "acilis": "You prepared a proposal to merge two stations in the warehouse, saving 16 labour hours a day. You presented it twice at the management meeting; both times you heard \"nice idea, let's talk later\". You are talking to the assistant of the operations director who attends the meeting.",
   "rolun": "You are the business development manager who prepared the proposal. Your goal is not to pitch it again but to understand why it doesn't get support.",
   "karakter_rol": "Operations director's assistant",
   "ilk_soz": "Your idea was actually liked in the meeting. But the agenda was very full, you know."
