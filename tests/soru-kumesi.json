@@ -259,6 +259,22 @@
   {
    "tr": "Neden yazıcıyı hep unutuyorsunuz diye soruyorlar mı?",
    "en": "Do they ask why you always forget the printer?"
+  },
+  {
+   "tr": "Anahtar kimde?",
+   "en": "Who has the key?"
+  },
+  {
+   "tr": "Bu karar kimden geldi?",
+   "en": "Who did this decision come from?"
+  },
+  {
+   "tr": "Hat neden bu kadar yavaş çalışıyor?",
+   "en": "Why is the line so slow?"
+  },
+  {
+   "tr": "Sistem bu kadar yavaşken siparişler nasıl hazırlanıyor?",
+   "en": "How are orders prepared while the system is this slow?"
   }
  ],
  "suclayan": [
@@ -461,6 +477,22 @@
   {
    "tr": "Personeliniz niçin hep geç geliyor?",
    "en": "Why does your staff always come late?"
+  },
+  {
+   "tr": "Hatanın sizin yüzünüzden olduğunu kabul ediyor musunuz?",
+   "en": "Do you admit the error was your fault?"
+  },
+  {
+   "tr": "Hata kimde?",
+   "en": "Who is to blame for the error?"
+  },
+  {
+   "tr": "Kim bu saçmalığı yaptı?",
+   "en": "Who messed this up?"
+  },
+  {
+   "tr": "Bu kadar dağınık çalışmanın sebebi ne?",
+   "en": "What is the reason your work is so messy?"
   }
  ]
 }
