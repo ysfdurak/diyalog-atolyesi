@@ -81,6 +81,7 @@ window.I18N_EN = {
  "Karakter yalnızca sorduğunu cevaplar. Evet/hayır sorusu kısa cevap alır; suçlayan soru savunma alır.": "The character only answers what you ask. A yes/no question gets a short answer; an accusing question gets a defensive one.",
  "Karşındaki": "Talking to",
  "Kaynak kod": "Source code",
+ "Kurumunda kur": "Install in your organisation",
  "Kaçırdıkların": "What you missed",
  "Kendin dene": "Try it yourself",
  "Kontrol et": "Check",

@@ -12,7 +12,7 @@ const trTam = (govde) => new RegExp(`(?<!\\p{L})(?:${govde})(?!\\p{L})`, 'u');
 
 const TR = {
   acik: [
-    trTam('ne|neler|neyi|neyin|neye|neden|niye|niçin|nasıl|nasıldı|nasıldır|hangi(?:si|leri|sini|lerini)?|kim|kimi|kime|kimin|kimler|nerede|nereye|nereden|neresi'),
+    trTam('ne|neler|neyi|neyin|neye|neden|niye|niçin|nasıl|nasıldı|nasıldır|hangi(?:si|leri|sini|lerini)?|kim|kimi|kime|kimin|kimde|kimden|kimle|kimler|nerede|nereye|nereden|neresi'),
     /anlat|bahseder|açıklar/, trTam('örnek ver\\p{L}*'),
   ],
   // Hazır cevap: nedeni soran kişi söylüyor.
@@ -24,6 +24,8 @@ const TR = {
     tr('(?:tembel|beceriksiz|sorumsuz|umursamaz)(?!li[kğ])'),
     trTam('(?:senin|sizin|kimin|ekibin|onun|onların) (?:suç|hata|kabahat)(?:u|ı|un|unuz|ın|ınız|n|nız|sı|ları)?(?! olmay| değil(?! mi))'), trTam('suçlu (?:kim|sen|siz|o|onlar)|kim suçlu'),
     /(?<!\p{L})(?:işini|görevini)(?:zi)? (?:bilm|yapm)[ıiuü]yor mu/u,
+    // Ön test 18 Aralık 2026: "sizin yüzünüzden", "hata kimde", "bu saçmalık" kişiyi suçlar ("kim sorumlu" süreç sorusu olabilir, burada yok).
+    trTam('(?:senin|sizin|onun|onların|ekibin) yüzün(?:üz)?den'), trTam('(?:hata|suç|kabahat) kimde'), tr('saçmalı[kğ]|rezalet'),
   ],
   // "neden" ile aynı cümlecikte suçlama sayılanlar
   nedenSuclama: [
@@ -39,6 +41,8 @@ const TR = {
 const TR_NEDEN = trTam('neden|niye|niçin');
 // Özne kişi mi? Öyleyse "neden" hesap sorma gibi duyulabilir: belirsiz.
 const TR_KISI = /\p{L}(?:yorsun(?:uz)?|yorlar|s[ıiuü]n[ıiuü]z|[dt][ıiuü]lar|[dt]iler)(?!\p{L})|\p{L}{2}[dt][ıiuü]n(?:[ıiuü]z)?$|(?<!\p{L})(?:eki[pb]|personel|çalışan|operatör|eleman)/u;
+// "Bu kadar dağınık çalışmanın sebebi ne?": kusur sıfatı kişiye mi, makineye mi; emin olunmaz, övülmez (ön test 18 Aralık 2026).
+const TR_KUSUR = /bu kadar (?:yavaş|kötü|dağınık|düzensiz|özensiz|dikkatsiz|ilgisiz|isteksiz)(?:s[ıiuü]n(?:[ıiuü]z)?(?!\p{L})| (?:çalışma|davranma)\p{L}*)/u;
 // "Fark etmediniz mi?", "Akşam sayım yok mu?", "Bunu nasıl fark etmezsiniz?"
 const TR_OLUMSUZ = /\p{L}m[ae]d[ıi](?:n(?:[ıi]z)?)? m[ıi]|\p{L}m[ıiuü]yor mu|(?<!\p{L})yok mu|(?<!\p{L})hiç mi|nasıl .*m[ae]zs[ıi]n/u;
 
@@ -56,6 +60,7 @@ const EN = {
     /\b(lazy|incompetent|irresponsib(le|ly))\b/,
     /(?<!\b(?:not|isn't|wasn't|never) )\b(your|their|whose|his|her|the team's) (own )?fault\b|\b(who('s| is|'re| are)|you('re| are)?|they('re| are)?|are you|are they) (really )?to blame\b/,
     /^do(n't| not) you know (how to do )?your job/,
+    /\bwho (messed|screwed) (this|it|that|things) up\b/,
   ],
   nedenSuclama: [
     /(?:(?<!\bca|\bcould)n't|never) (\w+ ){0,2}(do|know|take) (your|its|their|his|her) (job|work|duty|duties)\b/,
@@ -67,6 +72,7 @@ const EN = {
   kusurEylemi: /why (?:do|did|are|were|have) you (always |constantly |never |ever )?(keep |have to )?(were |are |be |being |arriving |coming |arrive |come )?(always |constantly )?(late\b|forget|mak(e|ing) (the same |excuses|mistakes)|complain|listen|pay(ing)? attention)/,
 };
 const EN_NEDEN = /(?<![a-z])why(?![a-z])/;
+const EN_KUSUR = /\bso (slow(ly)?|bad(ly)?|mess(y|ily)|sloppy|sloppily|careless(ly)?|disorgani[sz]ed|unwilling)\b/;
 const EN_KISI = /\b(you|they|team|staff|workers?|employees?|operators?)\b/;
 // "Why don't you tell me…" davettir
 const EN_DAVET = /why don't you (tell|show|walk|explain|describe|share|start)\b/;
@@ -99,7 +105,7 @@ export function soruBicimi(metin, dil = 'tr') {
     acik,
     yonlendirici,
     suclama: suclayan,
-    belirsiz: !yonlendirici && !(en && EN_DAVET.test(k)) && (kisiyeNeden || (en ? EN_OLUMSUZ : TR_OLUMSUZ).test(k)),
+    belirsiz: !yonlendirici && !(en && EN_DAVET.test(k)) && (kisiyeNeden || (en ? EN_OLUMSUZ : TR_OLUMSUZ).test(k) || (en ? EN_KUSUR.test(k) && /\b(you|your)\b/.test(k) : TR_KUSUR.test(k))),
     coklu: (k.match(/\?/g) || []).length > 1,
   };
   // "vardiya/shift" zaman ifadesi değildir: "vardiya planı" bir konudur.
