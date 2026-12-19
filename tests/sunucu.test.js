@@ -184,9 +184,27 @@ test('mcp: anahtar zorunlu; araçlar listelenir ve oturum uçtan uca çalışır
   };
   const liste = await cagir('senaryo_listele', {});
   assert.ok(!liste.metin.includes('kok_neden') && !liste.metin.includes('gizli_bilgiler'));
+  // MCP turu 4c: varsayılan liste bağlamı doldurmaz (sayfalı kısa özet), süzgeç ve dil çalışır.
+  const L = JSON.parse(liste.metin);
+  assert.ok(liste.metin.length < 20000, 'senaryo_listele varsayılan yanıtı ' + liste.metin.length + ' karakter');
+  assert.ok(L.senaryolar.length <= 30 && L.toplam === L.tumSenaryolar && L.sayfaSayisi >= 1 && L.alanlar.length > 0);
+  const zor = JSON.parse((await cagir('senaryo_listele', { zorluk: 3, sektor: 'DEPO' })).metin);
+  assert.ok(zor.toplam > 0 && zor.senaryolar.every((x) => x.zorluk === 3 && x.sektor === 'Depo ve lojistik'));
+  const bos = JSON.parse((await cagir('senaryo_listele', { alan: 'olmayan alan' })).metin);
+  assert.ok(bos.toplam === 0 && bos.not);
+  const sapka = [JSON.parse((await cagir('senaryo_listele', { ara: 'şikâyet' })).metin).toplam, JSON.parse((await cagir('senaryo_listele', { ara: 'şikayet' })).metin).toplam];
+  assert.ok(sapka[0] > 0 && sapka[0] === sapka[1], 'şapkalı ve şapkasız arama aynı sonucu verir');
+  const en = JSON.parse((await cagir('senaryo_listele', { dil: 'en', ara: 'depo-verim' })).metin);
+  assert.ok(en.tumSenaryolar === L.tumSenaryolar);
   const o = JSON.parse((await cagir('oturum_baslat', { senaryo: 'depo-verim-dususu' })).metin);
   const s = JSON.parse((await cagir('soru_sor', { oturum: o.oturumId, soru: 'Gece ekibinin yapısı nasıl, kimler çalışıyor?' })).metin);
   assert.match(s.cevap, /geçici personel/);
+  // Yeniden deneme: aynı soru art arda gelince hak düşmez (ikisi aynı anda da gelse).
+  const [t1, t2] = await Promise.all([1, 2].map(() => cagir('soru_sor', { oturum: o.oturumId, soru: 'Gece vardiyasında kaç kişi var?' })));
+  const [y1, y2] = [JSON.parse(t1.metin), JSON.parse(t2.metin)];
+  assert.equal(y1.kalanSoru, s.kalanSoru - 1);
+  assert.equal(y2.kalanSoru, s.kalanSoru - 1);
+  assert.ok(y1.tekrar || y2.tekrar);
   const r = JSON.parse((await cagir('degerlendir', { oturum: o.oturumId, kok_neden_tahmini: 'Geçici personel ve eğitim eksikliği.' })).metin);
   assert.ok(r.toplam > 0 && r.kokNeden.includes('Adresleme'));
   // MCP'nin kendi günlük limiti var ve web sayaçlarına dokunmaz
