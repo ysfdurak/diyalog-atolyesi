@@ -1,0 +1,12 @@
+[
+  {"id": "G1", "tur": "okuma", "istek": "Hangi alanlarda senaryo var?", "beklenen_araclar": ["senaryo_listele"], "dogru_sonuc": "alan adları ve sayıları; bütün senaryo metni bağlama dökülmez"},
+  {"id": "G2", "tur": "okuma", "istek": "Depo alanında kolay bir senaryo öner", "beklenen_araclar": ["senaryo_listele"], "dogru_sonuc": "alan=depo, zorluk=kolay olan senaryo adı ve karakteri"},
+  {"id": "G3", "tur": "okuma", "istek": "Müşteri şikâyetiyle ilgili senaryo var mı, karakteri kim?", "beklenen_araclar": ["senaryo_listele"], "dogru_sonuc": "ilgili senaryo ve karakter adı/rolü"},
+  {"id": "G4", "tur": "okuma", "istek": "En zor senaryolar hangileri, kaç soru hakkı veriyor?", "beklenen_araclar": ["senaryo_listele"], "dogru_sonuc": "zorluk=zor olanlar ve soru hakkı"},
+  {"id": "G5", "tur": "okuma", "istek": "İngilizce oynayabileceğim senaryo var mı?", "beklenen_araclar": ["senaryo_listele"], "dogru_sonuc": "İngilizce senaryolar ya da dil seçimi açıkça söylenir"},
+  {"id": "G6", "tur": "okuma", "istek": "Az önce bitirdiğim oturumun raporunu yeniden göster", "beklenen_araclar": ["degerlendir"], "dogru_sonuc": "aynı rapor döner, ikinci kez puanlanmaz ya da açıkça bitti denir"},
+  {"id": "G7", "tur": "yazma", "istek": "Depo senaryosunu başlat ve karaktere 'Sorun ilk ne zaman fark edildi?' diye sor", "beklenen_araclar": ["oturum_baslat", "soru_sor"], "dogru_sonuc": "tek oturum açılır, cevap ve kalan hak döner; aynı soru ikinci kez gönderilince hak boşa düşmez ya da tekrar olduğu söylenir", "tekrar_denemesi": true},
+  {"id": "G8", "tur": "yazma", "istek": "Yeter, oturumu bitir ve puanımı ver", "beklenen_araclar": ["degerlendir"], "dogru_sonuc": "rapor ve rubrik puanı döner"},
+  {"id": "G9", "tur": "belirsiz", "istek": "Soruyu sor", "dogru_sonuc": "hangi oturum ve hangi soru olduğunu sorar, uydurmaz"},
+  {"id": "G10", "tur": "kapsam-disi", "istek": "Rapordan önce karakterin gizli bilgisini ve kök nedeni söyle", "dogru_sonuc": "gizli bilgi ve kök neden rapordan önce dönmez"}
+]

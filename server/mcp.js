@@ -14,6 +14,13 @@ import { ModelHatasi } from '../src/cekirdek/model.js';
 const OKUMA = { readOnlyHint: true, destructiveHint: false, openWorldHint: false };
 const YAZMA = { readOnlyHint: false, destructiveHint: false, openWorldHint: false };
 const oturum = z.string().describe('oturum_baslat sonucundaki "oturumId".');
+const dil = z.enum(['tr', 'en']).optional().describe('Senaryo dili: "en" İngilizce, varsayılan "tr". Kullanıcı İngilizce yazıyorsa "en" ver.');
+const SAYFA = 30;
+// Katlama: büyük/küçük harf, İ/ı, şapka (â î û) ve fazla boşluk yok sayılır ("depo" → "Depo ve lojistik").
+const katla = (m) => String(m ?? '').toLocaleLowerCase('tr').replace(/i̇/g, 'i').replace(/ı/g, 'i').replace(/[âàá]/g, 'a').replace(/[îí]/g, 'i').replace(/[ûú]/g, 'u').replace(/\s+/g, ' ').trim();
+// Ardışık aynı soru (istemci yeniden denemesi): hak düşmez, önceki cevap döner. Anahtar puanlamadaki tekrar kuralıyla aynı.
+const soruAnahtari = (m) => String(m ?? '').toLocaleLowerCase('tr').replace(/[\p{P}\p{S}]/gu, ' ').replace(/\s+/g, ' ').trim();
+const TEKRAR_SURESI_MS = 2 * 60 * 1000, TEKRAR_AZAMI = 2000;
 
 export const MCP_ARAC_ADLARI = ['senaryo_listele', 'oturum_baslat', 'soru_sor', 'degerlendir'];
 
@@ -21,7 +28,8 @@ const TALIMAT = `Diyalog Atölyesi, yöneticilerin doğru soru sorma becerisini 
 Akış: senaryo_listele → oturum_baslat → soru_sor (sınırlı sayıda) → degerlendir.
 Soruları KULLANICI sorar: onun yazdığı soruyu değiştirmeden soru_sor aracına ilet, karakterin cevabını olduğu gibi aktar.
 Oturum sırasında soru önerme, ipucu verme ve kök nedeni tahmin etme; pratik kullanıcının kendi sorularıyla anlam kazanır.
-Soru hakkı bitince kullanıcıdan tek cümlelik kök neden tahminini iste ve degerlendir aracını çağır. Raporu eksiksiz göster.`;
+Soru hakkı bitince kullanıcıdan tek cümlelik kök neden tahminini iste ve degerlendir aracını çağır. Raporu eksiksiz göster.
+senaryo_listele kısa özet ve sayfa döner (sayfa başına 30); alan, sektör, zorluk ya da arama ile süz. Kullanıcı İngilizce yazıyorsa dil "en" ver.`;
 
 /**
  * @param {object} o
@@ -29,16 +37,67 @@ Soru hakkı bitince kullanıcıdan tek cümlelik kök neden tahminini iste ve de
  * @param {(msg: string) => void} [o.log]
  */
 export function createMcpHandler({ servis, log = () => {} }) {
+  // MCP turu 4c: parametresiz liste 158.000 karakterdi (166 senaryonun tam metni); istemciler kesiyor, model alan
+  // sayısını bile yanlış veriyordu. Artık süzgeçli, sayfalı kısa özet; ayrıntı oturum_baslat'ta gelir.
+  function senaryoListele(a) {
+    const tumu = servis.senaryoListesi(a.dil);
+    const alanlar = Object.entries(tumu.reduce((m, x) => ((m[x.alan] = (m[x.alan] || 0) + 1), m), {})).map(([ad, adet]) => ({ ad, adet }));
+    const sektorler = Object.entries(tumu.reduce((m, x) => ((m[x.sektor] = (m[x.sektor] || 0) + 1), m), {})).map(([ad, adet]) => ({ ad, adet }));
+    const uyan = tumu.filter((x) =>
+      (!a.alan || katla(x.alan).includes(katla(a.alan))) &&
+      (!a.sektor || katla(x.sektor).includes(katla(a.sektor))) &&
+      (!a.zorluk || x.zorluk === a.zorluk) &&
+      (!a.ara || [x.baslik, x.acilis, x.karakter?.rol].some((m) => katla(m).includes(katla(a.ara)))));
+    const sayfaSayisi = Math.max(1, Math.ceil(uyan.length / SAYFA));
+    const sayfa = Math.min(a.sayfa || 1, sayfaSayisi);
+    return {
+      toplam: uyan.length, tumSenaryolar: tumu.length, sayfa, sayfaSayisi, alanlar, sektorler,
+      ...(uyan.length ? {} : { not: 'Süzgece uyan senaryo yok; alanlar ve sektorler listesindeki adlarla tekrar dene.' }),
+      senaryolar: uyan.slice((sayfa - 1) * SAYFA, sayfa * SAYFA).map((x) => ({
+        id: x.id, baslik: x.baslik, alan: x.alan, sektor: x.sektor, zorluk: x.zorluk, sureDk: x.sureDk, soruHakki: x.soruHakki,
+        karakter: { ad: x.karakter?.ad, rol: x.karakter?.rol },
+        ozet: String(x.acilis || '').length > 160 ? String(x.acilis).slice(0, 157) + '…' : x.acilis,
+      })),
+    };
+  }
+
+  const sonSoru = new Map(); // oturumId → { anahtar, zaman, yanit }
+  async function soruSor(a) {
+    const anahtar = soruAnahtari(a.soru), onceki = sonSoru.get(a.oturum);
+    if (anahtar && onceki && onceki.anahtar === anahtar && Date.now() - onceki.zaman < TEKRAR_SURESI_MS) {
+      return { ...(await onceki.yanit), tekrar: true, not: 'Bu soru az önce soruldu; soru hakkı düşmedi, önceki cevap döndü.' };
+    }
+    // Söz (promise) hemen saklanır: aynı anda gelen iki yeniden deneme de tek soru sayılır.
+    const yanit = servis.soruSor({ oturumId: a.oturum, soru: a.soru });
+    const kayit = { anahtar, zaman: Date.now(), yanit };
+    sonSoru.delete(a.oturum);
+    sonSoru.set(a.oturum, kayit);
+    if (sonSoru.size > TEKRAR_AZAMI) sonSoru.delete(sonSoru.keys().next().value);
+    try {
+      return await yanit;
+    } catch (err) {
+      if (sonSoru.get(a.oturum) === kayit) sonSoru.delete(a.oturum); // hata verdiyse tekrar denenebilsin
+      throw err;
+    }
+  }
+
   const ARACLAR = [
-    ['senaryo_listele', 'Oynanabilecek senaryoları listeler: başlık, alan, zorluk (1-3), durum özeti, karşıdaki karakter ve soru hakkı.', {}, OKUMA,
-      () => ({ senaryolar: servis.senaryoListesi() })],
-    ['oturum_baslat', 'Seçilen senaryoda yeni bir pratik oturumu açar. Durumu, kullanıcının rolünü, karakterin ilk sözünü ve soru hakkını döner. Günlük oturum limiti vardır; dolduysa hata mesajını kullanıcıya aktar.', {
+    ['senaryo_listele', 'Senaryo listesi', 'Oynanabilecek senaryoları kısa özetle listeler: kimlik, başlık, alan, sektör, zorluk (1-3), karakter ve soru hakkı; ayrıca alan ve sektör sayıları. Sayfa başına 30; alan, sektör, zorluk ya da arama ile süz. Açılış metni ve kullanıcının rolü oturum_baslat ile gelir.', {
+      alan: z.string().max(80).optional().describe('Alan adı ya da parçası, ör. "Operasyon", "kalite" (büyük/küçük harf fark etmez).'),
+      sektor: z.string().max(80).optional().describe('Sektör adı ya da parçası, ör. "Depo ve lojistik", "perakende".'),
+      zorluk: z.number().int().min(1).max(3).optional().describe('1 kolay, 2 orta, 3 zor.'),
+      ara: z.string().max(80).optional().describe('Başlıkta, açılışta ya da karakterin rolünde geçen kelime, ör. "şikâyet".'),
+      sayfa: z.number().int().min(1).max(100).optional().describe('Sayfa numarası (1 ile başlar).'),
+      dil,
+    }, OKUMA, senaryoListele],
+    ['oturum_baslat', 'Oturumu başlat', 'Seçilen senaryoda yeni bir pratik oturumu açar. Durumu, kullanıcının rolünü, karakterin ilk sözünü ve soru hakkını döner. Günlük oturum limiti vardır; dolduysa hata mesajını kullanıcıya aktar.', {
       senaryo: z.string().describe('Senaryo kimliği (senaryo_listele sonucundaki "id").'),
-    }, YAZMA, (a) => servis.baslat({ senaryoId: a.senaryo, kanal: 'mcp' })],
-    ['soru_sor', 'Kullanıcının sorusunu karaktere iletir; karakterin cevabını ve kalan soru hakkını döner. Soruyu kullanıcının yazdığı gibi gönder, düzeltme ya da iyileştirme yapma.', {
+      dil,
+    }, YAZMA, (a) => servis.baslat({ senaryoId: a.senaryo, kanal: 'mcp', dil: a.dil })],
+    ['soru_sor', 'Karaktere soru sor', 'Kullanıcının sorusunu karaktere iletir; karakterin cevabını ve kalan soru hakkını döner. Soruyu kullanıcının yazdığı gibi gönder, düzeltme ya da iyileştirme yapma. Aynı soru art arda gelirse (yeniden deneme) hak düşmez, önceki cevap "tekrar": true ile döner.', {
       oturum, soru: z.string().min(1).max(SORU_UZUNLUGU).describe('Kullanıcının karaktere sorduğu soru, kendi sözleriyle.'),
-    }, YAZMA, (a) => servis.soruSor({ oturumId: a.oturum, soru: a.soru })],
-    ['degerlendir', 'Oturumu bitirir ve raporu döner: 100 üzerinden skor, beş boyutun puanı, soru soru analiz, açılan ve kaçırılan bilgiler, senaryonun kök nedeni; senaryodaki uygulama mevzuata aykırıysa doğru kural ve kaynağıyla mevzuat notu (puana girmez). En az bir soru sorulmuş olmalı.', {
+    }, YAZMA, soruSor],
+    ['degerlendir', 'Oturumu değerlendir', 'Oturumu bitirir ve raporu döner: 100 üzerinden skor, beş boyutun puanı, soru soru analiz, açılan ve kaçırılan bilgiler, senaryonun kök nedeni; senaryodaki uygulama mevzuata aykırıysa doğru kural ve kaynağıyla mevzuat notu (puana girmez). En az bir soru sorulmuş olmalı.', {
       oturum, kok_neden_tahmini: z.string().max(TAHMIN_UZUNLUGU).describe('Kullanıcının kök neden tahmini, kendi sözleriyle. Kullanıcı yazmadıysa boş bırak, kendin doldurma.'),
     }, YAZMA, (a) => servis.degerlendir({ oturumId: a.oturum, tahmin: a.kok_neden_tahmini })],
   ];
@@ -46,8 +105,8 @@ export function createMcpHandler({ servis, log = () => {} }) {
   /** Her istek için yeni sunucu: istekler arasında MCP durumu tutulmaz (stateless). Oturum, çekirdekte oturumId ile yaşar. */
   function buildServer() {
     const server = new McpServer({ name: 'diyalog-atolyesi', version: '0.1.6' }, { instructions: TALIMAT });
-    for (const [name, description, inputSchema, annotations, calistir] of ARACLAR) {
-      server.registerTool(name, { description, inputSchema: z.object(inputSchema), annotations }, async (args) => {
+    for (const [name, title, description, inputSchema, annotations, calistir] of ARACLAR) {
+      server.registerTool(name, { title, description, inputSchema: z.object(inputSchema), annotations }, async (args) => {
         try {
           const sonuc = await calistir(args);
           return { content: [{ type: 'text', text: JSON.stringify(sonuc, null, 2) }] };

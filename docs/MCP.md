@@ -15,9 +15,9 @@ Tarayıcı ───────────────────────
 
 | Araç | Ne yapar |
 |---|---|
-| `senaryo_listele` | Senaryolar: başlık, alan, zorluk, durum, karakter, soru hakkı |
-| `oturum_baslat` | Seçilen senaryoda oturum açar |
-| `soru_sor` | Sorunu karaktere iletir; cevabı ve kalan soru hakkını döner |
+| `senaryo_listele` | Senaryoların kısa özeti, sayfa başına 30: başlık, alan, sektör, zorluk, karakter, soru hakkı; alan, sektör, zorluk, arama ve `dil` (tr/en) ile süzülür |
+| `oturum_baslat` | Seçilen senaryoda oturum açar (`dil`: tr/en) |
+| `soru_sor` | Sorunu karaktere iletir; cevabı ve kalan soru hakkını döner. Aynı soru art arda gelirse (istemcinin yeniden denemesi) hak düşmez |
 | `degerlendir` | Oturumu bitirir, raporu döner |
 
 ## Açmak
