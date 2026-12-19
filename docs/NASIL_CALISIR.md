@@ -63,6 +63,11 @@ Her boyut 1-5 arası puan alır. Skor = ağırlık × puan / 5 toplamı. Her boy
 
 Oran 1-5'e şöyle çevrilir: `1 + yuvarla(4 × oran)`. Örnek: 5 sorudan 3'ü açık uçluysa oran 0,6 ve puan 3 olur.
 
+İki ek kural (0.1.6, 19 Aralık 2026 kullanıcı kararı):
+- **Tekrar eden soru açık uçlu sayılmaz.** Büyük-küçük harf, noktalama ve boşluk dışında aynı olan soru ikinci kez sorulunca açık uçlu sayımına girmez (paydada kalır); raporda o sorunun altında "Bu soruyu zaten sormuştun" yazar. Neden: beş kez aynı açık soruyu sormak tam puan alıyordu; sahada dinlemeyi öğretmek istiyoruz.
+- **Az soruda tavan.** 3 sorudan az soran oturumda açık uçlu ve varsayımsız boyutları en çok 3/5 alır, yorumda "Az soru sordun" yazar. Neden: oran tek soruda tam puan veriyordu (tek soru + boş tahmin 52/100); şimdi 38.
+- Bu kurallar değerlendirme sürümüne (GH-035, `degerlendirme/surum.json`) girer: sürüm `1860200fb54c`.
+
 Model bozuk ya da eksik bir cevap dönerse (`puanlama.js → degerlendirmeyiDuzelt`) eksikler güvenli varsayılanlarla doldurulur; rapor yine de tutarlı çıkar.
 
 ## Puanın dayanağı ve uzmanla karşılaştırma (Kasım 2026)

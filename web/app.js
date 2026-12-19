@@ -591,6 +591,7 @@ function raporEkrani(rapor, { ornek = false } = {}) {
         icerik('blockquote', {}, s.soru),
         icerik('p', { class: 'cevap' }, `${rapor.senaryo.karakterAdi}: ${s.cevap}`),
         s.not && icerik('p', {}, s.not),
+        s.tekrarNo && el('p', { class: 'tekrar' }, __('Bu soruyu zaten sormuştun ({0}. soru); açık uçlu sayılmadı.', [s.tekrarNo])),
         s.dahaIyi && el('p', { class: 'oneri' }, el('b', {}, (__('Şöyle sorabilirdin:') + ' ')), icerik('span', {}, s.dahaIyi)),
         (s.tur !== 'acik' || s.yonlendirici) && yenidenDene(s))))),
 

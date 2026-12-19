@@ -1,7 +1,7 @@
 // Puanlama rubriği (soru modu). Beş boyut 1-5 arası puanlanır, ağırlıklarla 100'lük skora çevrilir.
 //
 // Hangi puan nereden gelir?
-//   Açık uçlu soru   → kodla: değerlendiricinin soru soru verdiği "açık/kapalı" etiketlerinin oranı
+//   Açık uçlu soru   → kodla: değerlendiricinin soru soru verdiği "açık/kapalı" etiketlerinin oranı (tekrar eden soru açık sayılmaz)
 //   Varsayımsız soru → kodla: "yönlendirici" etiketi almayan soruların oranı
 //   Bilgi keşfi      → kodla: senaryodaki kritik bilgilerden kaçının açıldığı (model etiketi değil, oturum kaydı)
 //   Derinleşme       → değerlendirici model, yazılı rubriğe göre
@@ -61,19 +61,34 @@ export function degerlendirmeyiDuzelt(ham, soruSayisi) {
  * @param {string[]} o.acilanlar            oturumda açılan gizli bilgi kimlikleri
  * @param {ReturnType<typeof degerlendirmeyiDuzelt>} o.degerlendirme
  */
+// 19 Aralık 2026 kararları: aynı soruyu tekrar sormak açık uçlu sayılmaz (harf büyüklüğü, noktalama ve boşluk yok sayılır);
+// 3 sorudan az soran oturum açık uçlu ve varsayımsız boyutlarından en çok AZ_SORU_TAVAN alır (oran tek soruda tam puan veriyordu).
+export const AZ_SORU_SINIRI = 3, AZ_SORU_TAVAN = 3;
+const soruAnahtari = (m) => String(m ?? '').toLocaleLowerCase('tr').replace(/[\p{P}\p{S}]/gu, ' ').replace(/\s+/g, ' ').trim();
+/** { tekrarEdenSoruNo: ilkSoruNo } */
+export function tekrarlar(gecmis) {
+  const ilk = new Map(), out = {};
+  gecmis.forEach((g, i) => { const k = soruAnahtari(g?.soru); if (!k) return; if (ilk.has(k)) out[i + 1] = ilk.get(k); else ilk.set(k, i + 1); });
+  return out;
+}
+
 export function puanla({ senaryo, acilanlar, degerlendirme, gecmis = [], tahmin = '' }) {
   const n = degerlendirme.sorular.length;
-  const acikSayisi = degerlendirme.sorular.filter((s) => s.tur === 'acik').length;
+  const tekrar = tekrarlar(gecmis), tekrarSayisi = Object.keys(tekrar).length;
+  const acikSayisi = degerlendirme.sorular.filter((s) => s.tur === 'acik' && !tekrar[s.no]).length;
+  const az = n > 0 && n < AZ_SORU_SINIRI;
+  const tavan = (p) => (az ? Math.min(p, AZ_SORU_TAVAN) : p);
+  const azNot = az ? ' ' + __('Az soru sordun: {0} soruyla bu boyut en çok {1}/5 alır.', [n, AZ_SORU_TAVAN]) : '';
   const yonlendiriciSayisi = degerlendirme.sorular.filter((s) => s.yonlendirici).length;
   const kritikler = senaryo.gizli_bilgiler.filter((b) => b.onem === 'kritik');
   const kritikAcilan = kritikler.filter((b) => acilanlar.includes(b.id)).length;
 
   const puanlar = {
-    acik: { puan: n ? orandanPuana(acikSayisi / n) : 1, yorum: __('{0} sorudan {1} tanesi açık uçluydu.', [n, acikSayisi]) },
+    acik: { puan: n ? tavan(orandanPuana(acikSayisi / n)) : 1, yorum: __('{0} sorudan {1} tanesi açık uçluydu.', [n, acikSayisi]) + (tekrarSayisi ? ' ' + __('{0} soru tekrardı, açık uçlu sayılmadı.', [tekrarSayisi]) : '') + azNot },
     derinlesme: degerlendirme.derinlesme,
     varsayimsiz: {
-      puan: n ? orandanPuana((n - yonlendiriciSayisi) / n) : 1,
-      yorum: yonlendiriciSayisi ? __('{0} sorudan {1} tanesi yönlendiriciydi.', [n, yonlendiriciSayisi]) : __('Hiçbir soru yönlendirici olarak işaretlenmedi.'),
+      puan: n ? tavan(orandanPuana((n - yonlendiriciSayisi) / n)) : 1,
+      yorum: (yonlendiriciSayisi ? __('{0} sorudan {1} tanesi yönlendiriciydi.', [n, yonlendiriciSayisi]) : __('Hiçbir soru yönlendirici olarak işaretlenmedi.')) + azNot,
     },
     kesif: { puan: orandanPuana(kritikAcilan / kritikler.length), yorum: __('{0} kritik bilgiden {1} tanesi ortaya çıktı.', [kritikler.length, kritikAcilan]) },
     sonuc: degerlendirme.sonuc,
@@ -93,5 +108,5 @@ export function puanla({ senaryo, acilanlar, degerlendirme, gecmis = [], tahmin 
   };
   const boyutlar = BOYUTLAR.map((b) => ({ ...b, puan: puanlar[b.anahtar].puan, yorum: puanlar[b.anahtar].yorum, kaynak: ['derinlesme', 'sonuc'].includes(b.anahtar) ? 'model' : 'kod', dayanak: dayanak[b.anahtar].filter((d) => d.alinti || d.soru) }));
   const toplam = Math.round(boyutlar.reduce((t, b) => t + (b.agirlik * b.puan) / 5, 0));
-  return { toplam, boyutlar, kritikAcilan, kritikToplam: kritikler.length };
+  return { toplam, boyutlar, kritikAcilan, kritikToplam: kritikler.length, tekrarlar: tekrar };
 }

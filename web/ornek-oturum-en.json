@@ -158,9 +158,10 @@
     "How is the night team's make-up different from the day team's?",
     "What does the day team have that the night team doesn't?"
   ],
+  "mevzuatNotu": null,
   "yaklasim": null,
   "surum": {
     "model": "ornek",
-    "icerik": "en-d773762fc8b8"
+    "icerik": "en-b360e7c30f90"
   }
 }

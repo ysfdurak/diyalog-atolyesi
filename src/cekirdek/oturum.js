@@ -177,7 +177,7 @@ export function oturumServisi({ senaryolar, ingilizce = {}, ingilizceTam = new M
           toplam: skor.toplam,
           boyutlar: skor.boyutlar,
           ozet: degerlendirme.ozet,
-          sorular: o.gecmis.map((t, i) => ({ ...degerlendirme.sorular[i], soru: t.soru, cevap: t.cevap })),
+          sorular: o.gecmis.map((t, i) => ({ ...degerlendirme.sorular[i], soru: t.soru, cevap: t.cevap, ...(skor.tekrarlar[i + 1] ? { tekrarNo: skor.tekrarlar[i + 1] } : {}) })),
           tahmin: metin,
           kokNeden: cv?.kokNeden || o.senaryo.kok_neden,
           acilanlar: o.senaryo.gizli_bilgiler.filter((b) => o.acilanlar.includes(b.id)).map(bilgi),

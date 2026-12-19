@@ -178,6 +178,7 @@ textarea:focus-visible { outline-offset: 0; border-radius: 10px; }
 .soru-ust b { margin-right: 0.3rem; }
 .soru blockquote { margin: 0 0 0.5rem; font-weight: 600; overflow-wrap: anywhere; }
 .soru .cevap { color: var(--soluk); border-left: 3px solid var(--cizgi); padding-left: 0.7rem; margin-bottom: 0.6rem; overflow-wrap: anywhere; }
+.soru .tekrar { margin-top: 0.5rem; padding: 0.5rem 0.75rem; border-radius: 8px; background: var(--uyari-zemin); color: var(--uyari); }
 .soru .oneri { margin-top: 0.5rem; padding: 0.6rem 0.75rem; border-radius: 8px; background: var(--vurgu-zemin); }
 .soru .oneri b { color: var(--vurgu); }
 .ornek-serit { margin-top: 1.2rem; }

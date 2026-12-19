@@ -158,9 +158,10 @@
     "Gece ekibinin yapısı gündüzden nasıl farklı?",
     "Gündüz ekibinde olup gece ekibinde olmayan ne var?"
   ],
+  "mevzuatNotu": null,
   "yaklasim": null,
   "surum": {
     "model": "ornek",
-    "icerik": "c075b968a899"
+    "icerik": "1860200fb54c"
   }
 }
