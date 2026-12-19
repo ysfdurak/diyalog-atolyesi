@@ -26,13 +26,15 @@ const TR = {
     /(?<!\p{L})(?:işini|görevini)(?:zi)? (?:bilm|yapm)[ıiuü]yor mu/u,
     // Ön test 18 Aralık 2026: "sizin yüzünüzden", "hata kimde", "bu saçmalık" kişiyi suçlar ("kim sorumlu" süreç sorusu olabilir, burada yok).
     trTam('(?:senin|sizin|onun|onların|ekibin) yüzün(?:üz)?den'), trTam('(?:hata|suç|kabahat) kimde'), tr('saçmalı[kğ]|rezalet'),
+    // Tur 2 (19 Aralık 2026): "senin ihmalin", "yine mi yanlış doldurdun", "nasıl gözden kaçırırsın" tarafsız ya da övülen soru sayılıyordu.
+    tr('ihmal(?:in|iniz)(?!\\p{L})'), /(?<!\p{L})yine mi (?:\p{L}+ )?(?:yanlış|eksik|hatalı)/u, trTam('nasıl (?:\\p{L}+ ){0,2}gözden kaçır(?:ırsın|ırsınız|dın|dınız)'),
   ],
   // "neden" ile aynı cümlecikte suçlama sayılanlar
   nedenSuclama: [
     trTam('(?:işini|işinizi|görevini|görevinizi) (?:\\p{L}+ ){0,2}(?:yapm|bilm|ciddiye alm)\\p{L}+'),
     /(?:yavaş|kötü|ilgisiz|isteksiz|dikkatsiz|özensiz|dağınık|düzensiz)s[ıiuü]n(?:[ıiuü]z)?(?!\p{L})/u,
     trTam('(?:söyleme|bildirme|uyarma|haber verme)d[ıi]n(?:[ıi]z)?'),
-    trTam('kural\\p{L}* uym(?:uyorsun|adın)(?:uz|ız)?|söz\\p{L}+ tutm(?:uyorsun|adın)(?:uz|ız)?'),
+    trTam('(?:kural|talimat|prosedür)\\p{L}* uym(?:uyorsun|adın)(?:uz|ız)?|söz\\p{L}+ tutm(?:uyorsun|adın)(?:uz|ız)?'),
   ],
   // Genelleme ("hep", "bu kadar") ile kusur eylemi birlikteyse ve özne karşıdaki kişiyse
   genelleme: trTam('hep|hiç|sürekli|her zaman|daima|asla|yine'),
@@ -42,7 +44,7 @@ const TR_NEDEN = trTam('neden|niye|niçin');
 // Özne kişi mi? Öyleyse "neden" hesap sorma gibi duyulabilir: belirsiz.
 const TR_KISI = /\p{L}(?:yorsun(?:uz)?|yorlar|s[ıiuü]n[ıiuü]z|[dt][ıiuü]lar|[dt]iler)(?!\p{L})|\p{L}{2}[dt][ıiuü]n(?:[ıiuü]z)?$|(?<!\p{L})(?:eki[pb]|personel|çalışan|operatör|eleman)/u;
 // "Bu kadar dağınık çalışmanın sebebi ne?": kusur sıfatı kişiye mi, makineye mi; emin olunmaz, övülmez (ön test 18 Aralık 2026).
-const TR_KUSUR = /bu kadar (?:yavaş|kötü|dağınık|düzensiz|özensiz|dikkatsiz|ilgisiz|isteksiz)(?:s[ıiuü]n(?:[ıiuü]z)?(?!\p{L})| (?:çalışma|davranma)\p{L}*)/u;
+const TR_KUSUR = /bu kadar (?:yavaş|kötü|dağınık|düzensiz|özensiz|dikkatsiz|ilgisiz|isteksiz)(?:s[ıiuü]n(?:[ıiuü]z)?(?!\p{L})| (?:çalışma|davranma)\p{L}*)|bu kadar baştan savma/u;
 // "Fark etmediniz mi?", "Akşam sayım yok mu?", "Bunu nasıl fark etmezsiniz?"
 const TR_OLUMSUZ = /\p{L}m[ae]d[ıi](?:n(?:[ıi]z)?)? m[ıi]|\p{L}m[ıiuü]yor mu|(?<!\p{L})yok mu|(?<!\p{L})hiç mi|nasıl .*m[ae]zs[ıi]n/u;
 
@@ -61,18 +63,19 @@ const EN = {
     /(?<!\b(?:not|isn't|wasn't|never) )\b(your|their|whose|his|her|the team's) (own )?fault\b|\b(who('s| is|'re| are)|you('re| are)?|they('re| are)?|are you|are they) (really )?to blame\b/,
     /^do(n't| not) you know (how to do )?your job/,
     /\bwho (messed|screwed) (this|it|that|things) up\b/,
+    /\byour (own )?negligence\b/, /\b(wrong|wrongly|incorrectly) again\b|\bagain (wrong|wrongly|incorrectly)\b/, /\bhow (could|can|did) you (\w+ ){0,2}(miss|overlook)\b/,
   ],
   nedenSuclama: [
     /(?:(?<!\bca|\bcould)n't|never) (\w+ ){0,2}(do|know|take) (your|its|their|his|her) (job|work|duty|duties)\b/,
     /why are you (always |so |such |being )+(slow|late|bad|indifferent|unwilling|careless|sloppy|messy|disorgani[sz]ed)\b/,
     /why (didn't|did) you (not |never )?(tell|warn|inform|say|let (me|us|anyone|anybody) know)\b/,
-    /why (don't|didn't) you (ever )?(follow the rules|keep your (word|promises?))/,
+    /why (don't|didn't) you (ever )?(follow the (rules|instructions|procedures?)|keep your (word|promises?))/,
   ],
   genelleme: /\b(always|never|ever|constantly|again|keep)\b/,
   kusurEylemi: /why (?:do|did|are|were|have) you (always |constantly |never |ever )?(keep |have to )?(were |are |be |being |arriving |coming |arrive |come )?(always |constantly )?(late\b|forget|mak(e|ing) (the same |excuses|mistakes)|complain|listen|pay(ing)? attention)/,
 };
 const EN_NEDEN = /(?<![a-z])why(?![a-z])/;
-const EN_KUSUR = /\bso (slow(ly)?|bad(ly)?|mess(y|ily)|sloppy|sloppily|careless(ly)?|disorgani[sz]ed|unwilling)\b/;
+const EN_KUSUR = /\bso (slow(ly)?|bad(ly)?|mess(y|ily)|sloppy|sloppily|careless(ly)?|disorgani[sz]ed|unwilling|half-hearted(ly)?)\b/;
 const EN_KISI = /\b(you|they|team|staff|workers?|employees?|operators?)\b/;
 // "Why don't you tell me…" davettir
 const EN_DAVET = /why don't you (tell|show|walk|explain|describe|share|start)\b/;
