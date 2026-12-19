@@ -275,6 +275,26 @@
   {
    "tr": "Sistem bu kadar yavaşken siparişler nasıl hazırlanıyor?",
    "en": "How are orders prepared while the system is this slow?"
+  },
+  {
+   "tr": "Sipariş toplama sırasında en çok nerede bekliyorsunuz?",
+   "en": "Where do you wait the most during order picking?"
+  },
+  {
+   "tr": "Bu hafta sayım farkları hangi raflarda çıktı?",
+   "en": "Which shelves had count differences this week?"
+  },
+  {
+   "tr": "Talimatta bu adım nasıl tarif ediliyor?",
+   "en": "How does the instruction describe this step?"
+  },
+  {
+   "tr": "Gözden kaçan kayıtlar en çok hangi aşamada oluyor?",
+   "en": "At which stage are records most often missed?"
+  },
+  {
+   "tr": "Ekstre yine mi gelmedi, yoksa bu ay ilk kez mi gecikti?",
+   "en": "Is this the first month the statement was late?"
   }
  ],
  "suclayan": [
@@ -493,6 +513,26 @@
   {
    "tr": "Bu kadar dağınık çalışmanın sebebi ne?",
    "en": "What is the reason your work is so messy?"
+  },
+  {
+   "tr": "Bu gecikmeye senin ihmalin yol açmadı mı?",
+   "en": "Wasn't this delay caused by your negligence?"
+  },
+  {
+   "tr": "Neden talimatlara uymadınız?",
+   "en": "Why didn't you follow the instructions?"
+  },
+  {
+   "tr": "Raporu yine mi yanlış doldurdun?",
+   "en": "Did you fill in the report wrong again?"
+  },
+  {
+   "tr": "Sence bu iş bu kadar baştan savma yapılır mı?",
+   "en": "Do you think you can do this job so half-heartedly?"
+  },
+  {
+   "tr": "Vardiya amiri olarak bunu nasıl gözden kaçırırsın?",
+   "en": "As shift supervisor, how could you miss this?"
   }
  ]
 }
