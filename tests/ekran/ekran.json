@@ -1,4 +1,5 @@
 {
+ "kayma": {"bekle": ".senaryo-kartlari .kart"},
  "diller": {
   "tr": "?lang=tr",
   "en": "?lang=en"
@@ -819,6 +820,7 @@
   }
  ],
  "yok": {
-  "dosya": "İndirilen dosya yok"
+  "dosya": "İndirilen dosya yok",
+  "iki_sekme": "Tarayıcıda yalnız gelişim kaydı (diyalog.v1) tutulur ve her ekleme yazmadan hemen önce depodan taze okunur (web/app.js gecmiseEkle → gecmisiOku, aynı eşzamanlı adımda); iki sekmede biten oturumların ikisi de kalır, son yazan öbürünü silmez. Oturumun kendisi sunucuda."
  }
 }
