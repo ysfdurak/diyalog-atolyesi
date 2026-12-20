@@ -69,6 +69,9 @@ a { color: var(--vurgu); text-underline-offset: 3px; }
 /* Ortak geri bildirim düğmesinin yeri (geri-bildirim.js, olcum.js): düğme beklemeden simge olarak buraya girer, çubuk kaymaz
    (ysfdurak.com/sablonlar/geri-bildirim, 20 Aralık 2026) */
 [data-geri-bildirim-yer] { display: inline-flex; width: 40px; height: 40px; flex: none; }
+/* Şablon geri-bildirim.js (sürüm 4) yer tutucudaki düğmeye de 6 px sol boşluk veriyor (olcum.js vermiyor): kutudan taşıyordu
+   (ekran testi düzen, 360 px). Şablon düzelince bu satır gereksiz kalır, zararı yok. */
+[data-geri-bildirim-yer] > [data-geri-bildirim-dugme] { margin: 0; }
 .dil-dugmesi { font: inherit; font-size: 0.82rem; min-height: 32px; padding: 0 0.7rem; border: 1px solid currentColor; border-radius: 999px; background: transparent; color: var(--soluk); cursor: pointer; white-space: nowrap; }
 .dil-dugmesi:hover { color: var(--murekkep); }
 .dil-dugmesi:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
