@@ -5,6 +5,14 @@
 import { soruBicimi } from './soru-bicimi.js';
 
 const kok = document.getElementById('uygulama');
+// index.html'deki ilk ekran burada çevrilip görünür olur: İngilizce kipte Türkçesi bir an boyanıp sonra değişmesin (yoksa
+// LCP, /api/durum gelince çizilen İngilizce başlığa kalır). anaSayfa() aynı metni çizer.
+const ilkEkran = kok.querySelector('.ilk-ekran');
+if (ilkEkran) {
+  // i18nStatik() değil: o sayfa başlığını da çevirir, DOMContentLoaded'da ikinci kez çevrilince başlık eksik çeviri sayılır.
+  ilkEkran.querySelectorAll('[data-i18n]').forEach((e) => { e.textContent = __(e.textContent.trim()); e.removeAttribute('data-i18n'); });
+  ilkEkran.classList.add('hazir');
+}
 const SVG = 'http://www.w3.org/2000/svg';
 const DEPO = 'diyalog.v1';
 // Arayüz dili (ceviri.js belirler: ?lang=en ya da kayıtlı seçim). Arayüz metinleri kaynakta Türkçe durur ve

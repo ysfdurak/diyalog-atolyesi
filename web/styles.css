@@ -53,6 +53,10 @@ a { color: var(--vurgu); text-underline-offset: 3px; }
 .soluk { color: var(--soluk); }
 .kucuk { font-size: 0.9rem; }
 .bekle { padding: 3rem 0; color: var(--soluk); text-align: center; }
+/* Açılışta senaryolar gelene kadar ilk ekran sayfayı doldurur: altbilgi baştan ekranın altında kalır, veri gelince kaymaz. */
+.ilk-ekran { min-height: 100vh; }
+.ilk-ekran .bekle { text-align: left; padding: 1rem 0; }
+.ilk-ekran:not(.hazir) > :not(.bekle) { visibility: hidden; }   /* app.js çevirip açar (İngilizcede Türkçesi boyanmasın) */
 
 /* Üst ve alt */
 .ust { border-bottom: 1px solid var(--cizgi); }
@@ -190,8 +194,9 @@ textarea:focus-visible { outline-offset: 0; border-radius: 10px; }
 }
 /* Geniş ekranda senaryo listesi iki sütun: kaydırma azalır, okuma sütunu (760 px) değişmez */
 @media (min-width: 1100px) {
-  body:has(.senaryo-kartlari) .sarici { max-width: 1040px; }
-  #uygulama:has(.senaryo-kartlari) > .kahraman, #uygulama:has(.senaryo-kartlari) > .bolum > :not(.senaryo-kartlari, .daha-fazla) { max-width: 760px; }
+  /* .ilk-ekran: açılışta senaryolar gelmeden de aynı genişlik, sayfa veri gelince yana kaymaz */
+  body:has(.senaryo-kartlari, .ilk-ekran) .sarici { max-width: 1040px; }
+  #uygulama:has(.senaryo-kartlari, .ilk-ekran) > .kahraman, #uygulama:has(.senaryo-kartlari) > .bolum > :not(.senaryo-kartlari, .daha-fazla) { max-width: 760px; }
   .senaryo-kartlari { grid-template-columns: 1fr 1fr; }
 }
 @media (prefers-reduced-motion: no-preference) {

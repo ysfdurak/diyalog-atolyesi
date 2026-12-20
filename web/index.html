@@ -34,8 +34,15 @@
   </header>
 
   <main id="icerik" tabindex="-1">
+    <!-- İlk ekranın metni HTML'de: /api/durum yavaş ağda geç gelince başlık ve giriş beklemez (LCP), sayfa da yüksekliğini
+         baştan tutar, altbilgi yukarıdan aşağı kaymaz (CLS; 20 Aralık 2026 ekran testi kayma bölümü). anaSayfa() aynısını çizer. -->
     <div id="uygulama" class="sarici">
-      <p data-i18n class="bekle">Yükleniyor…</p>
+      <section class="kahraman ilk-ekran">
+        <p data-i18n class="ustbaslik">Doğru soru sorma pratiği</p>
+        <h1 data-i18n tabindex="-1">Cevabı değil, soruyu çalış.</h1>
+        <p data-i18n class="giris">Bir senaryo seç. Karşındaki kişi bildiğini ancak doğru soruya anlatır. 5 soru hakkın var; sonunda kök nedeni tahmin et, soruların tek tek değerlendirilsin.</p>
+        <p data-i18n class="bekle">Yükleniyor…</p>
+      </section>
     </div>
     <noscript translate="no"><p data-i18n class="sarici uyari">Diyalog Atölyesi'ni kullanmak için tarayıcında JavaScript açık olmalı.</p></noscript>
   </main>
