@@ -66,6 +66,9 @@ a { color: var(--vurgu); text-underline-offset: 3px; }
 .ust nav a { display: inline-flex; align-items: center; min-height: 44px; color: var(--soluk); text-decoration: none; }
 .ust nav a:hover { color: var(--murekkep); }
 .ust nav { align-items: center; }
+/* Ortak geri bildirim düğmesinin yeri (geri-bildirim.js, olcum.js): düğme beklemeden simge olarak buraya girer, çubuk kaymaz
+   (ysfdurak.com/sablonlar/geri-bildirim, 20 Aralık 2026) */
+[data-geri-bildirim-yer] { display: inline-flex; width: 40px; height: 40px; flex: none; }
 .dil-dugmesi { font: inherit; font-size: 0.82rem; min-height: 32px; padding: 0 0.7rem; border: 1px solid currentColor; border-radius: 999px; background: transparent; color: var(--soluk); cursor: pointer; white-space: nowrap; }
 .dil-dugmesi:hover { color: var(--murekkep); }
 .dil-dugmesi:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
@@ -208,6 +211,9 @@ h1[tabindex]:focus { outline: none; }
 .marka, .ust nav a { white-space: nowrap; }
 .liste .etiket { margin-left: 0.4rem; }
 @media (max-width: 420px) { .ust nav a:first-child { display: none; } }
+/* Telefonda üst çubukta yalnız dil düğmesi ve geri bildirim simgesi kalır (bağlantılar altbilgide de var): simgenin yeri
+   eklenince 412 px'te çubuk ikinci satıra iniyordu (20 Aralık 2026); böylece 360 px'te de tek satır. */
+@media (max-width: 480px) { .ust nav a { display: none; } }
 /* Dar telefonda (390 px) marka + Kaynak kod + "English (beta)" (o zamanki adıyla) tek satıra sığmıyordu (görsel fark testi, Aralık 2026: 429 px).
    Üst çubuk gerekirse iki satıra iner; yatay kaydırma olmaz. */
 @media (max-width: 480px) { .ust-ic { flex-wrap: wrap; row-gap: 0.25rem; padding-block: 0.35rem; } .ust nav { flex-wrap: wrap; gap: 0.75rem; } }
