@@ -93,6 +93,16 @@ function gecmiseEkle(rapor) {
 }
 
 // --- Sunucu ------------------------------------------------------------------------
+// Ölçüm (yalnız resmî demoda, olcum.js ile aynı koşul): işlemin adı gider; senaryo, soru ve cevap metni gitmez.
+// Aynı işlem oturumda bir kez sayılır: soru "kaç kişi bir konuşmayı bitirdi", "kaç soru sordu" değil.
+const OLCUM_ACIK = location.hostname === 'diyalog.ysfdurak.com';
+const olcGiden = new Set();
+function olc(ad) {
+  if (!OLCUM_ACIK || olcGiden.has(ad)) return;
+  olcGiden.add(ad);
+  (window.olcumKuyruk ||= []).push(['olay', ad]);
+}
+
 async function istek(yol, govde) {
   let yanit;
   try {
@@ -375,6 +385,7 @@ async function oturumBaslat(senaryoId, dugme) {
     const y = await istek('/api/oturum', { senaryoId, oynananVaryantlar: oynananVaryantlar(senaryoId), dil: DIL });
     durum.oturum = { id: y.oturumId, senaryo: y.senaryo, kalan: y.kalanSoru, mesajlar: [], asama: 'soru' };
     history.pushState(null, '', '#oturum');
+    olc('islem:senaryo_basladi');
     oturumEkrani();
   } catch (err) {
     if (dugme) dugme.disabled = false;
@@ -457,6 +468,7 @@ function oturumEkrani() {
           const y = await istek('/api/oturum/soru', { oturumId: o.id, soru: metin });
           yaziyor.remove();
           mesajEkle('karakter', y.cevap);
+          olc('islem:soru_sordu');
           o.mesajlar.push({ kim: 'ben', metin }, { kim: 'karakter', metin: y.cevap });
           o.kalan = y.kalanSoru;
           if (o.kalan <= 0) { tahmineGec(); formuGoster(); return; }
@@ -491,6 +503,7 @@ function oturumEkrani() {
         try {
           const rapor = await istek('/api/oturum/degerlendir', { oturumId: o.id, tahmin: metin });
           gecmiseEkle(rapor);
+          olc('islem:tamamladi');
           // Beklerken oturumdan çıkıldıysa puan kayda geçer ama rapor, açık olan ekranın (belki yeni bir oturumun) yerine geçmez.
           if (durum.oturum !== o) return;
           durum.rapor = rapor;
@@ -694,6 +707,7 @@ async function ornekGoster(gecmiseYaz = true) {
   try {
     durum.ornek ||= await istek(DIL === 'en' ? '/ornek-oturum-en.json' : '/ornek-oturum.json');
     if (gecmiseYaz === true) history.pushState(null, '', '#ornek');
+    olc('islem:ornek');
     raporEkrani(durum.ornek, { ornek: true });
   } catch (err) {
     kok.querySelector('.kahraman')?.append(hataKutusu(err.message));
