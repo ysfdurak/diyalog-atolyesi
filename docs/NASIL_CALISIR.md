@@ -78,7 +78,7 @@ Model bozuk ya da eksik bir cevap dönerse (`puanlama.js → degerlendirmeyiDuze
 
 ## Mevzuat notu (Aralık 2026)
 
-Senaryodaki uygulama mevzuata aykırıysa raporda kök nedenin altında "Mevzuat notu" bölümü çıkar: doğru kural ve kaynağı (madde numarasıyla). Not senaryo dosyasındaki `mevzuat_notu` alanından gelir; karakter istemine ve değerlendiriciye gönderilmez, bu yüzden puanı ve değerlendirme sürümünü (GH-035) değiştirmez. Oyuncudan mevzuat bilgisi beklenmez; ölçülen şey soru sorma becerisi. İlk kullanım "Zorunlu eğitimlerin tamamlanma oranı neden düşük?" senaryosu: üç varyantta İSG eğitiminin çevrim içi, dört saat ya da mesai dışında verilmesi senaryonun gerilimi olarak kalır, rapor yeni yönetmeliğe (RG 02.04.2026, sayı 33212; m. 4, 12, 14, v2'de m. 5–6 ve 6331 md. 17) göre doğrusunu yazar.
+Senaryodaki uygulama mevzuata aykırıysa raporda kök nedenin altında "Mevzuat notu" bölümü çıkar: doğru kural ve kaynağı (madde numarasıyla). Not senaryo dosyasındaki `mevzuat_notu` alanından gelir; karakter istemine ve değerlendiriciye gönderilmez, bu yüzden puanı ve değerlendirme sürümünü (GH-035) değiştirmez. Oyuncudan mevzuat bilgisi beklenmez; ölçülen şey soru sorma becerisi. İlk kullanım "Zorunlu eğitimlerin tamamlanma oranı düşük" senaryosu: üç varyantta İSG eğitiminin çevrim içi, dört saat ya da mesai dışında verilmesi senaryonun gerilimi olarak kalır, rapor yeni yönetmeliğe (RG 02.04.2026, sayı 33212; m. 4, 12, 14, v2'de m. 5–6 ve 6331 md. 17) göre doğrusunu yazar.
 
 ## Çalışana yaklaşım notu (Aralık 2026, Ö-026)
 
