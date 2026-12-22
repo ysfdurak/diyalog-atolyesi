@@ -57,7 +57,7 @@
      ]
     }
    ],
-   "kok_neden": "The site sells products it doesn't have because stock is updated once a day: the last units sold during the day are deducted only the next night, low-stock fast sellers are sold more than once, and the customer learns of the cancellation two days later.",
+   "kok_neden": "The site sells products it doesn't have because stock is updated once a day. The last units sold during the day are deducted only the next night, low-stock fast sellers are sold more than once, and the customer learns of the cancellation two days later.",
    "kok_neden_kelimeler": [
     "once a day",
     "updat",
@@ -112,7 +112,7 @@
      ]
     }
    ],
-   "kok_neden": "The site sells products it doesn't have because stock is shared but not split: the site, marketplaces and stores sell the same stock at the same time, each channel shows the whole stock, and store orders take priority.",
+   "kok_neden": "The site sells products it doesn't have because stock is shared but not split. The site, marketplaces and stores sell the same stock at the same time, each channel shows the whole stock, and store orders take priority.",
    "kok_neden_kelimeler": [
     "channel",
     "shared stock",
@@ -166,7 +166,7 @@
      ]
     }
    ],
-   "kok_neden": "The site sells products it doesn't have because the warehouse stock doesn't reflect reality: damaged and lost items aren't deducted until the monthly count, the system shows items that aren't on the shelf as sellable, and the warehouse cancels them as \"not found\".",
+   "kok_neden": "The site sells products it doesn't have because the warehouse stock doesn't reflect reality. Damaged and lost items aren't deducted until the monthly count, the system shows items that aren't on the shelf as sellable, and the warehouse cancels them as \"not found\".",
    "kok_neden_kelimeler": [
     "damaged",
     "lost",

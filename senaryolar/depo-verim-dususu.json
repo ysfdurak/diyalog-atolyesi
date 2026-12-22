@@ -1,18 +1,18 @@
 {
   "id": "depo-verim-dususu",
-  "baslik": "Gece vardiyasında verim neden düştü?",
+  "baslik": "Gece vardiyasında verim düştü",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "Operasyon",
   "sure_dk": 7,
-  "acilis": "Son 3 haftada gece vardiyasının toplama verimi %18 düştü. Gündüz vardiyası etkilenmedi. Vardiya şefiyle konuşuyorsun.",
-  "rolun": "Depo operasyon yöneticisisin. Amacın suçlu aramak değil, düşüşün kök nedenini bulmak.",
+  "acilis": "Son 3 haftada gece vardiyasının toplama verimi %18 düştü. Gündüz vardiyası etkilenmedi.",
+  "rolun": "Depo operasyon yöneticisisin. Vardiya başlamadan Serkan'ı yakaladın.",
   "karakter": {
     "ad": "Serkan",
     "rol": "Gece vardiya şefi",
     "tavir": "Savunmacı. Suçlanmaktan çekiniyor, başta kısa cevap veriyor. Kendisini dinleyen, merakla soran birine açılıyor.",
-    "ilk_soz": "Buyurun, verim konusunu konuşacakmışız. Biz elimizden geleni yapıyoruz aslında."
+    "ilk_soz": "Verimi konuşacakmışız. Buyurun. Elimizden geleni yapıyoruz yani."
   },
   "yaniltici_ipuclari": [
     "Ekip son zamanlarda biraz isteksiz.",
@@ -235,7 +235,7 @@
           ]
         }
       ],
-      "kok_neden": "Ekip yavaşlamadı: gece dalgasına tek ürünlü e-ticaret siparişleri taşındı ve verim saatte toplanan adetle ölçüldüğü için düşmüş görünüyor. Satır bazında iş arttı; asıl fırsat bu siparişleri toplu toplamak.",
+      "kok_neden": "Ekip yavaşlamadı. Gece dalgasına tek ürünlü e-ticaret siparişleri taşındı ve verim saatte toplanan adetle ölçüldüğü için düşmüş görünüyor. Satır bazında iş arttı; asıl fırsat bu siparişleri toplu toplamak.",
       "kok_neden_kelimeler": [
         "e-ticaret",
         "tek ürün",

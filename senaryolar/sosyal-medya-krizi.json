@@ -1,19 +1,19 @@
 {
   "id": "sosyal-medya-krizi",
-  "baslik": "Sosyal medya krizi neden bu kadar büyüdü?",
+  "baslik": "Bir şikâyet iki günde krize döndü",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 3,
   "alan": "Kalite ve iyileştirme",
   "sektor": "Pazarlama",
   "sure_dk": 8,
-  "acilis": "Bir müşterinin hatalı ürün şikâyeti sosyal medyada iki günde milyonlarca kişiye ulaştı; ana akım haberlere çıktı. İlk paylaşım 50 beğeni almışken krize döndü. Sosyal medya ekibinin liderliğini yapan uzmanla konuşuyorsun.",
-  "rolun": "Kurumsal iletişim müdürüsün. Amacın ekibi suçlamak değil, krizin neden büyüdüğünü anlamak.",
+  "acilis": "Bir müşterinin hatalı ürün şikâyeti sosyal medyada iki günde milyonlarca kişiye ulaştı; ana akım haberlere çıktı. İlk paylaşım 50 beğeni almışken krize döndü.",
+  "rolun": "Kurumsal iletişim müdürüsün. Pazartesi öğlen, Irmak'la odadasınız.",
   "karakter": {
     "ad": "Irmak",
     "rol": "Sosyal medya ekip lideri",
     "tavir": "Sarsılmış ve savunmada; \"o hafta sonu ekip yoktu\" diyor. Zaman çizelgesini soran birine dürüst.",
-    "ilk_soz": "Hafta sonuydu, ekip izindeydi. Pazartesi baktığımızda çoktan büyümüştü."
+    "ilk_soz": "Hafta sonuydu, ekip yoktu. Pazartesi açtık ki almış başını gitmiş."
   },
   "yaniltici_ipuclari": [
     "Sosyal medyada her şey abartılıyor.",
@@ -75,7 +75,7 @@
           ]
         }
       ],
-      "kok_neden": "Kriz geç fark edildiği için büyüdü: paylaşım cuma akşamı yapıldı, hafta sonu takip yok, cevap için gereken hukuk ve müdür onayı hafta sonu alınamadı ve ilk cevap üç gün sonra verildi.",
+      "kok_neden": "Kriz geç fark edildiği için büyüdü. Paylaşım cuma akşamı yapıldı, hafta sonu takip yok, cevap için gereken hukuk ve müdür onayı hafta sonu alınamadı ve ilk cevap üç gün sonra verildi.",
       "kok_neden_kelimeler": [
         "hafta sonu",
         "geç",
@@ -131,7 +131,7 @@
           ]
         }
       ],
-      "kok_neden": "Kriz ilk cevap yüzünden büyüdü: paylaşım hızla fark edildi ama ekip yalnızca hukukun onayladığı kalıp metinlerle cevap verebiliyor; savunmacı 'standartlara uygun' cevabının ekran görüntüsü asıl şikâyetten daha çok yayıldı.",
+      "kok_neden": "Kriz ilk cevap yüzünden büyüdü. Paylaşım hızla fark edildi ama ekip yalnızca hukukun onayladığı kalıp metinlerle cevap verebiliyor; savunmacı 'standartlara uygun' cevabının ekran görüntüsü asıl şikâyetten daha çok yayıldı.",
       "kok_neden_kelimeler": [
         "kalıp",
         "savunma",
@@ -188,7 +188,7 @@
           ]
         }
       ],
-      "kok_neden": "Kriz çözüm gelmediği için büyüdü: özür hızlı ve içtendi ama sosyal medya ekibinin çözüm yetkisi yok, dosya çağrı merkezinin standart sürecine düştü, müşteriye bir haftalık değişim süresi verildi ve müşteri bunu da paylaştı.",
+      "kok_neden": "Kriz çözüm gelmediği için büyüdü. Özür hızlı ve içtendi ama sosyal medya ekibinin çözüm yetkisi yok, dosya çağrı merkezinin standart sürecine düştü, müşteriye bir haftalık değişim süresi verildi ve müşteri bunu da paylaştı.",
       "kok_neden_kelimeler": [
         "çözüm",
         "yetki",

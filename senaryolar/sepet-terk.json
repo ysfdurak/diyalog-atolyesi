@@ -1,19 +1,19 @@
 {
   "id": "sepet-terk",
-  "baslik": "Sepette bırakılan siparişler neden arttı?",
+  "baslik": "Sepette bırakılan siparişler arttı",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "İş geliştirme",
   "sektor": "E-ticaret",
   "sure_dk": 7,
-  "acilis": "Bir ev yaşam e-ticaret sitesinde sepete ürün ekleyip ödemeyi tamamlamayanların oranı üç ayda %68'den %81'e çıktı. Trafik ve ürün sayısı aynı. Ödeme sayfalarından sorumlu ürün yöneticisiyle konuşuyorsun.",
-  "rolun": "E-ticaret büyüme yöneticisisin. Amacın indirim kararı vermek değil, müşterilerin neden sepeti bıraktığını anlamak.",
+  "acilis": "Bir ev yaşam e-ticaret sitesinde sepete ürün ekleyip ödemeyi tamamlamayanların oranı üç ayda %68'den %81'e çıktı. Trafik ve ürün sayısı aynı.",
+  "rolun": "E-ticarette büyümeden sorumlusun. Ödeme sayfaları Ceren'in.",
   "karakter": {
     "ad": "Ceren",
     "rol": "Ürün yöneticisi (ödeme akışı)",
     "tavir": "Verilere hâkim ama savunmada; \"fiyatlarımız rekabetçi\" diyor. Akışı adım adım soran birine açık konuşuyor.",
-    "ilk_soz": "Fiyatlarımız rakiplerle aynı seviyede. Müşteriler alışveriş yapmaktan vazgeçmiş gibi."
+    "ilk_soz": "Fiyatımız rakiple aynı. Vazgeçiyorlar herhalde."
   },
   "yaniltici_ipuclari": [
     "Müşteriler fiyat karşılaştırıyor.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "Terk kargo ücretinden: ücretsiz kargo sınırı yükseldi ve kargo ücreti ilk kez son adımda görünüyor; 250-500 TL'lik sepetlerdeki müşteriler toplam tutarı görünce vazgeçiyor.",
+      "kok_neden": "Terk kargo ücretinden. Ücretsiz kargo sınırı yükseldi ve kargo ücreti ilk kez son adımda görünüyor; 250-500 TL'lik sepetlerdeki müşteriler toplam tutarı görünce vazgeçiyor.",
       "kok_neden_kelimeler": [
         "kargo",
         "son adım",
@@ -131,7 +131,7 @@
           ]
         }
       ],
-      "kok_neden": "Terk zorunlu üyelikten: misafir alışverişi kaldırıldı, ilk kez gelen müşteri ödeme için dokuz alanlı bir üyelik formuyla karşılaşıyor ve vazgeçiyor; eski üyelerde değişiklik yok.",
+      "kok_neden": "Terk zorunlu üyelikten. Misafir alışverişi kaldırıldı, ilk kez gelen müşteri ödeme için dokuz alanlı bir üyelik formuyla karşılaşıyor ve vazgeçiyor; eski üyelerde değişiklik yok.",
       "kok_neden_kelimeler": [
         "üyelik",
         "misafir",
@@ -188,7 +188,7 @@
           ]
         }
       ],
-      "kok_neden": "Terk teknik bir hatadan: ödeme altyapısı yeni bir sağlayıcıya taşındı, bazı bankaların kartlarında doğrulama ekranı açılmıyor ve ödemeye basan müşteriler işlemi tamamlayamadan çıkıyor.",
+      "kok_neden": "Terk teknik bir hatadan. Ödeme altyapısı yeni bir sağlayıcıya taşındı, bazı bankaların kartlarında doğrulama ekranı açılmıyor ve ödemeye basan müşteriler işlemi tamamlayamadan çıkıyor.",
       "kok_neden_kelimeler": [
         "ödeme",
         "sağlayıcı",

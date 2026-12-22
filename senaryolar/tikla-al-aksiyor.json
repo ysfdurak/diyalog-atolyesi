@@ -1,19 +1,19 @@
 {
   "id": "tikla-al-aksiyor",
-  "baslik": "Tıkla-gel-al siparişleri mağazada neden aksıyor?",
+  "baslik": "Tıkla-gel-al siparişleri mağazada aksıyor",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "Operasyon",
   "sektor": "Perakende mağaza",
   "sure_dk": 7,
-  "acilis": "İnternetten sipariş verip mağazadan teslim alma hizmetinde müşterilerin %35'i ürünlerini hazır bulamıyor ya da 20 dakikadan fazla bekliyor. Hizmetin puanı mağaza puanının çok altında. Mağazanın teslim noktası sorumlusuyla konuşuyorsun.",
-  "rolun": "Çok kanallı satıştan sorumlu operasyon müdürüsün. Amacın mağazayı uyarmak değil, hizmetin neden aksadığını anlamak.",
+  "acilis": "İnternetten sipariş verip mağazadan teslim alma hizmetinde müşterilerin %35'i ürünlerini hazır bulamıyor ya da 20 dakikadan fazla bekliyor. Hizmetin puanı mağaza puanının çok altında.",
+  "rolun": "Çok kanallı satışın operasyon müdürüsün. Teslim noktasındasın, Mehtap tek başına.",
   "karakter": {
     "ad": "Mehtap",
     "rol": "Mağaza teslim noktası sorumlusu",
     "tavir": "Bunalmış ama çözüm odaklı; \"siparişler hep son dakikada düşüyor\" diyor. Akışı soran birine somut konuşuyor.",
-    "ilk_soz": "Siparişler sisteme düşüyor ama hazırlayacak kimse yok, ben tek başımayım çoğu zaman."
+    "ilk_soz": "Sipariş düşüyor da kim hazırlayacak? Bir ben varım."
   },
   "yaniltici_ipuclari": [
     "Müşteriler erken geliyor.",
@@ -75,7 +75,7 @@
           ]
         }
       ],
-      "kok_neden": "Hizmet aksıyor çünkü hazırlık kimsenin işi değil: siparişi hazırlamak için satış alanından kişi çekiliyor, yoğun saatlerde kimse bırakılmıyor ve sistem bir saat sonra otomatik 'hazır' mesajı gönderdiği için müşteri hazırlanmamış siparişe geliyor.",
+      "kok_neden": "Hizmet aksıyor çünkü hazırlık kimsenin işi değil. Siparişi hazırlamak için satış alanından kişi çekiliyor, yoğun saatlerde kimse bırakılmıyor ve sistem bir saat sonra otomatik 'hazır' mesajı gönderdiği için müşteri hazırlanmamış siparişe geliyor.",
       "kok_neden_kelimeler": [
         "hazırlık",
         "kişi",
@@ -132,7 +132,7 @@
           ]
         }
       ],
-      "kok_neden": "Hizmet aksıyor çünkü site ile mağaza stoğu uyuşmuyor: mağaza stoğu siteye günde bir aktarılıyor, site rafta olmayan ürünü satıyor ve müşteri geldiğinde eksik ürün için ne yapılacağına dair bir kural olmadığı için her seferinde müdür aranıyor.",
+      "kok_neden": "Hizmet aksıyor çünkü site ile mağaza stoğu uyuşmuyor. Mağaza stoğu siteye günde bir aktarılıyor, site rafta olmayan ürünü satıyor ve müşteri geldiğinde eksik ürün için ne yapılacağına dair bir kural olmadığı için her seferinde müdür aranıyor.",
       "kok_neden_kelimeler": [
         "stok",
         "günde bir",
@@ -188,7 +188,7 @@
           ]
         }
       ],
-      "kok_neden": "Hizmet aksıyor çünkü teslim anı tasarlanmamış: siparişler çoğu zaman hazır ama teslim noktası mağazanın en arkasında ve başında kimse yok; müşteri birini bulmak için mağazayı dolaşıp bekliyor.",
+      "kok_neden": "Hizmet aksıyor çünkü teslim anı tasarlanmamış. Siparişler çoğu zaman hazır ama teslim noktası mağazanın en arkasında ve başında kimse yok; müşteri birini bulmak için mağazayı dolaşıp bekliyor.",
       "kok_neden_kelimeler": [
         "teslim noktası",
         "kimse yok",

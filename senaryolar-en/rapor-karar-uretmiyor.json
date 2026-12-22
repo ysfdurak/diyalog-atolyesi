@@ -56,7 +56,7 @@
      ]
     }
    ],
-   "kok_neden": "The report describes the past and doesn't call for a decision: charts are read in the meeting, but the report has no recommendations or decision options, and its content was set by a request two years ago and never reviewed.",
+   "kok_neden": "The report describes the past and doesn't call for a decision. Charts are read in the meeting, but the report has no recommendations or decision options, and its content was set by a request two years ago and never reviewed.",
    "kok_neden_kelimeler": [
     "recommend",
     "decision option",
@@ -110,7 +110,7 @@
      ]
     }
    ],
-   "kok_neden": "The report is disconnected from management's decisions: management decides with cost information but the report has no costs, the content was chosen from operations' own indicators without asking management, and the report is left to the end of the agenda.",
+   "kok_neden": "The report is disconnected from management's decisions. Management decides with cost information but the report has no costs, the content was chosen from operations' own indicators without asking management, and the report is left to the end of the agenda.",
    "kok_neden_kelimeler": [
     "cost",
     "never asked",
@@ -163,7 +163,7 @@
      ]
     }
    ],
-   "kok_neden": "The report shows the problem but doesn't assign it: red indicators get no owner or date, nobody asks in the meeting who will take them on, and decisions are only made once the problem turns into a customer complaint.",
+   "kok_neden": "The report shows the problem but doesn't assign it. Red indicators get no owner or date, nobody asks in the meeting who will take them on, and decisions are only made once the problem turns into a customer complaint.",
    "kok_neden_kelimeler": [
     "owner",
     "responsib",

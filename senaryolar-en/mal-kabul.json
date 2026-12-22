@@ -58,7 +58,7 @@
      ]
     }
    ],
-   "kok_neden": "Receiving can't keep up because of the state of the cases, not a small team: suppliers send unlabelled and mixed cases, the time per case goes from 30 to 45 seconds, and the label-printing step in the warehouse isn't in the capacity calculation.",
+   "kok_neden": "Receiving can't keep up because of the state of the cases, not a small team. Suppliers send unlabelled and mixed cases, the time per case goes from 30 to 45 seconds, and the label-printing step in the warehouse isn't in the capacity calculation.",
    "kok_neden_kelimeler": [
     "label",
     "mixed",
@@ -113,7 +113,7 @@
      ]
     }
    ],
-   "kok_neden": "Receiving can't keep up because it isn't spread over the day: the appointment system isn't used, half the trucks arrive in the first two hours of the morning, and since capacity was calculated on the daily total, the morning pile-up isn't visible.",
+   "kok_neden": "Receiving can't keep up because it isn't spread over the day. The appointment system isn't used, half the trucks arrive in the first two hours of the morning, and since capacity was calculated on the daily total, the morning pile-up isn't visible.",
    "kok_neden_kelimeler": [
     "appointment",
     "morning",
@@ -168,7 +168,7 @@
      ]
     }
    ],
-   "kok_neden": "Receiving is blocked by putaway: the racks are full of old stock, received products can't be assigned a location, and pallets waiting on the dock stop the next truck from docking.",
+   "kok_neden": "Receiving is blocked by putaway. The racks are full of old stock, received products can't be assigned a location, and pallets waiting on the dock stop the next truck from docking.",
    "kok_neden_kelimeler": [
     "rack",
     "location",

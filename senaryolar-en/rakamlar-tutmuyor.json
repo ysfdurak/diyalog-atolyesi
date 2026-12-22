@@ -56,7 +56,7 @@
      ]
     }
    ],
-   "kok_neden": "The difference comes from the definition: operations measures on time by leaving the warehouse, customer service by arriving at the customer; courier delays only show in the second, and the two teams never discussed these two different metrics with the same name.",
+   "kok_neden": "The difference comes from the definition. Operations measures on time by leaving the warehouse, customer service by arriving at the customer; courier delays only show in the second, and the two teams never discussed these two different metrics with the same name.",
    "kok_neden_kelimeler": [
     "definition",
     "dispatch",
@@ -111,7 +111,7 @@
      ]
     }
    ],
-   "kok_neden": "The difference comes from scope: operations counts a partially shipped order as on time at first dispatch and resets the clock for cancelled and re-placed orders, while customer service counts an order complete only when all lines are delivered.",
+   "kok_neden": "The difference comes from scope. Operations counts a partially shipped order as on time at first dispatch and resets the clock for cancelled and re-placed orders, while customer service counts an order complete only when all lines are delivered.",
    "kok_neden_kelimeler": [
     "partial",
     "cancel",
@@ -165,7 +165,7 @@
      ]
     }
    ],
-   "kok_neden": "The difference comes from period and source: the reports look at different periods, one is derived from the WMS and the other from complaint records, and there's no metric owner to decide which is the official number.",
+   "kok_neden": "The difference comes from period and source. The reports look at different periods, one is derived from the WMS and the other from complaint records, and there's no metric owner to decide which is the official number.",
    "kok_neden_kelimeler": [
     "period",
     "source",

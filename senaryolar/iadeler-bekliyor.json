@@ -1,18 +1,18 @@
 {
   "id": "iadeler-bekliyor",
-  "baslik": "İadeler neden haftalarca işlenmiyor?",
+  "baslik": "İadeler haftalarca işlenmiyor",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "Operasyon",
   "sure_dk": 7,
-  "acilis": "Depoya gelen müşteri iadeleri ortalama 18 günde işleniyor; bu sürede ürünler satılamıyor ve müşterilere para iadesi gecikiyor. İade alanı taşmış durumda. İade bölümünün sorumlusuyla konuşuyorsun.",
-  "rolun": "Depo operasyon yöneticisisin. Amacın iade ekibini hızlandırmak değil, iadelerin neden beklediğini anlamak.",
+  "acilis": "Depoya gelen müşteri iadeleri ortalama 18 günde işleniyor; bu sürede ürünler satılamıyor ve müşterilere para iadesi gecikiyor. İade alanı taşmış durumda.",
+  "rolun": "Depo operasyon yöneticisisin. Sevgi'yle iade alanındasın, yürüyecek yer kalmamış.",
   "karakter": {
     "ad": "Sevgi",
     "rol": "İade bölümü sorumlusu",
     "tavir": "Bunalmış ve dağınık; \"her gün daha fazlası geliyor\" diyor. İşin nasıl yürüdüğünü soran birine anlatıyor.",
-    "ilk_soz": "İade alanını gördünüz herhalde. Yetişemiyoruz, her gün daha fazlası geliyor."
+    "ilk_soz": "Dün boşalttığımız yer burası. Bak, yine dolmuş."
   },
   "yaniltici_ipuclari": [
     "İadeler çok arttı, o kadar.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "İadeler karar beklediği için birikiyor: satılabilirlik için yazılı bir kural yok, şüpheli her ürün kategori yöneticisinin onayını bekliyor ve onaylara haftada bir bakılıyor.",
+      "kok_neden": "İadeler karar beklediği için birikiyor. Satılabilirlik için yazılı bir kural yok, şüpheli her ürün kategori yöneticisinin onayını bekliyor ve onaylara haftada bir bakılıyor.",
       "kok_neden_kelimeler": [
         "kural",
         "onay",
@@ -130,7 +130,7 @@
           ]
         }
       ],
-      "kok_neden": "İadeler kişi kaydırıldığı için bekliyor: iade ekibi ayrı ölçülmüyor ve öncelikli sayılmıyor, sevkiyat yoğunlaşınca ekibin yarısı toplamaya kaydırılıyor ve koliler hiç açılmadan birikiyor.",
+      "kok_neden": "İadeler kişi kaydırıldığı için bekliyor. İade ekibi ayrı ölçülmüyor ve öncelikli sayılmıyor, sevkiyat yoğunlaşınca ekibin yarısı toplamaya kaydırılıyor ve koliler hiç açılmadan birikiyor.",
       "kok_neden_kelimeler": [
         "kaydırıl",
         "öncelik",
@@ -187,7 +187,7 @@
           ]
         }
       ],
-      "kok_neden": "İadeler kayıt yüzünden bekliyor: koli işlenmeden önce müşteri hizmetlerinin iade kaydı açması gerekiyor, kargo kayıttan önce depoya getiriyor ve kaydı olmayan koliler ölçüme girmediği için kimsenin önceliği değil.",
+      "kok_neden": "İadeler kayıt yüzünden bekliyor. Koli işlenmeden önce müşteri hizmetlerinin iade kaydı açması gerekiyor, kargo kayıttan önce depoya getiriyor ve kaydı olmayan koliler ölçüme girmediği için kimsenin önceliği değil.",
       "kok_neden_kelimeler": [
         "kayıt",
         "müşteri hizmetleri",

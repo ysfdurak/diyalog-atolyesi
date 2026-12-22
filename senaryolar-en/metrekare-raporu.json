@@ -56,7 +56,7 @@
      ]
     }
    ],
-   "kok_neden": "The report misleads because area and sales are defined differently: a third of the bottom stores' area is used as an online collection point and stockroom, this area counts in the square metres, but the sales handed over from there don't go into the store's turnover.",
+   "kok_neden": "The report misleads because area and sales are defined differently. A third of the bottom stores' area is used as an online collection point and stockroom, this area counts in the square metres, but the sales handed over from there don't go into the store's turnover.",
    "kok_neden_kelimeler": [
     "area",
     "collection point",
@@ -109,7 +109,7 @@
      ]
     }
    ],
-   "kok_neden": "The report misleads because it doesn't filter out period effects: the bottom stores had external disruptions such as refurbishment and roadworks during the year, they were mid-ranking before the disruption, and the report looks at a 12-month average without separating those months.",
+   "kok_neden": "The report misleads because it doesn't filter out period effects. The bottom stores had external disruptions such as refurbishment and roadworks during the year, they were mid-ranking before the disruption, and the report looks at a 12-month average without separating those months.",
    "kok_neden_kelimeler": [
     "period",
     "refurbish",
@@ -163,7 +163,7 @@
      ]
     }
    ],
-   "kok_neden": "The report misleads because it compares different store types with one measure: the bottom stores are all low-footfall high street stores that can't compete with malls on sales per square metre, but they are among the most profitable because their rent is low.",
+   "kok_neden": "The report misleads because it compares different store types with one measure. The bottom stores are all low-footfall high street stores that can't compete with malls on sales per square metre, but they are among the most profitable because their rent is low.",
    "kok_neden_kelimeler": [
     "store type",
     "high street",

@@ -1,18 +1,18 @@
 {
   "id": "zorunlu-egitimler",
-  "baslik": "Zorunlu eğitimlerin tamamlanma oranı neden düşük?",
+  "baslik": "Zorunlu eğitimlerin tamamlanma oranı düşük",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 1,
   "alan": "İK ve işe alım",
   "sure_dk": 6,
-  "acilis": "Depo çalışanlarının zorunlu eğitimlerinde (iş güvenliği, yangın, forklift kuralları) bu dönemki tamamlama oranı %41. Denetimde bulgu çıktı. Eğitimleri planlayan eğitim uzmanıyla konuşuyorsun.",
-  "rolun": "Depo müdürüsün. Amacın çalışanları zorlamak değil, eğitimlerin neden tamamlanmadığını anlamak.",
+  "acilis": "Depo çalışanlarının zorunlu eğitimlerinde (iş güvenliği, yangın, forklift kuralları) bu dönemki tamamlama oranı %41. Denetimde bulgu çıktı.",
+  "rolun": "Depo müdürüsün. Eğitim takvimi Mine'de.",
   "karakter": {
     "ad": "Mine",
     "rol": "Eğitim uzmanı",
     "tavir": "Sistemli ve bıkkın; \"herkese duyurdum\" diyor. Eğitimin nasıl verildiğini soran birine açık konuşuyor.",
-    "ilk_soz": "Eğitimlerin hepsi sistemde, herkese e-postayla duyurdum. Tıklayan çok az."
+    "ilk_soz": "Hepsi sistemde, herkese mail attım. Tıklayan yok."
   },
   "yaniltici_ipuclari": [
     "Çalışanlar eğitimi önemsemiyor.",
@@ -73,7 +73,7 @@
           ]
         }
       ],
-      "kok_neden": "Eğitimler tamamlanmıyor çünkü çalışanlar ulaşamıyor: eğitimler yalnızca şirket hesabıyla açılan çevrim içi kurslar, duyurular e-postayla geliyor ve toplayıcıların ne e-postası ne de bilgisayar erişimi var.",
+      "kok_neden": "Eğitimler tamamlanmıyor çünkü çalışanlar ulaşamıyor. Eğitimler yalnızca şirket hesabıyla açılan çevrim içi kurslar, duyurular e-postayla geliyor ve toplayıcıların ne e-postası ne de bilgisayar erişimi var.",
       "kok_neden_kelimeler": [
         "erişim",
         "e-posta",
@@ -133,7 +133,7 @@
           ]
         }
       ],
-      "kok_neden": "Eğitimler tamamlanmıyor çünkü zaman ayrılmadı: dört saatlik eğitimin vardiya içinde yeri yok, molada ya da evde bitirilmesi bekleniyor, yarıda kalınca baştan başlıyor ve yalnızca amiri zaman ayıran ekipler tamamlıyor.",
+      "kok_neden": "Eğitimler tamamlanmıyor çünkü zaman ayrılmadı. Dört saatlik eğitimin vardiya içinde yeri yok, molada ya da evde bitirilmesi bekleniyor, yarıda kalınca baştan başlıyor ve yalnızca amiri zaman ayıran ekipler tamamlıyor.",
       "kok_neden_kelimeler": [
         "zaman",
         "vardiya",
@@ -194,7 +194,7 @@
           ]
         }
       ],
-      "kok_neden": "Eğitimler tamamlanmıyor çünkü takip edilmiyor: duyuru yılda bir yapılıyor, hatırlatma yok, amirler eksik olanların listesini görmüyor ve tamamlanma ancak denetim öncesinde kontrol ediliyor.",
+      "kok_neden": "Eğitimler tamamlanmıyor çünkü takip edilmiyor. Duyuru yılda bir yapılıyor, hatırlatma yok, amirler eksik olanların listesini görmüyor ve tamamlanma ancak denetim öncesinde kontrol ediliyor.",
       "kok_neden_kelimeler": [
         "takip",
         "hatırlatma",

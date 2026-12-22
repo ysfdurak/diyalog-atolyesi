@@ -58,7 +58,7 @@
      ]
     }
    ],
-   "kok_neden": "The risk comes from the layout, not carelessness: the new rack row moved the walkway to a blind corner, employees take a shortcut between racks because the walkway is longer, and incidents cluster at that corner at shift change.",
+   "kok_neden": "The risk comes from the layout, not carelessness. The new rack row moved the walkway to a blind corner, employees take a shortcut between racks because the walkway is longer, and incidents cluster at that corner at shift change.",
    "kok_neden_kelimeler": [
     "layout",
     "corner",
@@ -113,7 +113,7 @@
      ]
     }
    ],
-   "kok_neden": "The risk comes from temporary staff: operators hired for the season drive forklifts without being trained in this warehouse, incidents cluster on their shift, and since reports don't include the operator's name, nobody sees this.",
+   "kok_neden": "The risk comes from temporary staff. Operators hired for the season drive forklifts without being trained in this warehouse, incidents cluster on their shift, and since reports don't include the operator's name, nobody sees this.",
    "kok_neden_kelimeler": [
     "temporary",
     "training",
@@ -168,7 +168,7 @@
      ]
     }
    ],
-   "kok_neden": "The risk comes from speed pressure: an hourly pallet target with a bonus was introduced for forklift operators, they speed up at the end of the shift to hit it, and since reports are closed with just a warning, no link to the target was made.",
+   "kok_neden": "The risk comes from speed pressure. An hourly pallet target with a bonus was introduced for forklift operators, they speed up at the end of the shift to hit it, and since reports are closed with just a warning, no link to the target was made.",
    "kok_neden_kelimeler": [
     "target",
     "bonus",

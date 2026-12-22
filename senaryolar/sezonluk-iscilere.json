@@ -6,13 +6,13 @@
   "zorluk": 2,
   "alan": "İK ve işe alım",
   "sure_dk": 7,
-  "acilis": "Her yıl yoğun sezon için 60 sezonluk çalışan alınıyor. Geçen yılın çalışanlarından yalnızca beşi bu yıl geri döndü; her sezon sıfırdan işe alım ve eğitim yapılıyor. Sezonluk çalışanları koordine eden İK uzmanıyla konuşuyorsun.",
-  "rolun": "Depo müdürüsün. Amacın daha çok ilan vermek değil, deneyimli sezonlukların neden geri gelmediğini anlamak.",
+  "acilis": "Her yıl yoğun sezon için 60 sezonluk çalışan alınıyor. Geçen yılın çalışanlarından yalnızca beşi bu yıl geri döndü; her sezon sıfırdan işe alım ve eğitim yapılıyor.",
+  "rolun": "Depo müdürüsün. Yeni sezonun ilanları çıkacak, Bahar'la oturdunuz.",
   "karakter": {
     "ad": "Bahar",
     "rol": "İK uzmanı",
     "tavir": "Yorgun ve pratik; \"sezonluk iş böyle\" diyor. Gerçekten merak eden birine sezon sonunu anlatıyor.",
-    "ilk_soz": "Sezonluk iş böyledir, herkes bir sezonluk gelir. Her yıl yeniden başlıyoruz."
+    "ilk_soz": "Sezonluk iş böyle, bir gelen bir daha gelmez. Yine baştan başlıyoruz."
   },
   "yaniltici_ipuclari": [
     "Sezonluk çalışanlar zaten geçici iş arıyor.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "Sezonluklar geri gelmiyor çünkü kimse onları geri çağırmıyor: iletişim bilgileri ajansta kalıyor, sezon sonunda iyi çalışanlar belirlenip davet edilmiyor ve geri dönenler yalnızca amirlerinin kişisel olarak aradıkları.",
+      "kok_neden": "Sezonluklar geri gelmiyor çünkü kimse onları geri çağırmıyor. İletişim bilgileri ajansta kalıyor, sezon sonunda iyi çalışanlar belirlenip davet edilmiyor ve geri dönenler yalnızca amirlerinin kişisel olarak aradıkları.",
       "kok_neden_kelimeler": [
         "çağır",
         "iletişim",
@@ -131,7 +131,7 @@
           ]
         }
       ],
-      "kok_neden": "Sezonluklar geri gelmiyor çünkü geri gelmenin bir avantajı yok: dönen de ilk kez gelenle aynı ücret ve en ağır işle başlıyor, çağrı ilan çıkınca yapılıyor ve o sırada iyiler başka depoda işe başlamış oluyor.",
+      "kok_neden": "Sezonluklar geri gelmiyor çünkü geri gelmenin bir avantajı yok. Dönen de ilk kez gelenle aynı ücret ve en ağır işle başlıyor, çağrı ilan çıkınca yapılıyor ve o sırada iyiler başka depoda işe başlamış oluyor.",
       "kok_neden_kelimeler": [
         "avantaj",
         "aynı ücret",
@@ -188,7 +188,7 @@
           ]
         }
       ],
-      "kok_neden": "Sezonluklar geri gelmiyor çünkü kadroya geçiş yolu kapalı: sezon sonunda kadro açığı olsa da sezonluklar değerlendirilmiyor, kadroya dışarıdan alınıyor ve iyi çalışanlar 'yine sezonluk' teklifini geri çeviriyor.",
+      "kok_neden": "Sezonluklar geri gelmiyor çünkü kadroya geçiş yolu kapalı. Sezon sonunda kadro açığı olsa da sezonluklar değerlendirilmiyor, kadroya dışarıdan alınıyor ve iyi çalışanlar 'yine sezonluk' teklifini geri çeviriyor.",
       "kok_neden_kelimeler": [
         "kadro",
         "geçiş",

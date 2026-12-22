@@ -6,13 +6,13 @@
   "zorluk": 2,
   "alan": "İş geliştirme",
   "sure_dk": 7,
-  "acilis": "4 yıllık bir lojistik müşterisi sözleşmesini yenilemeyeceğini bildirdi ve \"rakipten daha uygun teklif aldık\" dedi. Satın alma müdürüyle bir görüşme ayarladın.",
-  "rolun": "İş geliştirme yöneticisisin. Amacın indirim pazarlığı değil, kararın gerçek nedenini anlamak.",
+  "acilis": "4 yıllık bir lojistik müşterisi sözleşmesini yenilemeyeceğini bildirdi ve \"rakipten daha uygun teklif aldık\" dedi.",
+  "rolun": "İş geliştirme yöneticisisin. Elif Hanım görüşmeyi kabul etti ama yarım saati var.",
   "karakter": {
     "ad": "Elif",
     "rol": "Müşteri firmanın satın alma müdürü",
     "tavir": "Kibar ama mesafeli. Konuyu fiyata bağlayıp kısa kesmek istiyor. Savunmaya geçmeyen, gerçekten dinleyen birine yaşadıklarını anlatıyor.",
-    "ilk_soz": "Görüşme talebiniz için teşekkürler. Açık konuşayım, kararımız büyük ölçüde verildi."
+    "ilk_soz": "Buyurun. Baştan söyleyeyim, kararımız büyük ölçüde belli."
   },
   "yaniltici_ipuclari": [
     "Piyasa artık çok fiyat odaklı.",
@@ -91,7 +91,7 @@
           ]
         }
       ],
-      "kok_neden": "Kayıp fiyattan değil güvenden: hizmet hataları ve tek bir muhatabın olmaması müşteriyi kendi yönetimi karşısında zor durumda bıraktı.",
+      "kok_neden": "Kayıp fiyattan değil güvenden. Hizmet hataları ve tek bir muhatabın olmaması müşteriyi kendi yönetimi karşısında zor durumda bıraktı.",
       "kok_neden_kelimeler": [
         "güven",
         "hata",
@@ -155,7 +155,7 @@
           ]
         }
       ],
-      "kok_neden": "Kayıp fiyattan değil, müşterinin değişen ihtiyacını kaçırmaktan: müşteri e-ticarete geçiyor, hizmet mağaza dağıtımına kurulu ve yıllardır kimse planlarını sormadı; rakip yeni ihtiyaca göre paket sundu.",
+      "kok_neden": "Kayıp fiyattan değil, müşterinin değişen ihtiyacını kaçırmaktan. Müşteri e-ticarete geçiyor, hizmet mağaza dağıtımına kurulu ve yıllardır kimse planlarını sormadı; rakip yeni ihtiyaca göre paket sundu.",
       "kok_neden_kelimeler": [
         "e-ticaret",
         "ihtiyac",
@@ -218,7 +218,7 @@
           ]
         }
       ],
-      "kok_neden": "Kayıp liste fiyatından değil faturadan: sözleşme dışı ek kalemler toplam maliyeti şişirdi ve hatalı faturaların düzeltilmesi haftalarca sürdü; rakip her şey dahil sabit fiyat önerdi.",
+      "kok_neden": "Kayıp liste fiyatından değil faturadan. Sözleşme dışı ek kalemler toplam maliyeti şişirdi ve hatalı faturaların düzeltilmesi haftalarca sürdü; rakip her şey dahil sabit fiyat önerdi.",
       "kok_neden_kelimeler": [
         "fatura",
         "ek kalem",

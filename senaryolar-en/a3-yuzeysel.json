@@ -61,7 +61,7 @@
      ]
     }
    ],
-   "kok_neden": "The A3s are written at a desk: nobody goes to the floor or collects data, the operators who live with the problem are not part of the analysis, and the review asks for a filled-in form, not a verified root cause.",
+   "kok_neden": "The A3s are written at a desk. Nobody goes to the floor or collects data, the operators who live with the problem are not part of the analysis, and the review asks for a filled-in form, not a verified root cause.",
    "kok_neden_kelimeler": [
     "floor",
     "data",
@@ -119,7 +119,7 @@
      ]
     }
    ],
-   "kok_neden": "The A3s stop at a safe root cause: on the floor they saw the real cause (an understaffed shift plan), but writing a cause that points at management decisions or other departments was seen as risky; \"lack of training\" bothers nobody.",
+   "kok_neden": "The A3s stop at a safe root cause. On the floor they saw the real cause (an understaffed shift plan), but writing a cause that points at management decisions or other departments was seen as risky; \"lack of training\" bothers nobody.",
    "kok_neden_kelimeler": [
     "risk",
     "management",
@@ -176,7 +176,7 @@
      ]
     }
    ],
-   "kok_neden": "The A3s are produced for a numbers target: there is a target of four A3s a month, earlier A3s are copied to finish in time, and the analysis is done alone using the sample answers in the template.",
+   "kok_neden": "The A3s are produced for a numbers target. There is a target of four A3s a month, earlier A3s are copied to finish in time, and the analysis is done alone using the sample answers in the template.",
    "kok_neden_kelimeler": [
     "number",
     "target",

@@ -1,18 +1,18 @@
 {
   "id": "hasarli-gelen",
-  "baslik": "Gelen ürünler neden hasarlı?",
+  "baslik": "Gelen ürünler hasarlı",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "Tedarik ve satın alma",
   "sure_dk": 7,
-  "acilis": "Bir tedarikçiden gelen ürünlerde mal kabulde tespit edilen hasar oranı son üç ayda %1'den %6'ya çıktı. Tedarikçi sorunun nakliyede olduğunu söylüyor. Mal kabulde hasar kayıtlarını tutan kalite kontrol elemanıyla konuşuyorsun.",
-  "rolun": "Tedarikçi kalitesinden sorumlu satın alma yöneticisisin. Amacın tedarikçiye ceza kesmek değil, hasarın nereden geldiğini anlamak.",
+  "acilis": "Bir tedarikçiden gelen ürünlerde mal kabulde tespit edilen hasar oranı son üç ayda %1'den %6'ya çıktı. Tedarikçi sorunun nakliyede olduğunu söylüyor.",
+  "rolun": "Satın alma yöneticisisin, tedarikçi kalitesi sende. Rampada Murat'ın yanındasın.",
   "karakter": {
     "ad": "Murat",
     "rol": "Mal kabul kalite kontrol elemanı",
     "tavir": "Gözlemci ve titiz; \"ben sadece kaydediyorum\" diyor. Ayrıntı soran birine fotoğraf ve örnek veriyor.",
-    "ilk_soz": "Hasarları kaydediyorum, fotoğrafları da var. Kimin hatası olduğuna ben karar veremem."
+    "ilk_soz": "Fotoğrafları çekiyorum, kaydediyorum. Kimin suçu, ona ben karar veremem."
   },
   "yaniltici_ipuclari": [
     "Nakliyeciler özensiz.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "Hasar paletlemeden: tedarikçi nakliye maliyetini düşürmek için palet yüksekliğini artırdı, alt katlardaki koliler eziliyor ve kayıtta hasarın türü ve yeri olmadığı için bu tedarikçiye gösterilemiyor.",
+      "kok_neden": "Hasar paletlemeden. Tedarikçi nakliye maliyetini düşürmek için palet yüksekliğini artırdı, alt katlardaki koliler eziliyor ve kayıtta hasarın türü ve yeri olmadığı için bu tedarikçiye gösterilemiyor.",
       "kok_neden_kelimeler": [
         "palet",
         "kat",
@@ -129,7 +129,7 @@
           ]
         }
       ],
-      "kok_neden": "Hasar bizim boşaltmamızdan: yeni rampa ile araç arasında yükseklik farkı var, transpalet geçerken paletin ön kenarındaki koliler zarar görüyor; tedarikçinin ambalajında bir değişiklik yok.",
+      "kok_neden": "Hasar bizim boşaltmamızdan. Yeni rampa ile araç arasında yükseklik farkı var, transpalet geçerken paletin ön kenarındaki koliler zarar görüyor; tedarikçinin ambalajında bir değişiklik yok.",
       "kok_neden_kelimeler": [
         "rampa",
         "yükseklik",
@@ -185,7 +185,7 @@
           ]
         }
       ],
-      "kok_neden": "Hasar nakliye zincirinden: tedarikçi nakliye firmasını değiştirdi, yeni firma yükü aktarma deposunda başka araçlara aktarıyor ve paletler streçi yeniden sarılmış, karışık yükle geliyor.",
+      "kok_neden": "Hasar nakliye zincirinden. Tedarikçi nakliye firmasını değiştirdi, yeni firma yükü aktarma deposunda başka araçlara aktarıyor ve paletler streçi yeniden sarılmış, karışık yükle geliyor.",
       "kok_neden_kelimeler": [
         "nakliye",
         "aktarma",

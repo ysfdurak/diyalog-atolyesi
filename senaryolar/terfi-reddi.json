@@ -1,18 +1,18 @@
 {
   "id": "terfi-reddi",
-  "baslik": "Selin terfiyi neden reddetti?",
+  "baslik": "Selin terfiyi reddetti",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "Ekip yönetimi",
   "sure_dk": 6,
-  "acilis": "Ekibinin en iyi toplayıcısı Selin'e vardiya sorumluluğu teklif ettin. Hiç düşünmeden \"teşekkürler, istemiyorum\" dedi. Bu rol için başka güçlü bir aday yok. Birebir görüşmedesiniz.",
-  "rolun": "Selin'in yöneticisisin. Amacın onu ikna etmek değil, neden istemediğini anlamak.",
+  "acilis": "Ekibinin en iyi toplayıcısı Selin'e vardiya sorumluluğu teklif ettin. Hiç düşünmeden \"teşekkürler, istemiyorum\" dedi. Bu rol için başka güçlü bir aday yok.",
+  "rolun": "Selin'in yöneticisisin. Ertesi gün bir kahve içelim dedin.",
   "karakter": {
     "ad": "Selin",
     "rol": "Kıdemli toplayıcı",
     "tavir": "Kibar ve kararlı; kendini açıklamak zorunda hissetmek istemiyor. İkna çabası görünce kapanır, gerçekten merak eden birine açılır.",
-    "ilk_soz": "Teklifiniz için sağ olun, gerçekten. Ama kararım belli."
+    "ilk_soz": "Teklif için sağ olun, gerçekten. Ama kararım belli."
   },
   "yaniltici_ipuclari": [
     "Sorumluluk almak bana göre değil sanırım.",
@@ -79,7 +79,7 @@
           ]
         }
       ],
-      "kok_neden": "Selin rolü değil vardiya düzenini reddediyor: sorumlular dönüşümlü geceye giriyor ve akşamları çocuğuna kendisi bakıyor. Sabit gündüz vardiyasıyla rolü alır.",
+      "kok_neden": "Selin rolü değil vardiya düzenini reddediyor. Sorumlular dönüşümlü geceye giriyor ve akşamları çocuğuna kendisi bakıyor. Sabit gündüz vardiyasıyla rolü alır.",
       "kok_neden_kelimeler": [
         "vardiya",
         "gece",
@@ -141,7 +141,7 @@
           ]
         }
       ],
-      "kok_neden": "Terfi Selin'in gelirini düşürüyor: toplayıcıyken aldığı fazla mesai ve performans primi sorumlulukta yok ve maaş farkı bunu karşılamıyor. Önceki sorumlu da aynı nedenle geri dönmek istemişti.",
+      "kok_neden": "Terfi Selin'in gelirini düşürüyor. Toplayıcıyken aldığı fazla mesai ve performans primi sorumlulukta yok ve maaş farkı bunu karşılamıyor. Önceki sorumlu da aynı nedenle geri dönmek istemişti.",
       "kok_neden_kelimeler": [
         "fazla mesai",
         "prim",
@@ -204,7 +204,7 @@
           ]
         }
       ],
-      "kok_neden": "Selin arkadaşlarını yönetmekten ve yalnız kalmaktan çekiniyor: önceki sorumlunun eski ekip arkadaşlarınca dışlandığını gördü ve yeni sorumlulara eğitim ya da destek verilmiyor.",
+      "kok_neden": "Selin arkadaşlarını yönetmekten ve yalnız kalmaktan çekiniyor. Önceki sorumlunun eski ekip arkadaşlarınca dışlandığını gördü ve yeni sorumlulara eğitim ya da destek verilmiyor.",
       "kok_neden_kelimeler": [
         "arkadaş",
         "dışlan",

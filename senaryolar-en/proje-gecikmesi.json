@@ -59,7 +59,7 @@
      ]
     }
    ],
-   "kok_neden": "The dates keep slipping because there's no scope control: requests come in outside any record or approval, each one reopens testing, but the schedule is never updated.",
+   "kok_neden": "The dates keep slipping because there's no scope control. Requests come in outside any record or approval, each one reopens testing, but the schedule is never updated.",
    "kok_neden_kelimeler": [
     "scope",
     "approv",
@@ -116,7 +116,7 @@
      ]
     }
    ],
-   "kok_neden": "The project depends on a single key user: the only person who knows the processes can't be taken off operations, no time was set aside for him in the plan, and questions waiting for his answer stall development.",
+   "kok_neden": "The project depends on a single key user. The only person who knows the processes can't be taken off operations, no time was set aside for him in the plan, and questions waiting for his answer stall development.",
    "kok_neden_kelimeler": [
     "key user",
     "single person",
@@ -175,7 +175,7 @@
      ]
     }
    ],
-   "kok_neden": "The delay comes from the outside supplier, not the project team: the integration keeps slipping in the supplier's schedule, the contract has no dates or penalties, and nobody follows up the supplier regularly.",
+   "kok_neden": "The delay comes from the outside supplier, not the project team. The integration keeps slipping in the supplier's schedule, the contract has no dates or penalties, and nobody follows up the supplier regularly.",
    "kok_neden_kelimeler": [
     "supplier",
     "integration",

@@ -57,7 +57,7 @@
      ]
     }
    ],
-   "kok_neden": "Cards arrive late because of the printing schedule: requests are batched once a week to save costs, a card approved early in the week waits until Friday to go to print, and about six days are lost to this wait.",
+   "kok_neden": "Cards arrive late because of the printing schedule. Requests are batched once a week to save costs, a card approved early in the week waits until Friday to go to print, and about six days are lost to this wait.",
    "kok_neden_kelimeler": [
     "printing",
     "once a week",
@@ -113,7 +113,7 @@
      ]
     }
    ],
-   "kok_neden": "Cards arrive late because of the delivery setup: the courier can only hand the card over in person on a single attempt, working customers who aren't home during the day are missed, and returned cards reach the branch a week later.",
+   "kok_neden": "Cards arrive late because of the delivery setup. The courier can only hand the card over in person on a single attempt, working customers who aren't home during the day are missed, and returned cards reach the branch a week later.",
    "kok_neden_kelimeler": [
     "deliver",
     "one attempt",
@@ -168,7 +168,7 @@
      ]
     }
    ],
-   "kok_neden": "Cards arrive late because they go to the old address: address updates aren't passed to the card system, cards for customers who've moved go to the old address, undeliverable cards are destroyed, and when the customer calls the clock starts over.",
+   "kok_neden": "Cards arrive late because they go to the old address. Address updates aren't passed to the card system, cards for customers who've moved go to the old address, undeliverable cards are destroyed, and when the customer calls the clock starts over.",
    "kok_neden_kelimeler": [
     "address",
     "updat",

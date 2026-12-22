@@ -57,7 +57,7 @@
      ]
     }
    ],
-   "kok_neden": "The emails are opened less because personalisation runs on incomplete data: recommendations are based on browsing and basket data, and because purchase data isn't matched, customers are recommended products they've already bought over and over.",
+   "kok_neden": "The emails are opened less because personalisation runs on incomplete data. Recommendations are based on browsing and basket data, and because purchase data isn't matched, customers are recommended products they've already bought over and over.",
    "kok_neden_kelimeler": [
     "purchase data",
     "match",
@@ -111,7 +111,7 @@
      ]
     }
    ],
-   "kok_neden": "The emails are opened less because frequency exploded: every view and basket action triggers an email, some customers get ten emails a week, emails have started landing in spam, and unsubscribes rose.",
+   "kok_neden": "The emails are opened less because frequency exploded. Every view and basket action triggers an email, some customers get ten emails a week, emails have started landing in spam, and unsubscribes rose.",
    "kok_neden_kelimeler": [
     "frequen",
     "trigger",
@@ -166,7 +166,7 @@
      ]
     }
    ],
-   "kok_neden": "The emails are opened less because the personalisation is creepy: subject lines use the customer's name, the product they viewed and the time they viewed it, customers feel watched, and they delete emails unopened or complain.",
+   "kok_neden": "The emails are opened less because the personalisation is creepy. Subject lines use the customer's name, the product they viewed and the time they viewed it, customers feel watched, and they delete emails unopened or complain.",
    "kok_neden_kelimeler": [
     "creepy",
     "watched",

@@ -57,7 +57,7 @@
      ]
     }
    ],
-   "kok_neden": "The check misses errors because the sample is biased: the checker picks single-item orders that are easy to open, while the errors are in large multi-line orders, which in practice are never sampled.",
+   "kok_neden": "The check misses errors because the sample is biased. The checker picks single-item orders that are easy to open, while the errors are in large multi-line orders, which in practice are never sampled.",
    "kok_neden_kelimeler": [
     "bias",
     "selection",
@@ -112,7 +112,7 @@
      ]
     }
    ],
-   "kok_neden": "The check misses errors because it's done at the wrong time: sampling is only from orders prepared in two morning hours, while the errors are in afternoon and evening orders, when volume is highest.",
+   "kok_neden": "The check misses errors because it's done at the wrong time. Sampling is only from orders prepared in two morning hours, while the errors are in afternoon and evening orders, when volume is highest.",
    "kok_neden_kelimeler": [
     "time",
     "morning",
@@ -166,7 +166,7 @@
      ]
     }
    ],
-   "kok_neden": "The check misses errors because its scope is narrow: only product code and quantity are checked, so wrong colour, size and address label errors, which make up most customer complaints, fall outside the check.",
+   "kok_neden": "The check misses errors because its scope is narrow. Only product code and quantity are checked, so wrong colour, size and address label errors, which make up most customer complaints, fall outside the check.",
    "kok_neden_kelimeler": [
     "scope",
     "colour",

@@ -59,7 +59,7 @@
      ]
     }
    ],
-   "kok_neden": "The cheap offer turned out expensive because only monthly rent was compared: the specification was written without asking the warehouse, the real usage hours were unknown, and the hourly charges for exceeding the 200-hour limit every month on two shifts inflated the total cost.",
+   "kok_neden": "The cheap offer turned out expensive because only monthly rent was compared. The specification was written without asking the warehouse, the real usage hours were unknown, and the hourly charges for exceeding the 200-hour limit every month on two shifts inflated the total cost.",
    "kok_neden_kelimeler": [
     "total cost",
     "monthly rent",
@@ -117,7 +117,7 @@
      ]
     }
    ],
-   "kok_neden": "The cheap offer turned out expensive because of downtime: machine age and service time were not criteria, the old machines broke down often, the replacement came only after 72 hours, and the overtime and outside rental costs on breakdown days never showed on the invoice.",
+   "kok_neden": "The cheap offer turned out expensive because of downtime. Machine age and service time were not criteria, the old machines broke down often, the replacement came only after 72 hours, and the overtime and outside rental costs on breakdown days never showed on the invoice.",
    "kok_neden_kelimeler": [
     "breakdown",
     "machine age",
@@ -175,7 +175,7 @@
      ]
     }
    ],
-   "kok_neden": "The cheap offer turned out expensive because of items outside the specification: the specification was copied from an old tender so the needed attachments weren't listed, those attachments and wear damage were invoiced separately, and the difference wasn't seen even though the other offer included them in its price.",
+   "kok_neden": "The cheap offer turned out expensive because of items outside the specification. The specification was copied from an old tender so the needed attachments weren't listed, those attachments and wear damage were invoiced separately, and the difference wasn't seen even though the other offer included them in its price.",
    "kok_neden_kelimeler": [
     "specification",
     "attachment",

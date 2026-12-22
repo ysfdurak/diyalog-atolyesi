@@ -1,18 +1,18 @@
 {
   "id": "urun-olculeri",
-  "baslik": "Sistemdeki ürün ölçüleri neden yanlış?",
+  "baslik": "Sistemdeki ürün ölçüleri yanlış",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "Veri ve raporlama",
   "sure_dk": 7,
-  "acilis": "Yeni koli seçme sistemi, ürün ölçülerine bakarak her siparişe uygun koliyi öneriyor. Paketleme ekibi önerilerin yarısını kullanmıyor; ürünler önerilen koliye sığmıyor ya da koli çok büyük kalıyor. Ana veri uzmanıyla konuşuyorsun.",
-  "rolun": "Projeyi yürüten veri ve raporlama sorumlususun. Amacın paketleme ekibini ikna etmek değil, verinin neden yanlış olduğunu anlamak.",
+  "acilis": "Yeni koli seçme sistemi, ürün ölçülerine bakarak her siparişe uygun koliyi öneriyor. Paketleme ekibi önerilerin yarısını kullanmıyor; ürünler önerilen koliye sığmıyor ya da koli çok büyük kalıyor.",
+  "rolun": "Veri ve raporlama sende, koli projesini sen yürütüyorsun. Ürün kartları Tolga'da.",
   "karakter": {
     "ad": "Tolga",
     "rol": "Ana veri uzmanı",
     "tavir": "Yoğun ve biraz bıkkın; \"veri tedarikçiden böyle geliyor\" diyor. Sürecin işleyişini soran birine açık konuşuyor.",
-    "ilk_soz": "Ölçüler sistemde var, boş alan yok. Doğru olup olmadığını kontrol etmek bizim işimiz değil ki."
+    "ilk_soz": "Ölçülerin hepsi dolu, boş alan yok. Doğru mu diye bakmak bizim iş değil ki."
   },
   "yaniltici_ipuclari": [
     "Paketleme ekibi alışkanlıktan eski kolileri kullanıyor.",
@@ -73,7 +73,7 @@
           ]
         }
       ],
-      "kok_neden": "Ölçüler kaynağında yanlış: tedarikçi listesi kontrolsüz toplu yükleniyor, birçok üründe tek ürün yerine dış kolinin ölçüsü kayıtlı ve ana veri ekibi doğruluk değil kayıt sayısıyla ölçülüyor.",
+      "kok_neden": "Ölçüler kaynağında yanlış. Tedarikçi listesi kontrolsüz toplu yükleniyor, birçok üründe tek ürün yerine dış kolinin ölçüsü kayıtlı ve ana veri ekibi doğruluk değil kayıt sayısıyla ölçülüyor.",
       "kok_neden_kelimeler": [
         "tedarikçi",
         "dış koli",
@@ -129,7 +129,7 @@
           ]
         }
       ],
-      "kok_neden": "Hata kalıcı çünkü düzeltme döngüsü yok: paketlemeciler yanlış ölçülü 200 ürünü biliyor ve koliyi kendileri değiştiriyor ama düzeltme sisteme dönmüyor; talep yalnızca e-postayla gidebiliyor ve onların e-postası yok.",
+      "kok_neden": "Hata kalıcı çünkü düzeltme döngüsü yok. Paketlemeciler yanlış ölçülü 200 ürünü biliyor ve koliyi kendileri değiştiriyor ama düzeltme sisteme dönmüyor; talep yalnızca e-postayla gidebiliyor ve onların e-postası yok.",
       "kok_neden_kelimeler": [
         "düzeltme",
         "döngü",
@@ -185,7 +185,7 @@
           ]
         }
       ],
-      "kok_neden": "Ölçüler eskidi: ambalajı değişen ürünlerin kodu değişmediği için kartları güncellenmiyor, ölçüler yalnızca ilk açılışta giriliyor ve mal kabuldeki ölçü cihazı farkı yakalayıp sisteme bildiremiyor.",
+      "kok_neden": "Ölçüler eskidi. Ambalajı değişen ürünlerin kodu değişmediği için kartları güncellenmiyor, ölçüler yalnızca ilk açılışta giriliyor ve mal kabuldeki ölçü cihazı farkı yakalayıp sisteme bildiremiyor.",
       "kok_neden_kelimeler": [
         "ambalaj",
         "güncellen",

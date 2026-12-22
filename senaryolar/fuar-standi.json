@@ -1,19 +1,19 @@
 {
   "id": "fuar-standi",
-  "baslik": "Fuar standı neden müşteri getirmedi?",
+  "baslik": "Fuar standı müşteri getirmedi",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "Operasyon",
   "sektor": "Pazarlama",
   "sure_dk": 7,
-  "acilis": "Yılın en büyük sektör fuarına bu yıl iki kat büyük bir stantla katılındı; dört günde gelen ziyaretçilerden fuar sonrası üç ayda yalnızca iki satış çıktı. Fuar organizasyonunu yöneten etkinlik uzmanıyla konuşuyorsun.",
-  "rolun": "Pazarlama müdürüsün. Amacın fuarı iptal etmek değil, standın neden müşteri getirmediğini anlamak.",
+  "acilis": "Yılın en büyük sektör fuarına bu yıl iki kat büyük bir stantla katılındı; dört günde gelen ziyaretçilerden fuar sonrası üç ayda yalnızca iki satış çıktı.",
+  "rolun": "Pazarlama müdürüsün. Fuarı baştan sona Görkem organize etti.",
   "karakter": {
     "ad": "Görkem",
     "rol": "Etkinlik uzmanı",
     "tavir": "Enerjik ama hayal kırıklığına uğramış; \"stand fuarın en güzeliydi\" diyor. Planlamayı soran birine dürüst.",
-    "ilk_soz": "Stant fuarın en güzeliydi, ziyaretçi de çoktu. Satışa neden dönmedi anlamadım."
+    "ilk_soz": "Stant fuarın en güzeliydi, herkes söyledi. Kalabalıktı da."
   },
   "yaniltici_ipuclari": [
     "Fuarlar artık eskisi gibi değil.",
@@ -75,7 +75,7 @@
           ]
         }
       ],
-      "kok_neden": "Fuar takipsizlikten sonuç vermedi: ziyaretçilerin çoğu gerçek karar vericilerdi ama kartvizitler iki hafta kutuda kaldı, listede kimin ne istediği yazmıyordu ve satış ekibi 600 kişiden yalnızca 40'ını aradı.",
+      "kok_neden": "Fuar takipsizlikten sonuç vermedi. Ziyaretçilerin çoğu gerçek karar vericilerdi ama kartvizitler iki hafta kutuda kaldı, listede kimin ne istediği yazmıyordu ve satış ekibi 600 kişiden yalnızca 40'ını aradı.",
       "kok_neden_kelimeler": [
         "takip",
         "kartvizit",
@@ -132,7 +132,7 @@
           ]
         }
       ],
-      "kok_neden": "Fuar yanlış ziyaretçi çektiği için sonuç vermedi: stant çekiliş ve ikramla öğrencileri ve rakip çalışanlarını çekti, karar vericilerle önceden randevu ayarlanmadı ve büyük müşteriler rakiplerin özel toplantılarındaydı.",
+      "kok_neden": "Fuar yanlış ziyaretçi çektiği için sonuç vermedi. Stant çekiliş ve ikramla öğrencileri ve rakip çalışanlarını çekti, karar vericilerle önceden randevu ayarlanmadı ve büyük müşteriler rakiplerin özel toplantılarındaydı.",
       "kok_neden_kelimeler": [
         "ziyaretçi",
         "randevu",
@@ -189,7 +189,7 @@
           ]
         }
       ],
-      "kok_neden": "Fuar yanlış mesajla sonuç vermedi: stant markayı anlatan bir dekordu, ürünü deneme ya da fiyat konuşma alanı yoktu ve ziyaretçilerle satışçılar değil ajansın tanıtım elemanları konuştuğu için görüşmeler yüzeysel kaldı.",
+      "kok_neden": "Fuar yanlış mesajla sonuç vermedi. Stant markayı anlatan bir dekordu, ürünü deneme ya da fiyat konuşma alanı yoktu ve ziyaretçilerle satışçılar değil ajansın tanıtım elemanları konuştuğu için görüşmeler yüzeysel kaldı.",
       "kok_neden_kelimeler": [
         "mesaj",
         "ürün",

@@ -59,7 +59,7 @@
      ]
     }
    ],
-   "kok_neden": "The queue grew because new tasks were loaded onto the till: sign-ups, coupon checks and delivery orders are done at the till, the transaction time per customer more than doubled, and the number of tills didn't change.",
+   "kok_neden": "The queue grew because new tasks were loaded onto the till. Sign-ups, coupon checks and delivery orders are done at the till, the transaction time per customer more than doubled, and the number of tills didn't change.",
    "kok_neden_kelimeler": [
     "till",
     "membership",
@@ -115,7 +115,7 @@
      ]
     }
    ],
-   "kok_neden": "The queue grew because the cashier plan doesn't match demand: breaks fall in the busiest lunch hours, only four of six tills are open at the weekend, and customers wait while looking at empty tills.",
+   "kok_neden": "The queue grew because the cashier plan doesn't match demand. Breaks fall in the busiest lunch hours, only four of six tills are open at the weekend, and customers wait while looking at empty tills.",
    "kok_neden_kelimeler": [
     "break",
     "plan",
@@ -171,7 +171,7 @@
      ]
     }
    ],
-   "kok_neden": "The queue grew because prices don't match: campaigns change twice a week, shelf labels are updated by hand and late, and every price difference at the till leads to a price check from the department and the till stopping.",
+   "kok_neden": "The queue grew because prices don't match. Campaigns change twice a week, shelf labels are updated by hand and late, and every price difference at the till leads to a price check from the department and the till stopping.",
    "kok_neden_kelimeler": [
     "price",
     "label",

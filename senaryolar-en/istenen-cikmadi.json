@@ -56,7 +56,7 @@
      ]
     }
    ],
-   "kok_neden": "It didn't turn out as wanted because the requirements were gathered from the wrong person: only the planning manager shaped the document, the planners who will use the screen weren't interviewed, and the way they work in Excel never made it into the document; they first saw the screens at delivery.",
+   "kok_neden": "It didn't turn out as wanted because the requirements were gathered from the wrong person. Only the planning manager shaped the document, the planners who will use the screen weren't interviewed, and the way they work in Excel never made it into the document; they first saw the screens at delivery.",
    "kok_neden_kelimeler": [
     "user",
     "manager",
@@ -110,7 +110,7 @@
      ]
     }
    ],
-   "kok_neden": "It didn't turn out as wanted because the work changed and the document didn't: after signing, planning moved from daily to hourly waves, the document wasn't updated, there were no interim demos, and the changes were treated as out of scope.",
+   "kok_neden": "It didn't turn out as wanted because the work changed and the document didn't. After signing, planning moved from daily to hourly waves, the document wasn't updated, there were no interim demos, and the changes were treated as out of scope.",
    "kok_neden_kelimeler": [
     "changed",
     "not updated",
@@ -164,7 +164,7 @@
      ]
     }
    ],
-   "kok_neden": "It didn't turn out as wanted because the document was open to interpretation: phrases like \"quick editing\" were written without measures, the team meant editing a 60-truck plan in minutes, and since the interim demos used five-truck sample data, the gap wasn't seen.",
+   "kok_neden": "It didn't turn out as wanted because the document was open to interpretation. Phrases like \"quick editing\" were written without measures, the team meant editing a 60-truck plan in minutes, and since the interim demos used five-truck sample data, the gap wasn't seen.",
    "kok_neden_kelimeler": [
     "unmeasur",
     "interpret",

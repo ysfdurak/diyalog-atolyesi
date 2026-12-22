@@ -1,19 +1,19 @@
 {
   "id": "dolandiricilik-uyarilari",
-  "baslik": "Dolandırıcılık uyarı sistemi neden gerçek vakaları kaçırıyor?",
+  "baslik": "Dolandırıcılık uyarı sistemi gerçek vakaları kaçırıyor",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 3,
   "alan": "Veri ve raporlama",
   "sektor": "Bankacılık",
   "sure_dk": 8,
-  "acilis": "Kart dolandırıcılığı izleme sistemi günde 4.000 uyarı üretiyor; ama son çeyrekte gerçek dolandırıcılık vakalarının %40'ı müşteri şikâyetiyle fark edildi. İzleme ekibinin analistiyle konuşuyorsun.",
-  "rolun": "Risk analitiğinden sorumlu yöneticisin. Amacın analistleri suçlamak değil, sistemin neden vakaları kaçırdığını anlamak.",
+  "acilis": "Kart dolandırıcılığı izleme sistemi günde 4.000 uyarı üretiyor; ama son çeyrekte gerçek dolandırıcılık vakalarının %40'ı müşteri şikâyetiyle fark edildi.",
+  "rolun": "Risk analitiğinin başındasın. Ahu'nun yanına oturdun, ekranda sırada bekleyen uyarılar var.",
   "karakter": {
     "ad": "Ahu",
     "rol": "Dolandırıcılık izleme analisti",
     "tavir": "Yorgun ve dürüst; \"uyarıların çoğu boş\" diyor. Günlük işi soran birine açık konuşuyor.",
-    "ilk_soz": "Uyarıların çoğu boş çıkıyor. Gerçek olanı o yığının içinde bulmak zor."
+    "ilk_soz": "Bak, bu da boş. Bu da. Gerçek olan bunların arasında bir yerde."
   },
   "yaniltici_ipuclari": [
     "Dolandırıcılar çok hızlı değişiyor.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "Sistem vakaları uyarı seli yüzünden kaçırıyor: uyarıların neredeyse tamamı yanlış alarm, analistler onları geliş sırasıyla inceliyor, gerçek vakalar sıraya gelmeden müşteri fark ediyor ve yanlış alarm bilgisi kuralları hiç beslemiyor.",
+      "kok_neden": "Sistem vakaları uyarı seli yüzünden kaçırıyor. Uyarıların neredeyse tamamı yanlış alarm, analistler onları geliş sırasıyla inceliyor, gerçek vakalar sıraya gelmeden müşteri fark ediyor ve yanlış alarm bilgisi kuralları hiç beslemiyor.",
       "kok_neden_kelimeler": [
         "yanlış alarm",
         "sıra",
@@ -131,7 +131,7 @@
           ]
         }
       ],
-      "kok_neden": "Sistem vakaları eskiyen kurallar yüzünden kaçırıyor: kurallar üç yıl önce kart kopyalamaya göre yazıldı, bugünkü vakalar müşterinin telefonda kandırılıp kendi onayıyla yaptığı küçük işlemler ve bunlar düşük risk puanı aldığı için hiç uyarı üretmiyor.",
+      "kok_neden": "Sistem vakaları eskiyen kurallar yüzünden kaçırıyor. Kurallar üç yıl önce kart kopyalamaya göre yazıldı, bugünkü vakalar müşterinin telefonda kandırılıp kendi onayıyla yaptığı küçük işlemler ve bunlar düşük risk puanı aldığı için hiç uyarı üretmiyor.",
       "kok_neden_kelimeler": [
         "kural",
         "eski",
@@ -188,7 +188,7 @@
           ]
         }
       ],
-      "kok_neden": "Sistem vakaları veri kopukluğu yüzünden kaçırıyor: çağrı merkezine gelen dolandırıcılık şikâyetleri izleme ekibine ulaşmıyor, aynı sahte siteler şikâyetlerde tekrar geçtiği hâlde kurallara aylar sonra yansıyor.",
+      "kok_neden": "Sistem vakaları veri kopukluğu yüzünden kaçırıyor. Çağrı merkezine gelen dolandırıcılık şikâyetleri izleme ekibine ulaşmıyor, aynı sahte siteler şikâyetlerde tekrar geçtiği hâlde kurallara aylar sonra yansıyor.",
       "kok_neden_kelimeler": [
         "şikâyet",
         "kopuk",

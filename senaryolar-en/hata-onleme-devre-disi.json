@@ -59,7 +59,7 @@
      ]
     }
    ],
-   "kok_neden": "The device was disabled because it mostly gives false alarms: it stops the belt more for unreadable barcodes than for wrong products, restarting needs the supervisor's password, and the trial used only flat-boxed products.",
+   "kok_neden": "The device was disabled because it mostly gives false alarms. It stops the belt more for unreadable barcodes than for wrong products, restarting needs the supervisor's password, and the trial used only flat-boxed products.",
    "kok_neden_kelimeler": [
     "false alarm",
     "barcode",
@@ -114,7 +114,7 @@
      ]
     }
    ],
-   "kok_neden": "The device was disabled because the target didn't change: the device added seconds to every case and every stop takes two minutes, but the hourly cases target stayed the same and the stop time counts against the station's productivity.",
+   "kok_neden": "The device was disabled because the target didn't change. The device added seconds to every case and every stop takes two minutes, but the hourly cases target stayed the same and the stop time counts against the station's productivity.",
    "kok_neden_kelimeler": [
     "target",
     "productivity",
@@ -170,7 +170,7 @@
      ]
     }
    ],
-   "kok_neden": "The device was disabled because the team saw it as a punishment tool: it was installed without explaining its purpose, every stop lands on the supervisor's screen with the station's name, and stop counts are read out one by one in the meeting; catching an error means being blamed instead of praised.",
+   "kok_neden": "The device was disabled because the team saw it as a punishment tool. It was installed without explaining its purpose, every stop lands on the supervisor's screen with the station's name, and stop counts are read out one by one in the meeting; catching an error means being blamed instead of praised.",
    "kok_neden_kelimeler": [
     "punish",
     "without explaining",

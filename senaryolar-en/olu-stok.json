@@ -56,7 +56,7 @@
      ]
     }
    ],
-   "kok_neden": "The dead stock is the price of buying cheap: purchasing is measured on unit price savings, low sellers are bought above a year's need because of minimum orders and volume discounts, and the cost of holding stock isn't counted.",
+   "kok_neden": "The dead stock is the price of buying cheap. Purchasing is measured on unit price savings, low sellers are bought above a year's need because of minimum orders and volume discounts, and the cost of holding stock isn't counted.",
    "kok_neden_kelimeler": [
     "unit price",
     "saving",
@@ -110,7 +110,7 @@
      ]
     }
    ],
-   "kok_neden": "The dead stock comes from model changeovers: when a new model arrives, old models come off the sales channels but stay \"active\" in stock, the forecast doesn't see changeovers, and there's no process to put old stock back on sale.",
+   "kok_neden": "The dead stock comes from model changeovers. When a new model arrives, old models come off the sales channels but stay \"active\" in stock, the forecast doesn't see changeovers, and there's no process to put old stock back on sale.",
    "kok_neden_kelimeler": [
     "changeover",
     "old model",
@@ -163,7 +163,7 @@
      ]
     }
    ],
-   "kok_neden": "The dead stock comes from returns: opened or slightly damaged returns don't go back into sellable stock, there's no owner deciding what to do with them, and since they aren't counted in the order calculation, the same product is bought again.",
+   "kok_neden": "The dead stock comes from returns. Opened or slightly damaged returns don't go back into sellable stock, there's no owner deciding what to do with them, and since they aren't counted in the order calculation, the same product is bought again.",
    "kok_neden_kelimeler": [
     "return",
     "damage",

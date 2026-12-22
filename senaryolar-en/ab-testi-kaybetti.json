@@ -62,7 +62,7 @@
      ]
     }
    ],
-   "kok_neden": "The new page lost because of speed, not design: the loss is entirely on mobile, where the videos and 360-degree view more than doubled the load time; on desktop the new page is actually better.",
+   "kok_neden": "The new page lost because of speed, not design. The loss is entirely on mobile, where the videos and 360-degree view more than doubled the load time; on desktop the new page is actually better.",
    "kok_neden_kelimeler": [
     "mobile",
     "speed",
@@ -119,7 +119,7 @@
      ]
     }
    ],
-   "kok_neden": "The result comes from the test setup: the test ran for four days and fell in the discount week, campaign links went only to the old page so high-intent customers piled onto it, and the groups were not comparable.",
+   "kok_neden": "The result comes from the test setup. The test ran for four days and fell in the discount week, campaign links went only to the old page so high-intent customers piled onto it, and the groups were not comparable.",
    "kok_neden_kelimeler": [
     "test",
     "campaign",
@@ -176,7 +176,7 @@
      ]
     }
    ],
-   "kok_neden": "The new page lost because it hid trust information: delivery, shipping cost and return terms were moved to a collapsible section at the bottom, and first-time customers who needed that information left without adding to the basket.",
+   "kok_neden": "The new page lost because it hid trust information. Delivery, shipping cost and return terms were moved to a collapsible section at the bottom, and first-time customers who needed that information left without adding to the basket.",
    "kok_neden_kelimeler": [
     "shipping",
     "return",

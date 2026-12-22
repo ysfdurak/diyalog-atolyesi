@@ -59,7 +59,7 @@
      ]
     }
    ],
-   "kok_neden": "Customers call again because there is no fix on the first call: agents have no authority for things like fee refunds and disputes, everything goes to the back office as a ticket, and the promised call-back often never happens.",
+   "kok_neden": "Customers call again because there is no fix on the first call. Agents have no authority for things like fee refunds and disputes, everything goes to the back office as a ticket, and the promised call-back often never happens.",
    "kok_neden_kelimeler": [
     "authority",
     "ticket",
@@ -116,7 +116,7 @@
      ]
     }
    ],
-   "kok_neden": "Customers call again because the metric rewards speed: agents earn a bonus on average call duration, complex questions are cut short with \"go to a branch\" or \"call again\", and first-call resolution is never measured.",
+   "kok_neden": "Customers call again because the metric rewards speed. Agents earn a bonus on average call duration, complex questions are cut short with \"go to a branch\" or \"call again\", and first-call resolution is never measured.",
    "kok_neden_kelimeler": [
     "call duration",
     "bonus",
@@ -172,7 +172,7 @@
      ]
     }
    ],
-   "kok_neden": "Customers call again because the answers are inconsistent: product and fee rules change often, changes come by email, the information screen is out of date, and when agents give different answers from memory, customers call again to check.",
+   "kok_neden": "Customers call again because the answers are inconsistent. Product and fee rules change often, changes come by email, the information screen is out of date, and when agents give different answers from memory, customers call again to check.",
    "kok_neden_kelimeler": [
     "inconsistent",
     "information screen",

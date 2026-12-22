@@ -55,7 +55,7 @@
      ]
     }
    ],
-   "kok_neden": "The dashboard isn't used because it can't keep up with the pace of decisions: the manager's decisions are made in real time during the day, while the dashboard shows the previous day's data; the real-time information comes from the WhatsApp group and the floor.",
+   "kok_neden": "The dashboard isn't used because it can't keep up with the pace of decisions. The manager's decisions are made in real time during the day, while the dashboard shows the previous day's data; the real-time information comes from the WhatsApp group and the floor.",
    "kok_neden_kelimeler": [
     "previous day",
     "real time",
@@ -108,7 +108,7 @@
      ]
     }
    ],
-   "kok_neden": "The dashboard isn't used because it doesn't answer the manager's question: all the available data was turned into forty charts, the manager was never asked what he wants to know, and the most important question, which orders won't make it, isn't on the dashboard.",
+   "kok_neden": "The dashboard isn't used because it doesn't answer the manager's question. All the available data was turned into forty charts, the manager was never asked what he wants to know, and the most important question, which orders won't make it, isn't on the dashboard.",
    "kok_neden_kelimeler": [
     "question",
     "chart",
@@ -161,7 +161,7 @@
      ]
     }
    ],
-   "kok_neden": "The dashboard isn't used because the manager doesn't trust the numbers: when he first opened it the shipment count differed from what he knew, the definition behind the difference was neither explained nor written on the dashboard, and he went back to his own Excel.",
+   "kok_neden": "The dashboard isn't used because the manager doesn't trust the numbers. When he first opened it the shipment count differed from what he knew, the definition behind the difference was neither explained nor written on the dashboard, and he went back to his own Excel.",
    "kok_neden_kelimeler": [
     "trust",
     "definition",

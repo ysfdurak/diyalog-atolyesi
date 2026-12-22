@@ -1,18 +1,18 @@
 {
   "id": "proje-gecikmesi",
-  "baslik": "Proje neden üçüncü kez erteleniyor?",
+  "baslik": "Proje üçüncü kez erteleniyor",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 3,
   "alan": "Proje yönetimi",
   "sure_dk": 8,
-  "acilis": "Depodaki yeni el terminali ve yazılım geçişi projesi iki kez ertelendi; şimdi üçüncü erteleme konuşuluyor. Projeyi yürüten uzmanla konuşuyorsun.",
-  "rolun": "Projenin sponsoru olan operasyon yöneticisisin. Amacın yeni bir tarih almak değil, tarihlerin neden tutmadığını anlamak.",
+  "acilis": "Depodaki yeni el terminali ve yazılım geçişi projesi iki kez ertelendi; şimdi üçüncü erteleme konuşuluyor.",
+  "rolun": "Operasyon yöneticisisin, projenin de sponsorusun. Projeyi Ece yürütüyor.",
   "karakter": {
     "ad": "Ece",
     "rol": "Proje uzmanı",
     "tavir": "Yorgun ve temkinli; her ertelemede hesap verdiği için suçlanmayı bekliyor. Projenin nasıl işlediğini merak eden birine açık konuşuyor.",
-    "ilk_soz": "Yeni tarihi soracaksınız, biliyorum. Açık konuşayım, bu sefer de kesin bir şey söylemek zor."
+    "ilk_soz": "Tarih soracaksınız. Bu sefer de kesin bir şey diyemem."
   },
   "yaniltici_ipuclari": [
     "Bu tür projeler hep uzar, sektörde normal.",
@@ -79,7 +79,7 @@
           ]
         }
       ],
-      "kok_neden": "Tarihler kapsam kontrolü olmadığı için tutmuyor: istekler kayıt ve onay dışından geliyor, her biri testleri baştan açtırıyor ama takvim hiç güncellenmiyor.",
+      "kok_neden": "Tarihler kapsam kontrolü olmadığı için tutmuyor. İstekler kayıt ve onay dışından geliyor, her biri testleri baştan açtırıyor ama takvim hiç güncellenmiyor.",
       "kok_neden_kelimeler": [
         "kapsam",
         "onay",
@@ -140,7 +140,7 @@
           ]
         }
       ],
-      "kok_neden": "Proje tek bir anahtar kullanıcıya bağlı: süreçleri bilen tek kişi operasyondan çekilemiyor, planda onun zamanı ayrılmadı ve cevap bekleyen sorular geliştirmeyi durduruyor.",
+      "kok_neden": "Proje tek bir anahtar kullanıcıya bağlı. Süreçleri bilen tek kişi operasyondan çekilemiyor, planda onun zamanı ayrılmadı ve cevap bekleyen sorular geliştirmeyi durduruyor.",
       "kok_neden_kelimeler": [
         "anahtar kullanıcı",
         "tek kişi",
@@ -203,7 +203,7 @@
           ]
         }
       ],
-      "kok_neden": "Gecikme proje ekibinden değil dış tedarikçiden: entegrasyon tedarikçinin takviminde kayıyor, sözleşmede tarih ve yaptırım yok ve tedarikçiyi düzenli takip eden kimse yok.",
+      "kok_neden": "Gecikme proje ekibinden değil dış tedarikçiden. Entegrasyon tedarikçinin takviminde kayıyor, sözleşmede tarih ve yaptırım yok ve tedarikçiyi düzenli takip eden kimse yok.",
       "kok_neden_kelimeler": [
         "tedarikçi",
         "entegrasyon",

@@ -222,7 +222,7 @@
     "How is the make-up of the orders that arrive at night different from the day?",
     "Where do pickers lose the most time while picking an order?"
    ],
-   "kok_neden": "The team didn't slow down: single-item e-commerce orders were moved to the night wave, and because productivity is measured in units picked per hour it only looks like a drop. Work went up in terms of lines; the real opportunity is to batch-pick these orders.",
+   "kok_neden": "The team didn't slow down. Single-item e-commerce orders were moved to the night wave, and because productivity is measured in units picked per hour it only looks like a drop. Work went up in terms of lines; the real opportunity is to batch-pick these orders.",
    "kok_neden_kelimeler": [
     "e-commerce",
     "single item",

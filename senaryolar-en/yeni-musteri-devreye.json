@@ -55,7 +55,7 @@
      ]
     }
    ],
-   "kok_neden": "The delay comes from sales: the customer was promised services the warehouse doesn't have (branded boxes, gift notes, same-day shipping), operations learned about them after the proposal was signed, and wasn't invited to the first customer meeting.",
+   "kok_neden": "The delay comes from sales. The customer was promised services the warehouse doesn't have (branded boxes, gift notes, same-day shipping), operations learned about them after the proposal was signed, and wasn't invited to the first customer meeting.",
    "kok_neden_kelimeler": [
     "promise",
     "sales",
@@ -108,7 +108,7 @@
      ]
     }
    ],
-   "kok_neden": "The delay comes from integration: physical preparation is done, but the customer's system can't send orders in the format the WMS needs, nobody has been assigned to write the link, and sales called it \"a one-week job\" without asking IT.",
+   "kok_neden": "The delay comes from integration. Physical preparation is done, but the customer's system can't send orders in the format the WMS needs, nobody has been assigned to write the link, and sales called it \"a one-week job\" without asking IT.",
    "kok_neden_kelimeler": [
     "integration",
     "link",
@@ -161,7 +161,7 @@
      ]
     }
    ],
-   "kok_neden": "The delay comes from product data: half of the dimension, weight and barcode data for the customer's 8,000 products is missing, the customer wasn't told up front which fields are mandatory, and orders can't be accepted until products are set up.",
+   "kok_neden": "The delay comes from product data. Half of the dimension, weight and barcode data for the customer's 8,000 products is missing, the customer wasn't told up front which fields are mandatory, and orders can't be accepted until products are set up.",
    "kok_neden_kelimeler": [
     "master data",
     "product",

@@ -58,7 +58,7 @@
      ]
     }
    ],
-   "kok_neden": "The returns come from size mismatch: the newly added brands use different cuts, but the site has one shared size chart; customers who aren't sure buy two sizes and return one.",
+   "kok_neden": "The returns come from size mismatch. The newly added brands use different cuts, but the site has one shared size chart; customers who aren't sure buy two sizes and return one.",
    "kok_neden_kelimeler": [
     "size",
     "cut",
@@ -113,7 +113,7 @@
      ]
     }
    ],
-   "kok_neden": "The returns come from the gap between expectation and reality: to save money, studio shoots were dropped in favour of suppliers' edited images, colours look different on screen, and fabric information is missing.",
+   "kok_neden": "The returns come from the gap between expectation and reality. To save money, studio shoots were dropped in favour of suppliers' edited images, colours look different on screen, and fabric information is missing.",
    "kok_neden_kelimeler": [
     "picture",
     "image",
@@ -169,7 +169,7 @@
      ]
     }
    ],
-   "kok_neden": "The returns come from delay: after the warehouse moved, delivery went up to five days, outfits bought for a specific day don't arrive in time, and customers return them saying \"I no longer need it\".",
+   "kok_neden": "The returns come from delay. After the warehouse moved, delivery went up to five days, outfits bought for a specific day don't arrive in time, and customers return them saying \"I no longer need it\".",
    "kok_neden_kelimeler": [
     "delivery",
     "late",

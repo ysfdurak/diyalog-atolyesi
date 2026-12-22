@@ -1,19 +1,19 @@
 {
   "id": "giyim-iadeleri",
-  "baslik": "Giyim iadeleri neden %40'a çıktı?",
+  "baslik": "Giyim iadeleri %40'a çıktı",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "Operasyon",
   "sektor": "E-ticaret",
   "sure_dk": 7,
-  "acilis": "Online giyim satışlarında iade oranı bir yılda %25'ten %40'a çıktı; iade kargo ve işleme maliyeti kârı siliyor. İade nedenlerini inceleyen müşteri deneyimi analistiyle konuşuyorsun.",
-  "rolun": "E-ticaret operasyon müdürüsün. Amacın iadeyi zorlaştırmak değil, müşterilerin neden iade ettiğini anlamak.",
+  "acilis": "Online giyim satışlarında iade oranı bir yılda %25'ten %40'a çıktı; iade kargo ve işleme maliyeti kârı siliyor.",
+  "rolun": "E-ticaret operasyon müdürüsün. İade nedenlerini Selim topluyor.",
   "karakter": {
     "ad": "Selim",
     "rol": "Müşteri deneyimi analisti",
     "tavir": "Meraklı ve dikkatli; \"müşteriler artık her şeyi iade ediyor\" diye başlıyor. Ayrıntı soran birine veriyle cevap veriyor.",
-    "ilk_soz": "Müşteriler artık deneyip iade etmeyi alışkanlık hâline getirdi galiba."
+    "ilk_soz": "Deneyip geri yolluyorlar. Alışkanlık oldu bu."
   },
   "yaniltici_ipuclari": [
     "Müşteriler deneme kabini gibi kullanıyor.",
@@ -75,7 +75,7 @@
           ]
         }
       ],
-      "kok_neden": "İadeler beden uyumsuzluğundan: yeni eklenen markaların kalıbı farklı ama sitede tek ortak beden tablosu var; emin olamayan müşteriler iki beden alıp birini iade ediyor.",
+      "kok_neden": "İadeler beden uyumsuzluğundan. Yeni eklenen markaların kalıbı farklı ama sitede tek ortak beden tablosu var; emin olamayan müşteriler iki beden alıp birini iade ediyor.",
       "kok_neden_kelimeler": [
         "beden",
         "kalıp",
@@ -131,7 +131,7 @@
           ]
         }
       ],
-      "kok_neden": "İadeler beklentiyle gerçek arasındaki farktan: maliyet için stüdyo çekimi bırakılıp tedarikçinin düzenlenmiş görselleri kullanılmaya başlandı, renkler ekranda farklı görünüyor ve kumaş bilgisi eksik.",
+      "kok_neden": "İadeler beklentiyle gerçek arasındaki farktan. Maliyet için stüdyo çekimi bırakılıp tedarikçinin düzenlenmiş görselleri kullanılmaya başlandı, renkler ekranda farklı görünüyor ve kumaş bilgisi eksik.",
       "kok_neden_kelimeler": [
         "görsel",
         "renk",
@@ -187,7 +187,7 @@
           ]
         }
       ],
-      "kok_neden": "İadeler gecikmeden: depo taşınınca teslimat süresi beş güne çıktı, belirli bir gün için alınan kıyafetler o güne yetişmiyor ve müşteriler 'artık ihtiyacım kalmadı' diye iade ediyor.",
+      "kok_neden": "İadeler gecikmeden. Depo taşınınca teslimat süresi beş güne çıktı, belirli bir gün için alınan kıyafetler o güne yetişmiyor ve müşteriler 'artık ihtiyacım kalmadı' diye iade ediyor.",
       "kok_neden_kelimeler": [
         "teslimat",
         "gecik",

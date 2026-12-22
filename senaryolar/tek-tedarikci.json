@@ -1,18 +1,18 @@
 {
   "id": "tek-tedarikci",
-  "baslik": "Tek tedarikçiye bağımlılık neden fark edilmedi?",
+  "baslik": "Tek tedarikçiye bağlıydık, kimse fark etmedi",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 3,
   "alan": "Tedarik ve satın alma",
   "sure_dk": 8,
-  "acilis": "Etiket ve rulo malzemenin tek tedarikçisinin fabrikasında yangın çıktı; depo üç gün etiket basamadı ve sevkiyat durdu. Satın alma kategorisi uzmanıyla konuşuyorsun.",
-  "rolun": "Tedarik zincirinden sorumlu yöneticisin. Amacın uzmanı suçlamak değil, bu riskin neden görülmediğini anlamak.",
+  "acilis": "Etiket ve rulo malzemenin tek tedarikçisinin fabrikasında yangın çıktı; depo üç gün etiket basamadı ve sevkiyat durdu.",
+  "rolun": "Tedarik zincirinden sorumlusun. O kategori Gonca'nın.",
   "karakter": {
     "ad": "Gonca",
     "rol": "Kategori satın alma uzmanı",
     "tavir": "Sarsılmış ve savunmada; \"bu tedarikçi on yıldır sorunsuzdu\" diyor. Süreci soran birine dürüst.",
-    "ilk_soz": "Bu tedarikçi on yıldır tek bir aksama yaşatmadı. Böyle bir şey beklemiyorduk."
+    "ilk_soz": "On yıl tek gün aksatmadılar. Kimin aklına gelir yangın?"
   },
   "yaniltici_ipuclari": [
     "Yangın kimsenin elinde olmayan bir şey.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "Bağımlılık fiyat için bilerek kuruldu ama risk görülmedi: ikinci tedarikçi hacim indirimi için bırakıldı, risk değerlendirmesi yalnızca fiyat ve teslime bakıyor ve stok tedarikçi aksamaz varsayımıyla iki günlük tutuluyor.",
+      "kok_neden": "Bağımlılık fiyat için bilerek kuruldu ama risk görülmedi. İkinci tedarikçi hacim indirimi için bırakıldı, risk değerlendirmesi yalnızca fiyat ve teslime bakıyor ve stok tedarikçi aksamaz varsayımıyla iki günlük tutuluyor.",
       "kok_neden_kelimeler": [
         "tek kaynak",
         "hacim indirimi",
@@ -131,7 +131,7 @@
           ]
         }
       ],
-      "kok_neden": "Bağımlılık görünmüyordu: kâğıt üzerinde iki tedarikçi vardı ama ikisi de aynı fabrikadan alıp satıyordu; risk değerlendirmesi alt tedarikçilere hiç bakmadığı için bu, ancak kriz anında ikinci tedarikçi aranınca anlaşıldı.",
+      "kok_neden": "Bağımlılık görünmüyordu. Kâğıt üzerinde iki tedarikçi vardı ama ikisi de aynı fabrikadan alıp satıyordu; risk değerlendirmesi alt tedarikçilere hiç bakmadığı için bu, ancak kriz anında ikinci tedarikçi aranınca anlaşıldı.",
       "kok_neden_kelimeler": [
         "alt tedarikçi",
         "aynı fabrika",
@@ -188,7 +188,7 @@
           ]
         }
       ],
-      "kok_neden": "Bağımlılık değil hazırlıksızlık sorunu büyüttü: alternatif tedarikçilerle ön anlaşma ve numune onayı yoktu, stok yazıcı modeline göre bölünmüştü ve kriz anında kimin karar vereceği belli değildi.",
+      "kok_neden": "Bağımlılık değil hazırlıksızlık sorunu büyüttü. Alternatif tedarikçilerle ön anlaşma ve numune onayı yoktu, stok yazıcı modeline göre bölünmüştü ve kriz anında kimin karar vereceği belli değildi.",
       "kok_neden_kelimeler": [
         "kriz plan",
         "ön anlaşma",

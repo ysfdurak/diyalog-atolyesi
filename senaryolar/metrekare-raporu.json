@@ -1,19 +1,19 @@
 {
   "id": "metrekare-raporu",
-  "baslik": "Mağaza karşılaştırma raporu neden yanıltıyor?",
+  "baslik": "Mağaza sıralaması yanıltıyor mu?",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "Veri ve raporlama",
   "sektor": "Perakende mağaza",
   "sure_dk": 7,
-  "acilis": "Mağazalar metrekare başına satışla sıralanıyor; en altta kalan üç mağaza için kapanma tartışması başladı. Bu mağazaların müdürleri raporun haksız olduğunu söylüyor. Raporu hazırlayan perakende analistiyle konuşuyorsun.",
-  "rolun": "Perakende performansından sorumlu yöneticisin. Amacın raporu savunmak değil, sıralamanın neden yanıltıcı bulunduğunu anlamak.",
+  "acilis": "Mağazalar metrekare başına satışla sıralanıyor; en altta kalan üç mağaza için kapanma tartışması başladı. Bu mağazaların müdürleri raporun haksız olduğunu söylüyor.",
+  "rolun": "Perakende performansından sorumlusun. Sıralamayı İlkay hazırlıyor.",
   "karakter": {
     "ad": "İlkay",
     "rol": "Perakende analisti",
     "tavir": "Yöntemine güvenen biri; \"metrekare başına satış sektör standardı\" diyor. Varsayımları soran birine açık.",
-    "ilk_soz": "Metrekare başına satış sektörün standart göstergesi. Rakamlar ortada."
+    "ilk_soz": "Sektörde herkes buna bakar. Rakam ortada."
   },
   "yaniltici_ipuclari": [
     "Zayıf mağazalar her zaman bahane bulur.",
@@ -75,7 +75,7 @@
           ]
         }
       ],
-      "kok_neden": "Rapor yanıltıyor çünkü alan ve satış farklı tanımlanmış: alttaki mağazaların alanının üçte biri internet siparişi teslim noktası ve depo olarak kullanılıyor, bu alan metrekareye giriyor ama buradan teslim edilen satışlar mağazanın cirosuna yazılmıyor.",
+      "kok_neden": "Rapor yanıltıyor çünkü alan ve satış farklı tanımlanmış. Alttaki mağazaların alanının üçte biri internet siparişi teslim noktası ve depo olarak kullanılıyor, bu alan metrekareye giriyor ama buradan teslim edilen satışlar mağazanın cirosuna yazılmıyor.",
       "kok_neden_kelimeler": [
         "alan",
         "teslim noktası",
@@ -131,7 +131,7 @@
           ]
         }
       ],
-      "kok_neden": "Rapor yanıltıyor çünkü dönem etkisini ayıklamıyor: alttaki mağazalar yıl içinde tadilat ve yol çalışması gibi dışsal kesintiler yaşadı, kesinti öncesi orta sıralardaydılar ve rapor bu ayları ayırmadan 12 aylık ortalamaya bakıyor.",
+      "kok_neden": "Rapor yanıltıyor çünkü dönem etkisini ayıklamıyor. Alttaki mağazalar yıl içinde tadilat ve yol çalışması gibi dışsal kesintiler yaşadı, kesinti öncesi orta sıralardaydılar ve rapor bu ayları ayırmadan 12 aylık ortalamaya bakıyor.",
       "kok_neden_kelimeler": [
         "dönem",
         "tadilat",
@@ -188,7 +188,7 @@
           ]
         }
       ],
-      "kok_neden": "Rapor yanıltıyor çünkü farklı mağaza tiplerini tek ölçüyle karşılaştırıyor: alttakilerin hepsi düşük trafikli cadde mağazaları, AVM mağazalarıyla metrekare satışında yarışamıyorlar ama kira düşük olduğu için en kârlı mağazalar arasındalar.",
+      "kok_neden": "Rapor yanıltıyor çünkü farklı mağaza tiplerini tek ölçüyle karşılaştırıyor. Alttakilerin hepsi düşük trafikli cadde mağazaları, AVM mağazalarıyla metrekare satışında yarışamıyorlar ama kira düşük olduğu için en kârlı mağazalar arasındalar.",
       "kok_neden_kelimeler": [
         "mağaza tipi",
         "cadde",

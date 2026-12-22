@@ -1,18 +1,18 @@
 {
   "id": "sarf-malzeme",
-  "baslik": "Sarf malzeme harcaması neden arttı?",
+  "baslik": "Sarf malzeme harcaması arttı",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 1,
   "alan": "Tedarik ve satın alma",
   "sure_dk": 6,
-  "acilis": "Depoda streç film, koli bandı ve etiket harcaması son altı ayda %40 arttı; sevkiyat hacmi ise yalnızca %8 arttı. Sarf malzemeden sorumlu depo elemanıyla konuşuyorsun.",
-  "rolun": "Depo maliyetlerinden sorumlu yöneticisin. Amacın israf edeni bulmak değil, harcamanın neden arttığını anlamak.",
+  "acilis": "Depoda streç film, koli bandı ve etiket harcaması son altı ayda %40 arttı; sevkiyat hacmi ise yalnızca %8 arttı.",
+  "rolun": "Depo maliyetlerinden sorumlusun. Sarf dolabının anahtarı Ümit'te.",
   "karakter": {
     "ad": "Ümit",
     "rol": "Sarf malzeme sorumlusu",
     "tavir": "Samimi ve biraz endişeli; \"kimseye hesap soramıyorum\" diyor. Sürece meraklı birine açık konuşuyor.",
-    "ilk_soz": "Ben isteyene veriyorum, defter de tutuyorum. Ama kimin ne kadar kullandığını takip edemiyorum."
+    "ilk_soz": "İsteyene veriyorum, deftere de yazıyorum. Ne kadarını kullandı, onu bilemem."
   },
   "yaniltici_ipuclari": [
     "Çalışanlar malzemeyi israf ediyor.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "Artış israftan değil sipariş yapısından: e-ticaret siparişleri bu depoya taşındı, tek ürünlü küçük koliler arttı ve koli başına malzeme aynı kaldığı için ürün başına malzeme dört katına çıktı.",
+      "kok_neden": "Artış israftan değil sipariş yapısından. E-ticaret siparişleri bu depoya taşındı, tek ürünlü küçük koliler arttı ve koli başına malzeme aynı kaldığı için ürün başına malzeme dört katına çıktı.",
       "kok_neden_kelimeler": [
         "e-ticaret",
         "küçük",
@@ -131,7 +131,7 @@
           ]
         }
       ],
-      "kok_neden": "Ucuz malzeme pahalıya patladı: satın alma daha ucuz streç ve banda geçti, yeni malzeme daha zayıf olduğu için palet başına sarma turu ve koli başına bant ikiye katlandı.",
+      "kok_neden": "Ucuz malzeme pahalıya patladı. Satın alma daha ucuz streç ve banda geçti, yeni malzeme daha zayıf olduğu için palet başına sarma turu ve koli başına bant ikiye katlandı.",
       "kok_neden_kelimeler": [
         "ucuz",
         "zayıf",
@@ -188,7 +188,7 @@
           ]
         }
       ],
-      "kok_neden": "Artış kontrolsüz dağıtımdan: sarf malzeme odası kapatılıp malzeme açık rafa kondu, kayıt tutulmuyor ve geçici olarak yapılan değişiklik kalıcı hâle geldi; malzemenin bir kısmı depo dışına gidiyor.",
+      "kok_neden": "Artış kontrolsüz dağıtımdan. Sarf malzeme odası kapatılıp malzeme açık rafa kondu, kayıt tutulmuyor ve geçici olarak yapılan değişiklik kalıcı hâle geldi; malzemenin bir kısmı depo dışına gidiyor.",
       "kok_neden_kelimeler": [
         "açık raf",
         "kayıt",

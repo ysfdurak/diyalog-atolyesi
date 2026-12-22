@@ -1,18 +1,18 @@
 {
   "id": "pazartesi-devamsizlik",
-  "baslik": "Pazartesi devamsızlığı neden bu kadar yüksek?",
+  "baslik": "Pazartesileri vardiya eksik başlıyor",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "İK ve işe alım",
   "sure_dk": 6,
-  "acilis": "Depoda pazartesi devamsızlığı %14, diğer günler %4. Pazartesi sabahları vardiyalar eksik başlıyor. Devamsızlığı takip eden İK iş ortağıyla konuşuyorsun.",
-  "rolun": "Depo müdürüsün. Amacın gelmeyenlere yaptırım uygulamak değil, pazartesinin neden farklı olduğunu anlamak.",
+  "acilis": "Depoda pazartesi devamsızlığı %14, diğer günler %4. Pazartesi sabahları vardiyalar eksik başlıyor.",
+  "rolun": "Depo müdürüsün. Tutanakları Aslı tutuyor.",
   "karakter": {
     "ad": "Aslı",
     "rol": "İK iş ortağı",
     "tavir": "Kurallara bağlı; \"disiplin süreci işletiyoruz\" diyor. Veriye meraklı birine açık konuşuyor.",
-    "ilk_soz": "Pazartesileri gelmeyenlere tutanak tutuyoruz ama değişen bir şey olmuyor."
+    "ilk_soz": "Tutanağını tutuyoruz. Ertesi pazartesi yine aynı."
   },
   "yaniltici_ipuclari": [
     "Hafta sonu eğlenip pazartesi gelmiyorlar.",
@@ -73,7 +73,7 @@
           ]
         }
       ],
-      "kok_neden": "Pazartesi devamsızlığı yorgunluktan: üç aydır cumartesi zorunlu fazla mesai var, çalışanlar altı gün üst üste çalışıyor ve dinlenmek için pazartesi gelmiyor.",
+      "kok_neden": "Pazartesi devamsızlığı yorgunluktan. Üç aydır cumartesi zorunlu fazla mesai var, çalışanlar altı gün üst üste çalışıyor ve dinlenmek için pazartesi gelmiyor.",
       "kok_neden_kelimeler": [
         "cumartesi",
         "fazla mesai",
@@ -129,7 +129,7 @@
           ]
         }
       ],
-      "kok_neden": "Pazartesi en ağır gün olduğu için kaçılıyor: depo hafta sonu kapalı, siparişler ve iadeler pazartesiye birikiyor ve en ağır işlerdeki çalışanlar o günden kaçıyor.",
+      "kok_neden": "Pazartesi en ağır gün olduğu için kaçılıyor. Depo hafta sonu kapalı, siparişler ve iadeler pazartesiye birikiyor ve en ağır işlerdeki çalışanlar o günden kaçıyor.",
       "kok_neden_kelimeler": [
         "birik",
         "ağır",
@@ -185,7 +185,7 @@
           ]
         }
       ],
-      "kok_neden": "Pazartesi devamsızlığı ulaşımdan: pazartesi servisinin ilk seferi vardiya başladıktan sonra geliyor, servisle gelenler geç kalıyor ve geç kalmak tutanak gerektirdiği için hiç gelmemeyi seçiyorlar.",
+      "kok_neden": "Pazartesi devamsızlığı ulaşımdan. Pazartesi servisinin ilk seferi vardiya başladıktan sonra geliyor, servisle gelenler geç kalıyor ve geç kalmak tutanak gerektirdiği için hiç gelmemeyi seçiyorlar.",
       "kok_neden_kelimeler": [
         "servis",
         "ulaşım",

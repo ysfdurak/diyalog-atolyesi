@@ -56,7 +56,7 @@
      ]
     }
    ],
-   "kok_neden": "The pilot succeeded under conditions that can't be repeated: it was run in the tidiest area, with the most experienced team and the supplier's free expert support; the other warehouses have neither these conditions nor a budget for support.",
+   "kok_neden": "The pilot succeeded under conditions that can't be repeated. It was run in the tidiest area, with the most experienced team and the supplier's free expert support; the other warehouses have neither these conditions nor a budget for support.",
    "kok_neden_kelimeler": [
     "condition",
     "experienced",
@@ -109,7 +109,7 @@
      ]
     }
    ],
-   "kok_neden": "The roll-out has no owner: no project lead was appointed, the cost was charged to the warehouses' budgets but never put in them, and the pilot's follow-up and management attention didn't continue.",
+   "kok_neden": "The roll-out has no owner. No project lead was appointed, the cost was charged to the warehouses' budgets but never put in them, and the pilot's follow-up and management attention didn't continue.",
    "kok_neden_kelimeler": [
     "owner",
     "lead",
@@ -162,7 +162,7 @@
      ]
     }
    ],
-   "kok_neden": "The pilot can't spread for technical reasons: the voice system depends on the new WMS version, the other warehouses are on the old version, and while their migration is scheduled for next year in IT's calendar, the roll-out plan was made without looking at it.",
+   "kok_neden": "The pilot can't spread for technical reasons. The voice system depends on the new WMS version, the other warehouses are on the old version, and while their migration is scheduled for next year in IT's calendar, the roll-out plan was made without looking at it.",
    "kok_neden_kelimeler": [
     "wms",
     "version",

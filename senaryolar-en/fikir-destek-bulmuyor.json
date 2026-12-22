@@ -59,7 +59,7 @@
      ]
     }
    ],
-   "kok_neden": "The proposal was pitched in the wrong language: management's whole agenda is the big customer's complaints and on-time delivery, while the proposal was presented as labour savings; the director's \"bring it back if it shortens delivery time\" never reached the person who proposed it.",
+   "kok_neden": "The proposal was pitched in the wrong language. Management's whole agenda is the big customer's complaints and on-time delivery, while the proposal was presented as labour savings; the director's \"bring it back if it shortens delivery time\" never reached the person who proposed it.",
    "kok_neden_kelimeler": [
     "priority",
     "customer",
@@ -115,7 +115,7 @@
      ]
     }
    ],
-   "kok_neden": "The proposal gets no support because the affected person wasn't asked first: the merger shrinks the shipping manager's team, he heard about the proposal in the meeting, and the director won't approve without the affected manager's support.",
+   "kok_neden": "The proposal gets no support because the affected person wasn't asked first. The merger shrinks the shipping manager's team, he heard about the proposal in the meeting, and the director won't approve without the affected manager's support.",
    "kok_neden_kelimeler": [
     "beforehand",
     "shipping manager",
@@ -172,7 +172,7 @@
      ]
     }
    ],
-   "kok_neden": "The proposal gets no support because trust is missing: an earlier proposal from the same team didn't deliver its promised gain, and this one too was prepared from estimates alone without a trial on the floor; without a small pilot result, the director doesn't want to decide.",
+   "kok_neden": "The proposal gets no support because trust is missing. An earlier proposal from the same team didn't deliver its promised gain, and this one too was prepared from estimates alone without a trial on the floor; without a small pilot result, the director doesn't want to decide.",
    "kok_neden_kelimeler": [
     "trust",
     "trial",

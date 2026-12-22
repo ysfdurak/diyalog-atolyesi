@@ -9,12 +9,12 @@ En kolay yol: var olan bir dosyayı kopyalayıp değiştirmek.
 | Alan | Açıklama |
 |---|---|
 | `id` | Küçük harf, rakam ve tire. Dosya adıyla aynı olması okunurluğu artırır. |
-| `baslik` | Soru biçiminde başlık: "… neden …?" |
+| `baslik` | Durumu söyleyen kısa cümle ("Sayım farkları büyüyor"). "… neden …?" en çok üçte birinde. |
 | `yetkinlik`, `mod` | Şimdilik `soru-sorma` ve `soru`. |
 | `zorluk` | 1-3. |
 | `alan` | Kartta görünen etiket: Operasyon, İş geliştirme, Ekip yönetimi… |
-| `acilis` | Oyuncunun okuduğu durum, 2-3 cümle. Somut bir rakam ve "kiminle konuşuyorsun" içersin. |
-| `rolun` | Oyuncunun rolü ve amacı. |
+| `acilis` | Oyuncunun okuduğu durum, 1-3 cümle. Somut bir rakam içersin. "… ile konuşuyorsun" diye bitirme; kişi `rolun` alanında geçer. |
+| `rolun` | Oyuncunun rolü ve o an nerede, kiminle olduğu. "Amacın X değil, Y'yi anlamak" yazma: hem kalıp hem de nasıl sorması gerektiğini baştan söyler. |
 | `karakter` | `ad`, `rol`, `tavir` (nasıl davranır, neye açılır), `ilk_soz`. |
 | `gizli_bilgiler` | Her biri: `id`, `onem` (kritik/destek), `bilgi`, `acilma_kosulu`, `ipucu_kelimeler`. |
 | `yaniltici_ipuclari` | Karakterin kötü soruya sığındığı yüzeysel açıklamalar. |
@@ -63,6 +63,15 @@ Rapor kök nedeni ve kaçırılan bilgileri gösterdiği için tek kök nedenli 
 3. **Her kritik bilgi farklı bir soru türüyle açılmalı:** ne değişti, kim etkileniyor, iş nerede takılıyor.
 4. **Açılma koşulu suçlamayla karşılanmamalı.** "Eğitim mi eksik?" sorusu kapalı ve yönlendirici olduğu için bilgi getirmemeli; "Ne değişti?" getirmeli.
 5. **Gerçek şirket ya da kişi adı yok.** Rakamlar kurgusal.
+
+## Yapay durmayan metin (Aralık 2026)
+
+Kullanıcılardan "yapay zekâ yazdığı belli" geri bildirimi geldi. Sayınca neden belli olduğu görüldü: 166 senaryonun 165'inde "Amacın … değil, … anlamak", 166'sında başlıkta "neden", 161'inde "… ile konuşuyorsun" vardı. Tek metin değil, tekrar eden kalıp ele veriyor.
+
+- `ilk_soz` yüksek sesle okununca bir işyerinde duyulabilecek söz olmalı: kısa, eksik, bazen alıngan. Açıklama yapmaz.
+- `rolun` bir sahne parçası verir (rampadasınız, izinden döndün), ama hiçbir varyantın gizli bilgisiyle çelişmez ve yeni bir neden önermez.
+- `kok_neden` "Sonuç: neden, neden ve neden" diye tek cümleye sıkıştırılmaz; iki cümle yazılır.
+- `tests/dogal-dil.test.js` kalıpların payını sınırlar.
 
 ## Kontrol
 

@@ -55,7 +55,7 @@
      ]
     }
    ],
-   "kok_neden": "The time grows because of incomplete files: most files come from the branch with missing documents, the gap is noticed only when the file reaches review, and each send-back round adds a week.",
+   "kok_neden": "The time grows because of incomplete files. Most files come from the branch with missing documents, the gap is noticed only when the file reaches review, and each send-back round adds a week.",
    "kok_neden_kelimeler": [
     "missing",
     "document",
@@ -109,7 +109,7 @@
      ]
     }
    ],
-   "kok_neden": "The time grows because there's no distinction by amount: a small loan goes through the same detailed analysis and weekly committee as large loans; there's no fast track or scoring for small applications.",
+   "kok_neden": "The time grows because there's no distinction by amount. A small loan goes through the same detailed analysis and weekly committee as large loans; there's no fast track or scoring for small applications.",
    "kok_neden_kelimeler": [
     "amount",
     "committee",
@@ -162,7 +162,7 @@
      ]
     }
    ],
-   "kok_neden": "The time grows because of outside waits: property collateral is required even for small loans, the valuation is requested only after the financial analysis, and the valuation firm sends its report in ten days.",
+   "kok_neden": "The time grows because of outside waits. Property collateral is required even for small loans, the valuation is requested only after the financial analysis, and the valuation firm sends its report in ten days.",
    "kok_neden_kelimeler": [
     "valuation",
     "collateral",

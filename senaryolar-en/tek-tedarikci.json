@@ -55,7 +55,7 @@
      ]
     }
    ],
-   "kok_neden": "The dependency was created deliberately for price but the risk wasn't seen: the second supplier was dropped for a volume discount, the risk assessment only looks at price and delivery, and stock is kept at two days assuming the supplier never fails.",
+   "kok_neden": "The dependency was created deliberately for price but the risk wasn't seen. The second supplier was dropped for a volume discount, the risk assessment only looks at price and delivery, and stock is kept at two days assuming the supplier never fails.",
    "kok_neden_kelimeler": [
     "single source",
     "volume discount",
@@ -108,7 +108,7 @@
      ]
     }
    ],
-   "kok_neden": "The dependency was invisible: on paper there were two suppliers but both bought from the same factory; since the risk assessment never looked at sub-suppliers, this only became clear when the second supplier was called during the crisis.",
+   "kok_neden": "The dependency was invisible. On paper there were two suppliers but both bought from the same factory; since the risk assessment never looked at sub-suppliers, this only became clear when the second supplier was called during the crisis.",
    "kok_neden_kelimeler": [
     "sub-supplier",
     "same factory",
@@ -161,7 +161,7 @@
      ]
     }
    ],
-   "kok_neden": "Unpreparedness, not the dependency, made it worse: there were no pre-agreements or sample approvals with alternative suppliers, stock was split by printer model, and it wasn't clear who would decide during the crisis.",
+   "kok_neden": "Unpreparedness, not the dependency, made it worse. There were no pre-agreements or sample approvals with alternative suppliers, stock was split by printer model, and it wasn't clear who would decide during the crisis.",
    "kok_neden_kelimeler": [
     "crisis plan",
     "pre-agreement",

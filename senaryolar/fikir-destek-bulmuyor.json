@@ -6,13 +6,13 @@
   "zorluk": 2,
   "alan": "İş geliştirme",
   "sure_dk": 7,
-  "acilis": "Depoda iki istasyonu birleştirip günde 16 iş saati kazandıracak bir öneri hazırladın. İki kez yönetim toplantısında sundun; ikisinde de \"güzel fikir, sonra konuşalım\" denildi. Toplantıya katılan operasyon direktörünün asistanıyla konuşuyorsun.",
-  "rolun": "Öneriyi hazırlayan iş geliştirme yöneticisisin. Amacın öneriyi yeniden anlatmak değil, neden destek bulmadığını anlamak.",
+  "acilis": "Depoda iki istasyonu birleştirip günde 16 iş saati kazandıracak bir öneri hazırladın. İki kez yönetim toplantısında sundun; ikisinde de \"güzel fikir, sonra konuşalım\" denildi.",
+  "rolun": "İş geliştirme yöneticisisin, öneri senin. Esin iki toplantıda da odadaydı.",
   "karakter": {
     "ad": "Esin",
     "rol": "Operasyon direktörünün asistanı",
     "tavir": "Bilgili ve temkinli; toplantıların içini anlatmakta çekingen. Samimi ve suçlamayan sorulara açılıyor.",
-    "ilk_soz": "Toplantıda fikriniz beğenildi aslında. Ama gündem çok yoğundu, bilirsiniz."
+    "ilk_soz": "Beğendiler aslında. Gündem doluydu o gün, bilirsiniz."
   },
   "yaniltici_ipuclari": [
     "Yönetim yeniliğe kapalı.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "Öneri yanlış dille anlatıldı: yönetimin bütün gündemi büyük müşterinin şikâyetleri ve zamanında teslim, öneri ise işçilik tasarrufu olarak sunuldu; direktörün 'teslim süresini kısaltıyorsa getirsin' sözü öneri sahibine ulaşmadı.",
+      "kok_neden": "Öneri yanlış dille anlatıldı. Yönetimin bütün gündemi büyük müşterinin şikâyetleri ve zamanında teslim, öneri ise işçilik tasarrufu olarak sunuldu; direktörün 'teslim süresini kısaltıyorsa getirsin' sözü öneri sahibine ulaşmadı.",
       "kok_neden_kelimeler": [
         "öncelik",
         "müşteri",
@@ -130,7 +130,7 @@
           ]
         }
       ],
-      "kok_neden": "Öneri destek bulmuyor çünkü etkilenen kişiye önceden sorulmadı: birleşme sevkiyat müdürünün ekibini küçültüyor, müdür öneriden toplantıda haberdar oldu ve direktör etkilenen müdürün desteği olmadan onay vermek istemiyor.",
+      "kok_neden": "Öneri destek bulmuyor çünkü etkilenen kişiye önceden sorulmadı. Birleşme sevkiyat müdürünün ekibini küçültüyor, müdür öneriden toplantıda haberdar oldu ve direktör etkilenen müdürün desteği olmadan onay vermek istemiyor.",
       "kok_neden_kelimeler": [
         "önceden",
         "sevkiyat müdürü",
@@ -187,7 +187,7 @@
           ]
         }
       ],
-      "kok_neden": "Öneri destek bulmuyor çünkü güven eksik: aynı ekipten gelen önceki bir öneri vaat ettiği kazancı vermedi, bu öneri de sahada denenmeden yalnızca tahminle hazırlandı; küçük bir deneme sonucu olmadan direktör karar vermek istemiyor.",
+      "kok_neden": "Öneri destek bulmuyor çünkü güven eksik. Aynı ekipten gelen önceki bir öneri vaat ettiği kazancı vermedi, bu öneri de sahada denenmeden yalnızca tahminle hazırlandı; küçük bir deneme sonucu olmadan direktör karar vermek istemiyor.",
       "kok_neden_kelimeler": [
         "güven",
         "deneme",

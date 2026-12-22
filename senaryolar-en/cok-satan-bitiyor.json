@@ -57,7 +57,7 @@
      ]
     }
    ],
-   "kok_neden": "Best-sellers run out because of old parameters: safety stock and reorder points were set two years ago and never updated, so for products whose sales doubled the system still proposes orders based on old demand.",
+   "kok_neden": "Best-sellers run out because of old parameters. Safety stock and reorder points were set two years ago and never updated, so for products whose sales doubled the system still proposes orders based on old demand.",
    "kok_neden_kelimeler": [
     "parameter",
     "safety stock",
@@ -114,7 +114,7 @@
      ]
     }
    ],
-   "kok_neden": "The stock isn't running out, it just isn't in place: fast movers sit in the reserve area but are replenished only once a day in the morning, so when the pick face empties the product shows as \"none\" and orders ship short.",
+   "kok_neden": "The stock isn't running out, it just isn't in place. Fast movers sit in the reserve area but are replenished only once a day in the morning, so when the pick face empties the product shows as \"none\" and orders ship short.",
    "kok_neden_kelimeler": [
     "replenish",
     "reserve",
@@ -170,7 +170,7 @@
      ]
     }
    ],
-   "kok_neden": "Best-sellers wait because of the full-truck rule: orders are approved per supplier once enough product builds up to fill a truck, and no exception was defined for best-sellers that come from the same supplier as slow movers.",
+   "kok_neden": "Best-sellers wait because of the full-truck rule. Orders are approved per supplier once enough product builds up to fill a truck, and no exception was defined for best-sellers that come from the same supplier as slow movers.",
    "kok_neden_kelimeler": [
     "truck",
     "full",

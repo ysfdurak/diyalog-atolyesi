@@ -59,7 +59,7 @@
      ]
     }
    ],
-   "kok_neden": "The products wait because they are waiting for information: which store gets how many units is learned from a distribution list that arrives two days after the product, and a product without a list can't be loaded onto the fixed-time store truck.",
+   "kok_neden": "The products wait because they are waiting for information. Which store gets how many units is learned from a distribution list that arrives two days after the product, and a product without a list can't be loaded onto the fixed-time store truck.",
    "kok_neden_kelimeler": [
     "distribution list",
     "information",
@@ -116,7 +116,7 @@
      ]
     }
    ],
-   "kok_neden": "The products get lost at receiving: suppliers send cross-dock products unlabelled on the same pallets as stock items, the mixed pallets wait to be broken down at receiving, and the product is handled like a stock item.",
+   "kok_neden": "The products get lost at receiving. Suppliers send cross-dock products unlabelled on the same pallets as stock items, the mixed pallets wait to be broken down at receiving, and the product is handled like a stock item.",
    "kok_neden_kelimeler": [
     "mixed",
     "same pallet",
@@ -172,7 +172,7 @@
      ]
     }
    ],
-   "kok_neden": "The products wait because of the truck fill rule: a store truck can't leave until it is 80% full, small stores' products wait for days for the truck to fill even though they are ready, and there is no exception for campaign products.",
+   "kok_neden": "The products wait because of the truck fill rule. A store truck can't leave until it is 80% full, small stores' products wait for days for the truck to fill even though they are ready, and there is no exception for campaign products.",
    "kok_neden_kelimeler": [
     "fill",
     "80%",

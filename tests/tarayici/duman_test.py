@@ -40,7 +40,7 @@ try:
         ok('ekip yönetimi dışı raporda yaklaşım notu yok', pg.locator('section.yaklasim').count() == 0)
         # Ö-026: Ekip yönetimi senaryosunda "Çalışana yaklaşım" notu (puana girmez), dayandığı soru metniyle.
         pg.goto(URL); pg.wait_for_timeout(1500)
-        kart = pg.locator('article.kart', has_text='Yeni sistem gelirken deneyimli çalışan neden kaygılı?')
+        kart = pg.locator('article.kart', has_text='Yeni sistem gelirken deneyimli çalışan kaygılı')
         while not kart.is_visible() and pg.locator('#daha-fazla').is_visible():
             pg.locator('#daha-fazla').click(); pg.wait_for_timeout(300)
         kart.get_by_role('button', name='Başla').click()
@@ -57,7 +57,7 @@ try:
         # İSG eğitim yönetmeliği (RG 02.04.2026, sayı 33212): "Zorunlu eğitimler" sonuna kadar oynanır; rapor
         # yanlış pratiğin doğrusunu kaynağıyla gösterir (varyant rastgele; üçünde de not var).
         pg.goto(URL); pg.wait_for_timeout(1500)
-        kart = pg.locator('article.kart', has_text='Zorunlu eğitimlerin tamamlanma oranı neden düşük?')
+        kart = pg.locator('article.kart', has_text='Zorunlu eğitimlerin tamamlanma oranı düşük')
         while not kart.is_visible() and pg.locator('#daha-fazla').is_visible():
             pg.locator('#daha-fazla').click(); pg.wait_for_timeout(300)
         kart.get_by_role('button', name='Başla').click(); pg.wait_for_timeout(1500)

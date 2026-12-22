@@ -1,19 +1,19 @@
 {
   "id": "olculemeyen-butce",
-  "baslik": "Pazarlama bütçesi neden ölçülemeyen kanallara gidiyor?",
+  "baslik": "Pazarlama bütçesi ölçülemeyen kanallara gidiyor",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "İş geliştirme",
   "sektor": "Pazarlama",
   "sure_dk": 7,
-  "acilis": "Pazarlama bütçesinin %60'ı, hangi satışı getirdiği ölçülemeyen etkinlik, sponsorluk ve basılı reklama gidiyor. Finans her bütçe döneminde bunu sorguluyor. Bütçeyi planlayan pazarlama planlama uzmanıyla konuşuyorsun.",
-  "rolun": "Pazarlama direktörüsün. Amacın bu kanalları kesmek değil, bütçenin neden oraya gittiğini anlamak.",
+  "acilis": "Pazarlama bütçesinin %60'ı, hangi satışı getirdiği ölçülemeyen etkinlik, sponsorluk ve basılı reklama gidiyor. Finans her bütçe döneminde bunu sorguluyor.",
+  "rolun": "Pazarlama direktörüsün. Bütçe dosyasını Ebru Hanım hazırlıyor.",
   "karakter": {
     "ad": "Ebru Hanım",
     "rol": "Pazarlama planlama uzmanı",
     "tavir": "Deneyimli ve temkinli; \"her yıl böyle planlanır\" diyor. Planlama mantığını soran birine açık konuşuyor.",
-    "ilk_soz": "Bütçe her yıl aşağı yukarı aynı dağılımla planlanır. Değiştirmek kolay değil."
+    "ilk_soz": "Geçen yılki dağılımdan başladım yine. Değiştirmesi kolay değil."
   },
   "yaniltici_ipuclari": [
     "Bu kanallar marka için şart.",
@@ -75,7 +75,7 @@
           ]
         }
       ],
-      "kok_neden": "Bütçe alışkanlıkla dağıtılıyor: her yıl geçen yılın dağılımı kopyalanıyor, kanalların etkisini ölçmek için hiçbir deneme yapılmadı ve kararlarda bu kanalları yöneten kıdemli müdürlerin sözü geçiyor.",
+      "kok_neden": "Bütçe alışkanlıkla dağıtılıyor. Her yıl geçen yılın dağılımı kopyalanıyor, kanalların etkisini ölçmek için hiçbir deneme yapılmadı ve kararlarda bu kanalları yöneten kıdemli müdürlerin sözü geçiyor.",
       "kok_neden_kelimeler": [
         "alışkanlık",
         "geçen yıl",
@@ -132,7 +132,7 @@
           ]
         }
       ],
-      "kok_neden": "Bütçe önceden bağlandığı için ölçülemeyen kanallarda: genel müdür pazarlamaya danışmadan üç yıllık sponsorluk ve fuar anlaşmaları yaptı, sözleşmelerde ölçüm ya da veri maddesi yok ve bütçenin çoğu esnekliğini kaybetti.",
+      "kok_neden": "Bütçe önceden bağlandığı için ölçülemeyen kanallarda. Genel müdür pazarlamaya danışmadan üç yıllık sponsorluk ve fuar anlaşmaları yaptı, sözleşmelerde ölçüm ya da veri maddesi yok ve bütçenin çoğu esnekliğini kaybetti.",
       "kok_neden_kelimeler": [
         "taahhüt",
         "sponsorluk",
@@ -189,7 +189,7 @@
           ]
         }
       ],
-      "kok_neden": "Kanallar ölçülemiyor çünkü ölçüm altyapısı yok: etkinlik temasları CRM'e girilmiyor, satışların yarısı bayilerden gelip kanal bilgisi kayboluyor; etkisini kimse bilmiyor ve tartışma rakamsız sürüyor.",
+      "kok_neden": "Kanallar ölçülemiyor çünkü ölçüm altyapısı yok. Etkinlik temasları CRM'e girilmiyor, satışların yarısı bayilerden gelip kanal bilgisi kayboluyor; etkisini kimse bilmiyor ve tartışma rakamsız sürüyor.",
       "kok_neden_kelimeler": [
         "ölçüm",
         "crm",

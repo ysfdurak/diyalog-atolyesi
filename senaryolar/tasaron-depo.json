@@ -1,18 +1,18 @@
 {
   "id": "tasaron-depo",
-  "baslik": "Taşeron depo neden beklenenden pahalıya geldi?",
+  "baslik": "Taşeron depo beklenenden pahalıya geldi",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "İş geliştirme",
   "sure_dk": 7,
-  "acilis": "Sezon taşkınlığı için bir lojistik firmasının deposu kiralandı. Teklifte palet başına aylık ücret uygundu; ama üç ayın sonunda toplam fatura bütçenin %40 üzerinde çıktı. Taşeron depoyla ilişkiyi yöneten lojistik uzmanıyla konuşuyorsun.",
-  "rolun": "Taşeron kararını veren iş geliştirme yöneticisisin. Amacın faturaya itiraz etmek değil, maliyetin neden aştığını anlamak.",
+  "acilis": "Sezon taşkınlığı için bir lojistik firmasının deposu kiralandı. Teklifte palet başına aylık ücret uygundu; ama üç ayın sonunda toplam fatura bütçenin %40 üzerinde çıktı.",
+  "rolun": "İş geliştirme yöneticisisin, o depoyu tutma kararı senin. Faturalar Gökçe'ye geliyor.",
   "karakter": {
     "ad": "Gökçe",
     "rol": "Lojistik uzmanı",
     "tavir": "Detaycı ve biraz mahcup; \"faturalar sözleşmeye uygun\" diyor. Kalem kalem soran birine açık konuşuyor.",
-    "ilk_soz": "Faturaları tek tek kontrol ettim, hepsi sözleşmeye uygun. Ama toplam beklediğimiz gibi değil."
+    "ilk_soz": "Kalem kalem baktım, sözleşme dışı bir şey yok. Toplamı görünce ben de şaşırdım."
   },
   "yaniltici_ipuclari": [
     "Taşeron fırsatçılık yapıyor.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "Maliyet hareketten aştı: bütçe paletlerin üç ay hareketsiz kalacağını varsayarak yalnızca depolama ücretiyle hesaplandı, ama ürünler sık sık geri çağrılıyor ve teklifte küçük tabloda geçen giriş-çıkış ücretleri faturanın en büyük kalemi oldu.",
+      "kok_neden": "Maliyet hareketten aştı. Bütçe paletlerin üç ay hareketsiz kalacağını varsayarak yalnızca depolama ücretiyle hesaplandı, ama ürünler sık sık geri çağrılıyor ve teklifte küçük tabloda geçen giriş-çıkış ücretleri faturanın en büyük kalemi oldu.",
       "kok_neden_kelimeler": [
         "hareket",
         "giriş-çıkış",
@@ -131,7 +131,7 @@
           ]
         }
       ],
-      "kok_neden": "Maliyet yanlış ürün seçiminden: bütçe yavaş satan ürünlerin dışarıda tutulacağını varsaydı ama mal kabul yer açmak için sezonun en çok satanlarını gönderdi; bu ürünler her gün ana depoya geri taşınıyor.",
+      "kok_neden": "Maliyet yanlış ürün seçiminden. Bütçe yavaş satan ürünlerin dışarıda tutulacağını varsaydı ama mal kabul yer açmak için sezonun en çok satanlarını gönderdi; bu ürünler her gün ana depoya geri taşınıyor.",
       "kok_neden_kelimeler": [
         "ürün seçimi",
         "en çok satan",
@@ -188,7 +188,7 @@
           ]
         }
       ],
-      "kok_neden": "Maliyet sözleşmeden aştı: sözleşme hukuk ve finans görmeden aceleyle hazırlandı, 2.000 paletlik asgari hacim taahhüdü ve süre uzatma ücretleri vardı ama bütçe yalnızca kullanılan palet sayısıyla hesaplandı.",
+      "kok_neden": "Maliyet sözleşmeden aştı. Sözleşme hukuk ve finans görmeden aceleyle hazırlandı, 2.000 paletlik asgari hacim taahhüdü ve süre uzatma ücretleri vardı ama bütçe yalnızca kullanılan palet sayısıyla hesaplandı.",
       "kok_neden_kelimeler": [
         "sözleşme",
         "asgari",

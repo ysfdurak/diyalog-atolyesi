@@ -55,7 +55,7 @@
      ]
     }
    ],
-   "kok_neden": "The evaluation isn't based on data: the supervisor rates from memory at year end, there's no individual productivity or error data, and since he can't give concrete examples or evidence, a low rating gets raised when the employee objects.",
+   "kok_neden": "The evaluation isn't based on data. The supervisor rates from memory at year end, there's no individual productivity or error data, and since he can't give concrete examples or evidence, a low rating gets raised when the employee objects.",
    "kok_neden_kelimeler": [
     "data",
     "memory",
@@ -108,7 +108,7 @@
      ]
     }
    ],
-   "kok_neden": "The evaluation doesn't differentiate because the rating changes nothing: raises and promotions aren't linked to it, a low rating only creates tension, and the conversations have turned into getting the form signed without discussing development.",
+   "kok_neden": "The evaluation doesn't differentiate because the rating changes nothing. Raises and promotions aren't linked to it, a low rating only creates tension, and the conversations have turned into getting the form signed without discussing development.",
    "kok_neden_kelimeler": [
     "raise",
     "promotion",
@@ -160,7 +160,7 @@
      ]
     }
    ],
-   "kok_neden": "The evaluation is broken by workload and the form: a low rating brings heavy paperwork for the supervisor, the form is full of generic competencies that don't fit warehouse work, and the conversations take five minutes; the easiest path is to give everyone an above-average rating.",
+   "kok_neden": "The evaluation is broken by workload and the form. A low rating brings heavy paperwork for the supervisor, the form is full of generic competencies that don't fit warehouse work, and the conversations take five minutes; the easiest path is to give everyone an above-average rating.",
    "kok_neden_kelimeler": [
     "paperwork",
     "burden",

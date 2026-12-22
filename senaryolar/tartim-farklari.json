@@ -1,18 +1,18 @@
 {
   "id": "tartim-farklari",
-  "baslik": "Tartım farkları neden müşteri şikâyetine dönüştü?",
+  "baslik": "Tartım farkları müşteri şikâyetine dönüştü",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "Kalite ve iyileştirme",
   "sure_dk": 7,
-  "acilis": "Kilogramla satılan ürünlerde müşteriler son iki ayda 30 kez eksik tartım şikâyeti yaptı. Depodaki kontrol tartımında hepsi \"geçti\" olarak kaydedilmiş. Tartım istasyonundan sorumlu kalite kontrol teknisyeniyle konuşuyorsun.",
-  "rolun": "Kalite ve iyileştirmeden sorumlu yöneticisin. Amacın teknisyeni suçlamak değil, farkın neden yakalanmadığını anlamak.",
+  "acilis": "Kilogramla satılan ürünlerde müşteriler son iki ayda 30 kez eksik tartım şikâyeti yaptı. Depodaki kontrol tartımında hepsi \"geçti\" olarak kaydedilmiş.",
+  "rolun": "Kalite ve iyileştirmeden sorumlusun. Tartım istasyonunda Burçin'in yanındasın.",
   "karakter": {
     "ad": "Burçin",
     "rol": "Kalite kontrol teknisyeni",
     "tavir": "Titiz ve şaşkın; \"teraziler kalibreli\" diyor. Ölçüm düzenini soran birine ayrıntı veriyor.",
-    "ilk_soz": "Teraziler kalibreli, kayıtları var. Bizim kontrolümüzde hepsi geçti."
+    "ilk_soz": "Terazi kalibreli, etiketi burada. Bizde hepsi geçti."
   },
   "yaniltici_ipuclari": [
     "Müşteriler yanlış tartıyor.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "Farklar yakalanmıyor çünkü dara yanlış: ambalaj kalınlaştı ama sistemdeki dara eski ambalaja göre tanımlı, kontrol tartımı brütten eski darayı düşüyor ve içerik eksik olsa da ürün geçiyor.",
+      "kok_neden": "Farklar yakalanmıyor çünkü dara yanlış. Ambalaj kalınlaştı ama sistemdeki dara eski ambalaja göre tanımlı, kontrol tartımı brütten eski darayı düşüyor ve içerik eksik olsa da ürün geçiyor.",
       "kok_neden_kelimeler": [
         "dara",
         "ambalaj",
@@ -131,7 +131,7 @@
           ]
         }
       ],
-      "kok_neden": "Farklar yakalanmıyor çünkü örnekleme yetersiz: her partiden günde yalnızca bir koli tartılıyor, dolum makinesi gün içinde sapıyor ve sabah ayarı gün boyu kontrol edilmediği için eksik dolumlar sevk ediliyor.",
+      "kok_neden": "Farklar yakalanmıyor çünkü örnekleme yetersiz. Her partiden günde yalnızca bir koli tartılıyor, dolum makinesi gün içinde sapıyor ve sabah ayarı gün boyu kontrol edilmediği için eksik dolumlar sevk ediliyor.",
       "kok_neden_kelimeler": [
         "örnekleme",
         "bir koli",
@@ -187,7 +187,7 @@
           ]
         }
       ],
-      "kok_neden": "Farklar yakalanmıyor çünkü teraziye güvenilemiyor: kalibrasyon bir yıldır yapılmamış ama etiketi yenilenmiş, kontrol tek terazide yapılıyor ve terazi forklift yolunun yanında titreşime açık; hafif paketlerde hata büyüyor.",
+      "kok_neden": "Farklar yakalanmıyor çünkü teraziye güvenilemiyor. Kalibrasyon bir yıldır yapılmamış ama etiketi yenilenmiş, kontrol tek terazide yapılıyor ve terazi forklift yolunun yanında titreşime açık; hafif paketlerde hata büyüyor.",
       "kok_neden_kelimeler": [
         "kalibrasyon",
         "terazi",

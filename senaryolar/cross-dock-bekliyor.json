@@ -1,18 +1,18 @@
 {
   "id": "cross-dock-bekliyor",
-  "baslik": "Aktarma ürünleri neden depoda bekliyor?",
+  "baslik": "Aktarma ürünleri depoda bekliyor",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 3,
   "alan": "Operasyon",
   "sure_dk": 8,
-  "acilis": "Mağazalara gün içinde aktarılması gereken (cross-dock) ürünler depoda ortalama iki gün bekliyor; mağazalar kampanya ürünlerini geç alıyor. Aktarma alanının sorumlusuyla konuşuyorsun.",
-  "rolun": "Depo operasyon yöneticisisin. Amacın aktarma ekibini sıkıştırmak değil, ürünlerin neden beklediğini anlamak.",
+  "acilis": "Mağazalara gün içinde aktarılması gereken (cross-dock) ürünler depoda ortalama iki gün bekliyor; mağazalar kampanya ürünlerini geç alıyor.",
+  "rolun": "Depo operasyon yöneticisisin. Aktarma alanına indin; Cengiz bekleyen paletlerin arasında.",
   "karakter": {
     "ad": "Cengiz",
     "rol": "Aktarma (cross-dock) alanı sorumlusu",
     "tavir": "Deneyimli ve sabırlı; \"bize gelen bilgi eksik\" diyor. Sistemi soran birine ayrıntı veriyor.",
-    "ilk_soz": "Ürün geliyor ama nereye gideceği belli değil. Bilgi gelene kadar bekletmek zorundayız."
+    "ilk_soz": "Bunlar dünden. Nereye gidecekleri belli değil ki yükleyeyim."
   },
   "yaniltici_ipuclari": [
     "Aktarma ekibi yetersiz.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "Ürünler bilgi beklediği için duruyor: hangi mağazaya kaç adet gideceği ürün geldikten iki gün sonra gelen dağıtım listesiyle öğreniliyor ve listesi gelmeyen ürün sabit saatli mağaza aracına yüklenemiyor.",
+      "kok_neden": "Ürünler bilgi beklediği için duruyor. Hangi mağazaya kaç adet gideceği ürün geldikten iki gün sonra gelen dağıtım listesiyle öğreniliyor ve listesi gelmeyen ürün sabit saatli mağaza aracına yüklenemiyor.",
       "kok_neden_kelimeler": [
         "dağıtım listesi",
         "bilgi",
@@ -130,7 +130,7 @@
           ]
         }
       ],
-      "kok_neden": "Ürünler mal kabulde kayboluyor: tedarikçiler aktarma ürünlerini stok ürünleriyle aynı paletlerde etiketsiz gönderiyor, karışık paletler mal kabulde açılmayı bekliyor ve ürün stok ürünü gibi işleniyor.",
+      "kok_neden": "Ürünler mal kabulde kayboluyor. Tedarikçiler aktarma ürünlerini stok ürünleriyle aynı paletlerde etiketsiz gönderiyor, karışık paletler mal kabulde açılmayı bekliyor ve ürün stok ürünü gibi işleniyor.",
       "kok_neden_kelimeler": [
         "karışık",
         "aynı palet",
@@ -186,7 +186,7 @@
           ]
         }
       ],
-      "kok_neden": "Ürünler araç doluluk kuralı yüzünden bekliyor: mağaza aracı %80 dolmadan çıkamıyor, küçük mağazaların ürünleri hazır olduğu hâlde aracın dolmasını günlerce bekliyor ve kampanya ürünleri için bir istisna yok.",
+      "kok_neden": "Ürünler araç doluluk kuralı yüzünden bekliyor. Mağaza aracı %80 dolmadan çıkamıyor, küçük mağazaların ürünleri hazır olduğu hâlde aracın dolmasını günlerce bekliyor ve kampanya ürünleri için bir istisna yok.",
       "kok_neden_kelimeler": [
         "doluluk",
         "%80",

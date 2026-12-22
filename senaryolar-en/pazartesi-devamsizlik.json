@@ -56,7 +56,7 @@
      ]
     }
    ],
-   "kok_neden": "Monday absence comes from fatigue: for three months there has been mandatory overtime on Saturdays, employees work six days in a row, and they skip Monday to rest.",
+   "kok_neden": "Monday absence comes from fatigue. For three months there has been mandatory overtime on Saturdays, employees work six days in a row, and they skip Monday to rest.",
    "kok_neden_kelimeler": [
     "saturday",
     "overtime",
@@ -110,7 +110,7 @@
      ]
     }
    ],
-   "kok_neden": "People avoid Monday because it's the heaviest day: the warehouse is closed at the weekend, orders and returns pile up until Monday, and employees in the heaviest jobs avoid that day.",
+   "kok_neden": "People avoid Monday because it's the heaviest day. The warehouse is closed at the weekend, orders and returns pile up until Monday, and employees in the heaviest jobs avoid that day.",
    "kok_neden_kelimeler": [
     "pile up",
     "heavy",
@@ -164,7 +164,7 @@
      ]
     }
    ],
-   "kok_neden": "Monday absence comes from transport: the first Monday shuttle arrives after the shift starts, people who come by shuttle are late, and since being late means a written warning, they choose not to come at all.",
+   "kok_neden": "Monday absence comes from transport. The first Monday shuttle arrives after the shift starts, people who come by shuttle are late, and since being late means a written warning, they choose not to come at all.",
    "kok_neden_kelimeler": [
     "shuttle",
     "transport",

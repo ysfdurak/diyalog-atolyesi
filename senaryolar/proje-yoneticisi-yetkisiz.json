@@ -1,18 +1,18 @@
 {
   "id": "proje-yoneticisi-yetkisiz",
-  "baslik": "Proje yöneticisi neden kimseye iş yaptıramıyor?",
+  "baslik": "Proje yöneticisi kimseye iş yaptıramıyor",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "Proje yönetimi",
   "sure_dk": 7,
-  "acilis": "Depo süreç projesinin proje yöneticisi Nil, ekipteki kişilerden işleri zamanında alamıyor; görevlerin yarısı gecikmede. Ekiptekiler kendi müdürlerinin işlerini öne alıyor. Nil'le birebir görüşüyorsun.",
-  "rolun": "Projenin sponsorusun. Amacın Nil'i eleştirmek değil, neden iş yaptıramadığını anlamak.",
+  "acilis": "Depo süreç projesinin proje yöneticisi Nil, ekipteki kişilerden işleri zamanında alamıyor; görevlerin yarısı gecikmede. Ekiptekiler kendi müdürlerinin işlerini öne alıyor.",
+  "rolun": "Projenin sponsorusun. Kapıyı kapattınız, Nil gecikenlerin listesini masaya koydu.",
   "karakter": {
     "ad": "Nil",
     "rol": "Proje yöneticisi",
     "tavir": "Yetkin ama yıpranmış; \"kimse beni dinlemek zorunda değil\" diyor. Destek gördüğünü hissedince açık konuşuyor.",
-    "ilk_soz": "Görevleri dağıtıyorum, tarih veriyorum. Ama kimse beni dinlemek zorunda değil aslında."
+    "ilk_soz": "Görev veriyorum, tarih veriyorum. Dinlemek zorunda değiller ki beni."
   },
   "yaniltici_ipuclari": [
     "Ekip disiplinsiz.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "Nil iş yaptıramıyor çünkü proje zamanı müdürlerden alınmadı: ekiptekilerin zamanı bağlı oldukları müdürlerle konuşulmadı, performanslarını yalnızca kendi müdürleri değerlendiriyor ve Nil'in elinde hatırlatma dışında bir araç yok.",
+      "kok_neden": "Nil iş yaptıramıyor çünkü proje zamanı müdürlerden alınmadı. Ekiptekilerin zamanı bağlı oldukları müdürlerle konuşulmadı, performanslarını yalnızca kendi müdürleri değerlendiriyor ve Nil'in elinde hatırlatma dışında bir araç yok.",
       "kok_neden_kelimeler": [
         "müdür",
         "zaman",
@@ -131,7 +131,7 @@
           ]
         }
       ],
-      "kok_neden": "Nil iş yaptıramıyor çünkü sponsor görünmüyor: sponsor açılışa katılmadı, destek istendiğinde 'sen hallet' dedi ve gecikmelere tepki vermediği için ekip proje önceliğinin gerçek olmadığını düşünüyor.",
+      "kok_neden": "Nil iş yaptıramıyor çünkü sponsor görünmüyor. Sponsor açılışa katılmadı, destek istendiğinde 'sen hallet' dedi ve gecikmelere tepki vermediği için ekip proje önceliğinin gerçek olmadığını düşünüyor.",
       "kok_neden_kelimeler": [
         "sponsor",
         "görünmüyor",
@@ -188,7 +188,7 @@
           ]
         }
       ],
-      "kok_neden": "Nil iş yaptıramıyor çünkü görevler belirsiz: görevler sözlü ve yalnızca başlık ve tarihle dağıtılıyor, ne istendiği ve 'bitti'nin ne demek olduğu tanımlı değil ve ekip her görevi kendi yorumuna göre geciktiriyor.",
+      "kok_neden": "Nil iş yaptıramıyor çünkü görevler belirsiz. Görevler sözlü ve yalnızca başlık ve tarihle dağıtılıyor, ne istendiği ve 'bitti'nin ne demek olduğu tanımlı değil ve ekip her görevi kendi yorumuna göre geciktiriyor.",
       "kok_neden_kelimeler": [
         "belirsiz",
         "tanım",

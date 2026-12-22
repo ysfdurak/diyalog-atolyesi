@@ -1,18 +1,18 @@
 {
   "id": "tekrar-eden-cagrilar",
-  "baslik": "Aynı destek çağrıları neden geri geliyor?",
+  "baslik": "Aynı destek çağrıları geri geliyor",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "Operasyon",
   "sure_dk": 7,
-  "acilis": "Depo destek hattına gelen çağrıların yarısı geçen ay da gelen sorunlarla aynı. \"Terminal donuyor\", \"etiket basılmıyor\" gibi çağrılar her hafta yeniden açılıyor. Destek hattının en deneyimli teknisyeniyle konuşuyorsun.",
-  "rolun": "Operasyon süreçlerinden sorumlu yöneticisin. Amacın çağrı sayısını tartışmak değil, aynı sorunların neden geri geldiğini anlamak.",
+  "acilis": "Depo destek hattına gelen çağrıların yarısı geçen ay da gelen sorunlarla aynı. \"Terminal donuyor\", \"etiket basılmıyor\" gibi çağrılar her hafta yeniden açılıyor.",
+  "rolun": "Operasyon süreçlerinden sorumlusun. Destek masasında en eski Nihat; onun yanındasın.",
   "karakter": {
     "ad": "Nihat",
     "rol": "Kıdemli destek teknisyeni",
     "tavir": "Yorgun ve biraz alaycı; \"çözüyoruz ama yine geliyor\" diyor. Ekibini suçlayan soruya kapanır, işin nasıl yürüdüğünü soran birine anlatır.",
-    "ilk_soz": "Çağrıları kapatıyoruz, rakamlara bakın. Ama ertesi hafta aynısı geliyor, orası doğru."
+    "ilk_soz": "Kapatıyoruz işte, rakama bakın. Haftaya yine arar aynı kişi."
   },
   "yaniltici_ipuclari": [
     "Kullanıcılar cihazları özensiz kullanıyor.",
@@ -76,7 +76,7 @@
           ]
         }
       ],
-      "kok_neden": "Aynı sorunlar geri geliyor çünkü çağrılar geçici çözümle kapatılıyor: ekip 30 dakikada kapatma hedefiyle ölçülüyor, kök neden aranmıyor ve tekrar eden çağrı yeni çağrı sayıldığı için tekrar görünmüyor.",
+      "kok_neden": "Aynı sorunlar geri geliyor çünkü çağrılar geçici çözümle kapatılıyor. Ekip 30 dakikada kapatma hedefiyle ölçülüyor, kök neden aranmıyor ve tekrar eden çağrı yeni çağrı sayıldığı için tekrar görünmüyor.",
       "kok_neden_kelimeler": [
         "geçici",
         "hedef",
@@ -134,7 +134,7 @@
           ]
         }
       ],
-      "kok_neden": "Çözüm bilgisi tek kişide: kalıcı çözümü yalnızca Nihat biliyor ve hiçbir yere yazılmıyor; o yokken diğerleri geçici çözüm uyguluyor ve çağrılar 'diğer' kategorisine girdiği için tekrar görünmüyor.",
+      "kok_neden": "Çözüm bilgisi tek kişide. Kalıcı çözümü yalnızca Nihat biliyor ve hiçbir yere yazılmıyor; o yokken diğerleri geçici çözüm uyguluyor ve çağrılar 'diğer' kategorisine girdiği için tekrar görünmüyor.",
       "kok_neden_kelimeler": [
         "tek kişi",
         "yazılmıyor",
@@ -195,7 +195,7 @@
           ]
         }
       ],
-      "kok_neden": "Sorunun kaynağı cihazlar değil ortam: yeni rafların arkasında kablosuz ağ çekmiyor, ucuz etiket rulosu yazıcıda sıkışıyor ve destek ekibinin bu kök nedenleri ilgili bölüme iletecek bir yolu yok.",
+      "kok_neden": "Sorunun kaynağı cihazlar değil ortam. Yeni rafların arkasında kablosuz ağ çekmiyor, ucuz etiket rulosu yazıcıda sıkışıyor ve destek ekibinin bu kök nedenleri ilgili bölüme iletecek bir yolu yok.",
       "kok_neden_kelimeler": [
         "kablosuz",
         "ağ",

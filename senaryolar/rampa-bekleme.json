@@ -1,18 +1,18 @@
 {
   "id": "rampa-bekleme",
-  "baslik": "Sevkiyat araçları rampada neden bekliyor?",
+  "baslik": "Sevkiyat araçları rampada bekliyor",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "Operasyon",
   "sure_dk": 7,
-  "acilis": "Sevkiyat araçları yükleme için rampada ortalama 2,5 saat bekliyor. Nakliye firması bekleme ücreti faturalamaya başladı. Sevkiyat vardiya amiriyle konuşuyorsun.",
-  "rolun": "Depo operasyon yöneticisisin. Amacın yükleme ekibini hızlandırmak değil, araçların neden beklediğini anlamak.",
+  "acilis": "Sevkiyat araçları yükleme için rampada ortalama 2,5 saat bekliyor. Nakliye firması bekleme ücreti faturalamaya başladı.",
+  "rolun": "Depo operasyon yöneticisisin. Nakliyecinin faturası geldi, Volkan'ı aradın.",
   "karakter": {
     "ad": "Volkan",
     "rol": "Sevkiyat vardiya amiri",
     "tavir": "Hızlı konuşuyor, sorunu nakliyeciye bağlıyor. Ayrıntıyı soran birine dürüst davranıyor.",
-    "ilk_soz": "Araçlar erken geliyor, biz de yetişemiyoruz. Nakliyeci de fatura kesmeyi çok seviyor."
+    "ilk_soz": "Erken geliyorlar, sonra bekledim diye fatura kesiyorlar. Oh ne güzel."
   },
   "yaniltici_ipuclari": [
     "Şoförler hep erken geliyor.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "Araçlar sipariş hazır olmadığı için bekliyor: toplama planı değişti ama araç saatleri bir yıl önceki plana göre sabit kaldı, araç geldiğinde sipariş henüz toplanmamış ve eksik kalem gelmeden yükleme başlamıyor.",
+      "kok_neden": "Araçlar sipariş hazır olmadığı için bekliyor. Toplama planı değişti ama araç saatleri bir yıl önceki plana göre sabit kaldı, araç geldiğinde sipariş henüz toplanmamış ve eksik kalem gelmeden yükleme başlamıyor.",
       "kok_neden_kelimeler": [
         "sipariş",
         "toplama",
@@ -131,7 +131,7 @@
           ]
         }
       ],
-      "kok_neden": "Araçlar belge için bekliyor: siparişler hazır ama yükleme irsaliye kesilmeden başlamıyor, irsaliyeyi tek bir memur kesebiliyor ve vardiya değişimi ile öğle arasında o yokken kuyruk oluşuyor.",
+      "kok_neden": "Araçlar belge için bekliyor. Siparişler hazır ama yükleme irsaliye kesilmeden başlamıyor, irsaliyeyi tek bir memur kesebiliyor ve vardiya değişimi ile öğle arasında o yokken kuyruk oluşuyor.",
       "kok_neden_kelimeler": [
         "irsaliye",
         "belge",
@@ -187,7 +187,7 @@
           ]
         }
       ],
-      "kok_neden": "Araçlar ekipman için bekliyor: tır yüklemesi için gereken forkliftlerden biri sabah mal kabule veriliyor, iki bölüm forklift paylaşımını planlamıyor ve araç saatleri ekipman durumuna bakılmadan belirleniyor.",
+      "kok_neden": "Araçlar ekipman için bekliyor. Tır yüklemesi için gereken forkliftlerden biri sabah mal kabule veriliyor, iki bölüm forklift paylaşımını planlamıyor ve araç saatleri ekipman durumuna bakılmadan belirleniyor.",
       "kok_neden_kelimeler": [
         "forklift",
         "ekipman",

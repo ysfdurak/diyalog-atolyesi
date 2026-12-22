@@ -55,7 +55,7 @@
      ]
     }
    ],
-   "kok_neden": "The time lengthened with us, not at the supplier: orders switched from daily to a weekly batch, an average of four days is lost between need and order, and the suppliers' own times actually didn't change.",
+   "kok_neden": "The time lengthened with us, not at the supplier. Orders switched from daily to a weekly batch, an average of four days is lost between need and order, and the suppliers' own times actually didn't change.",
    "kok_neden_kelimeler": [
     "weekly",
     "batch",
@@ -108,7 +108,7 @@
      ]
     }
    ],
-   "kok_neden": "The time lengthened after receiving: goods arrive on time but quality control and system entry take five days; one of the two inspectors left and nobody replaced them.",
+   "kok_neden": "The time lengthened after receiving. Goods arrive on time but quality control and system entry take five days; one of the two inspectors left and nobody replaced them.",
    "kok_neden_kelimeler": [
     "quality control",
     "five days",
@@ -161,7 +161,7 @@
      ]
     }
    ],
-   "kok_neden": "The time lengthened in transit: to cut freight costs, distant suppliers' goods started being gathered at a cross-dock hub and brought in once a week, and transit time went from two days to seven.",
+   "kok_neden": "The time lengthened in transit. To cut freight costs, distant suppliers' goods started being gathered at a cross-dock hub and brought in once a week, and transit time went from two days to seven.",
    "kok_neden_kelimeler": [
     "transit",
     "consolidat",

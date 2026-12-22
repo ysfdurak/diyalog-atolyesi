@@ -56,7 +56,7 @@
      ]
     }
    ],
-   "kok_neden": "Pallets are lost because returns have no owner: there's no pallet return agreement with stores, pallet counts aren't signed for on delivery, and small stores put the pallets that pile up out on the street.",
+   "kok_neden": "Pallets are lost because returns have no owner. There's no pallet return agreement with stores, pallet counts aren't signed for on delivery, and small stores put the pallets that pile up out on the street.",
    "kok_neden_kelimeler": [
     "return",
     "agreement",
@@ -110,7 +110,7 @@
      ]
     }
    ],
-   "kok_neden": "Pallets are lost because they aren't tracked: neither outgoing nor returning pallets are counted, the loss only shows up in bulk at the year-end count, and nobody knows which customer it's at.",
+   "kok_neden": "Pallets are lost because they aren't tracked. Neither outgoing nor returning pallets are counted, the loss only shows up in bulk at the year-end count, and nobody knows which customer it's at.",
    "kok_neden_kelimeler": [
     "record",
     "track",
@@ -163,7 +163,7 @@
      ]
     }
    ],
-   "kok_neden": "Most of the loss isn't loss but breakage: pallets broken by forklifts inside the warehouse are given to a scrap dealer, and since no damage is reported to the pooling company, they count as lost and the full fee is paid.",
+   "kok_neden": "Most of the loss isn't loss but breakage. Pallets broken by forklifts inside the warehouse are given to a scrap dealer, and since no damage is reported to the pooling company, they count as lost and the full fee is paid.",
    "kok_neden_kelimeler": [
     "broken",
     "scrap",

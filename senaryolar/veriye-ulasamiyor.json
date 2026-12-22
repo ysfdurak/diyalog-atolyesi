@@ -6,13 +6,13 @@
   "zorluk": 1,
   "alan": "Veri ve raporlama",
   "sure_dk": 6,
-  "acilis": "Vardiya amirleri ekiplerinin günlük performansını görmek için her gün veri ekibinden rapor istiyor; veri ekibi günde 30'a yakın küçük talebe bakıyor. Amirlerin kendi başına bakabileceği bir rapor sistemi zaten var. Vardiya amirlerinden biriyle konuşuyorsun.",
-  "rolun": "Raporlama sorumlususun. Amacın amirleri sistemi kullanmaya zorlamak değil, veriye neden kendileri ulaşamadıklarını anlamak.",
+  "acilis": "Vardiya amirleri ekiplerinin günlük performansını görmek için her gün veri ekibinden rapor istiyor; veri ekibi günde 30'a yakın küçük talebe bakıyor. Amirlerin kendi başına bakabileceği bir rapor sistemi zaten var.",
+  "rolun": "Raporlama sorumlususun. Bugünkü otuz talepten biri Yasin'indi, yanına indin.",
   "karakter": {
     "ad": "Yasin",
     "rol": "Vardiya amiri",
     "tavir": "Çekingen; \"bilgisayarla aram iyi değil\" diye kendini küçümsüyor. Yargılanmadığını hissedince anlatıyor.",
-    "ilk_soz": "Veri ekibini çok meşgul ettiğimizi biliyorum. Ben bu sistemlerden pek anlamam."
+    "ilk_soz": "Sizi de çok uğraştırıyoruz, biliyorum. Anlamam ben bu sistemlerden."
   },
   "yaniltici_ipuclari": [
     "Bilgisayarla aram iyi değil.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "Amirler veriye cihaz ve erişim yüzünden ulaşamıyor: rapor sistemi telefonda açılmıyor, depoda amire ayrılmış bilgisayar yok ve süresi dolan şifre BT talebi gerektirdiği için en kolay yol veri ekibine yazmak.",
+      "kok_neden": "Amirler veriye cihaz ve erişim yüzünden ulaşamıyor. Rapor sistemi telefonda açılmıyor, depoda amire ayrılmış bilgisayar yok ve süresi dolan şifre BT talebi gerektirdiği için en kolay yol veri ekibine yazmak.",
       "kok_neden_kelimeler": [
         "telefon",
         "bilgisayar",
@@ -131,7 +131,7 @@
           ]
         }
       ],
-      "kok_neden": "Sistem amirin sorusuna göre kurulmamış: amir kişi bazında dünkü performansı görmek istiyor ama sistem depo ve bölüm bazında, filtrelerle dolu ve amirlere göre hazırlanmış bir görünüm ya da eğitim yok.",
+      "kok_neden": "Sistem amirin sorusuna göre kurulmamış. Amir kişi bazında dünkü performansı görmek istiyor ama sistem depo ve bölüm bazında, filtrelerle dolu ve amirlere göre hazırlanmış bir görünüm ya da eğitim yok.",
       "kok_neden_kelimeler": [
         "kişi bazında",
         "görünüm",
@@ -188,7 +188,7 @@
           ]
         }
       ],
-      "kok_neden": "Amirler sistemi değil veri ekibinin onayını istiyor: müdür yalnızca veri ekibinin raporunu resmî sayıyor, sistemden kendi aldığı rakam bir kez farklı çıkınca amir açıklama yapmak zorunda kaldı ve o günden beri kendi baktığına güvenmiyor.",
+      "kok_neden": "Amirler sistemi değil veri ekibinin onayını istiyor. Müdür yalnızca veri ekibinin raporunu resmî sayıyor, sistemden kendi aldığı rakam bir kez farklı çıkınca amir açıklama yapmak zorunda kaldı ve o günden beri kendi baktığına güvenmiyor.",
       "kok_neden_kelimeler": [
         "resmî",
         "güven",

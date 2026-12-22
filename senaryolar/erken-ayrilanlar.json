@@ -6,13 +6,13 @@
   "zorluk": 2,
   "alan": "Ekip yönetimi",
   "sure_dk": 7,
-  "acilis": "Son üç ayda işe başlayan 12 depo çalışanından 7'si ilk ayını doldurmadan ayrıldı. Ücret bölgedeki diğer depolarla aynı. Yeni başlayanları karşılayan vardiya amiriyle konuşuyorsun.",
-  "rolun": "Depo operasyon yöneticisisin. Amacın \"yeni nesil çalışmak istemiyor\" açıklamasının ötesine geçmek.",
+  "acilis": "Son üç ayda işe başlayan 12 depo çalışanından 7'si ilk ayını doldurmadan ayrıldı. Ücret bölgedeki diğer depolarla aynı.",
+  "rolun": "Depo operasyon yöneticisisin. Yeni gelenleri ilk gün Hakan karşılıyor.",
   "karakter": {
     "ad": "Hakan",
     "rol": "Vardiya amiri",
     "tavir": "Tecrübeli, işini seven ama yorgun. Yeni gelenlerden umudu kesmiş gibi konuşuyor. Kendi yükünü soran birine içini döküyor.",
-    "ilk_soz": "Ayrılanları soracaksınız herhalde. Ne diyeyim, şimdikiler iki gün çalışıp bırakıyor."
+    "ilk_soz": "Gidenleri soracaksın herhalde. İki gün çalışıp bırakıyor şimdikiler."
   },
   "yaniltici_ipuclari": [
     "Şimdiki gençler ağır işe gelemiyor.",
@@ -89,7 +89,7 @@
           ]
         }
       ],
-      "kok_neden": "Bir karşılama ve eğitim süreci yok: yeni gelen ilk gün en zor hatta tek başına bırakılıyor, işi tesadüfen öğreniyor ve vardiyasını son anda öğreniyor. Ayrılıkların nedeni isteksizlik değil, ilk haftanın tasarlanmamış olması.",
+      "kok_neden": "Bir karşılama ve eğitim süreci yok. Yeni gelen ilk gün en zor hatta tek başına bırakılıyor, işi tesadüfen öğreniyor ve vardiyasını son anda öğreniyor. Ayrılıkların nedeni isteksizlik değil, ilk haftanın tasarlanmamış olması.",
       "kok_neden_kelimeler": [
         "eğitim",
         "ilk gün",
@@ -155,7 +155,7 @@
           ]
         }
       ],
-      "kok_neden": "Ayrılığın nedeni isteksizlik değil yanlış beklenti: ajans ilanı hafif paketleme işi vaat ediyor, gelenler ilk gün soğuk hava deposunda ağır işle karşılaşıyor ve işi önceden tanıtan bir görüşme yok.",
+      "kok_neden": "Ayrılığın nedeni isteksizlik değil yanlış beklenti. Ajans ilanı hafif paketleme işi vaat ediyor, gelenler ilk gün soğuk hava deposunda ağır işle karşılaşıyor ve işi önceden tanıtan bir görüşme yok.",
       "kok_neden_kelimeler": [
         "beklenti",
         "ilan",
@@ -217,7 +217,7 @@
           ]
         }
       ],
-      "kok_neden": "Ayrılığın nedeni iş değil ilk ayın parası: ilk maaş 45 gün sonra geliyor, avans yok, deneme süresinde fazla mesai ödenmiyor ve bunu işe başlarken kimse anlatmıyor.",
+      "kok_neden": "Ayrılığın nedeni iş değil ilk ayın parası. İlk maaş 45 gün sonra geliyor, avans yok, deneme süresinde fazla mesai ödenmiyor ve bunu işe başlarken kimse anlatmıyor.",
       "kok_neden_kelimeler": [
         "maaş",
         "avans",

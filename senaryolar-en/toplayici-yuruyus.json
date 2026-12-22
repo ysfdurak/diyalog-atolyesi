@@ -55,7 +55,7 @@
      ]
     }
    ],
-   "kok_neden": "The walking comes from an outdated layout: locations were set by sales velocity a year ago and never updated, half the fast sellers changed, and the new fast movers ended up in the farthest aisles.",
+   "kok_neden": "The walking comes from an outdated layout. Locations were set by sales velocity a year ago and never updated, half the fast sellers changed, and the new fast movers ended up in the farthest aisles.",
    "kok_neden_kelimeler": [
     "layout",
     "updat",
@@ -108,7 +108,7 @@
      ]
     }
    ],
-   "kok_neden": "The walking comes from the order profile: most orders now have one or two lines, each order is picked separately, and since the layout was built for multi-line store orders, the picker walks the whole warehouse for a single line.",
+   "kok_neden": "The walking comes from the order profile. Most orders now have one or two lines, each order is picked separately, and since the layout was built for multi-line store orders, the picker walks the whole warehouse for a single line.",
    "kok_neden_kelimeler": [
     "single line",
     "picked separately",
@@ -160,7 +160,7 @@
      ]
     }
    ],
-   "kok_neden": "The walking comes from the route: the layout is right, but the terminal shows lines in order sequence instead of location sequence, so pickers return to the same aisle again and again.",
+   "kok_neden": "The walking comes from the route. The layout is right, but the terminal shows lines in order sequence instead of location sequence, so pickers return to the same aisle again and again.",
    "kok_neden_kelimeler": [
     "route",
     "location sequence",

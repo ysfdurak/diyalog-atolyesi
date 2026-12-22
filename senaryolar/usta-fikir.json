@@ -6,8 +6,8 @@
   "zorluk": 2,
   "alan": "Ekip yönetimi",
   "sure_dk": 6,
-  "acilis": "Öneri sistemine depodan neredeyse hiç öneri gelmiyor. 22 yıllık forklift ustası Hasan'ın işi herkesten iyi bildiği söyleniyor, ama toplantılarda hiç konuşmuyor. Hasan'la çay molasında oturuyorsun.",
-  "rolun": "Ekibin yöneticisisin. Amacın Hasan'dan öneri koparmak değil, fikirlerini neden paylaşmadığını anlamak.",
+  "acilis": "Öneri sistemine depodan neredeyse hiç öneri gelmiyor. 22 yıllık forklift ustası Hasan'ın işi herkesten iyi bildiği söyleniyor, ama toplantılarda hiç konuşmuyor.",
+  "rolun": "Ekibin yöneticisisin. Çay molası, Hasan Usta'nın yanına oturdun.",
   "karakter": {
     "ad": "Hasan",
     "rol": "Kıdemli forklift ustası",
@@ -129,7 +129,7 @@
           ]
         }
       ],
-      "kok_neden": "Hasan fikir vermiyor çünkü öneri sistemi ona göre değil: öneriler yalnızca bilgisayardaki formdan girilebiliyor, depoda bilgisayara erişimi yok ve yazmaktan çekiniyor; sözlü anlatabileceği bir yol yok.",
+      "kok_neden": "Hasan fikir vermiyor çünkü öneri sistemi ona göre değil. Öneriler yalnızca bilgisayardaki formdan girilebiliyor, depoda bilgisayara erişimi yok ve yazmaktan çekiniyor; sözlü anlatabileceği bir yol yok.",
       "kok_neden_kelimeler": [
         "form",
         "bilgisayar",
@@ -186,7 +186,7 @@
           ]
         }
       ],
-      "kok_neden": "Hasan fikir vermiyor çünkü fikri bir kez başkasının adıyla girilip ödül aldı: öneri sisteminde ödül öneriyi girene gidiyor ve fikrin kimden çıktığı görünmüyor.",
+      "kok_neden": "Hasan fikir vermiyor çünkü fikri bir kez başkasının adıyla girilip ödül aldı. Öneri sisteminde ödül öneriyi girene gidiyor ve fikrin kimden çıktığı görünmüyor.",
       "kok_neden_kelimeler": [
         "adıyla",
         "ödül",

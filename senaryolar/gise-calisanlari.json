@@ -1,19 +1,19 @@
 {
   "id": "gise-calisanlari",
-  "baslik": "Gişe çalışanları neden ilk yılda ayrılıyor?",
+  "baslik": "Gişe çalışanları ilk yılda ayrılıyor",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "İK ve işe alım",
   "sektor": "Bankacılık",
   "sure_dk": 7,
-  "acilis": "Şubelerde işe başlayan gişe ve müşteri hizmetleri çalışanlarının yarısı ilk yılda ayrılıyor; her ayrılan için eğitim maliyeti tekrar ediyor. Bölge İK sorumlusuyla konuşuyorsun.",
-  "rolun": "Bölge müdürüsün. Amacın daha çok işe alım yapmak değil, yeni çalışanların neden ayrıldığını anlamak.",
+  "acilis": "Şubelerde işe başlayan gişe ve müşteri hizmetleri çalışanlarının yarısı ilk yılda ayrılıyor; her ayrılan için eğitim maliyeti tekrar ediyor.",
+  "rolun": "Bölge müdürüsün. Cüneyt ayrılma rakamlarını getirdi.",
   "karakter": {
     "ad": "Cüneyt",
     "rol": "Bölge İK sorumlusu",
     "tavir": "Rakamlara hâkim ve pragmatik; \"genç kuşak sabırsız\" diyor. Ayrılanların hikâyesini soran birine dürüst.",
-    "ilk_soz": "Genç kuşak sabırsız, ilk zorlukta başka işe geçiyor."
+    "ilk_soz": "Genç kuşak sabırsız. İlk zorlukta gidiyorlar."
   },
   "yaniltici_ipuclari": [
     "Gençler iş değiştirmeyi seviyor.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "Yeni çalışanlar beklenti farkından ayrılıyor: ilan müşteri hizmetleri diyor ama işin yarısı satış, ikinci aydan itibaren satış hedefi geliyor ve çalışanlar satış yapacaklarını bilseler başvurmayacaklarını söylüyor.",
+      "kok_neden": "Yeni çalışanlar beklenti farkından ayrılıyor. İlan müşteri hizmetleri diyor ama işin yarısı satış, ikinci aydan itibaren satış hedefi geliyor ve çalışanlar satış yapacaklarını bilseler başvurmayacaklarını söylüyor.",
       "kok_neden_kelimeler": [
         "satış",
         "ilan",
@@ -131,7 +131,7 @@
           ]
         }
       ],
-      "kok_neden": "Yeni çalışanlar yalnız bırakıldığı için ayrılıyor: iki haftalık eğitimden sonra mentorsuz gişeye veriliyor, kimseye soramıyor ve ilk aylardaki kasa farkları maaştan kesilince korkup gidiyor.",
+      "kok_neden": "Yeni çalışanlar yalnız bırakıldığı için ayrılıyor. İki haftalık eğitimden sonra mentorsuz gişeye veriliyor, kimseye soramıyor ve ilk aylardaki kasa farkları maaştan kesilince korkup gidiyor.",
       "kok_neden_kelimeler": [
         "mentor",
         "yalnız",
@@ -186,7 +186,7 @@
           ]
         }
       ],
-      "kok_neden": "Yeni çalışanlar gelecek görmediği için ayrılıyor: gişeden bir üst role geçiş en az üç yıl ve sınav istiyor, son iki yılda kimse geçemedi ve çalışanlar başka bankalarda daha üst rollerle işe başlıyor.",
+      "kok_neden": "Yeni çalışanlar gelecek görmediği için ayrılıyor. Gişeden bir üst role geçiş en az üç yıl ve sınav istiyor, son iki yılda kimse geçemedi ve çalışanlar başka bankalarda daha üst rollerle işe başlıyor.",
       "kok_neden_kelimeler": [
         "terfi",
         "üç yıl",

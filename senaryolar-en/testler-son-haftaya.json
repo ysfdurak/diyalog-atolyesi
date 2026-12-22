@@ -55,7 +55,7 @@
      ]
     }
    ],
-   "kok_neden": "Testing ends up at the end because the plan uses it as a buffer: testing comes last, when development slips the fixed go-live date cuts testing time, and users first see the product when development is finished.",
+   "kok_neden": "Testing ends up at the end because the plan uses it as a buffer. Testing comes last, when development slips the fixed go-live date cuts testing time, and users first see the product when development is finished.",
    "kok_neden_kelimeler": [
     "buffer",
     "last",
@@ -107,7 +107,7 @@
      ]
     }
    ],
-   "kok_neden": "Testing ends up at the end because test users aren't planned: they're requested a few days before the test week, operations can't release anyone, and users who haven't seen the product during development raise fundamental objections in testing.",
+   "kok_neden": "Testing ends up at the end because test users aren't planned. They're requested a few days before the test week, operations can't release anyone, and users who haven't seen the product during development raise fundamental objections in testing.",
    "kok_neden_kelimeler": [
     "test user",
     "plann",
@@ -160,7 +160,7 @@
      ]
     }
    ],
-   "kok_neden": "Testing ends up at the end because test data isn't prepared: the schedule has no step for test scenarios and data preparation, realistic data is entered by hand in the test week, and users first meet real data in the final week.",
+   "kok_neden": "Testing ends up at the end because test data isn't prepared. The schedule has no step for test scenarios and data preparation, realistic data is entered by hand in the test week, and users first meet real data in the final week.",
    "kok_neden_kelimeler": [
     "test data",
     "scenario",

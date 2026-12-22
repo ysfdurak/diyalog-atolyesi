@@ -6,13 +6,13 @@
   "zorluk": 2,
   "alan": "Ekip yönetimi",
   "sure_dk": 7,
-  "acilis": "Bir mağazaya yanlış ürün gittiği, iki hafta sonra müşteri şikâyetiyle ortaya çıktı. Hatayı yapan toplayıcı fark etmiş ama kimseye söylememiş. Benzer olaylar son aylarda arttı. Ekibin vardiya amiriyle konuşuyorsun.",
-  "rolun": "Depo müdürüsün. Amacın hatayı yapanı cezalandırmak değil, hataların neden saklandığını anlamak.",
+  "acilis": "Bir mağazaya yanlış ürün gittiği, iki hafta sonra müşteri şikâyetiyle ortaya çıktı. Hatayı yapan toplayıcı fark etmiş ama kimseye söylememiş. Benzer olaylar son aylarda arttı.",
+  "rolun": "Depo müdürüsün. Hakkı o toplayıcının amiri.",
   "karakter": {
     "ad": "Hakkı",
     "rol": "Vardiya amiri",
     "tavir": "Sert ama adil olduğunu düşünüyor; \"hata yapan sorumluluğunu alır\" diyor. Soruların suçlamadığını görünce açılıyor.",
-    "ilk_soz": "Hata yapan sorumluluğunu alır. Saklamak ayrı bir kusur."
+    "ilk_soz": "Yapan üstlenecek. Saklamak ayrıca ayıp."
   },
   "yaniltici_ipuclari": [
     "Bu kuşak sorumluluk almıyor.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "Hatalar saklanıyor çünkü bildirmek cezalandırılıyor: her bildirime tutanak tutuluyor ve prim kesiliyor, hatasını söyleyen kişi toplantıda örnek gösterildi ve ekip hata sayısıyla değerlendirildiği için bildirmek ekibe de zarar.",
+      "kok_neden": "Hatalar saklanıyor çünkü bildirmek cezalandırılıyor. Her bildirime tutanak tutuluyor ve prim kesiliyor, hatasını söyleyen kişi toplantıda örnek gösterildi ve ekip hata sayısıyla değerlendirildiği için bildirmek ekibe de zarar.",
       "kok_neden_kelimeler": [
         "ceza",
         "tutanak",
@@ -131,7 +131,7 @@
           ]
         }
       ],
-      "kok_neden": "Hatalar söylenmiyor çünkü söylemenin yolu yok: bildirim yalnızca amire yüz yüze yapılabiliyor, amir sahada değil ve form ya da kayıt olmadığı için söylenen hatalar da unutuluyor; zaman geçince araç çıkmış oluyor.",
+      "kok_neden": "Hatalar söylenmiyor çünkü söylemenin yolu yok. Bildirim yalnızca amire yüz yüze yapılabiliyor, amir sahada değil ve form ya da kayıt olmadığı için söylenen hatalar da unutuluyor; zaman geçince araç çıkmış oluyor.",
       "kok_neden_kelimeler": [
         "yol",
         "yüz yüze",
@@ -188,7 +188,7 @@
           ]
         }
       ],
-      "kok_neden": "Hatalar saklanıyor çünkü söylemek bir şeyi değiştirmiyor: bildirilen hatalardan sonra düzeltme yapılmıyor, amirin sevkiyatı durdurma yetkisi yok ve zamanında söylenen hata bile 'araç gidecek' diye gönderildi.",
+      "kok_neden": "Hatalar saklanıyor çünkü söylemek bir şeyi değiştirmiyor. Bildirilen hatalardan sonra düzeltme yapılmıyor, amirin sevkiyatı durdurma yetkisi yok ve zamanında söylenen hata bile 'araç gidecek' diye gönderildi.",
       "kok_neden_kelimeler": [
         "değiştirmiyor",
         "düzeltme",

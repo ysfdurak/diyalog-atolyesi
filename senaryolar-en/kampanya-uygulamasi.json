@@ -56,7 +56,7 @@
      ]
     }
    ],
-   "kok_neden": "The campaign is implemented wrongly because the instruction comes too late and scattered: a 40-page PDF and a separate price file arrive the evening before, the team can only spend an hour on the morning of the campaign, and they can't adapt the instruction to their own layout.",
+   "kok_neden": "The campaign is implemented wrongly because the instruction comes too late and scattered. A 40-page PDF and a separate price file arrive the evening before, the team can only spend an hour on the morning of the campaign, and they can't adapt the instruction to their own layout.",
    "kok_neden_kelimeler": [
     "instruction",
     "late",
@@ -108,7 +108,7 @@
      ]
     }
    ],
-   "kok_neden": "The campaign is implemented wrongly because the products arrive late: the instruction is on time, but campaign products are sent with the normal delivery, half the stores get them on the afternoon of the first day, and setup is rushed during trading hours.",
+   "kok_neden": "The campaign is implemented wrongly because the products arrive late. The instruction is on time, but campaign products are sent with the normal delivery, half the stores get them on the afternoon of the first day, and setup is rushed during trading hours.",
    "kok_neden_kelimeler": [
     "product",
     "delivery",
@@ -161,7 +161,7 @@
      ]
     }
    ],
-   "kok_neden": "The campaign is implemented wrongly because the plan is one-size: the instruction is built for a large store layout, small stores don't have that space, and teams split the products and leave some in the stockroom; there's no option by store size.",
+   "kok_neden": "The campaign is implemented wrongly because the plan is one-size. The instruction is built for a large store layout, small stores don't have that space, and teams split the products and leave some in the stockroom; there's no option by store size.",
    "kok_neden_kelimeler": [
     "one-size",
     "large store",

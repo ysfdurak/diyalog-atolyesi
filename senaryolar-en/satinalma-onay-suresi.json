@@ -57,7 +57,7 @@
      ]
     }
    ],
-   "kok_neden": "Requests wait because there's no distinction by amount: most requests are small, but all go through four approvals, and budget control holds small requests in the same queue as big ones.",
+   "kok_neden": "Requests wait because there's no distinction by amount. Most requests are small, but all go through four approvals, and budget control holds small requests in the same queue as big ones.",
    "kok_neden_kelimeler": [
     "amount",
     "four approvals",
@@ -110,7 +110,7 @@
      ]
     }
    ],
-   "kok_neden": "Requests wait because approvers don't see them: the system sends no notifications, the warehouse manager logs in once a week, and at each link the request waits for someone to go and look.",
+   "kok_neden": "Requests wait because approvers don't see them. The system sends no notifications, the warehouse manager logs in once a week, and at each link the request waits for someone to go and look.",
    "kok_neden_kelimeler": [
     "notification",
     "don't see",
@@ -164,7 +164,7 @@
      ]
     }
    ],
-   "kok_neden": "Requests wait because they arrive incomplete and it's noticed late: the form doesn't define mandatory information, requests are opened without quotes or descriptions, and when the gap is seen at the end of the chain the request is reopened from scratch.",
+   "kok_neden": "Requests wait because they arrive incomplete and it's noticed late. The form doesn't define mandatory information, requests are opened without quotes or descriptions, and when the gap is seen at the end of the chain the request is reopened from scratch.",
    "kok_neden_kelimeler": [
     "incomplete",
     "mandatory",

@@ -56,7 +56,7 @@
      ]
     }
    ],
-   "kok_neden": "The times don't hold because they were measured under special conditions: the study was done in a quiet period with the most experienced pickers, who knew they were being watched; new employees, peaks, learning and fatigue allowance weren't accounted for, and the times were never updated.",
+   "kok_neden": "The times don't hold because they were measured under special conditions. The study was done in a quiet period with the most experienced pickers, who knew they were being watched; new employees, peaks, learning and fatigue allowance weren't accounted for, and the times were never updated.",
    "kok_neden_kelimeler": [
     "condition",
     "experienced",
@@ -109,7 +109,7 @@
      ]
     }
    ],
-   "kok_neden": "The times don't hold because the work changed: the study gave a single average time, but in the single-item e-commerce orders that increased later, time per item is three times higher, and separate times by order type were never set.",
+   "kok_neden": "The times don't hold because the work changed. The study gave a single average time, but in the single-item e-commerce orders that increased later, time per item is three times higher, and separate times by order type were never set.",
    "kok_neden_kelimeler": [
     "order type",
     "e-commerce",
@@ -163,7 +163,7 @@
      ]
     }
    ],
-   "kok_neden": "The times don't hold because they leave out invisible work: the study only measured direct picking movement, time spent searching for products and waiting for equipment and replenishment was never measured, and updates use the same method.",
+   "kok_neden": "The times don't hold because they leave out invisible work. The study only measured direct picking movement, time spent searching for products and waiting for equipment and replenishment was never measured, and updates use the same method.",
    "kok_neden_kelimeler": [
     "waiting",
     "search",

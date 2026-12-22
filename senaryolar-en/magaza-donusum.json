@@ -57,7 +57,7 @@
      ]
     }
    ],
-   "kok_neden": "Sales are falling because there's nobody to help: half the sales advisers were moved to the tills and stockroom, and in departments that need advice, such as furniture and white goods, customers can't find anyone to ask and leave.",
+   "kok_neden": "Sales are falling because there's nobody to help. Half the sales advisers were moved to the tills and stockroom, and in departments that need advice, such as furniture and white goods, customers can't find anyone to ask and leave.",
    "kok_neden_kelimeler": [
     "adviser",
     "help",
@@ -110,7 +110,7 @@
      ]
     }
    ],
-   "kok_neden": "Sales are falling because the product is out of stock: the number of models in the store went up but stock per model went down, customers can't buy the product they liked on display, and the adviser's online suggestion rarely turns into a sale.",
+   "kok_neden": "Sales are falling because the product is out of stock. The number of models in the store went up but stock per model went down, customers can't buy the product they liked on display, and the adviser's online suggestion rarely turns into a sale.",
    "kok_neden_kelimeler": [
     "stock",
     "display",
@@ -164,7 +164,7 @@
      ]
     }
    ],
-   "kok_neden": "Sales are falling because the price isn't visible: shelf labels moved to digital screens, some screens don't work or show the wrong product, and customers who can't see the price feel awkward asking and put the product down.",
+   "kok_neden": "Sales are falling because the price isn't visible. Shelf labels moved to digital screens, some screens don't work or show the wrong product, and customers who can't see the price feel awkward asking and put the product down.",
    "kok_neden_kelimeler": [
     "price",
     "label",

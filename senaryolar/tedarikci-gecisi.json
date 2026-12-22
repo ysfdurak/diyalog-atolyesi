@@ -1,18 +1,18 @@
 {
   "id": "tedarikci-gecisi",
-  "baslik": "Yeni tedarikçiye geçiş neden sorun çıkardı?",
+  "baslik": "Yeni tedarikçiye geçiş sorun çıkardı",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 3,
   "alan": "Tedarik ve satın alma",
   "sure_dk": 8,
-  "acilis": "Maliyeti %12 düşürmek için palet ve streç film tedarikçisi değiştirildi. Geçişten sonraki iki ayda yükleme sırasında devrilen palet sayısı arttı ve iki müşteri şikâyet etti. Geçişi yöneten satın alma uzmanıyla konuşuyorsun.",
-  "rolun": "Satın alma müdürüsün. Amacın kararı geri almak değil, geçişin neden sorun çıkardığını anlamak.",
+  "acilis": "Maliyeti %12 düşürmek için palet ve streç film tedarikçisi değiştirildi. Geçişten sonraki iki ayda yükleme sırasında devrilen palet sayısı arttı ve iki müşteri şikâyet etti.",
+  "rolun": "Satın alma müdürüsün. Geçişi Ebru yürüttü.",
   "karakter": {
     "ad": "Ebru",
     "rol": "Satın alma uzmanı",
     "tavir": "Kararını savunuyor; \"teknik şartnameye uygun\" diyor. Geçişin nasıl yapıldığını soran birine dürüst davranıyor.",
-    "ilk_soz": "Yeni tedarikçinin ürünleri şartnameye birebir uygun. Tasarrufu da sağladık."
+    "ilk_soz": "Şartnameye birebir uyuyor yeni mal. Tasarrufu da yaptık."
   },
   "yaniltici_ipuclari": [
     "Depo ekibi yeni ürüne alışamadı.",
@@ -73,7 +73,7 @@
           ]
         }
       ],
-      "kok_neden": "Şartname yanlış şeyi ölçüyordu: seçim fiyata ve kalınlığa göre yapıldı, streçin tutma gücü şartnamede yoktu ve ürün sahada denenmediği için ağır, uzun yol paletlerinde yetersiz kaldığı görülmedi.",
+      "kok_neden": "Şartname yanlış şeyi ölçüyordu. Seçim fiyata ve kalınlığa göre yapıldı, streçin tutma gücü şartnamede yoktu ve ürün sahada denenmediği için ağır, uzun yol paletlerinde yetersiz kaldığı görülmedi.",
       "kok_neden_kelimeler": [
         "şartname",
         "tutma gücü",
@@ -129,7 +129,7 @@
           ]
         }
       ],
-      "kok_neden": "Sorun üründe değil makinede: depo ekibi geçişe dahil edilmedi, streç sarma makinesi yeni filme göre ayarlanmadı ve numuneler yalnızca laboratuvarda denendiği için makineyle sarılan paletlerdeki sorun önceden görülmedi.",
+      "kok_neden": "Sorun üründe değil makinede. Depo ekibi geçişe dahil edilmedi, streç sarma makinesi yeni filme göre ayarlanmadı ve numuneler yalnızca laboratuvarda denendiği için makineyle sarılan paletlerdeki sorun önceden görülmedi.",
       "kok_neden_kelimeler": [
         "makine",
         "ayar",
@@ -186,7 +186,7 @@
           ]
         }
       ],
-      "kok_neden": "Sorun paletlerde: yeni tedarikçi şartnameye uygun ama daha ince tahta kullanıyor, taşıma kapasitesi şartnamede tanımlı değil ve depo ekibinin çatlak palet bildirimi satın almaya ulaşmadı.",
+      "kok_neden": "Sorun paletlerde. Yeni tedarikçi şartnameye uygun ama daha ince tahta kullanıyor, taşıma kapasitesi şartnamede tanımlı değil ve depo ekibinin çatlak palet bildirimi satın almaya ulaşmadı.",
       "kok_neden_kelimeler": [
         "palet",
         "ince",

@@ -60,7 +60,7 @@
      ]
     }
    ],
-   "kok_neden": "The process is seen as unfair because it depends on the supervisor: most warnings come from two supervisors, the same violation gets a written warning on one shift and nothing on another, and the employee is not heard before the warning.",
+   "kok_neden": "The process is seen as unfair because it depends on the supervisor. Most warnings come from two supervisors, the same violation gets a written warning on one shift and nothing on another, and the employee is not heard before the warning.",
    "kok_neden_kelimeler": [
     "supervisor",
     "inconsistent",
@@ -116,7 +116,7 @@
      ]
     }
    ],
-   "kok_neden": "The process is seen as unfair because the right to defend exists only on paper: employees aren't heard in person, those with weak literacy leave the defence form blank, and a blank defence counts as acceptance and gets a heavier sanction.",
+   "kok_neden": "The process is seen as unfair because the right to defend exists only on paper. Employees aren't heard in person, those with weak literacy leave the defence form blank, and a blank defence counts as acceptance and gets a heavier sanction.",
    "kok_neden_kelimeler": [
     "defence",
     "heard",
@@ -173,7 +173,7 @@
      ]
     }
    ],
-   "kok_neden": "The process is seen as unfair because rules are enforced before people know them: the break, phone and personal belongings rules changed but were only emailed to supervisors, and employees learned the rule had changed when they got a warning.",
+   "kok_neden": "The process is seen as unfair because rules are enforced before people know them. The break, phone and personal belongings rules changed but were only emailed to supervisors, and employees learned the rule had changed when they got a warning.",
    "kok_neden_kelimeler": [
     "rule",
     "announc",

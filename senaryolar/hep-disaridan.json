@@ -6,13 +6,13 @@
   "zorluk": 2,
   "alan": "İK ve işe alım",
   "sure_dk": 7,
-  "acilis": "Son iki yılda açılan yedi vardiya amiri pozisyonunun altısına dışarıdan biri alındı. İçeriden başvuran deneyimli çalışanlar kırgın; ikisi ayrıldı. İşe alım kararlarına katılan bölge İK müdürüyle konuşuyorsun.",
-  "rolun": "Depo müdürüsün. Amacın içeriden terfiyi dayatmak değil, neden içeriden kimsenin seçilmediğini anlamak.",
+  "acilis": "Son iki yılda açılan yedi vardiya amiri pozisyonunun altısına dışarıdan biri alındı. İçeriden başvuran deneyimli çalışanlar kırgın; ikisi ayrıldı.",
+  "rolun": "Depo müdürüsün. Seçim kararlarında Nevin Hanım da imza atıyor.",
   "karakter": {
     "ad": "Nevin",
     "rol": "Bölge İK müdürü",
     "tavir": "Deneyimli ve net; \"en iyi adayı seçiyoruz\" diyor. Seçim ölçütlerini soran birine açık konuşuyor.",
-    "ilk_soz": "Biz kimin içeriden kimin dışarıdan olduğuna bakmıyoruz, en iyi adayı seçiyoruz."
+    "ilk_soz": "İçeriden mi dışarıdan mı, ona bakmıyoruz. En iyi aday kimse o."
   },
   "yaniltici_ipuclari": [
     "İçeride yeterince iyi aday yok.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "İçeridekiler kâğıt üzerinde eleniyor: ölçütler diploma ve başka şirkette yöneticilik deneyimi istiyor, içeriden başvuranlar ön elemede düşüyor ve içerideki vekâlet deneyimi hiçbir yerde kayıtlı değil.",
+      "kok_neden": "İçeridekiler kâğıt üzerinde eleniyor. Ölçütler diploma ve başka şirkette yöneticilik deneyimi istiyor, içeriden başvuranlar ön elemede düşüyor ve içerideki vekâlet deneyimi hiçbir yerde kayıtlı değil.",
       "kok_neden_kelimeler": [
         "diploma",
         "ölçüt",
@@ -130,7 +130,7 @@
           ]
         }
       ],
-      "kok_neden": "İçeridekiler mevcut amirlerinin görüşüyle eleniyor: amirler en iyi elemanlarını kaybetmemek için 'hazır değil' diyor, çünkü yetiştirdikleri kişinin bıraktığı boşluk telafi edilmiyor.",
+      "kok_neden": "İçeridekiler mevcut amirlerinin görüşüyle eleniyor. Amirler en iyi elemanlarını kaybetmemek için 'hazır değil' diyor, çünkü yetiştirdikleri kişinin bıraktığı boşluk telafi edilmiyor.",
       "kok_neden_kelimeler": [
         "amir",
         "hazır değil",
@@ -186,7 +186,7 @@
           ]
         }
       ],
-      "kok_neden": "Seçim süreci dış adaya göre kurulmuş: ölçüt sahadaki performans değil sunum ve mülakat, içeridekiler sunum aşamasında eleniyor ve bu becerileri kazanabilecekleri bir fırsat yok.",
+      "kok_neden": "Seçim süreci dış adaya göre kurulmuş. Ölçüt sahadaki performans değil sunum ve mülakat, içeridekiler sunum aşamasında eleniyor ve bu becerileri kazanabilecekleri bir fırsat yok.",
       "kok_neden_kelimeler": [
         "sunum",
         "sahadaki performans",

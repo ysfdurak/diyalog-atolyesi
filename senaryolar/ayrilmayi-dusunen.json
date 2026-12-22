@@ -1,18 +1,18 @@
 {
   "id": "ayrilmayi-dusunen",
-  "baslik": "İyi anlaştığın çalışan neden ayrılmayı düşünüyor?",
+  "baslik": "İyi anlaştığın çalışan ayrılmayı düşünüyor",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "Ekip yönetimi",
   "sure_dk": 7,
-  "acilis": "Ekibin en deneyimli toplayıcısı Selin, İK'ya ayrılmayı düşündüğünü söylemiş. Seninle arasının iyi olduğunu, sorunun sen olmadığını da eklemiş. Bu hafta onunla baş başa konuşuyorsun.",
-  "rolun": "Vardiya amirisin. Amacın onu kalmaya ikna etmek değil, ayrılma düşüncesinin gerçek nedenini anlamak.",
+  "acilis": "Ekibin en deneyimli toplayıcısı Selin, İK'ya ayrılmayı düşündüğünü söylemiş. Seninle arasının iyi olduğunu, sorunun sen olmadığını da eklemiş.",
+  "rolun": "Vardiya amirisin. Bu hafta Selin'le baş başa oturdunuz.",
   "karakter": {
     "ad": "Selin",
     "rol": "Kıdemli toplayıcı",
     "tavir": "Kibar ve mesafeli; \"sizinle bir sorunum yok\" diyerek konuşmayı kısa kesmek istiyor. Günlük işi somut sorulunca açılıyor.",
-    "ilk_soz": "Sizinle bir derdim yok, gerçekten. Sadece artık başka bir yer düşünüyorum."
+    "ilk_soz": "Sizinle bir derdim yok, onu baştan söyleyeyim. Başka bir yer düşünüyorum, o kadar."
   },
   "yaniltici_ipuclari": [
     "Daha yüksek maaş teklifi almıştır.",
@@ -77,7 +77,7 @@
           ]
         }
       ],
-      "kok_neden": "Ayrılma düşüncesi amirden değil iş yükünden: ayrılan iki kişinin bölgesi ona kaldı, hedef değişmedi, molalar kayboluyor ve ay sonu uzun günler ailesini etkiledi; ek kişi ya da ekip sayısına göre hedef kalmasını sağlar.",
+      "kok_neden": "Ayrılma düşüncesi amirden değil iş yükünden. Ayrılan iki kişinin bölgesi ona kaldı, hedef değişmedi, molalar kayboluyor ve ay sonu uzun günler ailesini etkiledi; ek kişi ya da ekip sayısına göre hedef kalmasını sağlar.",
       "kok_neden_kelimeler": [
         "iş yükü",
         "ayrılan",
@@ -138,7 +138,7 @@
           ]
         }
       ],
-      "kok_neden": "Ayrılma düşüncesi haftalık dönen gece-gündüz vardiyasından: uyku düzeni bozuluyor, yorgunluk güvenlik riskine dönüştü; sabit ya da daha seyrek dönen vardiya kalmasını sağlar.",
+      "kok_neden": "Ayrılma düşüncesi haftalık dönen gece-gündüz vardiyasından. Uyku düzeni bozuluyor, yorgunluk güvenlik riskine dönüştü; sabit ya da daha seyrek dönen vardiya kalmasını sağlar.",
       "kok_neden_kelimeler": [
         "vardiya",
         "dönen",
@@ -198,7 +198,7 @@
           ]
         }
       ],
-      "kok_neden": "Ayrılma düşüncesi gelişim yolunun kapalı görünmesinden: dört yıldır aynı işte, yeni gelenleri yetiştirmesi görünmüyor ve ekip lideri başvurusu cevapsız kalıp dışarıdan dolduruldu; açık bir gelişim yolu kalmasını sağlar.",
+      "kok_neden": "Ayrılma düşüncesi gelişim yolunun kapalı görünmesinden. Dört yıldır aynı işte, yeni gelenleri yetiştirmesi görünmüyor ve ekip lideri başvurusu cevapsız kalıp dışarıdan dolduruldu; açık bir gelişim yolu kalmasını sağlar.",
       "kok_neden_kelimeler": [
         "gelişim",
         "ekip lideri",

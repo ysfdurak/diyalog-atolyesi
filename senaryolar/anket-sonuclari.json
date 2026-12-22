@@ -6,13 +6,13 @@
   "zorluk": 2,
   "alan": "İK ve işe alım",
   "sure_dk": 7,
-  "acilis": "Üç yıldır yapılan çalışan bağlılık anketine depodan katılım her yıl azalıyor; bu yıl %22'ye düştü. Çalışanlar \"ankete yazınca ne değişti ki\" diyor. Anketi yürüten İK uzmanıyla konuşuyorsun.",
-  "rolun": "Depo müdürüsün. Amacın katılımı artırmak değil, sonuçların neden bir şeye dönüşmediğini anlamak.",
+  "acilis": "Üç yıldır yapılan çalışan bağlılık anketine depodan katılım her yıl azalıyor; bu yıl %22'ye düştü. Çalışanlar \"ankete yazınca ne değişti ki\" diyor.",
+  "rolun": "Depo müdürüsün. Arzu bu yılın raporunu yeni gönderdi, sen de aradın.",
   "karakter": {
     "ad": "Arzu",
     "rol": "İK uzmanı",
     "tavir": "Hevesli ama hayal kırıklığına uğramış; \"raporları zamanında paylaşıyoruz\" diyor. Süreci soran birine açık konuşuyor.",
-    "ilk_soz": "Raporu her yıl zamanında müdürlere gönderiyoruz. Sonrası bizim elimizde değil."
+    "ilk_soz": "Rapor geldi mi size? Her yıl bu tarihte gönderiyoruz işte."
   },
   "yaniltici_ipuclari": [
     "Çalışanlar anketi ciddiye almıyor.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "Sonuçlar bir şeye dönüşmüyor çünkü eylem planının sahibi yok: rapor müdürlere gönderilip bırakılıyor, eylem planını kimin hazırlayıp takip edeceği tanımlı değil ve geçen yılın en büyük şikâyeti olan soyunma ve mola alanı için hiçbir şey yapılmadı.",
+      "kok_neden": "Sonuçlar bir şeye dönüşmüyor çünkü eylem planının sahibi yok. Rapor müdürlere gönderilip bırakılıyor, eylem planını kimin hazırlayıp takip edeceği tanımlı değil ve geçen yılın en büyük şikâyeti olan soyunma ve mola alanı için hiçbir şey yapılmadı.",
       "kok_neden_kelimeler": [
         "eylem planı",
         "sahip",
@@ -131,7 +131,7 @@
           ]
         }
       ],
-      "kok_neden": "Sonuçlar aslında bir şeye dönüşüyor ama görünmüyor: ankete dayanarak servis ve mola düzenlendi, fakat çalışanlara sonuçlar gösterilmedi ve yapılanların anketten geldiği söylenmedi; çalışanlar yazdıklarının boşa gittiğini düşünüyor.",
+      "kok_neden": "Sonuçlar aslında bir şeye dönüşüyor ama görünmüyor. Ankete dayanarak servis ve mola düzenlendi, fakat çalışanlara sonuçlar gösterilmedi ve yapılanların anketten geldiği söylenmedi; çalışanlar yazdıklarının boşa gittiğini düşünüyor.",
       "kok_neden_kelimeler": [
         "görünmüyor",
         "geri bildirim",
@@ -188,7 +188,7 @@
           ]
         }
       ],
-      "kok_neden": "Sonuçlar bir şeye dönüşmüyor çünkü çalışanlar gerçeği yazmıyor: sonuçlar beş kişilik ekiplere kadar kırılıyor, bir amir düşük puan sonrası 'kim yazdı' diye sordu ve anonimliğe güvenmeyen çalışanlar riskli konuları yazmadığı için planlar yüzeysel kalıyor.",
+      "kok_neden": "Sonuçlar bir şeye dönüşmüyor çünkü çalışanlar gerçeği yazmıyor. Sonuçlar beş kişilik ekiplere kadar kırılıyor, bir amir düşük puan sonrası 'kim yazdı' diye sordu ve anonimliğe güvenmeyen çalışanlar riskli konuları yazmadığı için planlar yüzeysel kalıyor.",
       "kok_neden_kelimeler": [
         "anonim",
         "güven",

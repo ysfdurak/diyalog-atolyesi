@@ -57,7 +57,7 @@
      ]
     }
    ],
-   "kok_neden": "The time goes into the question, not the analysis: requests arrive without saying which decision they support, half the time is spent chasing a meeting with the manager to clarify the question, and answers to the wrong question get reopened.",
+   "kok_neden": "The time goes into the question, not the analysis. Requests arrive without saying which decision they support, half the time is spent chasing a meeting with the manager to clarify the question, and answers to the wrong question get reopened.",
    "kok_neden_kelimeler": [
     "question",
     "clarif",
@@ -113,7 +113,7 @@
      ]
     }
    ],
-   "kok_neden": "The time goes into data preparation: for every analysis the data is pulled from different systems and combined from scratch, access requests take weeks, and there is no ready data set for frequently repeated questions.",
+   "kok_neden": "The time goes into data preparation. For every analysis the data is pulled from different systems and combined from scratch, access requests take weeks, and there is no ready data set for frequently repeated questions.",
    "kok_neden_kelimeler": [
     "data prep",
     "from scratch",
@@ -171,7 +171,7 @@
      ]
     }
    ],
-   "kok_neden": "The time goes into prioritisation: requests wait in a list with no rules, the work of whoever calls most gets ahead, started work is dropped halfway for urgent jobs, and some analyses are delivered after the decision has been made.",
+   "kok_neden": "The time goes into prioritisation. Requests wait in a list with no rules, the work of whoever calls most gets ahead, started work is dropped halfway for urgent jobs, and some analyses are delivered after the decision has been made.",
    "kok_neden_kelimeler": [
     "priorit",
     "queue",

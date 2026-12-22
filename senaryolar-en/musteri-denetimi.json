@@ -56,7 +56,7 @@
      ]
     }
    ],
-   "kok_neden": "The score dropped because of a change in criteria: the customer added traceability and batch tracking items this year, the new list came by email but nobody read it, and preparation was done with last year's list.",
+   "kok_neden": "The score dropped because of a change in criteria. The customer added traceability and batch tracking items this year, the new list came by email but nobody read it, and preparation was done with last year's list.",
    "kok_neden_kelimeler": [
     "criteri",
     "traceab",
@@ -111,7 +111,7 @@
      ]
     }
    ],
-   "kok_neden": "The score dropped because the internal audit stays on paper: it checks whether procedures are written, not whether they're applied; the new auditor asked employees on the floor, and the preparation was only in the documents.",
+   "kok_neden": "The score dropped because the internal audit stays on paper. It checks whether procedures are written, not whether they're applied; the new auditor asked employees on the floor, and the preparation was only in the documents.",
    "kok_neden_kelimeler": [
     "paper",
     "written",
@@ -166,7 +166,7 @@
      ]
     }
    ],
-   "kok_neden": "The score dropped because of last year's unfinished actions: half the corrective actions stalled when their owner left, they were never reviewed during preparation, and the customer deducted double points for repeat findings.",
+   "kok_neden": "The score dropped because of last year's unfinished actions. Half the corrective actions stalled when their owner left, they were never reviewed during preparation, and the customer deducted double points for repeat findings.",
    "kok_neden_kelimeler": [
     "corrective",
     "repeat",

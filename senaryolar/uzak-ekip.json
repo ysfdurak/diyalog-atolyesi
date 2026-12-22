@@ -1,18 +1,18 @@
 {
   "id": "uzak-ekip",
-  "baslik": "Uzaktaki depo ekibi neden kopuk hissediyor?",
+  "baslik": "Uzaktaki depo ekibi kopuk hissediyor",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "Ekip yönetimi",
   "sure_dk": 7,
-  "acilis": "Şehir dışındaki küçük aktarma deposunun 12 kişilik ekibi sana bağlı. Son anketlerde bu ekibin bağlılık puanı ana depodan 30 puan düşük; iki kişi ayrıldı. Uzak deponun ekip lideriyle görüntülü görüşüyorsun.",
-  "rolun": "Uzak deponun da bağlı olduğu depo müdürüsün. Amacın ekibi motive etmek değil, kopukluğun nedenini anlamak.",
+  "acilis": "Şehir dışındaki küçük aktarma deposunun 12 kişilik ekibi sana bağlı. Son anketlerde bu ekibin bağlılık puanı ana depodan 30 puan düşük; iki kişi ayrıldı.",
+  "rolun": "Depo müdürüsün, uzaktaki depo da sana bağlı. Sinem ekranda.",
   "karakter": {
     "ad": "Sinem",
     "rol": "Uzak depo ekip lideri",
     "tavir": "İçten ama yorgun; \"biz burada unutulduk\" diyor. Gerçekten dinlendiğini hissedince anlatıyor.",
-    "ilk_soz": "Arayıp sorduğunuz için teşekkürler. Burada biraz unutulmuş gibiyiz açıkçası."
+    "ilk_soz": "Aradığınıza sevindim. Unuttunuz sandık bizi."
   },
   "yaniltici_ipuclari": [
     "Küçük ekipler hep böyle hisseder.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "Kopukluk görünmezlikten: ana depodan dokuz aydır ziyaret yok, duyurular ekibin çoğunun ulaşamadığı e-postayla geliyor ve takdirlerde uzak depo hiç anılmıyor.",
+      "kok_neden": "Kopukluk görünmezlikten. Ana depodan dokuz aydır ziyaret yok, duyurular ekibin çoğunun ulaşamadığı e-postayla geliyor ve takdirlerde uzak depo hiç anılmıyor.",
       "kok_neden_kelimeler": [
         "görünmez",
         "ziyaret",
@@ -130,7 +130,7 @@
           ]
         }
       ],
-      "kok_neden": "Kopukluk destek eşitsizliğinden: uzak deponun arıza ve talepleri haftalarca bekliyor, ana depo aynı gün destek alıyor ve ekip kendini ikinci sınıf hissediyor.",
+      "kok_neden": "Kopukluk destek eşitsizliğinden. Uzak deponun arıza ve talepleri haftalarca bekliyor, ana depo aynı gün destek alıyor ve ekip kendini ikinci sınıf hissediyor.",
       "kok_neden_kelimeler": [
         "destek",
         "iki hafta",
@@ -186,7 +186,7 @@
           ]
         }
       ],
-      "kok_neden": "Kopukluk geleceksizlikten: terfi ve eğitim yalnızca ana depoda, uzak depodan başvuranlar izin kullanıp yol masrafını kendisi karşılıyor ve iki yıldır uzak depodan kimse terfi etmedi.",
+      "kok_neden": "Kopukluk geleceksizlikten. Terfi ve eğitim yalnızca ana depoda, uzak depodan başvuranlar izin kullanıp yol masrafını kendisi karşılıyor ve iki yıldır uzak depodan kimse terfi etmedi.",
       "kok_neden_kelimeler": [
         "terfi",
         "eğitim",

@@ -60,7 +60,7 @@ try:
         pg.goto(URL + '?lang=en'); pg.wait_for_timeout(1500)
         ok('dil İngilizce', pg.evaluate('window.DIL') == 'en' and pg.evaluate('document.documentElement.lang') == 'en')
         ok('dil düğmesi Türkçeye döner', pg.locator('#dil').inner_text() == 'Türkçe')
-        ok('senaryo başlıkları İngilizce', 'Why' in pg.locator('.senaryo-kartlari .kart h3').first.inner_text())
+        ok('senaryo başlıkları İngilizce', (bas := pg.locator('.senaryo-kartlari .kart h3').first.inner_text()) and not TURKCE.search(bas), bas)
         if pg.locator('details.filtre-kutusu:not([open])').count(): pg.locator('details.filtre-kutusu summary').first.click()
         denetle(pg, 'ana sayfa')
         if EKRAN: pg.screenshot(path=os.path.join(REPO, 'docs/ekranlar/ana-en.png'))
@@ -92,7 +92,7 @@ try:
 
         # Regulation note (İSG training regulation, 2 April 2026, No. 33212): English report shows it in English.
         pg.goto(URL + '?lang=en'); pg.wait_for_timeout(1500)
-        kart = pg.locator('article.kart', has_text='Why is the completion rate for mandatory training low?')
+        kart = pg.locator('article.kart', has_text="Mandatory training isn't getting done")
         while not kart.is_visible() and pg.locator('#daha-fazla').is_visible():
             pg.locator('#daha-fazla').click(); pg.wait_for_timeout(300)
         kart.get_by_role('button', name='Start').click(); pg.wait_for_timeout(1500)
@@ -109,7 +109,7 @@ try:
         denetle(pg, 'mevzuat notlu rapor')
 
         pg.goto(URL + '?lang=en#ornek'); pg.wait_for_timeout(1500)
-        ok('örnek rapor İngilizce', 'sample report' in pg.locator('.ustbaslik').text_content().lower() and 'Why' in pg.locator('h1').text_content())
+        ok('örnek rapor İngilizce', 'sample report' in pg.locator('.ustbaslik').text_content().lower() and 'night shift' in pg.locator('h1').text_content())
         for d in pg.locator('details.dayanak').all(): d.locator('summary').click()
         denetle(pg, 'örnek rapor')
         # Görüntü örnek rapordan: sahte model senaryo metnini çeviremez (gerçek modelde "cevir" alanı doldurur).

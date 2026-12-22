@@ -1,18 +1,18 @@
 {
   "id": "kidemliler-kusmus",
-  "baslik": "İki kıdemli çalışan neden birbiriyle konuşmuyor?",
+  "baslik": "İki kıdemli çalışan birbiriyle konuşmuyor",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "Ekip yönetimi",
   "sure_dk": 7,
-  "acilis": "Ekibin en deneyimli iki çalışanı Rıdvan ve Ayten aylardır birbirleriyle konuşmuyor. Ekip ikiye bölündü, iş devirlerinde bilgi kayboluyor. Ayten'le birebir görüşüyorsun.",
-  "rolun": "Ekibin yöneticisisin. Amacın kimin haklı olduğunu bulmak değil, kopukluğun nereden doğduğunu anlamak.",
+  "acilis": "Ekibin en deneyimli iki çalışanı Rıdvan ve Ayten aylardır birbirleriyle konuşmuyor. Ekip ikiye bölündü, iş devirlerinde bilgi kayboluyor.",
+  "rolun": "İkisinin de yöneticisisin. Önce Ayten'le konuşmayı seçtin.",
   "karakter": {
     "ad": "Ayten",
     "rol": "Kıdemli depo çalışanı",
     "tavir": "Gururlu ve kırgın; \"ben bir şey yapmadım\" diyor. Taraf tutulmadığını hissedince anlatıyor.",
-    "ilk_soz": "Benim kimseyle sorunum yok. Rıdvan'a sorarsanız o da aynı şeyi söyler herhalde."
+    "ilk_soz": "Benim kimseyle derdim yok. Rıdvan'a sorun, o da öyle der."
   },
   "yaniltici_ipuclari": [
     "Kişisel bir mesele bu.",
@@ -73,7 +73,7 @@
           ]
         }
       ],
-      "kok_neden": "Kopukluk kişisel değil yapısal: ekip lideri ayrılınca yerine kimse atanmadı, ikisine de ayrı ayrı 'ekibe göz kulak ol' denildi ve aynı gün farklı talimat verince çatıştılar; kimin neye karar vereceği netleşmedi.",
+      "kok_neden": "Kopukluk kişisel değil yapısal. Ekip lideri ayrılınca yerine kimse atanmadı, ikisine de ayrı ayrı 'ekibe göz kulak ol' denildi ve aynı gün farklı talimat verince çatıştılar; kimin neye karar vereceği netleşmedi.",
       "kok_neden_kelimeler": [
         "rol",
         "lider",
@@ -130,7 +130,7 @@
           ]
         }
       ],
-      "kok_neden": "Kopukluk adaletsiz dağılımdan: ağır işler hep Ayten'in ekibine düşüyor, ödül kolay işi alan Rıdvan'ın ekibine gitti ve iki ekip aynı ölçüyle değerlendirilmiyor; dönüşümlü dağılım soğukluğu giderir.",
+      "kok_neden": "Kopukluk adaletsiz dağılımdan. Ağır işler hep Ayten'in ekibine düşüyor, ödül kolay işi alan Rıdvan'ın ekibine gitti ve iki ekip aynı ölçüyle değerlendirilmiyor; dönüşümlü dağılım soğukluğu giderir.",
       "kok_neden_kelimeler": [
         "adalet",
         "ağır iş",
@@ -187,7 +187,7 @@
           ]
         }
       ],
-      "kok_neden": "Kopukluk konuşulmamış bir olaydan: altı ay önceki büyük hata Ayten'e yazıldı, Ayten hatanın Rıdvan'ın vardiyasında olduğunu düşünüyor ve olay hiç birlikte incelenmediği için devirde ikisi birbirine bilgi vermiyor.",
+      "kok_neden": "Kopukluk konuşulmamış bir olaydan. Altı ay önceki büyük hata Ayten'e yazıldı, Ayten hatanın Rıdvan'ın vardiyasında olduğunu düşünüyor ve olay hiç birlikte incelenmediği için devirde ikisi birbirine bilgi vermiyor.",
       "kok_neden_kelimeler": [
         "olay",
         "konuşulmadı",

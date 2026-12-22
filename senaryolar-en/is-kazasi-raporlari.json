@@ -58,7 +58,7 @@
      ]
     }
    ],
-   "kok_neden": "The reports always reach the same conclusion because the investigation stops at the injured person: the scene and witnesses aren't examined, the root cause field offers a ready-made \"carelessness\" option, and nobody sees that accidents cluster in the same aisles and corners.",
+   "kok_neden": "The reports always reach the same conclusion because the investigation stops at the injured person. The scene and witnesses aren't examined, the root cause field offers a ready-made \"carelessness\" option, and nobody sees that accidents cluster in the same aisles and corners.",
    "kok_neden_kelimeler": [
     "investigat",
     "scene",
@@ -114,7 +114,7 @@
      ]
     }
    ],
-   "kok_neden": "The reports reach the same conclusion because writing a system problem has a cost: the report goes to head office and the insurer, writing an equipment problem triggers a debate about investment and liability, and the manager prefers \"employee-related\"; meanwhile the accidents involve the same old forklifts.",
+   "kok_neden": "The reports reach the same conclusion because writing a system problem has a cost. The report goes to head office and the insurer, writing an equipment problem triggers a debate about investment and liability, and the manager prefers \"employee-related\"; meanwhile the accidents involve the same old forklifts.",
    "kok_neden_kelimeler": [
     "cost",
     "insur",
@@ -169,7 +169,7 @@
      ]
     }
    ],
-   "kok_neden": "The reports reach the same conclusion because each accident is investigated on its own: near misses are never reported, nobody looks for patterns across accidents, and nobody sees that they all cluster in rushed work in the last hours.",
+   "kok_neden": "The reports reach the same conclusion because each accident is investigated on its own. Near misses are never reported, nobody looks for patterns across accidents, and nobody sees that they all cluster in rushed work in the last hours.",
    "kok_neden_kelimeler": [
     "near miss",
     "pattern",

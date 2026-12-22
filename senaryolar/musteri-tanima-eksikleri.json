@@ -1,19 +1,19 @@
 {
   "id": "musteri-tanima-eksikleri",
-  "baslik": "Müşteri tanıma eksikleri denetimde neden tekrar çıkıyor?",
+  "baslik": "Müşteri tanıma eksikleri denetimde tekrar çıkıyor",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 3,
   "alan": "Kalite ve iyileştirme",
   "sektor": "Bankacılık",
   "sure_dk": 8,
-  "acilis": "İç denetimde şubelerde açılan hesapların %22'sinde müşteri tanıma (KYC) belgelerinde eksik bulundu; geçen yıl da aynı bulgu çıkmıştı ve \"eğitim verildi\" diye kapatılmıştı. Uyum biriminden sorumlu uzmanla konuşuyorsun.",
-  "rolun": "Uyum ve kaliteden sorumlu yöneticisin. Amacın şubeleri cezalandırmak değil, eksiklerin neden tekrar ettiğini anlamak.",
+  "acilis": "İç denetimde şubelerde açılan hesapların %22'sinde müşteri tanıma (KYC) belgelerinde eksik bulundu; geçen yıl da aynı bulgu çıkmıştı ve \"eğitim verildi\" diye kapatılmıştı.",
+  "rolun": "Uyum ve kalite sende. Şubelerin belgelerini Yasemin inceliyor.",
   "karakter": {
     "ad": "Yasemin",
     "rol": "Uyum uzmanı",
     "tavir": "Kurallara bağlı ve endişeli; \"şubeler kuralı biliyor ama uygulamıyor\" diyor. Süreci soran birine açık konuşuyor.",
-    "ilk_soz": "Şubeler kuralları biliyor, eğitimi geçen yıl verdik. Uygulamada atlıyorlar."
+    "ilk_soz": "Eğitimi geçen yıl verdik, kuralı biliyorlar. Atlıyorlar."
   },
   "yaniltici_ipuclari": [
     "Şubeler kuralları önemsemiyor.",
@@ -75,7 +75,7 @@
           ]
         }
       ],
-      "kok_neden": "Eksikler tekrar ediyor çünkü sistem izin veriyor: hesap belgeler yüklenmeden açılabiliyor, 'sonra tamamlanacak' denip unutuluyor ve geçen yıl önerilen zorunlu alan kontrolü BT sırasında beklerken yalnızca eğitim verildi.",
+      "kok_neden": "Eksikler tekrar ediyor çünkü sistem izin veriyor. Hesap belgeler yüklenmeden açılabiliyor, 'sonra tamamlanacak' denip unutuluyor ve geçen yıl önerilen zorunlu alan kontrolü BT sırasında beklerken yalnızca eğitim verildi.",
       "kok_neden_kelimeler": [
         "sistem",
         "izin",
@@ -131,7 +131,7 @@
           ]
         }
       ],
-      "kok_neden": "Eksikler zaman baskısından tekrar ediyor: kampanya döneminde çalışandan günde 15 hesap bekleniyor, tam müşteri tanıma görüşmesi bu hıza sığmıyor ve hedefler uyum birimine danışılmadan belirlendiği için eğitim tek başına işe yaramıyor.",
+      "kok_neden": "Eksikler zaman baskısından tekrar ediyor. Kampanya döneminde çalışandan günde 15 hesap bekleniyor, tam müşteri tanıma görüşmesi bu hıza sığmıyor ve hedefler uyum birimine danışılmadan belirlendiği için eğitim tek başına işe yaramıyor.",
       "kok_neden_kelimeler": [
         "zaman",
         "kampanya",
@@ -188,7 +188,7 @@
           ]
         }
       ],
-      "kok_neden": "Eksikler kural belirsizliğinden tekrar ediyor: yabancı uyruklu ve şirket hesaplarında istenen belgeler sık değişiyor, hesap türüne göre belge listesi yazılı dağıtılmadı ve sistem ek belgeleri tanımadığı için eksik geçiyor.",
+      "kok_neden": "Eksikler kural belirsizliğinden tekrar ediyor. Yabancı uyruklu ve şirket hesaplarında istenen belgeler sık değişiyor, hesap türüne göre belge listesi yazılı dağıtılmadı ve sistem ek belgeleri tanımadığı için eksik geçiyor.",
       "kok_neden_kelimeler": [
         "belirsiz",
         "belge listesi",

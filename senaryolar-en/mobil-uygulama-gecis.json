@@ -58,7 +58,7 @@
      ]
     }
    ],
-   "kok_neden": "Customers don't switch because the new app doesn't do the most frequent tasks: transactions like bill payment orders and standing orders were left to \"phase two\", the old app was shut down the day the new one opened, and customers who did these tasks went back to the branch.",
+   "kok_neden": "Customers don't switch because the new app doesn't do the most frequent tasks. Transactions like bill payment orders and standing orders were left to \"phase two\", the old app was shut down the day the new one opened, and customers who did these tasks went back to the branch.",
    "kok_neden_kelimeler": [
     "missing transaction",
     "bill",
@@ -113,7 +113,7 @@
      ]
     }
    ],
-   "kok_neden": "Customers don't switch because the first login got harder: the new app asks for an ID photo and face recognition, face recognition doesn't work on older phones, and older customers in particular get stuck at the first login and give up.",
+   "kok_neden": "Customers don't switch because the first login got harder. The new app asks for an ID photo and face recognition, face recognition doesn't work on older phones, and older customers in particular get stuck at the first login and give up.",
    "kok_neden_kelimeler": [
     "login",
     "face recognition",
@@ -169,7 +169,7 @@
      ]
     }
    ],
-   "kok_neden": "Customers don't switch because the switch was made without notice: customers found out on the day that the old app was closed, there's no redirect to the new one, and many customers couldn't find the new app with its different name or thought it was fake.",
+   "kok_neden": "Customers don't switch because the switch was made without notice. Customers found out on the day that the old app was closed, there's no redirect to the new one, and many customers couldn't find the new app with its different name or thought it was fake.",
    "kok_neden_kelimeler": [
     "without notice",
     "inform",

@@ -1,19 +1,19 @@
 {
   "id": "bos-raflar",
-  "baslik": "Raflar neden öğleden sonra boş kalıyor?",
+  "baslik": "Raflar öğleden sonra boş kalıyor",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "Tedarik ve satın alma",
   "sektor": "Perakende mağaza",
   "sure_dk": 7,
-  "acilis": "Mağazada çok satan ürünlerin rafları öğleden sonra boşalıyor; ürünler depoda olduğu hâlde rafa gelmiyor. Satış kaybı ve müşteri şikâyeti artıyor. Mağaza deposundan sorumlu stok sorumlusuyla konuşuyorsun.",
-  "rolun": "Mağaza müdürüsün. Amacın ekibi suçlamak değil, rafların neden boş kaldığını anlamak.",
+  "acilis": "Mağazada çok satan ürünlerin rafları öğleden sonra boşalıyor; ürünler depoda olduğu hâlde rafa gelmiyor. Satış kaybı ve müşteri şikâyeti artıyor.",
+  "rolun": "Mağaza müdürüsün. Az önce boş rafın önünden geçtin, şimdi arka depoda Gülsüm'ün yanındasın.",
   "karakter": {
     "ad": "Gülsüm",
     "rol": "Mağaza stok sorumlusu",
     "tavir": "Çalışkan ve bunalmış; \"depoda ürün var, rafa taşıyacak el yok\" diyor. İşin akışını soran birine açık.",
-    "ilk_soz": "Depoda ürün var aslında. Rafa taşıyacak kimse yok."
+    "ilk_soz": "Ürün burada, bak, duruyor. Rafa kim taşıyacak?"
   },
   "yaniltici_ipuclari": [
     "Ekip tembel.",
@@ -75,7 +75,7 @@
           ]
         }
       ],
-      "kok_neden": "Raflar dolum düzeni yüzünden boş kalıyor: dolum yalnızca sabah bir kez yapılıyor, gün içinde dolum için ayrılmış kimse yok ve çok satan ürünlerin rafı öğleye kadar bitiyor; boş rafı ancak müşteri fark ediyor.",
+      "kok_neden": "Raflar dolum düzeni yüzünden boş kalıyor. Dolum yalnızca sabah bir kez yapılıyor, gün içinde dolum için ayrılmış kimse yok ve çok satan ürünlerin rafı öğleye kadar bitiyor; boş rafı ancak müşteri fark ediyor.",
       "kok_neden_kelimeler": [
         "dolum",
         "sabah",
@@ -132,7 +132,7 @@
           ]
         }
       ],
-      "kok_neden": "Raflar depo düzeni yüzünden boş kalıyor: mağaza deposunda adres sistemi yok, ürünler geldiği yere konup bulunamıyor ve dolum süresinin yarısı ürün aramakla geçiyor; sistem stokta gösterse de ürün rafa çıkamıyor.",
+      "kok_neden": "Raflar depo düzeni yüzünden boş kalıyor. Mağaza deposunda adres sistemi yok, ürünler geldiği yere konup bulunamıyor ve dolum süresinin yarısı ürün aramakla geçiyor; sistem stokta gösterse de ürün rafa çıkamıyor.",
       "kok_neden_kelimeler": [
         "depo",
         "adres",
@@ -188,7 +188,7 @@
           ]
         }
       ],
-      "kok_neden": "Raflar sevkiyatın geç gelmesinden boş kalıyor: nakliye güzergâhı değişti ve sevkiyat öğleden sonra geliyor, mal kabul ve raf dolumu en yoğun satış saatinde aynı küçük ekiple yapılıyor ve o saate kadar raflar boşalmış oluyor.",
+      "kok_neden": "Raflar sevkiyatın geç gelmesinden boş kalıyor. Nakliye güzergâhı değişti ve sevkiyat öğleden sonra geliyor, mal kabul ve raf dolumu en yoğun satış saatinde aynı küçük ekiple yapılıyor ve o saate kadar raflar boşalmış oluyor.",
       "kok_neden_kelimeler": [
         "sevkiyat",
         "öğleden sonra",

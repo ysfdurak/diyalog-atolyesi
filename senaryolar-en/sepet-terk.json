@@ -56,7 +56,7 @@
      ]
     }
    ],
-   "kok_neden": "The abandonment comes from the shipping charge: the free shipping threshold went up and the shipping charge first appears at the last step; customers with 250-500 TL baskets give up when they see the total.",
+   "kok_neden": "The abandonment comes from the shipping charge. The free shipping threshold went up and the shipping charge first appears at the last step; customers with 250-500 TL baskets give up when they see the total.",
    "kok_neden_kelimeler": [
     "shipping",
     "last step",
@@ -109,7 +109,7 @@
      ]
     }
    ],
-   "kok_neden": "The abandonment comes from mandatory sign-up: guest checkout was removed, first-time customers face a nine-field sign-up form to pay and give up; nothing changed for existing members.",
+   "kok_neden": "The abandonment comes from mandatory sign-up. Guest checkout was removed, first-time customers face a nine-field sign-up form to pay and give up; nothing changed for existing members.",
    "kok_neden_kelimeler": [
     "sign-up",
     "guest",
@@ -162,7 +162,7 @@
      ]
     }
    ],
-   "kok_neden": "The abandonment comes from a technical error: the payment infrastructure moved to a new provider, the verification screen doesn't open for some banks' cards, and customers who press pay leave without completing the transaction.",
+   "kok_neden": "The abandonment comes from a technical error. The payment infrastructure moved to a new provider, the verification screen doesn't open for some banks' cards, and customers who press pay leave without completing the transaction.",
    "kok_neden_kelimeler": [
     "payment",
     "provider",

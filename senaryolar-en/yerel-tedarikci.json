@@ -55,7 +55,7 @@
      ]
     }
    ],
-   "kok_neden": "The switch stalled because of capacity: the local supplier can produce only a small share of the volume, the plan was based on its own statement without visiting the factory, and when split deliveries created extra work in the warehouse, people asked to go back.",
+   "kok_neden": "The switch stalled because of capacity. The local supplier can produce only a small share of the volume, the plan was based on its own statement without visiting the factory, and when split deliveries created extra work in the warehouse, people asked to go back.",
    "kok_neden_kelimeler": [
     "capacity",
     "visit",
@@ -108,7 +108,7 @@
      ]
     }
    ],
-   "kok_neden": "The switch stalled because of a quality mismatch: the local supplier's cases meet the spec but jam in the tape machine, the samples weren't tried on the machine, packing wasn't part of the planning, and the supplier wasn't given the machine information it needs to adapt.",
+   "kok_neden": "The switch stalled because of a quality mismatch. The local supplier's cases meet the spec but jam in the tape machine, the samples weren't tried on the machine, packing wasn't part of the planning, and the supplier wasn't given the machine information it needs to adapt.",
    "kok_neden_kelimeler": [
     "machine",
     "sample",
@@ -160,7 +160,7 @@
      ]
     }
    ],
-   "kok_neden": "The switch stalled when the old supplier fought back: the switch rested only on a price advantage, the old supplier cut its price and promised the warehouse fast delivery, and since the other reasons, like transport time and spreading risk, were never explained to anyone, the switch lost its point.",
+   "kok_neden": "The switch stalled when the old supplier fought back. The switch rested only on a price advantage, the old supplier cut its price and promised the warehouse fast delivery, and since the other reasons, like transport time and spreading risk, were never explained to anyone, the switch lost its point.",
    "kok_neden_kelimeler": [
     "price",
     "old supplier",

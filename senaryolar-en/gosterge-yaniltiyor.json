@@ -56,7 +56,7 @@
      ]
     }
    ],
-   "kok_neden": "The metric rewards speed, not quality: lines per hour also counts wrong picks, the top 20% get a bonus, and the wrong and short picks driving up returns don't show in the metric.",
+   "kok_neden": "The metric rewards speed, not quality. Lines per hour also counts wrong picks, the top 20% get a bonus, and the wrong and short picks driving up returns don't show in the metric.",
    "kok_neden_kelimeler": [
     "speed",
     "quality",
@@ -109,7 +109,7 @@
      ]
     }
    ],
-   "kok_neden": "The metric punishes hard work: because it isn't weighted by order difficulty, pickers choose easy orders, heavy and multi-line orders slip, and the complaints come from those orders.",
+   "kok_neden": "The metric punishes hard work. Because it isn't weighted by order difficulty, pickers choose easy orders, heavy and multi-line orders slip, and the complaints come from those orders.",
    "kok_neden_kelimeler": [
     "weight",
     "easy",
@@ -162,7 +162,7 @@
      ]
     }
    ],
-   "kok_neden": "The improvement isn't real, it comes from the denominator: the metric divides lines by hours worked, and supervisors, who are assessed on it, take waiting and training hours out as indirect work; the work stayed the same, the number improved.",
+   "kok_neden": "The improvement isn't real, it comes from the denominator. The metric divides lines by hours worked, and supervisors, who are assessed on it, take waiting and training hours out as indirect work; the work stayed the same, the number improved.",
    "kok_neden_kelimeler": [
     "denominator",
     "hours",

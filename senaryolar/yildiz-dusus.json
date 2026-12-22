@@ -1,18 +1,18 @@
 {
   "id": "yildiz-dusus",
-  "baslik": "En iyi çalışanın performansı neden düştü?",
+  "baslik": "En iyi çalışanın performansı düştü",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "Ekip yönetimi",
   "sure_dk": 6,
-  "acilis": "Ekibin iki yıldır en yüksek performanslı toplayıcısı Kübra'nın son üç ayda verimi %25 düştü ve iki kez işe geç kaldı. Daha önce hiç sorun yaşamamıştı. Kübra'yla birebir görüşüyorsun.",
-  "rolun": "Kübra'nın yöneticisisin. Amacın uyarı vermek değil, neyin değiştiğini anlamak.",
+  "acilis": "Ekibin iki yıldır en yüksek performanslı toplayıcısı Kübra'nın son üç ayda verimi %25 düştü ve iki kez işe geç kaldı. Daha önce hiç sorun yaşamamıştı.",
+  "rolun": "Kübra'nın yöneticisisin. İK henüz bir şey sormadı, önce sen konuşmak istedin.",
   "karakter": {
     "ad": "Kübra",
     "rol": "Kıdemli toplayıcı",
     "tavir": "Mesafeli ve biraz kırgın; \"bir şey yok, toparlarım\" diyor. Gerçekten ilgilenen birine açılıyor.",
-    "ilk_soz": "Bir şey yok, toparlarım. Biraz yoğun bir dönemdeyim o kadar."
+    "ilk_soz": "Bir şey yok, toparlarım. Yoğundum bu ara."
   },
   "yaniltici_ipuclari": [
     "Özel hayatında bir sorun vardır.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "Performans düşmedi, yük arttı: en iyi olduğu için yeni gelenlerin eğitimi ve en ağır siparişler ona verildi, hedefi aynı kaldı ve ek işleri raporda görünmediği için düşüş tembellik gibi görünüyor.",
+      "kok_neden": "Performans düşmedi, yük arttı. En iyi olduğu için yeni gelenlerin eğitimi ve en ağır siparişler ona verildi, hedefi aynı kaldı ve ek işleri raporda görünmediği için düşüş tembellik gibi görünüyor.",
       "kok_neden_kelimeler": [
         "yük",
         "eğitim",
@@ -130,7 +130,7 @@
           ]
         }
       ],
-      "kok_neden": "Performans düşüşü kopuştan: başvurduğu ekip lideri pozisyonu dışarıdan birine verildi, neden seçilmediği açıklanmadı ve emeğinin görülmediğini düşünen Kübra başka işlere bakmaya başladı.",
+      "kok_neden": "Performans düşüşü kopuştan. Başvurduğu ekip lideri pozisyonu dışarıdan birine verildi, neden seçilmediği açıklanmadı ve emeğinin görülmediğini düşünen Kübra başka işlere bakmaya başladı.",
       "kok_neden_kelimeler": [
         "terfi",
         "açıklan",
@@ -187,7 +187,7 @@
           ]
         }
       ],
-      "kok_neden": "Performans düşüşü fiziksel: ağır ürün bölümüne kaydırıldı, üst raftan ağır koli indirmek bel ağrısı yaptı ve şikâyetçi görünmemek için söylemedi; rotasyon ya da eski bölümüne dönüş onu eski hızına döndürür.",
+      "kok_neden": "Performans düşüşü fiziksel. Ağır ürün bölümüne kaydırıldı, üst raftan ağır koli indirmek bel ağrısı yaptı ve şikâyetçi görünmemek için söylemedi; rotasyon ya da eski bölümüne dönüş onu eski hızına döndürür.",
       "kok_neden_kelimeler": [
         "ağır",
         "bel",

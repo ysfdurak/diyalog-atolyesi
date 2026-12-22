@@ -55,7 +55,7 @@
      ]
     }
    ],
-   "kok_neden": "Requests wait because there's no risk distinction: even simple requests for operational data with no personal data go through legal, IT security and data owner approval in sequence, and legal looks at them once a month.",
+   "kok_neden": "Requests wait because there's no risk distinction. Even simple requests for operational data with no personal data go through legal, IT security and data owner approval in sequence, and legal looks at them once a month.",
    "kok_neden_kelimeler": [
     "risk",
     "distinction",
@@ -107,7 +107,7 @@
      ]
     }
    ],
-   "kok_neden": "Requests wait because data ownership is unclear: most tables have no defined owner, requests sit in a shared inbox where nobody knows who will look at them, and requesters who can't find out the status turn to informal routes.",
+   "kok_neden": "Requests wait because data ownership is unclear. Most tables have no defined owner, requests sit in a shared inbox where nobody knows who will look at them, and requesters who can't find out the status turn to informal routes.",
    "kok_neden_kelimeler": [
     "owner",
     "unclear",
@@ -160,7 +160,7 @@
      ]
     }
    ],
-   "kok_neden": "Requests wait because they arrive incomplete: the form doesn't ask for purpose, fields or duration, requests unnecessarily ask for whole tables, and approvers send them back round after round to understand the purpose.",
+   "kok_neden": "Requests wait because they arrive incomplete. The form doesn't ask for purpose, fields or duration, requests unnecessarily ask for whole tables, and approvers send them back round after round to understand the purpose.",
    "kok_neden_kelimeler": [
     "purpose",
     "form",

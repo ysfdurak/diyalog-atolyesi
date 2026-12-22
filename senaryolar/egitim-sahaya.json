@@ -6,13 +6,13 @@
   "zorluk": 2,
   "alan": "Ekip yönetimi",
   "sure_dk": 7,
-  "acilis": "Ekibe iki ay önce yeni toplama talimatı için eğitim verildi; herkes imza attı, sınav ortalaması yüksekti. Sahada çoğu kişi hâlâ eski yöntemle çalışıyor. Eğitimi alan kıdemli toplayıcılardan Fatma'yla konuşuyorsun.",
-  "rolun": "Ekibin yöneticisisin ve eğitimi sen planladın. Amacın kimin uymadığını bulmak değil, eğitimin neden sahaya geçmediğini anlamak.",
+  "acilis": "Ekibe iki ay önce yeni toplama talimatı için eğitim verildi; herkes imza attı, sınav ortalaması yüksekti. Sahada çoğu kişi hâlâ eski yöntemle çalışıyor.",
+  "rolun": "Ekibin yöneticisisin, eğitimi de sen planladın. Fatma o gün en ön sıradaydı.",
   "karakter": {
     "ad": "Fatma",
     "rol": "Kıdemli toplayıcı",
     "tavir": "Dürüst ama dikkatli; yöneticisini eleştirmek istemiyor. İşin nasıl yürüdüğünü soran birine açık konuşuyor.",
-    "ilk_soz": "Eğitim güzeldi, emeğinize sağlık. Ama sahada iş biraz farklı yürüyor."
+    "ilk_soz": "Eğitim güzeldi, elinize sağlık. Sahada iş biraz başka tabii."
   },
   "yaniltici_ipuclari": [
     "Alışkanlıklar kolay değişmiyor.",
@@ -73,7 +73,7 @@
           ]
         }
       ],
-      "kok_neden": "Eğitim sahaya geçmedi çünkü sahada verilmedi: yorgun bir vardiya sonunda sınıfta sunumla anlatıldı, sahada gösterilmedi ve sonrasında soracak kimse olmadığı için ilk takılmada herkes eski yönteme döndü.",
+      "kok_neden": "Eğitim sahaya geçmedi çünkü sahada verilmedi. Yorgun bir vardiya sonunda sınıfta sunumla anlatıldı, sahada gösterilmedi ve sonrasında soracak kimse olmadığı için ilk takılmada herkes eski yönteme döndü.",
       "kok_neden_kelimeler": [
         "sahada",
         "sınıf",
@@ -130,7 +130,7 @@
           ]
         }
       ],
-      "kok_neden": "Eğitim sahaya geçmedi çünkü hedef eski yönteme göre: yeni yöntemi öğrenirken hız düşüyor, hedefin altında kalan uyarı alıyor ve geçiş dönemi için hedefte esneklik tanınmadı.",
+      "kok_neden": "Eğitim sahaya geçmedi çünkü hedef eski yönteme göre. Yeni yöntemi öğrenirken hız düşüyor, hedefin altında kalan uyarı alıyor ve geçiş dönemi için hedefte esneklik tanınmadı.",
       "kok_neden_kelimeler": [
         "hedef",
         "hız",
@@ -186,7 +186,7 @@
           ]
         }
       ],
-      "kok_neden": "Eğitim değil talimat sorunlu: yeni yöntem karışık siparişlerde arabaya sığmıyor ve iki tur istiyor; talimat karışık siparişin az olduğu bir haftaya bakılarak ve toplayıcılara danışılmadan hazırlandı.",
+      "kok_neden": "Eğitim değil talimat sorunlu. Yeni yöntem karışık siparişlerde arabaya sığmıyor ve iki tur istiyor; talimat karışık siparişin az olduğu bir haftaya bakılarak ve toplayıcılara danışılmadan hazırlandı.",
       "kok_neden_kelimeler": [
         "talimat",
         "karışık",

@@ -58,7 +58,7 @@
      ]
     }
    ],
-   "kok_neden": "The proposal failed on the numbers, not the idea: the volume growth assumption contradicts the sales plan, and with real volumes the payback period exceeds the company's threshold.",
+   "kok_neden": "The proposal failed on the numbers, not the idea. The volume growth assumption contradicts the sales plan, and with real volumes the payback period exceeds the company's threshold.",
    "kok_neden_kelimeler": [
     "assumption",
     "volume",
@@ -110,7 +110,7 @@
      ]
     }
    ],
-   "kok_neden": "It wasn't the numbers but ownership that was missing: the operations director who would use the investment didn't support it because installation would stop the line in peak season, and nobody talked to him while the proposal was being prepared.",
+   "kok_neden": "It wasn't the numbers but ownership that was missing. The operations director who would use the investment didn't support it because installation would stop the line in peak season, and nobody talked to him while the proposal was being prepared.",
    "kok_neden_kelimeler": [
     "owner",
     "operations director",
@@ -165,7 +165,7 @@
      ]
     }
    ],
-   "kok_neden": "The proposal wasn't evaluated alone but alongside other investments: the line depends on integration with the new WMS, IT's capacity is in the WMS replacement, and the proposal didn't offer an alternative that fits that sequence (leasing, phased installation).",
+   "kok_neden": "The proposal wasn't evaluated alone but alongside other investments. The line depends on integration with the new WMS, IT's capacity is in the WMS replacement, and the proposal didn't offer an alternative that fits that sequence (leasing, phased installation).",
    "kok_neden_kelimeler": [
     "wms",
     "integration",

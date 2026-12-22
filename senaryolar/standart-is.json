@@ -6,13 +6,13 @@
   "zorluk": 2,
   "alan": "Kalite ve iyileştirme",
   "sure_dk": 7,
-  "acilis": "Paketleme istasyonları için bir yıl önce standart iş talimatları hazırlandı ve asıldı. Gözlemde istasyonların yarısında iş talimattan farklı yapılıyor ve paketleme süreleri istasyondan istasyona iki kat değişiyor. Paketleme ekip lideriyle konuşuyorsun.",
-  "rolun": "Standart işten sorumlu iyileştirme yöneticisisin. Amacın talimata uymayanları uyarmak değil, talimatın neden uygulanmadığını anlamak.",
+  "acilis": "Paketleme istasyonları için bir yıl önce standart iş talimatları hazırlandı ve asıldı. Gözlemde istasyonların yarısında iş talimattan farklı yapılıyor ve paketleme süreleri istasyondan istasyona iki kat değişiyor.",
+  "rolun": "İyileştirme yöneticisisin, standart iş sende. Emine'yle istasyonların önündesin.",
   "karakter": {
     "ad": "Emine",
     "rol": "Paketleme ekip lideri",
     "tavir": "Pratik ve açık sözlü; \"kâğıtta öyle ama gerçekte...\" diyor. Saha bilgisine değer veren birine anlatıyor.",
-    "ilk_soz": "Talimatlar asılı, herkes gördü. Ama kâğıtta yazan her zaman sahada işlemiyor."
+    "ilk_soz": "Talimat asılı, orada. Kâğıtta öyle tabii."
   },
   "yaniltici_ipuclari": [
     "Çalışanlar alışkanlıklarını bırakmıyor.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "Talimat sahaya göre değil ofiste yazıldı: tek bir örnek istasyondan, paketlemeciler katılmadan hazırlandı; istasyonların yarısında talimattaki düzen ve malzeme sırası yok, bu yüzden herkes kendi yolunu buluyor.",
+      "kok_neden": "Talimat sahaya göre değil ofiste yazıldı. Tek bir örnek istasyondan, paketlemeciler katılmadan hazırlandı; istasyonların yarısında talimattaki düzen ve malzeme sırası yok, bu yüzden herkes kendi yolunu buluyor.",
       "kok_neden_kelimeler": [
         "ofis",
         "katılmadan",
@@ -130,7 +130,7 @@
           ]
         }
       ],
-      "kok_neden": "Talimat uygulanamıyor çünkü istasyonlar aynı değil: farklı model bant makineleri ve yazıcılar var, talimat yalnızca yeni modelin olduğu istasyonda hazırlandı ve eski makinelerde talimattaki sıra işlemiyor.",
+      "kok_neden": "Talimat uygulanamıyor çünkü istasyonlar aynı değil. Farklı model bant makineleri ve yazıcılar var, talimat yalnızca yeni modelin olduğu istasyonda hazırlandı ve eski makinelerde talimattaki sıra işlemiyor.",
       "kok_neden_kelimeler": [
         "ekipman",
         "model",
@@ -187,7 +187,7 @@
           ]
         }
       ],
-      "kok_neden": "Talimat uygulanmıyor çünkü geride kaldı: paketlemeciler talimattan daha hızlı yollar geliştirdi ve birbirine öğretiyor, ama talimatı güncellemenin bir yolu ve talimatın bir sahibi yok.",
+      "kok_neden": "Talimat uygulanmıyor çünkü geride kaldı. Paketlemeciler talimattan daha hızlı yollar geliştirdi ve birbirine öğretiyor, ama talimatı güncellemenin bir yolu ve talimatın bir sahibi yok.",
       "kok_neden_kelimeler": [
         "güncelle",
         "sahibi",

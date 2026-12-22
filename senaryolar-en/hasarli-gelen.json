@@ -58,7 +58,7 @@
      ]
     }
    ],
-   "kok_neden": "The damage comes from palletising: the supplier raised pallet height to cut transport costs, the cases in the bottom layers are crushed, and since the record doesn't say the type and position of damage, it can't be shown to the supplier.",
+   "kok_neden": "The damage comes from palletising. The supplier raised pallet height to cut transport costs, the cases in the bottom layers are crushed, and since the record doesn't say the type and position of damage, it can't be shown to the supplier.",
    "kok_neden_kelimeler": [
     "pallet",
     "layer",
@@ -112,7 +112,7 @@
      ]
     }
    ],
-   "kok_neden": "The damage comes from our own unloading: there's a height difference between the new dock and the truck, and the cases at the front edge of the pallet get damaged as the pallet jack crosses it; the supplier's packaging hasn't changed.",
+   "kok_neden": "The damage comes from our own unloading. There's a height difference between the new dock and the truck, and the cases at the front edge of the pallet get damaged as the pallet jack crosses it; the supplier's packaging hasn't changed.",
    "kok_neden_kelimeler": [
     "dock",
     "height",
@@ -168,7 +168,7 @@
      ]
     }
    ],
-   "kok_neden": "The damage comes from the transport chain: the supplier changed haulier, the new company transfers the load onto other trucks at a cross-dock warehouse, and pallets arrive re-wrapped and in mixed loads.",
+   "kok_neden": "The damage comes from the transport chain. The supplier changed haulier, the new company transfers the load onto other trucks at a cross-dock warehouse, and pallets arrive re-wrapped and in mixed loads.",
    "kok_neden_kelimeler": [
     "haulier",
     "transfer",

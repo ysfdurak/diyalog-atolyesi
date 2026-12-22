@@ -1,18 +1,18 @@
 {
   "id": "mentorluk-sondu",
-  "baslik": "Mentorluk programı neden söndü?",
+  "baslik": "Mentorluk programı söndü",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "İK ve işe alım",
   "sure_dk": 6,
-  "acilis": "Bir yıl önce yeni başlayanlar için mentorluk programı başlatıldı; deneyimli 15 çalışan mentor oldu. Altı ay sonra eşleşmelerin çoğu fiilen bitti. Programdan ayrılan mentorlardan biriyle konuşuyorsun.",
-  "rolun": "Programı başlatan depo müdürüsün. Amacın mentorları ikna etmek değil, programın neden söndüğünü anlamak.",
+  "acilis": "Bir yıl önce yeni başlayanlar için mentorluk programı başlatıldı; deneyimli 15 çalışan mentor oldu. Altı ay sonra eşleşmelerin çoğu fiilen bitti.",
+  "rolun": "Depo müdürüsün, programı sen başlattın. Recep ilk gönüllülerdendi.",
   "karakter": {
     "ad": "Recep",
     "rol": "Kıdemli depo çalışanı, eski mentor",
     "tavir": "Kırgın değil ama hevesi kaçmış; \"olmadı işte\" diyor. Gerçekten dinleyene anlatıyor.",
-    "ilk_soz": "İlk başta hevesliydim, gerçekten. Ama bir yerden sonra olmadı işte."
+    "ilk_soz": "Hevesliydim, yalan yok. Bir yerden sonra olmadı işte."
   },
   "yaniltici_ipuclari": [
     "Yeni gelenler ilgisiz.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "Program zamansızlıktan söndü: mentorluğa süre ayrılmadı, mentorların kendi hedefleri aynı kaldı ve yeni gelene vakit ayıran mentor hedefin gerisine düşüp prim kaybetti.",
+      "kok_neden": "Program zamansızlıktan söndü. Mentorluğa süre ayrılmadı, mentorların kendi hedefleri aynı kaldı ve yeni gelene vakit ayıran mentor hedefin gerisine düşüp prim kaybetti.",
       "kok_neden_kelimeler": [
         "zaman",
         "süre",
@@ -131,7 +131,7 @@
           ]
         }
       ],
-      "kok_neden": "Program hazırlıksızlıktan söndü: mentorlara ne öğretecekleri ve nasıl öğretecekleri anlatılmadı, her biri kendi yöntemini uydurdu ve yetersiz hisseden mentorların danışacağı kimse olmadı.",
+      "kok_neden": "Program hazırlıksızlıktan söndü. Mentorlara ne öğretecekleri ve nasıl öğretecekleri anlatılmadı, her biri kendi yöntemini uydurdu ve yetersiz hisseden mentorların danışacağı kimse olmadı.",
       "kok_neden_kelimeler": [
         "hazırlık",
         "nasıl öğret",
@@ -188,7 +188,7 @@
           ]
         }
       ],
-      "kok_neden": "Program görünmezlikten söndü: başta söz verilen sertifika ve değerlendirmede dikkate alınma gerçekleşmedi, takip toplantıları bir ay sonra kesildi ve mentorların emeğini kimse sormadı.",
+      "kok_neden": "Program görünmezlikten söndü. Başta söz verilen sertifika ve değerlendirmede dikkate alınma gerçekleşmedi, takip toplantıları bir ay sonra kesildi ve mentorların emeğini kimse sormadı.",
       "kok_neden_kelimeler": [
         "sertifika",
         "değerlendirme",

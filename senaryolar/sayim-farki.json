@@ -1,18 +1,18 @@
 {
   "id": "sayim-farki",
-  "baslik": "Sayım farkları neden büyüyor?",
+  "baslik": "Sayım farkları büyüyor",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "Operasyon",
   "sure_dk": 7,
-  "acilis": "Son iki ayın döngüsel sayımlarında stok farkları iki katına çıktı. Toplantılarda kayıp ve hırsızlık ihtimali konuşulmaya başlandı. Envanter kontrol sorumlusuyla konuşuyorsun.",
-  "rolun": "Depo operasyon yöneticisisin. Amacın suçlu aramak değil, farkın nereden doğduğunu anlamak.",
+  "acilis": "Son iki ayın döngüsel sayımlarında stok farkları iki katına çıktı. Toplantılarda kayıp ve hırsızlık ihtimali konuşulmaya başlandı.",
+  "rolun": "Depo operasyon yöneticisisin. Sayım listesi Gül'ün elinde, yüzü asık.",
   "karakter": {
     "ad": "Gül",
     "rol": "Envanter kontrol sorumlusu",
     "tavir": "Titiz, rakamlarla konuşuyor. \"Kayıp\" kelimesi geçince geriliyor çünkü ekibine şüpheyle bakılıyor. Sürecin nasıl işlediğini merak eden birine ayrıntı veriyor.",
-    "ilk_soz": "Farkları ben de görüyorum. Ama baştan söyleyeyim, benim ekibimden kimse bir şey almaz."
+    "ilk_soz": "Farkı ben de görüyorum. Ama baştan diyeyim, benim ekibim bir şey almaz."
   },
   "yaniltici_ipuclari": [
     "Depo büyük, her şeyi takip etmek kolay değil.",
@@ -84,7 +84,7 @@
           ]
         }
       ],
-      "kok_neden": "Fark kayıptan değil kayıt gecikmesinden: iadeler ayrı ekibe geçince rafa konan ürün sisteme günler sonra işleniyor ve sabah sayımları aradaki ürünleri fark olarak yakalıyor.",
+      "kok_neden": "Fark kayıptan değil kayıt gecikmesinden. İadeler ayrı ekibe geçince rafa konan ürün sisteme günler sonra işleniyor ve sabah sayımları aradaki ürünleri fark olarak yakalıyor.",
       "kok_neden_kelimeler": [
         "iade",
         "gecik",
@@ -149,7 +149,7 @@
           ]
         }
       ],
-      "kok_neden": "Fark kayıptan değil adres hatasından: koridorlar yeniden düzenlenirken ürünler sistemde taşıma kaydı yapılmadan taşındı; toplayıcıların istisnaları kaydetmemesi farkı her gün büyüttü.",
+      "kok_neden": "Fark kayıptan değil adres hatasından. Koridorlar yeniden düzenlenirken ürünler sistemde taşıma kaydı yapılmadan taşındı; toplayıcıların istisnaları kaydetmemesi farkı her gün büyüttü.",
       "kok_neden_kelimeler": [
         "adres",
         "taşı",
@@ -214,7 +214,7 @@
           ]
         }
       ],
-      "kok_neden": "Fark kayıptan değil ana veriden: tedarikçi koli içi adedi düşürdü, ürün kartı güncellenmedi ve mal kabul koliyi açmadan karttaki adetle giriş yaptığı için her gelen koli stoku şişiriyor.",
+      "kok_neden": "Fark kayıptan değil ana veriden. Tedarikçi koli içi adedi düşürdü, ürün kartı güncellenmedi ve mal kabul koliyi açmadan karttaki adetle giriş yaptığı için her gelen koli stoku şişiriyor.",
       "kok_neden_kelimeler": [
         "koli",
         "adet",

@@ -54,7 +54,7 @@
      ]
     }
    ],
-   "kok_neden": "The delay comes from our ordering pattern, not the supplier: ordering switched from weekly to \"when stock runs out\", orders arrive irregularly in large batches at short notice, and the supplier can't fit them into its two-week production plan.",
+   "kok_neden": "The delay comes from our ordering pattern, not the supplier. Ordering switched from weekly to \"when stock runs out\", orders arrive irregularly in large batches at short notice, and the supplier can't fit them into its two-week production plan.",
    "kok_neden_kelimeler": [
     "order",
     "irregular",
@@ -107,7 +107,7 @@
      ]
     }
    ],
-   "kok_neden": "The supplier moved us to the back of the queue: finance extended payment terms to 90 days without telling them, the supplier prioritises customers with shorter terms in busy periods, and officially calls it a capacity problem.",
+   "kok_neden": "The supplier moved us to the back of the queue. Finance extended payment terms to 90 days without telling them, the supplier prioritises customers with shorter terms in busy periods, and officially calls it a capacity problem.",
    "kok_neden_kelimeler": [
     "payment terms",
     "payment",
@@ -159,7 +159,7 @@
      ]
     }
    ],
-   "kok_neden": "The delay comes from the case size change: two case types changed dimensions, only a drawing was sent to the supplier, and because the cost of the new mould was never discussed, the supplier is holding these orders.",
+   "kok_neden": "The delay comes from the case size change. Two case types changed dimensions, only a drawing was sent to the supplier, and because the cost of the new mould was never discussed, the supplier is holding these orders.",
    "kok_neden_kelimeler": [
     "dimension",
     "mould",

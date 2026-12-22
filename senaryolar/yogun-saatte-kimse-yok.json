@@ -1,19 +1,19 @@
 {
   "id": "yogun-saatte-kimse-yok",
-  "baslik": "Mağazada yoğun saatlerde neden yeterli çalışan yok?",
+  "baslik": "Mağazada yoğun saatlerde yeterli çalışan yok",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "İK ve işe alım",
   "sektor": "Perakende mağaza",
   "sure_dk": 7,
-  "acilis": "Mağazada akşam 18:00-21:00 ve hafta sonu öğleden sonra müşterilerin yarısı geliyor; ama bu saatlerde çalışan sayısı gün ortalamasının altında. Vardiya planını yapan mağaza müdür yardımcısıyla konuşuyorsun.",
-  "rolun": "Bölge İK ve operasyon sorumlususun. Amacın planı eleştirmek değil, yoğun saatlerde neden kimse olmadığını anlamak.",
+  "acilis": "Mağazada akşam 18:00-21:00 ve hafta sonu öğleden sonra müşterilerin yarısı geliyor; ama bu saatlerde çalışan sayısı gün ortalamasının altında.",
+  "rolun": "Bölge İK ve operasyon sende. Vardiya planını Selda yapıyor; mağaza müdür yardımcısı.",
   "karakter": {
     "ad": "Selda",
     "rol": "Mağaza müdür yardımcısı",
     "tavir": "Çözüm arayan ama sıkışmış biri; \"kurallar elimi bağlıyor\" diyor. Plan yapmanın zorluklarını soran birine açık.",
-    "ilk_soz": "Planı her hafta yapıyorum ama kurallar ve kadro elimi bağlıyor."
+    "ilk_soz": "Planı yapıyorum da kadro bu, kural bu. Elim kolum bağlı."
   },
   "yaniltici_ipuclari": [
     "Çalışanlar akşam çalışmak istemiyor.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "Yoğun saatlerde kimse yok çünkü sözleşme yapısı esnek değil: herkes tam zamanlı ve iki sabit vardiyadan birinde, yarı zamanlı ya da akşam sözleşmesi yok ve plan günün en yoğun saatlerini ek kişiyle karşılayamıyor.",
+      "kok_neden": "Yoğun saatlerde kimse yok çünkü sözleşme yapısı esnek değil. Herkes tam zamanlı ve iki sabit vardiyadan birinde, yarı zamanlı ya da akşam sözleşmesi yok ve plan günün en yoğun saatlerini ek kişiyle karşılayamıyor.",
       "kok_neden_kelimeler": [
         "sözleşme",
         "tam zamanlı",
@@ -131,7 +131,7 @@
           ]
         }
       ],
-      "kok_neden": "Yoğun saatlerde kimse yok çünkü plan veriye değil alışkanlığa dayanıyor: müşteri sayaç verisi merkezde kalıyor, plan geçen aydan kopyalanıyor ve yarı zamanlı akşam çalışmak isteyenler olduğu hâlde yoğun saatler bilinmediği için kullanılmıyor.",
+      "kok_neden": "Yoğun saatlerde kimse yok çünkü plan veriye değil alışkanlığa dayanıyor. Müşteri sayaç verisi merkezde kalıyor, plan geçen aydan kopyalanıyor ve yarı zamanlı akşam çalışmak isteyenler olduğu hâlde yoğun saatler bilinmediği için kullanılmıyor.",
       "kok_neden_kelimeler": [
         "veri",
         "yoğunluk",
@@ -187,7 +187,7 @@
           ]
         }
       ],
-      "kok_neden": "Yoğun saatlerde kimse yok çünkü akşam vardiyası cazip değil: 21:30'dan sonra ulaşım zor, akşam için ek ücret ya da servis yok, akşamı eşit dağıtma denemesi istifa tehdidiyle geri alındı ve plan gönüllü sayısıyla sınırlı.",
+      "kok_neden": "Yoğun saatlerde kimse yok çünkü akşam vardiyası cazip değil. 21:30'dan sonra ulaşım zor, akşam için ek ücret ya da servis yok, akşamı eşit dağıtma denemesi istifa tehdidiyle geri alındı ve plan gönüllü sayısıyla sınırlı.",
       "kok_neden_kelimeler": [
         "akşam",
         "ulaşım",

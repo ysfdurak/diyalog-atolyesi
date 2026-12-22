@@ -1,18 +1,18 @@
 {
   "id": "toplayici-yuruyus",
-  "baslik": "Toplayıcılar neden bu kadar çok yürüyor?",
+  "baslik": "Toplayıcılar vardiyada 14 km yürüyor",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "Operasyon",
   "sure_dk": 7,
-  "acilis": "Toplayıcılar vardiya başına ortalama 14 km yürüyor; toplama süresinin %60'ı yürüyüşte geçiyor. Bir yıl önce bu oran %40'tı. Depo yerleşiminden sorumlu planlama uzmanıyla konuşuyorsun.",
-  "rolun": "Depo operasyon yöneticisisin. Amacın toplayıcıları hızlandırmak değil, yürüyüşün neden arttığını anlamak.",
+  "acilis": "Toplayıcılar vardiya başına ortalama 14 km yürüyor; toplama süresinin %60'ı yürüyüşte geçiyor. Bir yıl önce bu oran %40'tı.",
+  "rolun": "Depo operasyon yöneticisisin. Yerleşimi Erdem planlamıştı.",
   "karakter": {
     "ad": "Erdem",
     "rol": "Depo yerleşim ve planlama uzmanı",
     "tavir": "Teknik ve temkinli; \"yerleşim mantıklı\" diyor. Veriyle soran birine açık konuşuyor.",
-    "ilk_soz": "Yerleşim bir yıl önce analizle yapıldı. Mantıklı bir yerleşim, onu söyleyeyim."
+    "ilk_soz": "Yerleşimi analizle yaptık, bir yıl oldu. Mantığı var yani."
   },
   "yaniltici_ipuclari": [
     "Toplayıcılar rotaya uymuyor.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "Yürüyüş eskiyen yerleşimden: yerler bir yıl önceki satış hızına göre belirlendi ve hiç güncellenmedi, hızlı satan ürünlerin yarısı değişti ve yeni hızlı ürünler deponun en uzak koridorlarında kaldı.",
+      "kok_neden": "Yürüyüş eskiyen yerleşimden. Yerler bir yıl önceki satış hızına göre belirlendi ve hiç güncellenmedi, hızlı satan ürünlerin yarısı değişti ve yeni hızlı ürünler deponun en uzak koridorlarında kaldı.",
       "kok_neden_kelimeler": [
         "yerleşim",
         "güncellen",
@@ -131,7 +131,7 @@
           ]
         }
       ],
-      "kok_neden": "Yürüyüş sipariş yapısından: siparişlerin çoğu artık tek ya da iki kalemli, her sipariş ayrı toplanıyor ve yerleşim çok kalemli mağaza siparişlerine göre kurulduğu için toplayıcı tek kalem için depoyu baştan sona yürüyor.",
+      "kok_neden": "Yürüyüş sipariş yapısından. Siparişlerin çoğu artık tek ya da iki kalemli, her sipariş ayrı toplanıyor ve yerleşim çok kalemli mağaza siparişlerine göre kurulduğu için toplayıcı tek kalem için depoyu baştan sona yürüyor.",
       "kok_neden_kelimeler": [
         "tek kalem",
         "ayrı toplan",
@@ -187,7 +187,7 @@
           ]
         }
       ],
-      "kok_neden": "Yürüyüş rotadan: yerleşim doğru ama terminal kalemleri adres sırasına göre değil sipariş sırasına göre gösteriyor; toplayıcılar aynı koridora defalarca dönüyor.",
+      "kok_neden": "Yürüyüş rotadan. Yerleşim doğru ama terminal kalemleri adres sırasına göre değil sipariş sırasına göre gösteriyor; toplayıcılar aynı koridora defalarca dönüyor.",
       "kok_neden_kelimeler": [
         "rota",
         "adres sırası",

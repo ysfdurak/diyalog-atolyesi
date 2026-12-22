@@ -1,18 +1,18 @@
 {
   "id": "nakliye-sozlesmesi",
-  "baslik": "Yeni nakliye sözleşmesi neden performansı artırmadı?",
+  "baslik": "Yeni nakliye sözleşmesi performansı artırmadı",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "İş geliştirme",
   "sure_dk": 7,
-  "acilis": "Altı ay önce nakliye firmasıyla zamanında teslimde %97 hedefli, cezalı yeni bir sözleşme imzalandı. Zamanında teslim %88'den %86'ya düştü; tek bir ceza bile kesilmedi. Sözleşmeyi takip eden lojistik planlama uzmanıyla konuşuyorsun.",
-  "rolun": "Sözleşmeyi hazırlayan iş geliştirme yöneticisisin. Amacın nakliyeciyi cezalandırmak değil, sözleşmenin neden işe yaramadığını anlamak.",
+  "acilis": "Altı ay önce nakliye firmasıyla zamanında teslimde %97 hedefli, cezalı yeni bir sözleşme imzalandı. Zamanında teslim %88'den %86'ya düştü; tek bir ceza bile kesilmedi.",
+  "rolun": "İş geliştirme yöneticisisin, sözleşmeyi sen hazırladın. Uygulamayı Deniz Hanım takip ediyor.",
   "karakter": {
     "ad": "Deniz Hanım",
     "rol": "Lojistik planlama uzmanı",
     "tavir": "Pragmatik ve biraz bıkkın; \"kâğıtta güzel ama...\" diyor. Uygulamayı soran birine somut örnek veriyor.",
-    "ilk_soz": "Sözleşme kâğıtta çok güzel. Ama uygulamada işler biraz farklı yürüyor."
+    "ilk_soz": "Sözleşme güzel yazılmış, ona lafım yok. Uygulaması biraz farklı."
   },
   "yaniltici_ipuclari": [
     "Nakliyeci ceza umursamıyor.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "Sözleşme işlemiyor çünkü ölçüm nakliyecide: zamanında teslim nakliyecinin kendi raporundan ölçülüyor, bağımsız teslim verisi olmadığı için ceza kesilemiyor ve müşteri şikâyetleri performans toplantısına gelmiyor.",
+      "kok_neden": "Sözleşme işlemiyor çünkü ölçüm nakliyecide. Zamanında teslim nakliyecinin kendi raporundan ölçülüyor, bağımsız teslim verisi olmadığı için ceza kesilemiyor ve müşteri şikâyetleri performans toplantısına gelmiyor.",
       "kok_neden_kelimeler": [
         "ölçüm",
         "bağımsız",
@@ -131,7 +131,7 @@
           ]
         }
       ],
-      "kok_neden": "Sözleşme işlemiyor çünkü gecikmenin kaynağı depo: araçlar depodan planlanandan geç çıkıyor, sözleşmede depodan kaynaklanan gecikmeye ceza yok ve nakliyeci her seferinde çıkış saatini kanıt gösteriyor.",
+      "kok_neden": "Sözleşme işlemiyor çünkü gecikmenin kaynağı depo. Araçlar depodan planlanandan geç çıkıyor, sözleşmede depodan kaynaklanan gecikmeye ceza yok ve nakliyeci her seferinde çıkış saatini kanıt gösteriyor.",
       "kok_neden_kelimeler": [
         "depo",
         "geç çıkış",
@@ -188,7 +188,7 @@
           ]
         }
       ],
-      "kok_neden": "Sözleşme işlemiyor çünkü ceza hiç işletilmiyor: satın alma ilişkiyi bozmamak ve yoğun dönemde araç bulamamaktan korkuyor, toplantılarda aksiyon yazılmıyor ve nakliyeci uzak güzergâhlara en eski araçlarını vermeye devam ediyor.",
+      "kok_neden": "Sözleşme işlemiyor çünkü ceza hiç işletilmiyor. Satın alma ilişkiyi bozmamak ve yoğun dönemde araç bulamamaktan korkuyor, toplantılarda aksiyon yazılmıyor ve nakliyeci uzak güzergâhlara en eski araçlarını vermeye devam ediyor.",
       "kok_neden_kelimeler": [
         "ceza",
         "işletil",

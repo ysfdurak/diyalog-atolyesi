@@ -1,18 +1,18 @@
 {
   "id": "kaizen-haftasi",
-  "baslik": "Kaizen haftasının sonuçları neden bir ayda kayboldu?",
+  "baslik": "Kaizen haftasının sonuçları bir ayda kayboldu",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "Kalite ve iyileştirme",
   "sure_dk": 7,
-  "acilis": "Mal kabul alanında yapılan bir haftalık kaizen etkinliğinde kabul süresi %35 kısaldı ve etkinlik bir başarı hikâyesi olarak duyuruldu. Bir ay sonra süreler eski hâline döndü. Etkinliği yöneten kaizen kolaylaştırıcısıyla konuşuyorsun.",
-  "rolun": "Kalite ve iyileştirmeden sorumlu yöneticisin. Amacın etkinliği başarısız ilan etmek değil, sonuçların neden kaybolduğunu anlamak.",
+  "acilis": "Mal kabul alanında yapılan bir haftalık kaizen etkinliğinde kabul süresi %35 kısaldı ve etkinlik bir başarı hikâyesi olarak duyuruldu. Bir ay sonra süreler eski hâline döndü.",
+  "rolun": "Kalite ve iyileştirmeden sorumlusun. O haftayı Ömer yönetmişti.",
   "karakter": {
     "ad": "Ömer",
     "rol": "Kaizen kolaylaştırıcısı",
     "tavir": "Enerjik ve savunmada; \"o hafta herkes gördü\" diyor. Etkinliğin ardından ne olduğunu soran birine dürüst.",
-    "ilk_soz": "O hafta sonuçları herkes gördü, rakamlar da ortada. Sonra ne oldu, ben de merak ediyorum."
+    "ilk_soz": "O hafta herkes gördü sonucu. Sonra ne oldu, ben de merak ediyorum."
   },
   "yaniltici_ipuclari": [
     "Ekip eski alışkanlıklarına döndü.",
@@ -73,7 +73,7 @@
           ]
         }
       ],
-      "kok_neden": "Sonuçlar kayboldu çünkü etkinlik bitince iş bitti sayıldı: aksiyonların çoğu 'etkinlik sonrası' diye sorumlu atanmadan bırakıldı, o haftaki geçici çözümler kalıcı yapılmadı ve kolaylaştırıcı başka alana geçti.",
+      "kok_neden": "Sonuçlar kayboldu çünkü etkinlik bitince iş bitti sayıldı. Aksiyonların çoğu 'etkinlik sonrası' diye sorumlu atanmadan bırakıldı, o haftaki geçici çözümler kalıcı yapılmadı ve kolaylaştırıcı başka alana geçti.",
       "kok_neden_kelimeler": [
         "aksiyon",
         "sorumlu",
@@ -130,7 +130,7 @@
           ]
         }
       ],
-      "kok_neden": "Sonuçlar kaybolmadı, hiç gerçek değildi: etkinlik en sakin haftada yapıldı, iyileştirme ekibi fiilen kabul işine yardım etti ve %35'lik kazanç normal hacim ve kadroyla hiç ölçülmedi.",
+      "kok_neden": "Sonuçlar kaybolmadı, hiç gerçek değildi. Etkinlik en sakin haftada yapıldı, iyileştirme ekibi fiilen kabul işine yardım etti ve %35'lik kazanç normal hacim ve kadroyla hiç ölçülmedi.",
       "kok_neden_kelimeler": [
         "sakin",
         "hacim",
@@ -186,7 +186,7 @@
           ]
         }
       ],
-      "kok_neden": "Sonuçlar kayboldu çünkü değişiklik yalnızca bir vardiyaya ait kaldı: kaizen ekibinde yalnızca sabah vardiyası vardı, yeni yöntem akşam vardiyasına ve operatörlere gösterilmedi ve süreler en çok akşam vardiyasında eski hâline döndü.",
+      "kok_neden": "Sonuçlar kayboldu çünkü değişiklik yalnızca bir vardiyaya ait kaldı. Kaizen ekibinde yalnızca sabah vardiyası vardı, yeni yöntem akşam vardiyasına ve operatörlere gösterilmedi ve süreler en çok akşam vardiyasında eski hâline döndü.",
       "kok_neden_kelimeler": [
         "vardiya",
         "katılmadı",

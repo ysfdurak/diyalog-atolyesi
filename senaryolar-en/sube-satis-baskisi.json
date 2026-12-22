@@ -55,7 +55,7 @@
      ]
     }
    ],
-   "kok_neden": "The complaints come from target pressure: targets are tracked daily with rankings, employees who fall behind are named and lose bonuses, and at month end employees sell insurance as a package with loans as if it were mandatory.",
+   "kok_neden": "The complaints come from target pressure. Targets are tracked daily with rankings, employees who fall behind are named and lose bonuses, and at month end employees sell insurance as a package with loans as if it were mandatory.",
    "kok_neden_kelimeler": [
     "pressure",
     "target",
@@ -108,7 +108,7 @@
      ]
     }
    ],
-   "kok_neden": "The complaints come from missing knowledge: new investment products are added to targets before the training, employees don't know the risks well enough to explain them, and customers buy risky products thinking they're guaranteed.",
+   "kok_neden": "The complaints come from missing knowledge. New investment products are added to targets before the training, employees don't know the risks well enough to explain them, and customers buy risky products thinking they're guaranteed.",
    "kok_neden_kelimeler": [
     "training",
     "risk",
@@ -161,7 +161,7 @@
      ]
     }
    ],
-   "kok_neden": "The complaints come from the incentive structure: the bonus is paid by number of sales, cancellations and complaints don't affect it, and the reward for top sellers creates a race; selling a product that doesn't suit the customer costs the employee nothing.",
+   "kok_neden": "The complaints come from the incentive structure. The bonus is paid by number of sales, cancellations and complaints don't affect it, and the reward for top sellers creates a race; selling a product that doesn't suit the customer costs the employee nothing.",
    "kok_neden_kelimeler": [
     "incentive",
     "bonus",

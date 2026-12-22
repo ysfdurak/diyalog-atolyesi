@@ -1,18 +1,18 @@
 {
   "id": "depo-birlestirme",
-  "baslik": "Depo birleştirme planına neden itiraz var?",
+  "baslik": "Depo birleştirme planına itiraz var",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 3,
   "alan": "İş geliştirme",
   "sure_dk": 8,
-  "acilis": "Üç ayrı depoyu tek bir yeni depoda birleştirme planını yönetime sundun. Rakamlar olumlu, ama depo müdürlerinden ikisi plana açıkça itiraz ediyor ve proje durma noktasına geldi. Kuzey depo müdürüyle konuşuyorsun.",
-  "rolun": "Birleştirme planını hazırlayan iş geliştirme yöneticisisin. Amacın itirazı kırmak değil, neye itiraz edildiğini anlamak.",
+  "acilis": "Üç ayrı depoyu tek bir yeni depoda birleştirme planını yönetime sundun. Rakamlar olumlu, ama depo müdürlerinden ikisi plana açıkça itiraz ediyor ve proje durma noktasına geldi.",
+  "rolun": "İş geliştirme yöneticisisin, planı sen hazırladın. Kuzey deposuna, Halil Bey'in odasına gittin.",
   "karakter": {
     "ad": "Halil",
     "rol": "Kuzey depo müdürü",
     "tavir": "Deneyimli ve gururlu; \"değişime direnç\" damgası yemekten rahatsız. Kendisine itiraz ediliyormuş gibi hissedince sertleşir; işini soran birine anlatır.",
-    "ilk_soz": "Plana karşı olduğumu duymuşsunuzdur. Karşı değilim; sadece kimse bize sormadı."
+    "ilk_soz": "Karşı çıkıyormuşum, öyle diyorlarmış. Karşı değilim. Kimse gelip sormadı, mesele o."
   },
   "yaniltici_ipuclari": [
     "Herkes kendi deposunu korumak ister.",
@@ -75,7 +75,7 @@
           ]
         }
       ],
-      "kok_neden": "İtiraz birleşmeye değil insanlara: yeni depo çalışanların evine uzak ve toplu taşıma yok, planda kadronun aynen taşınacağı varsayılmış ve servis ya da yol desteği düşünülmemiş.",
+      "kok_neden": "İtiraz birleşmeye değil insanlara. Yeni depo çalışanların evine uzak ve toplu taşıma yok, planda kadronun aynen taşınacağı varsayılmış ve servis ya da yol desteği düşünülmemiş.",
       "kok_neden_kelimeler": [
         "çalışan",
         "servis",
@@ -131,7 +131,7 @@
           ]
         }
       ],
-      "kok_neden": "İtiraz birleşmeye değil eksik alan hesabına: kuzey deposundaki sıcaklık kontrollü ürünler planda genel stoka eklenmiş, ayrı bölüm ve ruhsat düşünülmemiş; ruhsat süresi takvimi de değiştiriyor.",
+      "kok_neden": "İtiraz birleşmeye değil eksik alan hesabına. Kuzey deposundaki sıcaklık kontrollü ürünler planda genel stoka eklenmiş, ayrı bölüm ve ruhsat düşünülmemiş; ruhsat süresi takvimi de değiştiriyor.",
       "kok_neden_kelimeler": [
         "sıcaklık",
         "ruhsat",
@@ -188,7 +188,7 @@
           ]
         }
       ],
-      "kok_neden": "İtiraz plana değil belirsizliğe: planda tek müdür kadrosu var ama kimin kalacağı ve diğerlerinin rolü konuşulmamış; bu belirsizlik ekibe söylenti olarak yayılıyor.",
+      "kok_neden": "İtiraz plana değil belirsizliğe. Planda tek müdür kadrosu var ama kimin kalacağı ve diğerlerinin rolü konuşulmamış; bu belirsizlik ekibe söylenti olarak yayılıyor.",
       "kok_neden_kelimeler": [
         "rol",
         "belirsiz",

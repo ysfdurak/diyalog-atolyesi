@@ -1,18 +1,18 @@
 {
   "id": "istenen-cikmadi",
-  "baslik": "Teslim edilen sistem neden istenen şey çıkmadı?",
+  "baslik": "Teslim edilen sistem istenen şey çıkmadı",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 3,
   "alan": "Proje yönetimi",
   "sure_dk": 8,
-  "acilis": "Altı ayda geliştirilen yeni sevkiyat planlama ekranı teslim edildi; planlama ekibi \"bizim istediğimiz bu değildi\" diyerek eski Excel'ine döndü. Gereksinimleri toplayan iş analistiyle konuşuyorsun.",
-  "rolun": "Projenin sponsorusun. Amacın kimin hatalı olduğunu bulmak değil, istenenle teslim edilenin neden ayrıştığını anlamak.",
+  "acilis": "Altı ayda geliştirilen yeni sevkiyat planlama ekranı teslim edildi; planlama ekibi \"bizim istediğimiz bu değildi\" diyerek eski Excel'ine döndü.",
+  "rolun": "Projenin sponsorusun. Gereksinimleri Ilgın topladı, imzalı belge de elinde.",
   "karakter": {
     "ad": "Ilgın",
     "rol": "İş analisti",
     "tavir": "Titiz ve kırgın; \"onaylı gereksinim belgesi var\" diyor. Sürecin nasıl yürüdüğünü soran birine dürüst.",
-    "ilk_soz": "Gereksinim belgesini planlama ekibi imzaladı. Teslim ettiğimiz şey birebir o belge."
+    "ilk_soz": "İmzaladıkları belge bu. Teslim ettiğimiz de bu."
   },
   "yaniltici_ipuclari": [
     "Kullanıcılar ne istediğini bilmiyor.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "İstenen çıkmadı çünkü gereksinimler yanlış kişiden toplandı: belgeyi yalnızca planlama müdürü şekillendirdi, ekranı kullanacak planlamacılar görüşülmedi ve onların Excel'deki çalışma biçimi belgeye girmedi; ekranları ilk kez teslimde gördüler.",
+      "kok_neden": "İstenen çıkmadı çünkü gereksinimler yanlış kişiden toplandı. Belgeyi yalnızca planlama müdürü şekillendirdi, ekranı kullanacak planlamacılar görüşülmedi ve onların Excel'deki çalışma biçimi belgeye girmedi; ekranları ilk kez teslimde gördüler.",
       "kok_neden_kelimeler": [
         "kullanıcı",
         "müdür",
@@ -131,7 +131,7 @@
           ]
         }
       ],
-      "kok_neden": "İstenen çıkmadı çünkü iş değişti, belge değişmedi: imzadan sonra planlama günlükten saatlik dalgalara geçti, belge güncellenmedi, ara gösterim yapılmadı ve değişiklikler kapsam dışı sayıldı.",
+      "kok_neden": "İstenen çıkmadı çünkü iş değişti, belge değişmedi. İmzadan sonra planlama günlükten saatlik dalgalara geçti, belge güncellenmedi, ara gösterim yapılmadı ve değişiklikler kapsam dışı sayıldı.",
       "kok_neden_kelimeler": [
         "değişti",
         "güncellenmedi",
@@ -188,7 +188,7 @@
           ]
         }
       ],
-      "kok_neden": "İstenen çıkmadı çünkü belge yoruma açıktı: 'hızlı düzenleme' gibi ifadeler ölçüsüz yazıldı, ekip 60 araçlık planı dakikalar içinde düzenlemeyi kastediyordu ve ara gösterimler beş araçlık örnek veriyle yapıldığı için fark görülmedi.",
+      "kok_neden": "İstenen çıkmadı çünkü belge yoruma açıktı. 'hızlı düzenleme' gibi ifadeler ölçüsüz yazıldı, ekip 60 araçlık planı dakikalar içinde düzenlemeyi kastediyordu ve ara gösterimler beş araçlık örnek veriyle yapıldığı için fark görülmedi.",
       "kok_neden_kelimeler": [
         "ölçüsüz",
         "yorum",

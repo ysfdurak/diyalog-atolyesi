@@ -59,7 +59,7 @@
      ]
     }
    ],
-   "kok_neden": "The training didn't reach the floor because it wasn't given on the floor: it was a classroom presentation at the end of a tiring shift, never shown on the floor, and with nobody to ask afterwards, everyone went back to the old method at the first snag.",
+   "kok_neden": "The training didn't reach the floor because it wasn't given on the floor. It was a classroom presentation at the end of a tiring shift, never shown on the floor, and with nobody to ask afterwards, everyone went back to the old method at the first snag.",
    "kok_neden_kelimeler": [
     "on the floor",
     "classroom",
@@ -116,7 +116,7 @@
      ]
     }
    ],
-   "kok_neden": "The training didn't reach the floor because the target fits the old method: speed drops while learning the new one, anyone below target gets a warning, and no leeway was given on the target for the transition period.",
+   "kok_neden": "The training didn't reach the floor because the target fits the old method. Speed drops while learning the new one, anyone below target gets a warning, and no leeway was given on the target for the transition period.",
    "kok_neden_kelimeler": [
     "target",
     "speed",
@@ -173,7 +173,7 @@
      ]
     }
    ],
-   "kok_neden": "The problem is the instruction, not the training: the new method doesn't fit mixed orders on the cart and needs two tours; the instruction was based on a week with few mixed orders and prepared without consulting pickers.",
+   "kok_neden": "The problem is the instruction, not the training. The new method doesn't fit mixed orders on the cart and needs two tours; the instruction was based on a week with few mixed orders and prepared without consulting pickers.",
    "kok_neden_kelimeler": [
     "instruction",
     "mixed",

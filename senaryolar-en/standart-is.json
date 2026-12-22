@@ -55,7 +55,7 @@
      ]
     }
    ],
-   "kok_neden": "The instruction was written in the office, not for the floor: it was prepared from a single sample station without packers taking part; half the stations don't have the layout and material order in the instruction, so everyone finds their own way.",
+   "kok_neden": "The instruction was written in the office, not for the floor. It was prepared from a single sample station without packers taking part; half the stations don't have the layout and material order in the instruction, so everyone finds their own way.",
    "kok_neden_kelimeler": [
     "office",
     "take part",
@@ -107,7 +107,7 @@
      ]
     }
    ],
-   "kok_neden": "The instruction can't be followed because the stations aren't the same: there are different models of tape machines and printers, the instruction was prepared only at the station with the new model, and its sequence doesn't work on the old machines.",
+   "kok_neden": "The instruction can't be followed because the stations aren't the same. There are different models of tape machines and printers, the instruction was prepared only at the station with the new model, and its sequence doesn't work on the old machines.",
    "kok_neden_kelimeler": [
     "equipment",
     "model",
@@ -160,7 +160,7 @@
      ]
     }
    ],
-   "kok_neden": "The instruction isn't followed because it fell behind: packers developed faster ways than the instruction and teach each other, but there's no way to update the instruction and it has no owner.",
+   "kok_neden": "The instruction isn't followed because it fell behind. Packers developed faster ways than the instruction and teach each other, but there's no way to update the instruction and it has no owner.",
    "kok_neden_kelimeler": [
     "update",
     "owner",

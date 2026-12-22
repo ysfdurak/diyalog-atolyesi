@@ -1,18 +1,18 @@
 {
   "id": "konsinye-stok",
-  "baslik": "Konsinye stok neden kontrolden çıktı?",
+  "baslik": "Konsinye stok kontrolden çıktı",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "Tedarik ve satın alma",
   "sure_dk": 7,
-  "acilis": "Bir tedarikçinin ürünleri depoda konsinye (satıldıkça ödenen) stok olarak tutuluyor. Yıl sonu mutabakatında tedarikçinin kayıtlarıyla bizim kayıtlarımız arasında 1,2 milyon TL fark çıktı. Konsinye stoku takip eden stok kontrol uzmanıyla konuşuyorsun.",
-  "rolun": "Tedarik zincirinden sorumlu yöneticisin. Amacın farkı birine yüklemek değil, kontrolün neden kaybolduğunu anlamak.",
+  "acilis": "Bir tedarikçinin ürünleri depoda konsinye (satıldıkça ödenen) stok olarak tutuluyor. Yıl sonu mutabakatında tedarikçinin kayıtlarıyla bizim kayıtlarımız arasında 1,2 milyon TL fark çıktı.",
+  "rolun": "Tedarik zincirinden sorumlusun. Konsinye stoku Nazım takip ediyor.",
   "karakter": {
     "ad": "Nazım",
     "rol": "Stok kontrol uzmanı",
     "tavir": "Rakamcı ve endişeli; \"sistemde ayrı izliyoruz\" diyor. Ayrıntıyı soran birine açık konuşuyor.",
-    "ilk_soz": "Konsinye stoku sistemde ayrı izliyoruz, en azından öyle olması gerekiyor."
+    "ilk_soz": "Sistemde ayrı duruyor onlar. En azından ayrı durması lazım."
   },
   "yaniltici_ipuclari": [
     "Tedarikçinin kayıtları hatalı.",
@@ -73,7 +73,7 @@
           ]
         }
       ],
-      "kok_neden": "Konsinye kontrolü fiziksel ayrım olmadığı için kayboldu: aynı ürün iki statüde aynı rafta duruyor, satışta sistem hangi statüden düşeceğini otomatik seçiyor ve fark aynı ürünün iki statüde bulunduğu ürünlerde birikiyor.",
+      "kok_neden": "Konsinye kontrolü fiziksel ayrım olmadığı için kayboldu. Aynı ürün iki statüde aynı rafta duruyor, satışta sistem hangi statüden düşeceğini otomatik seçiyor ve fark aynı ürünün iki statüde bulunduğu ürünlerde birikiyor.",
       "kok_neden_kelimeler": [
         "ayrım",
         "aynı raf",
@@ -130,7 +130,7 @@
           ]
         }
       ],
-      "kok_neden": "Konsinye kontrolü mutabakatın seyrekliğinden kayboldu: mutabakat yalnızca yıl sonunda yapılıyor, sayım düzeltmeleri ve iade ile hasar düşümleri konsinye kayıtlarına ve tedarikçi raporuna yansımadığı için farklar ay ay birikti.",
+      "kok_neden": "Konsinye kontrolü mutabakatın seyrekliğinden kayboldu. Mutabakat yalnızca yıl sonunda yapılıyor, sayım düzeltmeleri ve iade ile hasar düşümleri konsinye kayıtlarına ve tedarikçi raporuna yansımadığı için farklar ay ay birikti.",
       "kok_neden_kelimeler": [
         "mutabakat",
         "yıl sonu",
@@ -186,7 +186,7 @@
           ]
         }
       ],
-      "kok_neden": "Konsinye farkı sorumluluğun tanımsızlığından: depoda hasar gören konsinye ürünün bedelini kimin ödeyeceği sözleşmede yok, hasarlılar sistemden düşülüyor ama tedarikçiye bildirilmiyor ve tedarikçi onları hâlâ satılabilir sayıyor.",
+      "kok_neden": "Konsinye farkı sorumluluğun tanımsızlığından. Depoda hasar gören konsinye ürünün bedelini kimin ödeyeceği sözleşmede yok, hasarlılar sistemden düşülüyor ama tedarikçiye bildirilmiyor ve tedarikçi onları hâlâ satılabilir sayıyor.",
       "kok_neden_kelimeler": [
         "sözleşme",
         "hasar",

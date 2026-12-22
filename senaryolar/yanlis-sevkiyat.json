@@ -1,18 +1,18 @@
 {
   "id": "yanlis-sevkiyat",
-  "baslik": "Mağazalara neden yanlış ürün gidiyor?",
+  "baslik": "Mağazalara yanlış ürün gidiyor",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 3,
   "alan": "Operasyon",
   "sure_dk": 8,
-  "acilis": "Son bir ayda mağazalardan gelen \"yanlış ürün geldi\" şikâyetleri üç katına çıktı. Sipariş hacmi ve ekip aynı. Sevkiyat sorumlusuyla konuşuyorsun.",
-  "rolun": "Depo operasyon yöneticisisin. Amacın hatayı yapanı bulmak değil, hatanın neden artık yakalanmadığını anlamak.",
+  "acilis": "Son bir ayda mağazalardan gelen \"yanlış ürün geldi\" şikâyetleri üç katına çıktı. Sipariş hacmi ve ekip aynı.",
+  "rolun": "Depo operasyon yöneticisisin. Sevkiyatın başında Derya var.",
   "karakter": {
     "ad": "Derya",
     "rol": "Sevkiyat sorumlusu",
     "tavir": "İşini iyi yaptığına inanıyor ve hedeflerini tutturmakla gurur duyuyor. \"Dikkatsizlik\" imasına sertleşiyor. İşin nasıl yapıldığını merak eden birine ayrıntı veriyor.",
-    "ilk_soz": "Şikâyetleri ben de gördüm. Ama şunu söyleyeyim, ekip bu ay hız hedefini ilk kez tutturdu."
+    "ilk_soz": "Şikâyetleri gördüm. Ama ekip bu ay hız hedefini ilk kez tutturdu, onu da görün."
   },
   "yaniltici_ipuclari": [
     "Mağazalar da artık her şeye şikâyet ediyor.",
@@ -152,7 +152,7 @@
           ]
         }
       ],
-      "kok_neden": "Ürün doğru toplanıyor ama yanlış mağazaya gidiyor: sevk kapıları yeniden düzenlenince benzer adlı mağazaların kapıları yan yana geldi ve etiket yazıcısı arızalı olduğu için yüklemede okutma kontrolü yapılamıyor.",
+      "kok_neden": "Ürün doğru toplanıyor ama yanlış mağazaya gidiyor. Sevk kapıları yeniden düzenlenince benzer adlı mağazaların kapıları yan yana geldi ve etiket yazıcısı arızalı olduğu için yüklemede okutma kontrolü yapılamıyor.",
       "kok_neden_kelimeler": [
         "yükleme",
         "kapı",
@@ -213,7 +213,7 @@
           ]
         }
       ],
-      "kok_neden": "Hata dikkatsizlikten değil ana veriden: tedarikçi eski barkodları yeni ürünlerde kullandı, ürün kartları güncellenmedi ve barkod kontrolü yanlış ürünü doğru sandığı için hata yakalanmıyor.",
+      "kok_neden": "Hata dikkatsizlikten değil ana veriden. Tedarikçi eski barkodları yeni ürünlerde kullandı, ürün kartları güncellenmedi ve barkod kontrolü yanlış ürünü doğru sandığı için hata yakalanmıyor.",
       "kok_neden_kelimeler": [
         "barkod",
         "ana veri",

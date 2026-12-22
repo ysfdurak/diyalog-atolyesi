@@ -1,18 +1,18 @@
 {
   "id": "elle-rapor",
-  "baslik": "Aylık rapor neden hâlâ elle hazırlanıyor?",
+  "baslik": "Aylık rapor hâlâ elle hazırlanıyor",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "Proje yönetimi",
   "sure_dk": 7,
-  "acilis": "Aylık operasyon raporu hâlâ elle hazırlanıyor ve her ay iki gün sürüyor. Bir yıl önce başlatılan otomasyon projesi iki kez yeniden planlandı ve hâlâ bitmedi. Raporu hazırlayan veri analistiyle konuşuyorsun.",
-  "rolun": "Raporlama projesinin sponsorusun. Amacın yeni bir tarih almak değil, raporun neden otomatiğe geçemediğini anlamak.",
+  "acilis": "Aylık operasyon raporu hâlâ elle hazırlanıyor ve her ay iki gün sürüyor. Bir yıl önce başlatılan otomasyon projesi iki kez yeniden planlandı ve hâlâ bitmedi.",
+  "rolun": "Raporlama projesinin sponsorusun. Ay başı; Merve yine raporun içinde.",
   "karakter": {
     "ad": "Merve",
     "rol": "Veri analisti",
     "tavir": "İşini bilen, biraz bıkkın; \"herkes otomatik olsun diyor ama...\" diye başlıyor. Ayrıntı soran birine açık konuşuyor.",
-    "ilk_soz": "Otomasyon herkesin isteği, benim de. Ama bu rapor göründüğü kadar basit değil."
+    "ilk_soz": "Otomatik olsun, en çok ben isterim. Ama o kadar basit değil bu rapor."
   },
   "yaniltici_ipuclari": [
     "Araçlarımız eski.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "Rapor veriden dolayı otomatiğe geçemiyor: kaynaklar uyuşmuyor ve farklı biçimlerde, elle düzeltme kuralları yazılı olmadan analistin kafasında ve otomasyon ekibi verinin temiz geldiğini varsaydı.",
+      "kok_neden": "Rapor veriden dolayı otomatiğe geçemiyor. Kaynaklar uyuşmuyor ve farklı biçimlerde, elle düzeltme kuralları yazılı olmadan analistin kafasında ve otomasyon ekibi verinin temiz geldiğini varsaydı.",
       "kok_neden_kelimeler": [
         "düzelt",
         "kural",
@@ -130,7 +130,7 @@
           ]
         }
       ],
-      "kok_neden": "Rapor sabit olmadığı için otomatiğe geçemiyor: yönetim her ay yeni kırılım ve grafik istiyor, raporun sabit bir çekirdeği tanımlanmadı ve otomasyon her istekte baştan açılıyor.",
+      "kok_neden": "Rapor sabit olmadığı için otomatiğe geçemiyor. Yönetim her ay yeni kırılım ve grafik istiyor, raporun sabit bir çekirdeği tanımlanmadı ve otomasyon her istekte baştan açılıyor.",
       "kok_neden_kelimeler": [
         "sabit",
         "çekirdek",
@@ -187,7 +187,7 @@
           ]
         }
       ],
-      "kok_neden": "Proje sahipsiz ve yanlış hedefli: otomasyon analistin ek işi olduğu için rapor döneminde duruyor ve iki günün asıl kısmı olan sunum ve yorum yazma adımı proje planında hiç yok.",
+      "kok_neden": "Proje sahipsiz ve yanlış hedefli. Otomasyon analistin ek işi olduğu için rapor döneminde duruyor ve iki günün asıl kısmı olan sunum ve yorum yazma adımı proje planında hiç yok.",
       "kok_neden_kelimeler": [
         "ek iş",
         "sahip",

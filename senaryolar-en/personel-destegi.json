@@ -55,7 +55,7 @@
      ]
     }
    ],
-   "kok_neden": "Support is a problem because it's allocated unfairly: the same people who never object are always sent, they find out in the morning without notice, and when they come back they're also held responsible for their own work that piled up.",
+   "kok_neden": "Support is a problem because it's allocated unfairly. The same people who never object are always sent, they find out in the morning without notice, and when they come back they're also held responsible for their own work that piled up.",
    "kok_neden_kelimeler": [
     "same people",
     "fair",
@@ -108,7 +108,7 @@
      ]
     }
    ],
-   "kok_neden": "Support doesn't work because nobody receives the person on the other side: the request comes only as a headcount, there's nobody there to show the work or be in charge, system access isn't opened for the person who goes, and they're left waiting and then put on the heaviest job.",
+   "kok_neden": "Support doesn't work because nobody receives the person on the other side. The request comes only as a headcount, there's nobody there to show the work or be in charge, system access isn't opened for the person who goes, and they're left waiting and then put on the heaviest job.",
    "kok_neden_kelimeler": [
     "receiv",
     "person in charge",
@@ -160,7 +160,7 @@
      ]
     }
    ],
-   "kok_neden": "Support has turned into a punishment: support hours aren't recorded in the performance report, the person who goes looks unproductive, and because the least productive are the ones sent, support becomes a vicious circle.",
+   "kok_neden": "Support has turned into a punishment. Support hours aren't recorded in the performance report, the person who goes looks unproductive, and because the least productive are the ones sent, support becomes a vicious circle.",
    "kok_neden_kelimeler": [
     "performance",
     "productiv",

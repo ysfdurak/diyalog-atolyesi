@@ -1,19 +1,19 @@
 {
   "id": "lansman-ses-getirmedi",
-  "baslik": "Yeni marka lansmanı neden ses getirmedi?",
+  "baslik": "Yeni marka lansmanı ses getirmedi",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 3,
   "alan": "İş geliştirme",
   "sektor": "Pazarlama",
   "sure_dk": 8,
-  "acilis": "Genç kitleye yönelik yeni bir alt marka büyük bir bütçeyle lanse edildi; altı ayda bilinirlik %4'te kaldı ve satış hedefin çok altında. Lansmanı yöneten marka müdürüyle konuşuyorsun.",
-  "rolun": "Pazarlama direktörüsün. Amacın markayı kapatmak değil, lansmanın neden tutmadığını anlamak.",
+  "acilis": "Genç kitleye yönelik yeni bir alt marka büyük bir bütçeyle lanse edildi; altı ayda bilinirlik %4'te kaldı ve satış hedefin çok altında.",
+  "rolun": "Pazarlama direktörüsün. Lansman Bora Bey'indi.",
   "karakter": {
     "ad": "Bora Bey",
     "rol": "Marka müdürü",
     "tavir": "Yaratıcı ve kırgın; \"fikir çok iyiydi\" diyor. Kararları soran birine açık konuşuyor.",
-    "ilk_soz": "Fikir de tasarım da çok iyiydi, herkes beğendi. Neden tutmadı, ben de anlamadım."
+    "ilk_soz": "Fikir iyiydi, tasarım da. Gösterdiğimiz herkes beğendi."
   },
   "yaniltici_ipuclari": [
     "Genç kitle markalara sadık değil.",
@@ -75,7 +75,7 @@
           ]
         }
       ],
-      "kok_neden": "Lansman kitleyi tanımadan yapıldı: hedef kitle bir toplantıda varsayımla tanımlandı, kendileriyle hiç konuşulmadı; fiyat ve dil kitleye uymadı ve bütçe onların zaman geçirmediği kanallara harcandı.",
+      "kok_neden": "Lansman kitleyi tanımadan yapıldı. Hedef kitle bir toplantıda varsayımla tanımlandı, kendileriyle hiç konuşulmadı; fiyat ve dil kitleye uymadı ve bütçe onların zaman geçirmediği kanallara harcandı.",
       "kok_neden_kelimeler": [
         "kitle",
         "araştırma",
@@ -131,7 +131,7 @@
           ]
         }
       ],
-      "kok_neden": "Lansman ürün bulunamadığı için tutmadı: reklam ülke çapında yapıldı ama ürün yalnızca 40 mağazadaydı, internet satışı iki ay sonra başladı; ilgilenenler ürünü bulamadı.",
+      "kok_neden": "Lansman ürün bulunamadığı için tutmadı. Reklam ülke çapında yapıldı ama ürün yalnızca 40 mağazadaydı, internet satışı iki ay sonra başladı; ilgilenenler ürünü bulamadı.",
       "kok_neden_kelimeler": [
         "bulunur",
         "mağaza",
@@ -188,7 +188,7 @@
           ]
         }
       ],
-      "kok_neden": "Lansman tek bir patlamayla bitti: bütçenin neredeyse tamamı lansman haftasındaki etkinlik ve ünlü iş birliğine harcandı, sonraki aylarda markayı hatırlatan bir temas kalmadı ve bilinirlik oluşmadı.",
+      "kok_neden": "Lansman tek bir patlamayla bitti. Bütçenin neredeyse tamamı lansman haftasındaki etkinlik ve ünlü iş birliğine harcandı, sonraki aylarda markayı hatırlatan bir temas kalmadı ve bilinirlik oluşmadı.",
       "kok_neden_kelimeler": [
         "bütçe",
         "lansman haftası",

@@ -6,13 +6,13 @@
   "zorluk": 2,
   "alan": "İK ve işe alım",
   "sure_dk": 7,
-  "acilis": "Son üç ayda vardiya amiri pozisyonu için teklif yapılan beş adaydan dördü teklifi reddetti. Ücret piyasa ortalamasında. Bu adaylardan biriyle, kararını anlamak için telefonda konuşuyorsun.",
-  "rolun": "İşe alımı yapan depo müdürüsün. Amacın adayı geri kazanmak değil, neden reddettiğini anlamak.",
+  "acilis": "Son üç ayda vardiya amiri pozisyonu için teklif yapılan beş adaydan dördü teklifi reddetti. Ücret piyasa ortalamasında.",
+  "rolun": "Depo müdürüsün, işe alımı sen yapıyorsun. Teklifi geri çeviren Onur telefonu açtı.",
   "karakter": {
     "ad": "Onur",
     "rol": "Teklifi reddeden aday, deneyimli vardiya amiri",
     "tavir": "Kibar ve mesafeli; \"başka bir teklifi değerlendirdim\" diyor. İçtenlikle merak eden birine açılıyor.",
-    "ilk_soz": "Aradığınız için teşekkürler. Açıkçası başka bir yeri tercih ettim, kusura bakmayın."
+    "ilk_soz": "Sağ olun aradığınız için. Başka bir yeri seçtim, kusura bakmayın."
   },
   "yaniltici_ipuclari": [
     "Başka yer daha fazla verdi herhalde.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "Aday ücret yüzünden değil izlenimden reddetti: depo turunda dağınık alan ve yorgun ekip gördü, kimseyle tanıştırılmadı ve destek göreceğinden emin olamadı; rakip yer onu gelecekteki ekibiyle tanıştırdı.",
+      "kok_neden": "Aday ücret yüzünden değil izlenimden reddetti. Depo turunda dağınık alan ve yorgun ekip gördü, kimseyle tanıştırılmadı ve destek göreceğinden emin olamadı; rakip yer onu gelecekteki ekibiyle tanıştırdı.",
       "kok_neden_kelimeler": [
         "izlenim",
         "depo tur",
@@ -131,7 +131,7 @@
           ]
         }
       ],
-      "kok_neden": "Aday belirsizlik yüzünden reddetti: teklif telefonla yapıldı, vardiya düzeni ve yan haklar yazılı verilmedi, gece vardiyası sorusu 'sonra netleşir'le geçiştirildi; rakip yer her şeyi yazılı gönderdi.",
+      "kok_neden": "Aday belirsizlik yüzünden reddetti. Teklif telefonla yapıldı, vardiya düzeni ve yan haklar yazılı verilmedi, gece vardiyası sorusu 'sonra netleşir'le geçiştirildi; rakip yer her şeyi yazılı gönderdi.",
       "kok_neden_kelimeler": [
         "yazılı",
         "belirsiz",
@@ -188,7 +188,7 @@
           ]
         }
       ],
-      "kok_neden": "Aday rol yüzünden reddetti: ilan yönetim pozisyonu diyordu ama mülakatta işin yarısının sahada toplama olduğu ortaya çıktı; aday iki işi birden yarım yapacağını düşündü, rakip yerde rol yalnızca yönetim.",
+      "kok_neden": "Aday rol yüzünden reddetti. İlan yönetim pozisyonu diyordu ama mülakatta işin yarısının sahada toplama olduğu ortaya çıktı; aday iki işi birden yarım yapacağını düşündü, rakip yerde rol yalnızca yönetim.",
       "kok_neden_kelimeler": [
         "rol",
         "ilan",

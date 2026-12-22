@@ -1,19 +1,19 @@
 {
   "id": "kasa-kuyrugu",
-  "baslik": "Kasa kuyrukları neden uzadı?",
+  "baslik": "Kasa kuyrukları uzadı",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 1,
   "alan": "Operasyon",
   "sektor": "Perakende mağaza",
   "sure_dk": 6,
-  "acilis": "Bir ev ve yaşam mağazasında hafta sonu kasa kuyruğunda bekleme ortalama 4 dakikadan 13 dakikaya çıktı; müşteriler sepetlerini bırakıp çıkıyor. Kasa sayısı aynı. Mağaza kasa sorumlusuyla konuşuyorsun.",
-  "rolun": "Mağaza müdürüsün. Amacın kasiyerleri hızlandırmak değil, kuyruğun neden uzadığını anlamak.",
+  "acilis": "Bir ev ve yaşam mağazasında hafta sonu kasa kuyruğunda bekleme ortalama 4 dakikadan 13 dakikaya çıktı; müşteriler sepetlerini bırakıp çıkıyor. Kasa sayısı aynı.",
+  "rolun": "Mağaza müdürüsün. Cumartesi öğleden sonra, Şenol'la kasaların arkasındasınız.",
   "karakter": {
     "ad": "Şenol",
     "rol": "Kasa sorumlusu",
     "tavir": "Pratik ve yorgun; \"hafta sonu herkes aynı anda geliyor\" diyor. Kasanın işleyişini soran birine somut konuşuyor.",
-    "ilk_soz": "Hafta sonu herkes aynı saatte geliyor, kasalar yetmiyor."
+    "ilk_soz": "Görüyorsunuz hâlini. Herkes aynı saatte geliyor."
   },
   "yaniltici_ipuclari": [
     "Müşteri trafiği çok arttı.",
@@ -75,7 +75,7 @@
           ]
         }
       ],
-      "kok_neden": "Kuyruk uzadı çünkü kasaya yeni işler yüklendi: üyelik kaydı, kupon kontrolü ve kargo siparişi kasada yapılıyor, müşteri başına işlem süresi iki katından fazla uzadı ve kasa sayısı değişmedi.",
+      "kok_neden": "Kuyruk uzadı çünkü kasaya yeni işler yüklendi. Üyelik kaydı, kupon kontrolü ve kargo siparişi kasada yapılıyor, müşteri başına işlem süresi iki katından fazla uzadı ve kasa sayısı değişmedi.",
       "kok_neden_kelimeler": [
         "kasa",
         "üyelik",
@@ -130,7 +130,7 @@
           ]
         }
       ],
-      "kok_neden": "Kuyruk uzadı çünkü kasiyer planı yoğunluğa uymuyor: molalar en yoğun öğle saatlerine denk geliyor, hafta sonu altı kasanın ancak dördü açık ve müşteriler boş kasalara bakarak bekliyor.",
+      "kok_neden": "Kuyruk uzadı çünkü kasiyer planı yoğunluğa uymuyor. Molalar en yoğun öğle saatlerine denk geliyor, hafta sonu altı kasanın ancak dördü açık ve müşteriler boş kasalara bakarak bekliyor.",
       "kok_neden_kelimeler": [
         "mola",
         "plan",
@@ -187,7 +187,7 @@
           ]
         }
       ],
-      "kok_neden": "Kuyruk uzadı çünkü fiyatlar uyuşmuyor: kampanyalar haftada iki kez değişiyor, raf etiketleri elle ve geç güncelleniyor, kasada çıkan farklı fiyat her seferinde reyondan kontrol istenmesine ve kasanın durmasına yol açıyor.",
+      "kok_neden": "Kuyruk uzadı çünkü fiyatlar uyuşmuyor. Kampanyalar haftada iki kez değişiyor, raf etiketleri elle ve geç güncelleniyor, kasada çıkan farklı fiyat her seferinde reyondan kontrol istenmesine ve kasanın durmasına yol açıyor.",
       "kok_neden_kelimeler": [
         "fiyat",
         "etiket",

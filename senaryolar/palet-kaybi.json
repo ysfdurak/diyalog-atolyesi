@@ -1,18 +1,18 @@
 {
   "id": "palet-kaybi",
-  "baslik": "Paletler neden kayboluyor?",
+  "baslik": "Paletler kayboluyor",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 1,
   "alan": "Operasyon",
   "sure_dk": 6,
-  "acilis": "Depo, kiralık palet havuzundan aldığı paletlerden yılda yaklaşık 3.000 tanesini geri veremiyor ve her kayıp palet için ücret ödüyor. Palet takibinden sorumlu sevkiyat memuruyla konuşuyorsun.",
-  "rolun": "Depo maliyetlerinden sorumlu yöneticisin. Amacın suçlu bulmak değil, paletlerin neden kaybolduğunu anlamak.",
+  "acilis": "Depo, kiralık palet havuzundan aldığı paletlerden yılda yaklaşık 3.000 tanesini geri veremiyor ve her kayıp palet için ücret ödüyor.",
+  "rolun": "Depo maliyetlerinden sorumlusun. Palet defterini Nurcan tutuyor.",
   "karakter": {
     "ad": "Nurcan",
     "rol": "Sevkiyat memuru",
     "tavir": "Titiz ama bunalmış; \"kayıtları elimden geldiğince tutuyorum\" diyor. Süreci merak eden birine açık.",
-    "ilk_soz": "Kayıtları elimden geldiğince tutuyorum ama paletin peşinden kimse koşmuyor."
+    "ilk_soz": "Yazabildiğim kadar yazıyorum. Peşinden koşan yok ama."
   },
   "yaniltici_ipuclari": [
     "Şoförler paletleri götürüyor.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "Paletler geri dönüş sorumsuz olduğu için kayboluyor: mağazalarla palet iadesi anlaşması yok, teslimde palet sayısı imzalatılmıyor ve küçük mağazalar biriken paletleri sokağa çıkarıyor.",
+      "kok_neden": "Paletler geri dönüş sorumsuz olduğu için kayboluyor. Mağazalarla palet iadesi anlaşması yok, teslimde palet sayısı imzalatılmıyor ve küçük mağazalar biriken paletleri sokağa çıkarıyor.",
       "kok_neden_kelimeler": [
         "geri dönüş",
         "anlaşma",
@@ -131,7 +131,7 @@
           ]
         }
       ],
-      "kok_neden": "Paletler takip edilmediği için kayboluyor: ne çıkan ne de dönen palet sayısı kaydediliyor, kayıp ancak yıl sonu sayımında toplu olarak ortaya çıkıyor ve hangi müşteride olduğu bilinmiyor.",
+      "kok_neden": "Paletler takip edilmediği için kayboluyor. Ne çıkan ne de dönen palet sayısı kaydediliyor, kayıp ancak yıl sonu sayımında toplu olarak ortaya çıkıyor ve hangi müşteride olduğu bilinmiyor.",
       "kok_neden_kelimeler": [
         "kayıt",
         "takip",
@@ -187,7 +187,7 @@
           ]
         }
       ],
-      "kok_neden": "Kaybın çoğu kayıp değil kırık: depo içinde forkliftle kırılan paletler hurdacıya veriliyor, havuz şirketine hasar bildirilmediği için kayıp sayılıp tam ücret ödeniyor.",
+      "kok_neden": "Kaybın çoğu kayıp değil kırık. Depo içinde forkliftle kırılan paletler hurdacıya veriliyor, havuz şirketine hasar bildirilmediği için kayıp sayılıp tam ücret ödeniyor.",
       "kok_neden_kelimeler": [
         "kırık",
         "hurda",

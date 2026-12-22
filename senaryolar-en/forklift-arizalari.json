@@ -60,7 +60,7 @@
      ]
     }
    ],
-   "kok_neden": "The breakdowns come from the usage pattern: after moving to two shifts there is no charging time left, batteries run to empty on half a charge, and the maintenance schedule wasn't updated for the doubled running hours.",
+   "kok_neden": "The breakdowns come from the usage pattern. After moving to two shifts there is no charging time left, batteries run to empty on half a charge, and the maintenance schedule wasn't updated for the doubled running hours.",
    "kok_neden_kelimeler": [
     "charg",
     "battery",
@@ -117,7 +117,7 @@
      ]
     }
    ],
-   "kok_neden": "The breakdowns come from the floor: the newly opened area has a bad floor, forklifts drive through it all day and the wheels, bearings and steering fail; the operators' reports never reached facilities maintenance.",
+   "kok_neden": "The breakdowns come from the floor. The newly opened area has a bad floor, forklifts drive through it all day and the wheels, bearings and steering fail; the operators' reports never reached facilities maintenance.",
    "kok_neden_kelimeler": [
     "floor",
     "wheel",
@@ -173,7 +173,7 @@
      ]
     }
    ],
-   "kok_neden": "The breakdowns come from unreported small problems: whoever reports a small problem has their machine pulled for maintenance without a lower target, the start-of-shift check form isn't filled in, and the problems grow into expensive breakdowns.",
+   "kok_neden": "The breakdowns come from unreported small problems. Whoever reports a small problem has their machine pulled for maintenance without a lower target, the start-of-shift check form isn't filled in, and the problems grow into expensive breakdowns.",
    "kok_neden_kelimeler": [
     "report",
     "small problem",

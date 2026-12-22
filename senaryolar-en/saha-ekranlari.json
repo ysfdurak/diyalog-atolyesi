@@ -54,7 +54,7 @@
      ]
     }
    ],
-   "kok_neden": "Nobody looks at the screens because they don't show the information employees need: the screens show the warehouse's total productivity, while employees want to know the next urgent order and the truck times; and a bad number leads to no action.",
+   "kok_neden": "Nobody looks at the screens because they don't show the information employees need. The screens show the warehouse's total productivity, while employees want to know the next urgent order and the truck times; and a bad number leads to no action.",
    "kok_neden_kelimeler": [
     "information",
     "total productivity",
@@ -107,7 +107,7 @@
      ]
     }
    ],
-   "kok_neden": "Nobody looks at the screens because they're in the wrong place: they were hung in the office corridor and break area, pickers are in the rack aisles all day, and the information they need is already on their terminals.",
+   "kok_neden": "Nobody looks at the screens because they're in the wrong place. They were hung in the office corridor and break area, pickers are in the rack aisles all day, and the information they need is already on their terminals.",
    "kok_neden_kelimeler": [
     "place",
     "office corridor",
@@ -160,7 +160,7 @@
      ]
     }
    ],
-   "kok_neden": "People avoid the screens on purpose because they've turned into a punishment tool: they show an individual ranking, and when numbers are bad the supervisor gathers the team in front of the screen and names the lowest; employees want to see the team's progress to target.",
+   "kok_neden": "People avoid the screens on purpose because they've turned into a punishment tool. They show an individual ranking, and when numbers are bad the supervisor gathers the team in front of the screen and names the lowest; employees want to see the team's progress to target.",
    "kok_neden_kelimeler": [
     "ranking",
     "punish",

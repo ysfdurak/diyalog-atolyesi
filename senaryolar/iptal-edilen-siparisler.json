@@ -1,19 +1,19 @@
 {
   "id": "iptal-edilen-siparisler",
-  "baslik": "Satılan ürünler neden sonradan iptal ediliyor?",
+  "baslik": "Satılan ürünler sonradan iptal ediliyor",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "Tedarik ve satın alma",
   "sektor": "E-ticaret",
   "sure_dk": 7,
-  "acilis": "Sitede stokta görünüp satılan siparişlerin %7'si depoda ürün bulunamadığı için iptal ediliyor. İptal edilen müşterilerin yarısı bir daha alışveriş yapmıyor. Stok entegrasyonundan sorumlu e-ticaret operasyon uzmanıyla konuşuyorsun.",
-  "rolun": "E-ticaret tedarik zinciri müdürüsün. Amacın depoyu suçlamak değil, sitenin neden olmayan ürünü sattığını anlamak.",
+  "acilis": "Sitede stokta görünüp satılan siparişlerin %7'si depoda ürün bulunamadığı için iptal ediliyor. İptal edilen müşterilerin yarısı bir daha alışveriş yapmıyor.",
+  "rolun": "E-ticaret tedarik zinciri müdürüsün. Stok entegrasyonu Yeliz'de.",
   "karakter": {
     "ad": "Yeliz",
     "rol": "E-ticaret operasyon uzmanı",
     "tavir": "Bunalmış ama bilgili; \"stok sayıları geç güncelleniyor\" diyor. Sistemleri soran birine açık konuşuyor.",
-    "ilk_soz": "Sitedeki stok gerçek stokla her zaman aynı değil, bunu biliyoruz."
+    "ilk_soz": "Sitedeki stokla raftaki hiçbir zaman birebir tutmuyor. Bunu biliyoruz."
   },
   "yaniltici_ipuclari": [
     "Depo sayımları hatalı.",
@@ -75,7 +75,7 @@
           ]
         }
       ],
-      "kok_neden": "Site olmayan ürünü satıyor çünkü stok günde bir güncelleniyor: gün içinde satılan son adetler ertesi gece düşüyor, az stoklu hızlı ürünler birden fazla kez satılıyor ve müşteri iptali iki gün sonra öğreniyor.",
+      "kok_neden": "Site olmayan ürünü satıyor çünkü stok günde bir güncelleniyor. Gün içinde satılan son adetler ertesi gece düşüyor, az stoklu hızlı ürünler birden fazla kez satılıyor ve müşteri iptali iki gün sonra öğreniyor.",
       "kok_neden_kelimeler": [
         "günde bir",
         "güncel",
@@ -132,7 +132,7 @@
           ]
         }
       ],
-      "kok_neden": "Site olmayan ürünü satıyor çünkü stok paylaşılıyor ama bölünmüyor: aynı stoğu site, pazar yerleri ve mağazalar aynı anda satıyor, her kanal stoğun tamamını gösteriyor ve öncelik mağaza siparişlerinde.",
+      "kok_neden": "Site olmayan ürünü satıyor çünkü stok paylaşılıyor ama bölünmüyor. Aynı stoğu site, pazar yerleri ve mağazalar aynı anda satıyor, her kanal stoğun tamamını gösteriyor ve öncelik mağaza siparişlerinde.",
       "kok_neden_kelimeler": [
         "kanal",
         "ortak stok",
@@ -188,7 +188,7 @@
           ]
         }
       ],
-      "kok_neden": "Site olmayan ürünü satıyor çünkü depo stoğu gerçeği yansıtmıyor: hasarlı ve kayıp ürünler aylık sayıma kadar stoktan düşülmüyor, sistem rafta olmayan ürünü satılabilir gösteriyor ve depo 'bulunamadı' diye iptal ediyor.",
+      "kok_neden": "Site olmayan ürünü satıyor çünkü depo stoğu gerçeği yansıtmıyor. Hasarlı ve kayıp ürünler aylık sayıma kadar stoktan düşülmüyor, sistem rafta olmayan ürünü satılabilir gösteriyor ve depo 'bulunamadı' diye iptal ediyor.",
       "kok_neden_kelimeler": [
         "hasarlı",
         "kayıp",

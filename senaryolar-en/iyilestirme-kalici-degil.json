@@ -56,7 +56,7 @@
      ]
     }
    ],
-   "kok_neden": "The gain disappeared because it had no owner: when the project closed no owner was defined for the area, the audits stopped, and the new layout was never tied to daily checks or a standard instruction.",
+   "kok_neden": "The gain disappeared because it had no owner. When the project closed no owner was defined for the area, the audits stopped, and the new layout was never tied to daily checks or a standard instruction.",
    "kok_neden_kelimeler": [
     "owner",
     "audit",
@@ -110,7 +110,7 @@
      ]
     }
    ],
-   "kok_neden": "The gain didn't last because the change was made in spite of the floor team: pickers weren't involved, the new layout made their work harder by putting heavy products on top shelves, and with no way to raise objections, they went back to the old layout.",
+   "kok_neden": "The gain didn't last because the change was made in spite of the floor team. Pickers weren't involved, the new layout made their work harder by putting heavy products on top shelves, and with no way to raise objections, they went back to the old layout.",
    "kok_neden_kelimeler": [
     "involv",
     "floor team",
@@ -165,7 +165,7 @@
      ]
     }
    ],
-   "kok_neden": "It isn't discipline, the layout got outdated: the layout is kept up but was based on summer products, the product mix changed with the season, and since the velocity classification wasn't redone, the fast sellers ended up on far shelves.",
+   "kok_neden": "It isn't discipline, the layout got outdated. The layout is kept up but was based on summer products, the product mix changed with the season, and since the velocity classification wasn't redone, the fast sellers ended up on far shelves.",
    "kok_neden_kelimeler": [
     "season",
     "layout",

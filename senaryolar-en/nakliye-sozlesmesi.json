@@ -57,7 +57,7 @@
      ]
     }
    ],
-   "kok_neden": "The contract doesn't work because measurement sits with the haulier: on-time delivery is measured from the haulier's own report, penalties can't be applied without independent delivery data, and customer complaints never reach the performance meeting.",
+   "kok_neden": "The contract doesn't work because measurement sits with the haulier. On-time delivery is measured from the haulier's own report, penalties can't be applied without independent delivery data, and customer complaints never reach the performance meeting.",
    "kok_neden_kelimeler": [
     "measure",
     "independent",
@@ -112,7 +112,7 @@
      ]
     }
    ],
-   "kok_neden": "The contract doesn't work because the warehouse is the source of the delay: trucks leave the warehouse later than planned, the contract has no penalty for delays caused by the warehouse, and the haulier shows the departure time as proof every time.",
+   "kok_neden": "The contract doesn't work because the warehouse is the source of the delay. Trucks leave the warehouse later than planned, the contract has no penalty for delays caused by the warehouse, and the haulier shows the departure time as proof every time.",
    "kok_neden_kelimeler": [
     "warehouse",
     "late departure",
@@ -167,7 +167,7 @@
      ]
     }
    ],
-   "kok_neden": "The contract doesn't work because the penalty is never applied: purchasing fears damaging the relationship and not finding trucks in busy periods, no actions are written in meetings, and the haulier keeps putting its oldest trucks on long routes.",
+   "kok_neden": "The contract doesn't work because the penalty is never applied. Purchasing fears damaging the relationship and not finding trucks in busy periods, no actions are written in meetings, and the haulier keeps putting its oldest trucks on long routes.",
    "kok_neden_kelimeler": [
     "penalty",
     "applied",

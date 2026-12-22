@@ -62,7 +62,7 @@
      ]
     }
    ],
-   "kok_neden": "The low number comes from the task, not the person: Murat was moved to the bulky goods zone, the work per line is three times higher and the equipment is lacking; because the system compares every zone against the same lines-per-hour target, the alert points at the wrong person.",
+   "kok_neden": "The low number comes from the task, not the person. Murat was moved to the bulky goods zone, the work per line is three times higher and the equipment is lacking; because the system compares every zone against the same lines-per-hour target, the alert points at the wrong person.",
    "kok_neden_kelimeler": [
     "zone",
     "bulky",
@@ -120,7 +120,7 @@
      ]
     }
    ],
-   "kok_neden": "The low number comes from the equipment: the dropped terminal struggles to read barcodes, rescanning eats minutes on every tour, and it wasn't replaced despite the fault ticket; the system warns about the person without seeing the scanning errors.",
+   "kok_neden": "The low number comes from the equipment. The dropped terminal struggles to read barcodes, rescanning eats minutes on every tour, and it wasn't replaced despite the fault ticket; the system warns about the person without seeing the scanning errors.",
    "kok_neden_kelimeler": [
     "terminal",
     "scan",
@@ -177,7 +177,7 @@
      ]
     }
    ],
-   "kok_neden": "The low number comes from an invisible task: Murat has been training newcomers alongside him for three weeks, this work isn't recorded in the system and his target wasn't lowered; the alert actually punishes his contribution to the team.",
+   "kok_neden": "The low number comes from an invisible task. Murat has been training newcomers alongside him for three weeks, this work isn't recorded in the system and his target wasn't lowered; the alert actually punishes his contribution to the team.",
    "kok_neden_kelimeler": [
     "training",
     "train",

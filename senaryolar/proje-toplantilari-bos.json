@@ -1,18 +1,18 @@
 {
   "id": "proje-toplantilari-bos",
-  "baslik": "Proje ekibi neden toplantılara gelmiyor?",
+  "baslik": "Proje ekibi toplantılara gelmiyor",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "Proje yönetimi",
   "sure_dk": 7,
-  "acilis": "Yeni etiketleme sistemi projesinin haftalık toplantılarına 12 kişilik ekipten son üç haftada ortalama dört kişi geldi. İşler sarkıyor. Toplantılara gelmeyen ekip üyelerinden, bölüm temsilcisi Alp'le konuşuyorsun.",
-  "rolun": "Projenin proje yöneticisisin. Amacın katılımı zorunlu kılmak değil, insanların neden gelmediğini anlamak.",
+  "acilis": "Yeni etiketleme sistemi projesinin haftalık toplantılarına 12 kişilik ekipten son üç haftada ortalama dört kişi geldi. İşler sarkıyor.",
+  "rolun": "Projenin yöneticisisin. Bugün de dört kişiydiniz; sonra Alp'i depoda buldun.",
   "karakter": {
     "ad": "Alp",
     "rol": "Proje ekibindeki depo temsilcisi",
     "tavir": "Saygılı ama yorgun; \"gelmek istiyorum ama\" diye başlıyor. Gerçekten dinlendiğini hissedince açık konuşuyor.",
-    "ilk_soz": "Gelmek istiyorum aslında, ama o saatte depodan çıkmam pek mümkün olmuyor."
+    "ilk_soz": "Gelecektim aslında. O saatte buradan çıkamıyorum ki."
   },
   "yaniltici_ipuclari": [
     "Ekip projeyi önemsemiyor.",
@@ -73,7 +73,7 @@
           ]
         }
       ],
-      "kok_neden": "Ekip gelmiyor çünkü projeye zaman ayrılmadı: toplantı depodaki en yoğun saate denk geliyor, ekip üyelerinin müdürleriyle projeye ayrılacak süre konuşulmadı ve proje işi hedeflerin üstüne ek iş olarak kaldı.",
+      "kok_neden": "Ekip gelmiyor çünkü projeye zaman ayrılmadı. Toplantı depodaki en yoğun saate denk geliyor, ekip üyelerinin müdürleriyle projeye ayrılacak süre konuşulmadı ve proje işi hedeflerin üstüne ek iş olarak kaldı.",
       "kok_neden_kelimeler": [
         "zaman",
         "saat",
@@ -129,7 +129,7 @@
           ]
         }
       ],
-      "kok_neden": "Ekip gelmiyor çünkü toplantı değer üretmiyor: bir saat boyunca durumlar tek tek okunuyor, karar alınmıyor ve aynı bilgi nottan okunabildiği için insanlar bilerek gelmiyor.",
+      "kok_neden": "Ekip gelmiyor çünkü toplantı değer üretmiyor. Bir saat boyunca durumlar tek tek okunuyor, karar alınmıyor ve aynı bilgi nottan okunabildiği için insanlar bilerek gelmiyor.",
       "kok_neden_kelimeler": [
         "karar",
         "durum okuma",
@@ -185,7 +185,7 @@
           ]
         }
       ],
-      "kok_neden": "Ekip gelmiyor çünkü rolünü bilmiyor: üyeler 'bizden biri olsun' diye projeye yazıldı, kimseye rolü ve neye karar vereceği söylenmedi ve toplantılar onları ilgilendirmeyen ayrıntılarla geçiyor.",
+      "kok_neden": "Ekip gelmiyor çünkü rolünü bilmiyor. Üyeler 'bizden biri olsun' diye projeye yazıldı, kimseye rolü ve neye karar vereceği söylenmedi ve toplantılar onları ilgilendirmeyen ayrıntılarla geçiyor.",
       "kok_neden_kelimeler": [
         "rol",
         "belirsiz",

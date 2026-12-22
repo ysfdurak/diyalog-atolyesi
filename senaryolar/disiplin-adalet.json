@@ -6,13 +6,13 @@
   "zorluk": 3,
   "alan": "İK ve işe alım",
   "sure_dk": 8,
-  "acilis": "Son altı ayda depoda 34 disiplin tutanağı tutuldu; çalışan anketinde \"kurallar herkese eşit uygulanıyor\" maddesi en düşük puanı aldı. İki çalışan tutanağa itiraz için avukata gitti. Disiplin süreçlerini yürüten İK uzmanıyla konuşuyorsun.",
-  "rolun": "Depo müdürüsün. Amacın tutanakları savunmak değil, sürecin neden adaletsiz algılandığını anlamak.",
+  "acilis": "Son altı ayda depoda 34 disiplin tutanağı tutuldu; çalışan anketinde \"kurallar herkese eşit uygulanıyor\" maddesi en düşük puanı aldı. İki çalışan tutanağa itiraz için avukata gitti.",
+  "rolun": "Depo müdürüsün. Tutanakların hepsi Neslihan'ın masasından geçiyor.",
   "karakter": {
     "ad": "Neslihan",
     "rol": "İK uzmanı",
     "tavir": "Kurallara bağlı ve temkinli; \"prosedüre uyuyoruz\" diyor. Verileri merak eden birine dürüst konuşuyor.",
-    "ilk_soz": "Her tutanak prosedüre uygun tutuluyor. Algıyı ben de anlamaya çalışıyorum."
+    "ilk_soz": "Prosedüre bakın, her tutanak uygun. Ankete gelince, onu ben de çözemedim."
   },
   "yaniltici_ipuclari": [
     "Çalışanlar kurallara uymuyor.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "Süreç adaletsiz algılanıyor çünkü amire göre değişiyor: tutanakların çoğu iki amirden çıkıyor, aynı ihlale bir vardiyada tutanak diğerinde hiçbir şey uygulanıyor ve çalışan tutanaktan önce dinlenmiyor.",
+      "kok_neden": "Süreç adaletsiz algılanıyor çünkü amire göre değişiyor. Tutanakların çoğu iki amirden çıkıyor, aynı ihlale bir vardiyada tutanak diğerinde hiçbir şey uygulanıyor ve çalışan tutanaktan önce dinlenmiyor.",
       "kok_neden_kelimeler": [
         "amir",
         "tutarsız",
@@ -130,7 +130,7 @@
           ]
         }
       ],
-      "kok_neden": "Süreç adaletsiz algılanıyor çünkü savunma hakkı yalnızca kâğıt üzerinde: çalışan sözlü dinlenmiyor, okuma yazması zayıf olanlar savunma formunu boş bırakıyor ve boş savunma kabul sayılıp daha ağır yaptırım uygulanıyor.",
+      "kok_neden": "Süreç adaletsiz algılanıyor çünkü savunma hakkı yalnızca kâğıt üzerinde. Çalışan sözlü dinlenmiyor, okuma yazması zayıf olanlar savunma formunu boş bırakıyor ve boş savunma kabul sayılıp daha ağır yaptırım uygulanıyor.",
       "kok_neden_kelimeler": [
         "savunma",
         "dinlen",
@@ -186,7 +186,7 @@
           ]
         }
       ],
-      "kok_neden": "Süreç adaletsiz algılanıyor çünkü kurallar bilinmeden uygulanıyor: mola, telefon ve kişisel eşya kuralları değişti ama yalnızca amirlere e-postayla duyuruldu ve çalışanlar kuralın değiştiğini tutanak yiyince öğrendi.",
+      "kok_neden": "Süreç adaletsiz algılanıyor çünkü kurallar bilinmeden uygulanıyor. Mola, telefon ve kişisel eşya kuralları değişti ama yalnızca amirlere e-postayla duyuruldu ve çalışanlar kuralın değiştiğini tutanak yiyince öğrendi.",
       "kok_neden_kelimeler": [
         "kural",
         "duyurul",

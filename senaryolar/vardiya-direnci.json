@@ -1,18 +1,18 @@
 {
   "id": "vardiya-direnci",
-  "baslik": "Ekip yeni vardiya düzenine neden direniyor?",
+  "baslik": "Ekip yeni vardiya düzenine direniyor",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "Ekip yönetimi",
   "sure_dk": 7,
-  "acilis": "Verimliliği artırmak için 8 saatlik üç vardiyadan 12 saatlik iki vardiyaya geçilecek. Duyurudan sonra ekipte imza toplanıyor ve üç kişi istifa etti. Ekip temsilcisiyle konuşuyorsun.",
-  "rolun": "Depo müdürüsün ve kararı sen verdin. Amacın kararı savunmak değil, direnişin nedenini anlamak.",
+  "acilis": "Verimliliği artırmak için 8 saatlik üç vardiyadan 12 saatlik iki vardiyaya geçilecek. Duyurudan sonra ekipte imza toplanıyor ve üç kişi istifa etti.",
+  "rolun": "Depo müdürüsün, kararı sen verdin. Yılmaz odana ekip adına geldi.",
   "karakter": {
     "ad": "Yılmaz",
     "rol": "Ekip temsilcisi",
     "tavir": "Kararlı ama saygılı; \"ekip bunu istemiyor\" diyor. Ciddiye alındığını hissedince ayrıntı veriyor.",
-    "ilk_soz": "Ekip bu düzeni istemiyor. Ben sadece onların sözcüsüyüm."
+    "ilk_soz": "Ekip istemiyor bunu. Ben sözcüyüm sadece."
   },
   "yaniltici_ipuclari": [
     "İnsanlar değişime direnir.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "Direniş gelir kaybından: yeni düzende fazla mesai ve gece primi azalıyor, aylık gelir ortalama %12 düşüyor ve ekibin çoğu fazla mesaiyi düzenli gelir saymış; kaybı kapatan bir prim düzeni kabul edilebilir kılar.",
+      "kok_neden": "Direniş gelir kaybından. Yeni düzende fazla mesai ve gece primi azalıyor, aylık gelir ortalama %12 düşüyor ve ekibin çoğu fazla mesaiyi düzenli gelir saymış; kaybı kapatan bir prim düzeni kabul edilebilir kılar.",
       "kok_neden_kelimeler": [
         "gelir",
         "fazla mesai",
@@ -131,7 +131,7 @@
           ]
         }
       ],
-      "kok_neden": "Direniş düzene değil yönteme: karar kimseye sorulmadan panoya asılarak duyuruldu ve iki hafta sonra başlıyor; ekip söz hakkı istiyor, deneme dönemi ve katılım olsa düzene karşı çıkmayacak.",
+      "kok_neden": "Direniş düzene değil yönteme. Karar kimseye sorulmadan panoya asılarak duyuruldu ve iki hafta sonra başlıyor; ekip söz hakkı istiyor, deneme dönemi ve katılım olsa düzene karşı çıkmayacak.",
       "kok_neden_kelimeler": [
         "sorulmadan",
         "duyuru",
@@ -188,7 +188,7 @@
           ]
         }
       ],
-      "kok_neden": "Direniş hayat düzeninden: 12 saatlik vardiyada çıkış 19:00 oluyor, kreşten çocuk alan çalışanlar için bu imkânsız ve akşam servisi hâlâ 18:00'de; ebeveyn seçeneği ya da servis düzenlemesi olmadan geçiş insanları kaybettiriyor.",
+      "kok_neden": "Direniş hayat düzeninden. 12 saatlik vardiyada çıkış 19:00 oluyor, kreşten çocuk alan çalışanlar için bu imkânsız ve akşam servisi hâlâ 18:00'de; ebeveyn seçeneği ya da servis düzenlemesi olmadan geçiş insanları kaybettiriyor.",
       "kok_neden_kelimeler": [
         "çocuk",
         "kreş",

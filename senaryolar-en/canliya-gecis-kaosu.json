@@ -57,7 +57,7 @@
      ]
     }
    ],
-   "kok_neden": "The go-live collapsed because of data migration: stock and locations were migrated over the weekend and checked only by total quantity, 15% of the locations were wrong, and the plan had no post-migration verification step such as rack counts.",
+   "kok_neden": "The go-live collapsed because of data migration. Stock and locations were migrated over the weekend and checked only by total quantity, 15% of the locations were wrong, and the plan had no post-migration verification step such as rack counts.",
    "kok_neden_kelimeler": [
     "data",
     "migrat",
@@ -114,7 +114,7 @@
      ]
     }
    ],
-   "kok_neden": "The go-live turned into chaos because there was no rollback or decision plan: the old system was shut down on Friday with no manual fallback, the decision-makers could not be reached in the morning, and the floor support team had no authority to decide.",
+   "kok_neden": "The go-live turned into chaos because there was no rollback or decision plan. The old system was shut down on Friday with no manual fallback, the decision-makers could not be reached in the morning, and the floor support team had no authority to decide.",
    "kok_neden_kelimeler": [
     "rollback",
     "decision",
@@ -171,7 +171,7 @@
      ]
     }
    ],
-   "kok_neden": "The go-live collapsed because of timing and preparation: the cutover was put on Monday, the busiest day of the week, pickers saw the screen for the first time that morning, and floor support came from an IT team that didn't know the warehouse processes.",
+   "kok_neden": "The go-live collapsed because of timing and preparation. The cutover was put on Monday, the busiest day of the week, pickers saw the screen for the first time that morning, and floor support came from an IT team that didn't know the warehouse processes.",
    "kok_neden_kelimeler": [
     "monday",
     "busiest",

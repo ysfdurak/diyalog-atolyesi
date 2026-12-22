@@ -1,18 +1,18 @@
 {
   "id": "sistem-kullanilmiyor",
-  "baslik": "Yeni sistemi neden kimse kullanmıyor?",
+  "baslik": "Yeni sistemi kimse kullanmıyor",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "Proje yönetimi",
   "sure_dk": 7,
-  "acilis": "Üç ay önce depoda yeni bir görev yönetim uygulaması devreye alındı ve proje \"zamanında tamamlandı\" diye kapandı. Bugün vardiya amirlerinin çoğu işleri hâlâ kâğıt listeyle dağıtıyor. Projeyi yürüten proje yöneticisiyle konuşuyorsun.",
-  "rolun": "Projenin sponsorusun. Amacın amirleri zorlamak değil, sistemin neden kullanılmadığını anlamak.",
+  "acilis": "Üç ay önce depoda yeni bir görev yönetim uygulaması devreye alındı ve proje \"zamanında tamamlandı\" diye kapandı. Bugün vardiya amirlerinin çoğu işleri hâlâ kâğıt listeyle dağıtıyor.",
+  "rolun": "Projenin sponsorusun. Kapanış raporunu Barış yazmıştı.",
   "karakter": {
     "ad": "Barış",
     "rol": "Proje yöneticisi",
     "tavir": "Projeyi başarı olarak görüyor, \"kullanıcılar direnç gösteriyor\" diyor. Dinlendiğini hissedince eksikleri kabul ediyor.",
-    "ilk_soz": "Teknik olarak her şey çalışıyor, test raporları ortada. Kullanmamak bir tercih."
+    "ilk_soz": "Sistem çalışıyor, test raporu ortada. Kullanmıyorlarsa kendi tercihleri."
   },
   "yaniltici_ipuclari": [
     "Amirler değişime direnç gösteriyor.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "Sistem kullanılmıyor çünkü amirin işini yavaşlatıyor: iş dağıtmak kâğıttan beş kat uzun sürüyor, tasarıma amirler katılmadı ve proje kullanım değil canlıya geçiş tarihiyle ölçüldüğü için sorun görülmedi.",
+      "kok_neden": "Sistem kullanılmıyor çünkü amirin işini yavaşlatıyor. İş dağıtmak kâğıttan beş kat uzun sürüyor, tasarıma amirler katılmadı ve proje kullanım değil canlıya geçiş tarihiyle ölçüldüğü için sorun görülmedi.",
       "kok_neden_kelimeler": [
         "yavaş",
         "dakika",
@@ -131,7 +131,7 @@
           ]
         }
       ],
-      "kok_neden": "Sistem kullanılmıyor çünkü sahada destek yok: eğitim canlıya geçişten çok önce tek seferlik verildi, süper kullanıcı yok ve bir hata çıkınca yardım günler sonra geldiği için amirler kâğıda dönüyor.",
+      "kok_neden": "Sistem kullanılmıyor çünkü sahada destek yok. Eğitim canlıya geçişten çok önce tek seferlik verildi, süper kullanıcı yok ve bir hata çıkınca yardım günler sonra geldiği için amirler kâğıda dönüyor.",
       "kok_neden_kelimeler": [
         "destek",
         "eğitim",
@@ -187,7 +187,7 @@
           ]
         }
       ],
-      "kok_neden": "Sistem kullanılmıyor çünkü eski sistem kapatılmadı: denetim için imzalı kâğıt liste hâlâ zorunlu, amirler aynı işi iki kez yapıyor ve kâğıdı kaldırma kararının sahibi yok.",
+      "kok_neden": "Sistem kullanılmıyor çünkü eski sistem kapatılmadı. Denetim için imzalı kâğıt liste hâlâ zorunlu, amirler aynı işi iki kez yapıyor ve kâğıdı kaldırma kararının sahibi yok.",
       "kok_neden_kelimeler": [
         "kâğıt",
         "imza",

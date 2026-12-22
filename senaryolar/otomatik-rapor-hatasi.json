@@ -1,18 +1,18 @@
 {
   "id": "otomatik-rapor-hatasi",
-  "baslik": "Otomatik rapor neden üç ay yanlış rakam gönderdi?",
+  "baslik": "Otomatik rapor üç ay yanlış rakam gönderdi",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "Veri ve raporlama",
   "sure_dk": 7,
-  "acilis": "Her sabah yönetime otomatik giden verimlilik raporunun üç aydır yanlış hesapladığı ortaya çıktı; bir veri kaynağı değişmiş. Bu sürede iki personel kararı yanlış rakamla verildi. Raporu kuran veri mühendisiyle konuşuyorsun.",
-  "rolun": "Veri ve raporlama sorumlususun. Amacın hatayı yapanı bulmak değil, hatanın neden üç ay fark edilmediğini anlamak.",
+  "acilis": "Her sabah yönetime otomatik giden verimlilik raporunun üç aydır yanlış hesapladığı ortaya çıktı; bir veri kaynağı değişmiş. Bu sürede iki personel kararı yanlış rakamla verildi.",
+  "rolun": "Veri ve raporlama sende. Raporu Koray kurmuştu.",
   "karakter": {
     "ad": "Koray",
     "rol": "Veri mühendisi",
     "tavir": "Teknik ve mahcup; \"rapor çalışıyordu, hata vermedi\" diyor. Sistemin nasıl kurulduğunu soran birine açık konuşuyor.",
-    "ilk_soz": "Rapor her sabah zamanında çalıştı, hiç hata vermedi. Sorun da tam orada zaten."
+    "ilk_soz": "Her sabah çalıştı, bir kere hata vermedi. Kötüsü de bu zaten."
   },
   "yaniltici_ipuclari": [
     "Mühendis dikkatsiz davrandı.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "Hata fark edilmedi çünkü kimse bakmıyordu: WMS ekibi vardiya kodlarını haber vermeden değiştirdi, rapor yalnızca çalışıp çalışmadığını kontrol ediyor ve kuran kişi başka projeye geçtiği için raporun bir sahibi yok.",
+      "kok_neden": "Hata fark edilmedi çünkü kimse bakmıyordu. WMS ekibi vardiya kodlarını haber vermeden değiştirdi, rapor yalnızca çalışıp çalışmadığını kontrol ediyor ve kuran kişi başka projeye geçtiği için raporun bir sahibi yok.",
       "kok_neden_kelimeler": [
         "haber",
         "kontrol",
@@ -131,7 +131,7 @@
           ]
         }
       ],
-      "kok_neden": "Hata fark edildi ama yerine ulaşmadı: okurlar rakamları garip bulduğu hâlde raporun sahibi ve iletişim bilgisi olmadığı için kimseye bildirmedi, rapor da ani sıçramalarda uyarı vermiyor.",
+      "kok_neden": "Hata fark edildi ama yerine ulaşmadı. Okurlar rakamları garip bulduğu hâlde raporun sahibi ve iletişim bilgisi olmadığı için kimseye bildirmedi, rapor da ani sıçramalarda uyarı vermiyor.",
       "kok_neden_kelimeler": [
         "bildir",
         "sahip",
@@ -187,7 +187,7 @@
           ]
         }
       ],
-      "kok_neden": "Hata fark edilmedi çünkü otomatik olduğu için doğru sayıldı: okurlar sistemden gelen rakamı sorgulamadı, kuruluştaki elle karşılaştırma bir ay sonra bırakıldı ve sahibinin kontrolü yılda bir yapılıyor.",
+      "kok_neden": "Hata fark edilmedi çünkü otomatik olduğu için doğru sayıldı. Okurlar sistemden gelen rakamı sorgulamadı, kuruluştaki elle karşılaştırma bir ay sonra bırakıldı ve sahibinin kontrolü yılda bir yapılıyor.",
       "kok_neden_kelimeler": [
         "otomatik",
         "doğru kabul",

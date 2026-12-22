@@ -1,19 +1,19 @@
 {
   "id": "musteriye-yaklasmiyor",
-  "baslik": "Satış danışmanları neden müşteriye yaklaşmıyor?",
+  "baslik": "Satış danışmanları müşteriye yaklaşmıyor",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "Ekip yönetimi",
   "sektor": "Perakende mağaza",
   "sure_dk": 7,
-  "acilis": "Gizli müşteri değerlendirmelerinde satış danışmanlarının müşteriye kendiliğinden yaklaşma oranı %20'de. Danışmanlar kendi aralarında konuşuyor ya da raf düzenliyor. Mağazanın kıdemli satış danışmanıyla konuşuyorsun.",
-  "rolun": "Mağaza müdürüsün. Amacın danışmanları uyarmak değil, neden müşteriye yaklaşmadıklarını anlamak.",
+  "acilis": "Gizli müşteri değerlendirmelerinde satış danışmanlarının müşteriye kendiliğinden yaklaşma oranı %20'de. Danışmanlar kendi aralarında konuşuyor ya da raf düzenliyor.",
+  "rolun": "Mağaza müdürüsün. Mağaza sakin, Ayla'yla reyonda ayaküstü konuşuyorsunuz.",
   "karakter": {
     "ad": "Ayla",
     "rol": "Kıdemli satış danışmanı",
     "tavir": "Sıcak ama temkinli; \"müşteri rahatsız edilmek istemiyor\" diyor. Gerçekten merak eden birine açık konuşuyor.",
-    "ilk_soz": "Müşteriler genelde rahatsız edilmek istemiyor, biz de üstlerine gitmiyoruz."
+    "ilk_soz": "Müşteri istemiyor ki. Yanına gidince kaçıyor."
   },
   "yaniltici_ipuclari": [
     "Danışmanlar isteksiz.",
@@ -75,7 +75,7 @@
           ]
         }
       ],
-      "kok_neden": "Danışmanlar müşteriye yaklaşmıyor çünkü görevleri başka: vardiyanın yarısı raf, etiket ve internet siparişiyle geçiyor, değerlendirme görev listesine göre yapılıyor ve müşteriyle ilgilenip görevi yarım bırakan danışman uyarı alıyor.",
+      "kok_neden": "Danışmanlar müşteriye yaklaşmıyor çünkü görevleri başka. Vardiyanın yarısı raf, etiket ve internet siparişiyle geçiyor, değerlendirme görev listesine göre yapılıyor ve müşteriyle ilgilenip görevi yarım bırakan danışman uyarı alıyor.",
       "kok_neden_kelimeler": [
         "görev",
         "değerlendir",
@@ -132,7 +132,7 @@
           ]
         }
       ],
-      "kok_neden": "Danışmanlar müşteriye yaklaşmıyor çünkü ürünü bilmiyor: ürün bilgisi kutudaki yazıyla sınırlı, yeni ürünler için bilgi verilmiyor ve sorulara cevap veremeyip mahcup olan danışmanlar müşteriye ancak çağrılınca gidiyor.",
+      "kok_neden": "Danışmanlar müşteriye yaklaşmıyor çünkü ürünü bilmiyor. Ürün bilgisi kutudaki yazıyla sınırlı, yeni ürünler için bilgi verilmiyor ve sorulara cevap veremeyip mahcup olan danışmanlar müşteriye ancak çağrılınca gidiyor.",
       "kok_neden_kelimeler": [
         "bilgi",
         "ürün",
@@ -189,7 +189,7 @@
           ]
         }
       ],
-      "kok_neden": "Danışmanlar müşteriye yaklaşmıyor çünkü prim yapısı ilgilenmeyi değil kasayı ödüllendiriyor: prim kasada girilen danışman koduna gidiyor, uzun ilgilenen danışmanın satışını kasada başkası alabiliyor ve herkes kasaya yakın duruyor.",
+      "kok_neden": "Danışmanlar müşteriye yaklaşmıyor çünkü prim yapısı ilgilenmeyi değil kasayı ödüllendiriyor. Prim kasada girilen danışman koduna gidiyor, uzun ilgilenen danışmanın satışını kasada başkası alabiliyor ve herkes kasaya yakın duruyor.",
       "kok_neden_kelimeler": [
         "prim",
         "danışman kodu",

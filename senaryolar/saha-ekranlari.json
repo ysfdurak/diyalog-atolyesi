@@ -1,18 +1,18 @@
 {
   "id": "saha-ekranlari",
-  "baslik": "Depodaki gösterge ekranlarına neden kimse bakmıyor?",
+  "baslik": "Depodaki gösterge ekranlarına kimse bakmıyor",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 1,
   "alan": "Veri ve raporlama",
   "sure_dk": 6,
-  "acilis": "Altı ay önce depoya dört büyük ekran asıldı; ekiplerin anlık verimini ve hedeflerini gösteriyor. Gözlemde çalışanların ekranlara neredeyse hiç bakmadığı görüldü. Toplama ekibinden deneyimli bir çalışanla konuşuyorsun.",
-  "rolun": "Ekranları kurduran veri ve raporlama sorumlususun. Amacın ekranları savunmak değil, neden bakılmadığını anlamak.",
+  "acilis": "Altı ay önce depoya dört büyük ekran asıldı; ekiplerin anlık verimini ve hedeflerini gösteriyor. Gözlemde çalışanların ekranlara neredeyse hiç bakmadığı görüldü.",
+  "rolun": "Veri ve raporlama sende, ekranları sen kurdurdun. Şule tam altındaki koridorda çalışıyor.",
   "karakter": {
     "ad": "Şule",
     "rol": "Kıdemli toplayıcı",
     "tavir": "Samimi ve pratik; \"bakacak vakit yok\" diye başlıyor. Gerçekten merak eden birine düşündüğünü söylüyor.",
-    "ilk_soz": "Ekranlar güzel ama iş akarken başını kaldırıp bakacak vakit pek olmuyor."
+    "ilk_soz": "Ekran güzel. Kafamı kaldırıp bakacak vaktim yok."
   },
   "yaniltici_ipuclari": [
     "Çalışanlar rakamla ilgilenmiyor.",
@@ -73,7 +73,7 @@
           ]
         }
       ],
-      "kok_neden": "Ekranlara bakılmıyor çünkü çalışanın ihtiyacı olan bilgiyi göstermiyor: ekranlar deponun toplam verimini gösteriyor, çalışan ise sıradaki acil siparişi ve araç saatini bilmek istiyor; kötü rakam da hiçbir eyleme yol açmıyor.",
+      "kok_neden": "Ekranlara bakılmıyor çünkü çalışanın ihtiyacı olan bilgiyi göstermiyor. Ekranlar deponun toplam verimini gösteriyor, çalışan ise sıradaki acil siparişi ve araç saatini bilmek istiyor; kötü rakam da hiçbir eyleme yol açmıyor.",
       "kok_neden_kelimeler": [
         "bilgi",
         "toplam verim",
@@ -129,7 +129,7 @@
           ]
         }
       ],
-      "kok_neden": "Ekranlara bakılmıyor çünkü yanlış yerdeler: ekranlar ofis koridoruna ve mola alanına asıldı, toplayıcılar gün boyu raf koridorlarında ve ihtiyaç duydukları bilgi zaten terminallerinde var.",
+      "kok_neden": "Ekranlara bakılmıyor çünkü yanlış yerdeler. Ekranlar ofis koridoruna ve mola alanına asıldı, toplayıcılar gün boyu raf koridorlarında ve ihtiyaç duydukları bilgi zaten terminallerinde var.",
       "kok_neden_kelimeler": [
         "yer",
         "ofis koridoru",
@@ -186,7 +186,7 @@
           ]
         }
       ],
-      "kok_neden": "Ekranlara bilerek bakılmıyor çünkü ekran ceza aracına döndü: kişi bazında sıralama gösteriyor, amir kötü rakamda ekibi ekran önünde toplayıp en düşükleri isimleriyle sayıyor; çalışanlar ekipçe hedefi görmek istiyor.",
+      "kok_neden": "Ekranlara bilerek bakılmıyor çünkü ekran ceza aracına döndü. Kişi bazında sıralama gösteriyor, amir kötü rakamda ekibi ekran önünde toplayıp en düşükleri isimleriyle sayıyor; çalışanlar ekipçe hedefi görmek istiyor.",
       "kok_neden_kelimeler": [
         "sıralama",
         "ceza",

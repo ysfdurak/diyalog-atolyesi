@@ -55,7 +55,7 @@
      ]
     }
    ],
-   "kok_neden": "Sellers leave because of cash flow: they're paid 45 days after delivery, small producers can't finance their stock for that long, and only large, well-capitalised sellers stay.",
+   "kok_neden": "Sellers leave because of cash flow. They're paid 45 days after delivery, small producers can't finance their stock for that long, and only large, well-capitalised sellers stay.",
    "kok_neden_kelimeler": [
     "payment",
     "45 days",
@@ -109,7 +109,7 @@
      ]
     }
    ],
-   "kok_neden": "Sellers leave because they're invisible: since ranking is based on past sales and reviews, new sellers drop to the bottom of search and make almost no sales in the first months; only those who pay for ads stay.",
+   "kok_neden": "Sellers leave because they're invisible. Since ranking is based on past sales and reviews, new sellers drop to the bottom of search and make almost no sales in the first months; only those who pay for ads stay.",
    "kok_neden_kelimeler": [
     "visib",
     "search",
@@ -162,7 +162,7 @@
      ]
     }
    ],
-   "kok_neden": "Sellers leave because of the rules: the rules aren't explained up front, in the first week they lose score and pay penalty fees for late shipping and cancellations, and when their score drops their products are delisted.",
+   "kok_neden": "Sellers leave because of the rules. The rules aren't explained up front, in the first week they lose score and pay penalty fees for late shipping and cancellations, and when their score drops their products are delisted.",
    "kok_neden_kelimeler": [
     "rule",
     "penalt",

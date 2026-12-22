@@ -1,19 +1,19 @@
 {
   "id": "yeni-magaza-acilisi",
-  "baslik": "Yeni mağaza neden hedefin altında açıldı?",
+  "baslik": "Yeni mağaza hedefin altında açıldı",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 3,
   "alan": "Proje yönetimi",
   "sektor": "Perakende mağaza",
   "sure_dk": 8,
-  "acilis": "Yeni bir AVM'de açılan mağaza ilk üç ayda satış hedefinin %55'inde kaldı. Açılış projesi zamanında ve bütçesinde tamamlanmıştı. Açılış projesini yöneten proje yöneticisiyle konuşuyorsun.",
-  "rolun": "Yeni mağaza açılışlarının sponsorusun. Amacın yeri kötü ilan etmek değil, mağazanın neden hedefin altında açıldığını anlamak.",
+  "acilis": "Yeni bir AVM'de açılan mağaza ilk üç ayda satış hedefinin %55'inde kaldı. Açılış projesi zamanında ve bütçesinde tamamlanmıştı.",
+  "rolun": "Mağaza açılışlarının sponsorusun. Bu açılışı Rüzgar yönetti.",
   "karakter": {
     "ad": "Rüzgar",
     "rol": "Mağaza açılış proje yöneticisi",
     "tavir": "Projesiyle gurur duyan biri; \"zamanında ve bütçesinde açtık\" diyor. Açılışın ardını soran birine dürüst.",
-    "ilk_soz": "Mağazayı zamanında ve bütçesinde açtık, projenin her adımı tamam."
+    "ilk_soz": "Tarihinde açtık, bütçeyi de aşmadık. Proje tamam yani."
   },
   "yaniltici_ipuclari": [
     "AVM kalabalık değil.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "Mağaza hedefin altında çünkü hedef iyimser bir trafik varsayımına dayanıyor: hedef AVM yönetiminin 40 bin ziyaretçi tahminiyle belirlendi, bağımsız ölçüm yapılmadı ve AVM'nin büyük mağazaları açılmadığı için trafik tahminin yarısında.",
+      "kok_neden": "Mağaza hedefin altında çünkü hedef iyimser bir trafik varsayımına dayanıyor. Hedef AVM yönetiminin 40 bin ziyaretçi tahminiyle belirlendi, bağımsız ölçüm yapılmadı ve AVM'nin büyük mağazaları açılmadığı için trafik tahminin yarısında.",
       "kok_neden_kelimeler": [
         "hedef",
         "varsayım",
@@ -130,7 +130,7 @@
           ]
         }
       ],
-      "kok_neden": "Mağaza eksik açıldığı için hedefin altında: açılış tarihini tutturmak için ürünlerin üçte biri gelmeden ve kasa sistemi oturmadan açıldı, ilk haftalarda müşteriler eksik raf ve ödeme sorunuyla karşılaştı ve ilk izlenim kayboldu.",
+      "kok_neden": "Mağaza eksik açıldığı için hedefin altında. Açılış tarihini tutturmak için ürünlerin üçte biri gelmeden ve kasa sistemi oturmadan açıldı, ilk haftalarda müşteriler eksik raf ve ödeme sorunuyla karşılaştı ve ilk izlenim kayboldu.",
       "kok_neden_kelimeler": [
         "eksik",
         "açılış",
@@ -187,7 +187,7 @@
           ]
         }
       ],
-      "kok_neden": "Mağaza ekip hazır olmadığı için hedefin altında: ekip açılıştan üç gün önce alınıp bir günde eğitildi, deneyimli kimse yoktu, ilk ay ayrılıklar oldu ve müşteriler en düşük puanı çalışanların ilgisine ve bilgisine verdi.",
+      "kok_neden": "Mağaza ekip hazır olmadığı için hedefin altında. Ekip açılıştan üç gün önce alınıp bir günde eğitildi, deneyimli kimse yoktu, ilk ay ayrılıklar oldu ve müşteriler en düşük puanı çalışanların ilgisine ve bilgisine verdi.",
       "kok_neden_kelimeler": [
         "ekip",
         "eğitim",

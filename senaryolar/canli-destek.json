@@ -1,19 +1,19 @@
 {
   "id": "canli-destek",
-  "baslik": "Canlı destek ekibi neden yanıt süresini tutturamıyor?",
+  "baslik": "Canlı destek ekibi yanıt süresini tutturamıyor",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "Ekip yönetimi",
   "sektor": "E-ticaret",
   "sure_dk": 7,
-  "acilis": "Canlı destekte ilk yanıt süresi hedefi 2 dakika; son üç ayda ortalama 11 dakikaya çıktı. Ekip sayısı aynı. Canlı destek ekip lideriyle konuşuyorsun.",
-  "rolun": "Müşteri hizmetleri müdürüsün. Amacın ekibi hızlandırmak değil, yanıt süresinin neden uzadığını anlamak.",
+  "acilis": "Canlı destekte ilk yanıt süresi hedefi 2 dakika; son üç ayda ortalama 11 dakikaya çıktı. Ekip sayısı aynı.",
+  "rolun": "Müşteri hizmetleri müdürüsün. Gizem Hanım'la ekranların başındasınız, kuyruk akmaya devam ediyor.",
   "karakter": {
     "ad": "Gizem Hanım",
     "rol": "Canlı destek ekip lideri",
     "tavir": "Ekibini koruyan ve bunalmış; \"herkes elinden geleni yapıyor\" diyor. Ayrıntı soran birine somut konuşuyor.",
-    "ilk_soz": "Ekip gerçekten elinden geleni yapıyor. Sohbetler bitmiyor, yenileri bekliyor."
+    "ilk_soz": "Görüyorsunuz, biri kapanmadan üçü geliyor."
   },
   "yaniltici_ipuclari": [
     "Ekip yavaşladı.",
@@ -75,7 +75,7 @@
           ]
         }
       ],
-      "kok_neden": "Yanıt süresi tekrar eden bir sorudan uzadı: sipariş takip sayfası üç aydır kargo bilgisini göstermiyor, sohbetlerin yarısı 'siparişim nerede' sorusu ve her birinde temsilci kargo sitesine ayrıca bakıyor.",
+      "kok_neden": "Yanıt süresi tekrar eden bir sorudan uzadı. Sipariş takip sayfası üç aydır kargo bilgisini göstermiyor, sohbetlerin yarısı 'siparişim nerede' sorusu ve her birinde temsilci kargo sitesine ayrıca bakıyor.",
       "kok_neden_kelimeler": [
         "siparişim nerede",
         "takip",
@@ -131,7 +131,7 @@
           ]
         }
       ],
-      "kok_neden": "Yanıt süresi bilgi eksikliğinden uzadı: ekibin yarısı yenilendi, yazılı bilgi tabanı ve hazır cevaplar yok ve yeni temsilciler her bilmediği soruyu ekip liderine sorup bekliyor.",
+      "kok_neden": "Yanıt süresi bilgi eksikliğinden uzadı. Ekibin yarısı yenilendi, yazılı bilgi tabanı ve hazır cevaplar yok ve yeni temsilciler her bilmediği soruyu ekip liderine sorup bekliyor.",
       "kok_neden_kelimeler": [
         "bilgi tabanı",
         "yeni temsilci",
@@ -187,7 +187,7 @@
           ]
         }
       ],
-      "kok_neden": "Yanıt süresi eş zamanlı sohbet sınırından uzadı: maliyet için temsilci başına sohbet sınırı beşe çıkarıldı, temsilciler sohbetler arasında gidip gelirken hata yapıyor ve aynı müşteri aynı sorunla ikinci kez gelip kuyruğu büyütüyor.",
+      "kok_neden": "Yanıt süresi eş zamanlı sohbet sınırından uzadı. Maliyet için temsilci başına sohbet sınırı beşe çıkarıldı, temsilciler sohbetler arasında gidip gelirken hata yapıyor ve aynı müşteri aynı sorunla ikinci kez gelip kuyruğu büyütüyor.",
       "kok_neden_kelimeler": [
         "eş zamanlı",
         "beş",

@@ -1,18 +1,18 @@
 {
   "id": "fazla-mesai-gonullu",
-  "baslik": "Fazla mesai gönüllüleri neden azaldı?",
+  "baslik": "Fazla mesai gönüllüleri azaldı",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "İK ve işe alım",
   "sure_dk": 6,
-  "acilis": "Eskiden fazla mesai listesine 40 kişi yazılırdı; son üç ayda bu sayı 12'ye düştü ve yoğun günlerde iş yetişmiyor. Fazla mesaiyi planlayan vardiya amiriyle konuşuyorsun.",
-  "rolun": "Depo müdürüsün. Amacın fazla mesaiyi zorunlu yapmak değil, gönüllülerin neden azaldığını anlamak.",
+  "acilis": "Eskiden fazla mesai listesine 40 kişi yazılırdı; son üç ayda bu sayı 12'ye düştü ve yoğun günlerde iş yetişmiyor.",
+  "rolun": "Depo müdürüsün. Panodaki listeye bakarken Ercan yanına geldi.",
   "karakter": {
     "ad": "Ercan",
     "rol": "Vardiya amiri",
     "tavir": "Pratik ve biraz bıkkın; \"kimse kalmak istemiyor artık\" diyor. Gerçekten merak eden birine anlatıyor.",
-    "ilk_soz": "Kimse kalmak istemiyor artık. Listeyi asıyorum, on iki ismi zor buluyorum."
+    "ilk_soz": "Listede on iki isim var, onu da zor buldum. Kalmak isteyen yok artık."
   },
   "yaniltici_ipuclari": [
     "Yeni nesil fazla mesai istemiyor.",
@@ -73,7 +73,7 @@
           ]
         }
       ],
-      "kok_neden": "Gönüllüler azaldı çünkü fazla mesai parası güvenilmez oldu: bordro sistemi değişince ödeme bir ay gecikmeye başladı, saatler kart okuyucudan mola düşülerek eksik hesaplandı ve çalışanlar emeğinin karşılığını alamayacağını düşünüyor.",
+      "kok_neden": "Gönüllüler azaldı çünkü fazla mesai parası güvenilmez oldu. Bordro sistemi değişince ödeme bir ay gecikmeye başladı, saatler kart okuyucudan mola düşülerek eksik hesaplandı ve çalışanlar emeğinin karşılığını alamayacağını düşünüyor.",
       "kok_neden_kelimeler": [
         "ödeme",
         "bordro",
@@ -130,7 +130,7 @@
           ]
         }
       ],
-      "kok_neden": "Gönüllüler azaldı çünkü fazla mesai son dakikaya kaldı: haftalık plan kaldırıldı, fazla mesai aynı gün öğlen duyuruluyor ve çalışanlar çocuk bakımı ve ulaşımı bu kadar kısa sürede ayarlayamıyor.",
+      "kok_neden": "Gönüllüler azaldı çünkü fazla mesai son dakikaya kaldı. Haftalık plan kaldırıldı, fazla mesai aynı gün öğlen duyuruluyor ve çalışanlar çocuk bakımı ve ulaşımı bu kadar kısa sürede ayarlayamıyor.",
       "kok_neden_kelimeler": [
         "son dakika",
         "aynı gün",
@@ -186,7 +186,7 @@
           ]
         }
       ],
-      "kok_neden": "Gönüllüler azaldı çünkü fazla mesai en ağır işlere döndü: gönüllüler kendi bölümlerinden alınıp iade ayırma, soğuk oda ve yük boşaltma gibi en ağır işlere veriliyor ve ne iş yapacakları önceden söylenmiyor.",
+      "kok_neden": "Gönüllüler azaldı çünkü fazla mesai en ağır işlere döndü. Gönüllüler kendi bölümlerinden alınıp iade ayırma, soğuk oda ve yük boşaltma gibi en ağır işlere veriliyor ve ne iş yapacakları önceden söylenmiyor.",
       "kok_neden_kelimeler": [
         "ağır iş",
         "gönüllü",

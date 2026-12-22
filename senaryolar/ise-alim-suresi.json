@@ -6,13 +6,13 @@
   "zorluk": 2,
   "alan": "İK ve işe alım",
   "sure_dk": 7,
-  "acilis": "Depo için açılan pozisyonlar ortalama 60 günde doluyor; bu sürede boşluklar fazla mesaiyle kapatılıyor. Bölgedeki diğer depolar iki haftada işe alıyor. İşe alım uzmanıyla konuşuyorsun.",
-  "rolun": "Depo operasyon yöneticisisin ve pozisyonları sen açıyorsun. Amacın İK'yı sıkıştırmak değil, sürecin neden uzun sürdüğünü anlamak.",
+  "acilis": "Depo için açılan pozisyonlar ortalama 60 günde doluyor; bu sürede boşluklar fazla mesaiyle kapatılıyor. Bölgedeki diğer depolar iki haftada işe alıyor.",
+  "rolun": "Depo operasyon yöneticisisin, pozisyonları sen açıyorsun. İşe alım Damla'da.",
   "karakter": {
     "ad": "Damla",
     "rol": "İşe alım uzmanı",
     "tavir": "Yoğun ve savunmada; \"aday bulmak zor\" diyor. Sürecin adımlarını soran birine açık konuşuyor.",
-    "ilk_soz": "Bölgede aday çok az, bunu biliyorsunuz. Biz elimizden geleni yapıyoruz."
+    "ilk_soz": "Aday yok bölgede, siz de biliyorsunuz. Arıyoruz yani."
   },
   "yaniltici_ipuclari": [
     "Kimse depoda çalışmak istemiyor.",
@@ -73,7 +73,7 @@
           ]
         }
       ],
-      "kok_neden": "Süre aday azlığından değil onaydan: boşalan kadro için bile üç basamaklı yeniden onay gerekiyor, ilan çıkmadan yaklaşık 25 gün geçiyor; diğer depolar boşalan kadroyu doğrudan ilana çıkarıyor.",
+      "kok_neden": "Süre aday azlığından değil onaydan. Boşalan kadro için bile üç basamaklı yeniden onay gerekiyor, ilan çıkmadan yaklaşık 25 gün geçiyor; diğer depolar boşalan kadroyu doğrudan ilana çıkarıyor.",
       "kok_neden_kelimeler": [
         "onay",
         "kadro",
@@ -129,7 +129,7 @@
           ]
         }
       ],
-      "kok_neden": "Adaylar süreçte kayboluyor: mülakattan sonra karar ve dönüş iki hafta sürüyor, adayların yarısı bu arada başka depoda işe başlıyor; rakipler aynı gün teklif yapıyor.",
+      "kok_neden": "Adaylar süreçte kayboluyor. Mülakattan sonra karar ve dönüş iki hafta sürüyor, adayların yarısı bu arada başka depoda işe başlıyor; rakipler aynı gün teklif yapıyor.",
       "kok_neden_kelimeler": [
         "dönüş",
         "karar",
@@ -186,7 +186,7 @@
           ]
         }
       ],
-      "kok_neden": "Süre işe başlama adımlarından: teklif sonrası belgeler adaya parça parça bildiriliyor, belge ve sağlık raporu toplamak üç hafta sürüyor ve işyeri hekimi randevusu bulamayan adaylar vazgeçiyor.",
+      "kok_neden": "Süre işe başlama adımlarından. Teklif sonrası belgeler adaya parça parça bildiriliyor, belge ve sağlık raporu toplamak üç hafta sürüyor ve işyeri hekimi randevusu bulamayan adaylar vazgeçiyor.",
       "kok_neden_kelimeler": [
         "belge",
         "sağlık raporu",

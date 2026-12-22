@@ -57,7 +57,7 @@
      ]
     }
    ],
-   "kok_neden": "The postponement comes from the presentation: the board was given a long technical analysis instead of options and a recommendation, the decision question was never asked clearly, and the analysis grew with each postponement.",
+   "kok_neden": "The postponement comes from the presentation. The board was given a long technical analysis instead of options and a recommendation, the decision question was never asked clearly, and the analysis grew with each postponement.",
    "kok_neden_kelimeler": [
     "option",
     "recommend",
@@ -112,7 +112,7 @@
      ]
     }
    ],
-   "kok_neden": "The postponement comes from an unclear decision owner: it isn't defined who has the final say on the board, the two directors argue for different options, and no in-between meeting is held to reach a compromise.",
+   "kok_neden": "The postponement comes from an unclear decision owner. It isn't defined who has the final say on the board, the two directors argue for different options, and no in-between meeting is held to reach a compromise.",
    "kok_neden_kelimeler": [
     "decision owner",
     "unclear",
@@ -166,7 +166,7 @@
      ]
     }
    ],
-   "kok_neden": "The decision depends on another decision: the board first wants to know whether the warehouse lease will be extended, this dependency isn't in the project plan, and the rack options weren't prepared for the possible outcomes of the lease decision.",
+   "kok_neden": "The decision depends on another decision. The board first wants to know whether the warehouse lease will be extended, this dependency isn't in the project plan, and the rack options weren't prepared for the possible outcomes of the lease decision.",
    "kok_neden_kelimeler": [
     "lease",
     "dependen",

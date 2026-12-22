@@ -7,13 +7,13 @@
   "alan": "Proje yönetimi",
   "sektor": "Bankacılık",
   "sure_dk": 7,
-  "acilis": "Bankanın yeni mobil uygulaması altı ay önce yayına alındı; eski uygulama kapatılınca aktif dijital müşteri sayısı %20 düştü ve şubelere gelen müşteri arttı. Geçiş projesinin proje yöneticisiyle konuşuyorsun.",
-  "rolun": "Dijital bankacılığın sponsorusun. Amacın eski uygulamayı geri getirmek değil, müşterilerin neden geçmediğini anlamak.",
+  "acilis": "Bankanın yeni mobil uygulaması altı ay önce yayına alındı; eski uygulama kapatılınca aktif dijital müşteri sayısı %20 düştü ve şubelere gelen müşteri arttı.",
+  "rolun": "Dijital bankacılığın sponsorusun. Geçişi Oğuz yönetti.",
   "karakter": {
     "ad": "Oğuz",
     "rol": "Dijital geçiş proje yöneticisi",
     "tavir": "Teknik olarak gururlu; \"uygulama ödül aldı\" diyor. Kullanıcı tarafını soran birine dürüst.",
-    "ilk_soz": "Uygulama tasarım ödülü aldı, çok daha modern. Müşteriler alışacak bence."
+    "ilk_soz": "Uygulama ödül aldı, biliyorsunuz. Alışırlar bence."
   },
   "yaniltici_ipuclari": [
     "Yaşlı müşteriler teknolojiye uzak.",
@@ -75,7 +75,7 @@
           ]
         }
       ],
-      "kok_neden": "Müşteriler geçmiyor çünkü yeni uygulama en sık işleri yapmıyor: fatura talimatı ve düzenli ödeme gibi işlemler 'ikinci faza' bırakıldı, eski uygulama yenisi açıldığı gün kapatıldı ve bu işleri yapan müşteriler şubeye döndü.",
+      "kok_neden": "Müşteriler geçmiyor çünkü yeni uygulama en sık işleri yapmıyor. Fatura talimatı ve düzenli ödeme gibi işlemler 'ikinci faza' bırakıldı, eski uygulama yenisi açıldığı gün kapatıldı ve bu işleri yapan müşteriler şubeye döndü.",
       "kok_neden_kelimeler": [
         "eksik işlem",
         "fatura",
@@ -131,7 +131,7 @@
           ]
         }
       ],
-      "kok_neden": "Müşteriler geçmiyor çünkü ilk giriş zorlaştı: yeni uygulama kimlik fotoğrafı ve yüz tanıma istiyor, eski telefonlarda yüz tanıma çalışmıyor ve özellikle yaşlı müşteriler ilk girişte takılıp vazgeçiyor.",
+      "kok_neden": "Müşteriler geçmiyor çünkü ilk giriş zorlaştı. Yeni uygulama kimlik fotoğrafı ve yüz tanıma istiyor, eski telefonlarda yüz tanıma çalışmıyor ve özellikle yaşlı müşteriler ilk girişte takılıp vazgeçiyor.",
       "kok_neden_kelimeler": [
         "giriş",
         "yüz tanıma",
@@ -188,7 +188,7 @@
           ]
         }
       ],
-      "kok_neden": "Müşteriler geçmiyor çünkü geçiş habersiz yapıldı: müşteriler eski uygulamanın kapandığını o gün öğrendi, yeniye yönlendirme yok ve adı farklı olan yeni uygulamayı birçok müşteri bulamadı ya da sahte sandı.",
+      "kok_neden": "Müşteriler geçmiyor çünkü geçiş habersiz yapıldı. Müşteriler eski uygulamanın kapandığını o gün öğrendi, yeniye yönlendirme yok ve adı farklı olan yeni uygulamayı birçok müşteri bulamadı ya da sahte sandı.",
       "kok_neden_kelimeler": [
         "habersiz",
         "bilgilendir",

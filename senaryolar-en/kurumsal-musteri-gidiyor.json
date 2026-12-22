@@ -55,7 +55,7 @@
      ]
     }
    ],
-   "kok_neden": "The customer is moving its business because of digital gaps: the customer grew and had to enter payments to 300 suppliers one by one; the bank has no bulk payments or ERP integration, while the rival bank connected payments to the accounting system and automated them.",
+   "kok_neden": "The customer is moving its business because of digital gaps. The customer grew and had to enter payments to 300 suppliers one by one; the bank has no bulk payments or ERP integration, while the rival bank connected payments to the accounting system and automated them.",
    "kok_neden_kelimeler": [
     "digital",
     "bulk payment",
@@ -108,7 +108,7 @@
      ]
     }
    ],
-   "kok_neden": "The customer is moving its business because the relationship broke down: the relationship manager's portfolio nearly tripled, the customer is only met at limit renewal, and the rival bank spotted the customer's move into exports early and assigned a trade finance specialist.",
+   "kok_neden": "The customer is moving its business because the relationship broke down. The relationship manager's portfolio nearly tripled, the customer is only met at limit renewal, and the rival bank spotted the customer's move into exports early and assigned a trade finance specialist.",
    "kok_neden_kelimeler": [
     "relationship",
     "meeting",
@@ -161,7 +161,7 @@
      ]
     }
    ],
-   "kok_neden": "The customer is moving its business because of service errors: trade finance payments waited days at document checks and a shipment got stuck at customs, the relationship manager couldn't promise a fix, and the rival bank offered a same-day processing guarantee.",
+   "kok_neden": "The customer is moving its business because of service errors. Trade finance payments waited days at document checks and a shipment got stuck at customs, the relationship manager couldn't promise a fix, and the rival bank offered a same-day processing guarantee.",
    "kok_neden_kelimeler": [
     "service",
     "trade finance",

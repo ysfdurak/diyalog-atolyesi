@@ -1,18 +1,18 @@
 {
   "id": "performans-degerlendirme",
-  "baslik": "Performans değerlendirmeleri neden ayırt etmiyor?",
+  "baslik": "Değerlendirmede herkes aynı notu alıyor",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "İK ve işe alım",
   "sure_dk": 7,
-  "acilis": "Yıllık performans değerlendirmesinde depo çalışanlarının %90'ı \"beklentiyi karşılıyor\" ya da üstü aldı. Aynı yıl verim düştü ve iki iyi çalışan \"farkımız görülmüyor\" diyerek ayrıldı. Değerlendirmeleri yapan vardiya amirlerinden biriyle konuşuyorsun.",
-  "rolun": "Depo müdürüsün. Amacın amirleri sıkı not vermeye zorlamak değil, değerlendirmenin neden ayırt etmediğini anlamak.",
+  "acilis": "Yıllık performans değerlendirmesinde depo çalışanlarının %90'ı \"beklentiyi karşılıyor\" ya da üstü aldı. Aynı yıl verim düştü ve iki iyi çalışan \"farkımız görülmüyor\" diyerek ayrıldı.",
+  "rolun": "Depo müdürüsün. Tuncay'ın verdiği notlar da ötekiler gibi, hep yüksek.",
   "karakter": {
     "ad": "Tuncay",
     "rol": "Vardiya amiri",
     "tavir": "İyi niyetli ve korumacı; \"ekibime haksızlık yapmam\" diyor. Sürecin nasıl işlediğini soran birine dürüst davranıyor.",
-    "ilk_soz": "Ekibim iyi çalışıyor, düşük not verecek bir neden göremiyorum."
+    "ilk_soz": "Kötü çalışan yok ki bende. Kime düşük vereyim?"
   },
   "yaniltici_ipuclari": [
     "Herkes gerçekten iyi çalışıyor.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "Değerlendirme veriye dayanmıyor: amir yıl sonunda hafızadan not veriyor, kişi bazında verim ve hata verisi yok; somut örnek ve kanıt sunamadığı için düşük not itiraz gelince yükseltiliyor.",
+      "kok_neden": "Değerlendirme veriye dayanmıyor. Amir yıl sonunda hafızadan not veriyor, kişi bazında verim ve hata verisi yok; somut örnek ve kanıt sunamadığı için düşük not itiraz gelince yükseltiliyor.",
       "kok_neden_kelimeler": [
         "veri",
         "hafıza",
@@ -131,7 +131,7 @@
           ]
         }
       ],
-      "kok_neden": "Not hiçbir şeyi değiştirmediği için ayırt etmiyor: zam ve terfi notla bağlantısız, düşük not yalnızca gerginlik yaratıyor ve görüşmeler gelişim konuşulmadan form imzalatmaya dönüşmüş.",
+      "kok_neden": "Not hiçbir şeyi değiştirmediği için ayırt etmiyor. Zam ve terfi notla bağlantısız, düşük not yalnızca gerginlik yaratıyor ve görüşmeler gelişim konuşulmadan form imzalatmaya dönüşmüş.",
       "kok_neden_kelimeler": [
         "zam",
         "terfi",
@@ -187,7 +187,7 @@
           ]
         }
       ],
-      "kok_neden": "Değerlendirme yükten ve formdan bozuk: düşük not amire ağır bir evrak yükü getiriyor, form depo işine uymayan genel yetkinliklerle dolu ve görüşmeler beş dakikada yapılıyor; en kolay yol herkese orta-üstü not vermek.",
+      "kok_neden": "Değerlendirme yükten ve formdan bozuk. Düşük not amire ağır bir evrak yükü getiriyor, form depo işine uymayan genel yetkinliklerle dolu ve görüşmeler beş dakikada yapılıyor; en kolay yol herkese orta-üstü not vermek.",
       "kok_neden_kelimeler": [
         "evrak",
         "yük",

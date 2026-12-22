@@ -1,18 +1,18 @@
 {
   "id": "vsm-uygulanmadi",
-  "baslik": "Değer akışı haritasındaki iyileştirmeler neden uygulanmadı?",
+  "baslik": "Değer akışı haritasındaki iyileştirmeler uygulanmadı",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 3,
   "alan": "Kalite ve iyileştirme",
   "sure_dk": 8,
-  "acilis": "Altı ay önce sipariş-sevkiyat akışı için ayrıntılı bir değer akışı haritası (VSM) çıkarıldı; 22 iyileştirme fırsatı belirlendi. Bugüne kadar yalnızca ikisi uygulandı. Çalışmayı yürüten yalın uzmanıyla konuşuyorsun.",
-  "rolun": "Kalite ve iyileştirmeden sorumlu yöneticisin. Amacın çalışmayı eleştirmek değil, fırsatların neden uygulanmadığını anlamak.",
+  "acilis": "Altı ay önce sipariş-sevkiyat akışı için ayrıntılı bir değer akışı haritası (VSM) çıkarıldı; 22 iyileştirme fırsatı belirlendi. Bugüne kadar yalnızca ikisi uygulandı.",
+  "rolun": "Kalite ve iyileştirmeden sorumlusun. Haritayı Leyla çıkardı, hâlâ duvarda asılı.",
   "karakter": {
     "ad": "Leyla",
     "rol": "Yalın uzmanı",
     "tavir": "Bilgili ve hayal kırıklığına uğramış; \"harita çok iyiydi\" diyor. Sonrasını soran birine dürüst.",
-    "ilk_soz": "Harita gerçekten iyiydi, herkes beğendi. Ama sonrasında işler yürümedi."
+    "ilk_soz": "Herkes beğenmişti o haritayı. Sonrası gelmedi."
   },
   "yaniltici_ipuclari": [
     "Bölümler değişime direniyor.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "Fırsatlar uygulanmadı çünkü harita bir plana dönüşmedi: 22 fırsat önceliklendirilmeden liste olarak sunuldu, gelecek durum için sorumlu, tarih ve bütçe içeren bir uygulama planı yapılmadı ve yalnızca uzmanın tek başına yapabildiği küçük işler gerçekleşti.",
+      "kok_neden": "Fırsatlar uygulanmadı çünkü harita bir plana dönüşmedi. 22 fırsat önceliklendirilmeden liste olarak sunuldu, gelecek durum için sorumlu, tarih ve bütçe içeren bir uygulama planı yapılmadı ve yalnızca uzmanın tek başına yapabildiği küçük işler gerçekleşti.",
       "kok_neden_kelimeler": [
         "plan",
         "öncelik",
@@ -130,7 +130,7 @@
           ]
         }
       ],
-      "kok_neden": "Fırsatlar uygulanmadı çünkü akışın sahibi yok: haritalamaya yalnızca depo katıldı, en kazançlı fırsatlar satış, finans ve BT'nin süreçlerinde ve o bölümler çalışmadan habersiz; yalnızca depoyu ilgilendiren iki fırsat uygulandı.",
+      "kok_neden": "Fırsatlar uygulanmadı çünkü akışın sahibi yok. Haritalamaya yalnızca depo katıldı, en kazançlı fırsatlar satış, finans ve BT'nin süreçlerinde ve o bölümler çalışmadan habersiz; yalnızca depoyu ilgilendiren iki fırsat uygulandı.",
       "kok_neden_kelimeler": [
         "sahip",
         "yalnızca depo",
@@ -187,7 +187,7 @@
           ]
         }
       ],
-      "kok_neden": "Fırsatlar uygulanmadı çünkü sponsor değişti: plan yapılmıştı ve operasyon direktörü destekliyordu, ama direktör iki ay sonra ayrıldı, yeni direktöre plan anlatılmadı ve kalan fırsatların bütçeleri onay bekliyor.",
+      "kok_neden": "Fırsatlar uygulanmadı çünkü sponsor değişti. Plan yapılmıştı ve operasyon direktörü destekliyordu, ama direktör iki ay sonra ayrıldı, yeni direktöre plan anlatılmadı ve kalan fırsatların bütçeleri onay bekliyor.",
       "kok_neden_kelimeler": [
         "sponsor",
         "direktör",

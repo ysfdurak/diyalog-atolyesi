@@ -1,18 +1,18 @@
 {
   "id": "ramak-kala",
-  "baslik": "Ramak kala olayları neden arttı?",
+  "baslik": "Ramak kala olayları arttı",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "Operasyon",
   "sure_dk": 7,
-  "acilis": "Son üç ayda forklift ile yaya arasındaki ramak kala bildirimleri üç katına çıktı. Henüz yaralanma yok. İş güvenliği uzmanıyla konuşuyorsun.",
-  "rolun": "Depo operasyon yöneticisisin. Amacın kural ihlali yapanı bulmak değil, riskin neden arttığını anlamak.",
+  "acilis": "Son üç ayda forklift ile yaya arasındaki ramak kala bildirimleri üç katına çıktı. Henüz yaralanma yok.",
+  "rolun": "Depo operasyon yöneticisisin. Gökhan'la koridorların kesiştiği yerde duruyorsunuz.",
   "karakter": {
     "ad": "Gökhan",
     "rol": "İş güvenliği uzmanı",
     "tavir": "Endişeli ve biraz bıkkın; \"kimse kurallara uymuyor\" diyor. Sahayı merak eden birine somut bilgi veriyor.",
-    "ilk_soz": "Bildirimler arttı, evet. Uyarıyoruz, eğitim veriyoruz, yine de oluyor."
+    "ilk_soz": "Dün burada yine oldu. Uyarıyoruz, eğitim veriyoruz, fark etmiyor."
   },
   "yaniltici_ipuclari": [
     "Çalışanlar kurallara uymuyor.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "Risk dikkatsizlikten değil yerleşimden: yeni raf sırası yaya yolunu kör köşeye taşıdı, yol uzadığı için çalışanlar raf arasından kestirme yapıyor ve olaylar vardiya değişiminde o köşede yığılıyor.",
+      "kok_neden": "Risk dikkatsizlikten değil yerleşimden. Yeni raf sırası yaya yolunu kör köşeye taşıdı, yol uzadığı için çalışanlar raf arasından kestirme yapıyor ve olaylar vardiya değişiminde o köşede yığılıyor.",
       "kok_neden_kelimeler": [
         "yerleşim",
         "köşe",
@@ -130,7 +130,7 @@
           ]
         }
       ],
-      "kok_neden": "Risk geçici personelden: sezonda alınan operatörler bu depoda eğitim almadan forklift kullanıyor, olaylar onların vardiyasında yığılıyor ve bildirimlerde operatör adı olmadığı için bu görülmüyor.",
+      "kok_neden": "Risk geçici personelden. Sezonda alınan operatörler bu depoda eğitim almadan forklift kullanıyor, olaylar onların vardiyasında yığılıyor ve bildirimlerde operatör adı olmadığı için bu görülmüyor.",
       "kok_neden_kelimeler": [
         "geçici",
         "eğitim",
@@ -186,7 +186,7 @@
           ]
         }
       ],
-      "kok_neden": "Risk hız baskısından: forklift operatörlerine primli saatlik palet hedefi getirildi, operatörler vardiya sonunda hedefi tutturmak için hızlanıyor ve bildirimler yalnızca uyarıyla kapatıldığı için hedefle bağ kurulmadı.",
+      "kok_neden": "Risk hız baskısından. Forklift operatörlerine primli saatlik palet hedefi getirildi, operatörler vardiya sonunda hedefi tutturmak için hızlanıyor ve bildirimler yalnızca uyarıyla kapatıldığı için hedefle bağ kurulmadı.",
       "kok_neden_kelimeler": [
         "hedef",
         "prim",

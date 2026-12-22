@@ -129,7 +129,7 @@
      ]
     }
    ],
-   "kok_neden": "The product is picked correctly but goes to the wrong store: when the dispatch doors were rearranged, similarly named stores' doors ended up side by side, and because the label printer is broken, the scan check can't be done at loading.",
+   "kok_neden": "The product is picked correctly but goes to the wrong store. When the dispatch doors were rearranged, similarly named stores' doors ended up side by side, and because the label printer is broken, the scan check can't be done at loading.",
    "kok_neden_kelimeler": [
     "loading",
     "door",
@@ -186,7 +186,7 @@
      ]
     }
    ],
-   "kok_neden": "The error comes from master data, not carelessness: the supplier reused old barcodes on new products, the item cards weren't updated, and since the barcode check takes the wrong product for the right one, the error isn't caught.",
+   "kok_neden": "The error comes from master data, not carelessness. The supplier reused old barcodes on new products, the item cards weren't updated, and since the barcode check takes the wrong product for the right one, the error isn't caught.",
    "kok_neden_kelimeler": [
     "barcode",
     "master data",

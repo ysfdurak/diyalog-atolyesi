@@ -1,18 +1,18 @@
 {
   "id": "yeni-sisteme-kaygi",
-  "baslik": "Yeni sistem gelirken deneyimli çalışan neden kaygılı?",
+  "baslik": "Yeni sistem gelirken deneyimli çalışan kaygılı",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 3,
   "alan": "Ekip yönetimi",
   "sure_dk": 8,
-  "acilis": "Depoya iki hafta sonra sesli toplama sistemi geliyor. Ekibin en kıdemlisi Hasan iki eğitime de gelmedi, molada \"bu iş bizi bitirecek\" dediği konuşuluyor. Geçişi sen yürütüyorsun ve Hasan'la konuşuyorsun.",
-  "rolun": "Değişimi yürüten süreç yöneticisisin. Amacın sistemi savunmak değil, kaygının kaynağını anlamak ve Hasan'a hangi konuda seçenek sunabileceğini bulmak.",
+  "acilis": "Depoya iki hafta sonra sesli toplama sistemi geliyor. Ekibin en kıdemlisi Hasan iki eğitime de gelmedi, molada \"bu iş bizi bitirecek\" dediği konuşuluyor.",
+  "rolun": "Süreç yöneticisisin, geçişi sen yürütüyorsun. Hasan'a neyi kendi seçebileceğini de sorabilirsin; henüz her şey kesinleşmedi.",
   "karakter": {
     "ad": "Hasan",
     "rol": "Kıdemli toplayıcı",
     "tavir": "Temkinli ve az konuşan; resmî sorulara \"bilmem, siz bilirsiniz\" diyor. Fikri sorulduğunda ve soru sorması istendiğinde açılıyor.",
-    "ilk_soz": "Eğitime gelemedim, işler yoğundu. Siz nasıl uygun görürseniz öyle olur."
+    "ilk_soz": "Eğitime gelemedim, iş vardı. Siz nasıl derseniz."
   },
   "yaniltici_ipuclari": [
     "Yaşlı çalışanlar teknolojiye direnir.",
@@ -77,7 +77,7 @@
           ]
         }
       ],
-      "kok_neden": "Kaygı iş güvencesinden: sistemin altı kişiyi gereksiz kılacağı söylentisi açıklanmadı, soru sorunca \"üst yönetim karar verdi\" cevabı alındı; kadro planı açıkça anlatılır ve soru sormaya alan açılırsa eğitime gelir.",
+      "kok_neden": "Kaygı iş güvencesinden. Sistemin altı kişiyi gereksiz kılacağı söylentisi açıklanmadı, soru sorunca \"üst yönetim karar verdi\" cevabı alındı; kadro planı açıkça anlatılır ve soru sormaya alan açılırsa eğitime gelir.",
       "kok_neden_kelimeler": [
         "iş güvencesi",
         "kadro",
@@ -138,7 +138,7 @@
           ]
         }
       ],
-      "kok_neden": "Kaygı öğrenme biçiminden: kalabalık ve hızlı grup eğitiminde geride kaldı, gürültüde komutu kaçırıp mahcup olmaktan korkuyor; kendi hızında, birebir ya da eşle deneme seçeneği sunulursa öğrenir.",
+      "kok_neden": "Kaygı öğrenme biçiminden. Kalabalık ve hızlı grup eğitiminde geride kaldı, gürültüde komutu kaçırıp mahcup olmaktan korkuyor; kendi hızında, birebir ya da eşle deneme seçeneği sunulursa öğrenir.",
       "kok_neden_kelimeler": [
         "eğitim",
         "hızlı",
@@ -199,7 +199,7 @@
           ]
         }
       ],
-      "kok_neden": "Kaygı kontrol kaybından: sistem toplama sırasını dikte edecek ve 15 yıllık saha bilgisi (kestirmeler, ağır ürünü alta alma) kullanılmayacak sanıyor; rota kurallarına katkı veren pilot ya da anahtar kullanıcı rolü kaygıyı sahipliğe çevirir.",
+      "kok_neden": "Kaygı kontrol kaybından. Sistem toplama sırasını dikte edecek ve 15 yıllık saha bilgisi (kestirmeler, ağır ürünü alta alma) kullanılmayacak sanıyor; rota kurallarına katkı veren pilot ya da anahtar kullanıcı rolü kaygıyı sahipliğe çevirir.",
       "kok_neden_kelimeler": [
         "kontrol",
         "deneyim",
