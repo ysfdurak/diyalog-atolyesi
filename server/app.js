@@ -10,12 +10,14 @@ import { KuralHatasi, oturumServisi, SORU_UZUNLUGU, TAHMIN_UZUNLUGU } from '../s
 import { ModelHatasi } from '../src/cekirdek/model.js';
 import { createMcpHandler } from './mcp.js';
 import { tahminiUsd } from '../src/cekirdek/fiyat.js';
+import { anahtarBul, sunulanAnahtar } from './ortak-mcp.js';
+import { trGunu } from './ortak-zaman.js';
 
 const TURLER = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.json': 'application/json; charset=utf-8', '.svg': 'image/svg+xml' };
 const GOVDE_SINIRI = 8 * 1024;
 
 /** Türkiye saatine göre gün (YYYY-AA-GG): limitler gece yarısı İstanbul saatiyle sıfırlanır. */
-export const istanbulGunu = (zaman = Date.now()) => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Istanbul' }).format(new Date(zaman));
+export const istanbulGunu = trGunu;
 
 /**
  * @param {object} o
@@ -38,7 +40,7 @@ export function createApp({ config, store, model: hamModel, bildirim = { gonder:
   const ingilizceTam = config.senaryoEnDosyasi ? ingilizceSenaryolariYukle(dirname(config.senaryoEnDosyasi), senaryolar, ingilizce) : new Map();
   const tuz = store.tuz();
   const ozet = (v) => createHash('sha256').update(String(v)).digest();
-  const mcpAnahtarlari = config.mcpAnahtarlari.map(ozet);
+  const mcpAnahtarlari = config.mcpAnahtarlari.map((a) => ({ ozet: ozet(a) }));
 
   // Arayüz dosyaları açılışta belleğe alınır; yalnızca web/ klasöründeki dosyalar sunulur.
   const dosyalar = new Map();
@@ -247,11 +249,7 @@ export function createApp({ config, store, model: hamModel, bildirim = { gonder:
 
   /** /mcp kimliği: "Authorization: Bearer <anahtar>" ya da adresin sonunda /mcp/<anahtar>. */
   function mcpYetkili(req, path) {
-    const m = /^Bearer\s+(\S+)$/i.exec(String(req.headers.authorization || ''));
-    const sunulan = m?.[1] || path.slice('/mcp/'.length);
-    if (!sunulan) return false;
-    const h = ozet(sunulan);
-    return mcpAnahtarlari.some((a) => timingSafeEqual(a, h));
+    return !!anahtarBul(sunulanAnahtar(req, path), mcpAnahtarlari);
   }
 
   async function handle(req, res) {

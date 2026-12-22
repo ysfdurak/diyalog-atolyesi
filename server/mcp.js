@@ -10,6 +10,7 @@ import { NodeStreamableHTTPServerTransport } from '@modelcontextprotocol/node';
 import { z } from 'zod';
 import { KuralHatasi, SORU_UZUNLUGU, TAHMIN_UZUNLUGU } from '../src/cekirdek/oturum.js';
 import { ModelHatasi } from '../src/cekirdek/model.js';
+import { katla } from './ortak-metin.js';
 
 const OKUMA = { readOnlyHint: true, destructiveHint: false, openWorldHint: false };
 const YAZMA = { readOnlyHint: false, destructiveHint: false, openWorldHint: false };
@@ -17,7 +18,6 @@ const oturum = z.string().describe('oturum_baslat sonucundaki "oturumId".');
 const dil = z.enum(['tr', 'en']).optional().describe('Senaryo dili: "en" İngilizce, varsayılan "tr". Kullanıcı İngilizce yazıyorsa "en" ver.');
 const SAYFA = 30;
 // Katlama: büyük/küçük harf, İ/ı, şapka (â î û) ve fazla boşluk yok sayılır ("depo" → "Depo ve lojistik").
-const katla = (m) => String(m ?? '').toLocaleLowerCase('tr').replace(/i̇/g, 'i').replace(/ı/g, 'i').replace(/[âàá]/g, 'a').replace(/[îí]/g, 'i').replace(/[ûú]/g, 'u').replace(/\s+/g, ' ').trim();
 // Ardışık aynı soru (istemci yeniden denemesi): hak düşmez, önceki cevap döner. Anahtar puanlamadaki tekrar kuralıyla aynı.
 const soruAnahtari = (m) => String(m ?? '').toLocaleLowerCase('tr').replace(/[\p{P}\p{S}]/gu, ' ').replace(/\s+/g, ' ').trim();
 const TEKRAR_SURESI_MS = 2 * 60 * 1000, TEKRAR_AZAMI = 2000;
