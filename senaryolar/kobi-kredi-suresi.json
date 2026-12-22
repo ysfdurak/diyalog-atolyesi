@@ -1,19 +1,19 @@
 {
   "id": "kobi-kredi-suresi",
-  "baslik": "KOBİ kredi başvuruları neden üç hafta sürüyor?",
+  "baslik": "KOBİ kredi başvuruları üç hafta sürüyor",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "Operasyon",
   "sektor": "Bankacılık",
   "sure_dk": 7,
-  "acilis": "Küçük işletme kredisi başvurularının sonuçlanması ortalama 21 gün sürüyor; rakip bankalar bir haftada dönüyor. Başvuruların üçte biri müşteri vazgeçtiği için kapanıyor. Kredi tahsis biriminin ekip lideriyle konuşuyorsun.",
-  "rolun": "Ticari bankacılık operasyon müdürüsün. Amacın tahsis ekibini hızlandırmak değil, sürenin neden uzadığını anlamak.",
+  "acilis": "Küçük işletme kredisi başvurularının sonuçlanması ortalama 21 gün sürüyor; rakip bankalar bir haftada dönüyor. Başvuruların üçte biri müşteri vazgeçtiği için kapanıyor.",
+  "rolun": "Ticari bankacılıkta operasyon müdürüsün. Tahsis tarafında Kadir var.",
   "karakter": {
     "ad": "Kadir",
     "rol": "Kredi tahsis ekip lideri",
     "tavir": "Dikkatli ve riskten kaçan biri; \"acele edersek batık kredi artar\" diyor. Süreci soran birine açık.",
-    "ilk_soz": "Acele edersek batık kredi artar. Biz her dosyayı dikkatle inceliyoruz."
+    "ilk_soz": "Acele edelim, sonra batık artsın. O zaman yine bize sorarsınız."
   },
   "yaniltici_ipuclari": [
     "Tahsis ekibi fazla temkinli.",
@@ -75,7 +75,7 @@
           ]
         }
       ],
-      "kok_neden": "Süre eksik dosyalardan uzuyor: dosyaların çoğu şubeden eksik belgeyle geliyor, eksiklik ancak incelemeye sıra gelince fark ediliyor ve her geri gönderme turu bir hafta ekliyor.",
+      "kok_neden": "Süre eksik dosyalardan uzuyor. Dosyaların çoğu şubeden eksik belgeyle geliyor, eksiklik ancak incelemeye sıra gelince fark ediliyor ve her geri gönderme turu bir hafta ekliyor.",
       "kok_neden_kelimeler": [
         "eksik",
         "belge",
@@ -132,7 +132,7 @@
           ]
         }
       ],
-      "kok_neden": "Süre tutara göre ayrım olmadığı için uzuyor: küçük bir kredi de büyük kredilerle aynı ayrıntılı analizden ve haftada bir toplanan komiteden geçiyor; küçük başvurular için hızlı yol ya da puanlama yok.",
+      "kok_neden": "Süre tutara göre ayrım olmadığı için uzuyor. Küçük bir kredi de büyük kredilerle aynı ayrıntılı analizden ve haftada bir toplanan komiteden geçiyor; küçük başvurular için hızlı yol ya da puanlama yok.",
       "kok_neden_kelimeler": [
         "tutar",
         "komite",
@@ -189,7 +189,7 @@
           ]
         }
       ],
-      "kok_neden": "Süre dış beklemelerden uzuyor: küçük kredilerde bile gayrimenkul teminatı isteniyor, ekspertiz finansal analizden sonra sırayla isteniyor ve ekspertiz firması raporu on günde gönderiyor.",
+      "kok_neden": "Süre dış beklemelerden uzuyor. Küçük kredilerde bile gayrimenkul teminatı isteniyor, ekspertiz finansal analizden sonra sırayla isteniyor ve ekspertiz firması raporu on günde gönderiyor.",
       "kok_neden_kelimeler": [
         "ekspertiz",
         "teminat",

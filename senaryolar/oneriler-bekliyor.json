@@ -1,18 +1,18 @@
 {
   "id": "oneriler-bekliyor",
-  "baslik": "Onaylanan öneriler neden hayata geçmiyor?",
+  "baslik": "Onaylanan öneriler hayata geçmiyor",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "Kalite ve iyileştirme",
   "sure_dk": 7,
-  "acilis": "Öneri sisteminde onaylanmış 180 öneri uygulanmayı bekliyor; bazıları bir yıldan eski. Çalışanlar \"öneri vermenin anlamı yok\" demeye başladı. Öneri sistemini yürüten sürekli iyileştirme koordinatörüyle konuşuyorsun.",
-  "rolun": "Operasyon direktörüsün. Amacın koordinatörü hesaba çekmek değil, onaylanan önerilerin neden uygulanmadığını anlamak.",
+  "acilis": "Öneri sisteminde onaylanmış 180 öneri uygulanmayı bekliyor; bazıları bir yıldan eski. Çalışanlar \"öneri vermenin anlamı yok\" demeye başladı.",
+  "rolun": "Operasyon direktörüsün. Sistemi Alper yürütüyor.",
   "karakter": {
     "ad": "Alper",
     "rol": "Sürekli iyileştirme koordinatörü",
     "tavir": "Hevesli ama yorgun; \"onay benden çıkıyor, uygulama benden değil\" diyor. Süreci soran birine açık konuşuyor.",
-    "ilk_soz": "Değerlendirmeleri zamanında yapıyoruz. Onaydan sonrası bende değil."
+    "ilk_soz": "Değerlendirmesi biten bitti, gecikmem yok. Onaydan sonrası bende değil."
   },
   "yaniltici_ipuclari": [
     "Bölümler öneri uygulamaya isteksiz.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "Öneriler onaydan sonra sahipsiz kalıyor: uygulama sorumlusu ve tarih atanmıyor, başka bölümün yapması gereken öneriler bekliyor ve sistem uygulanma oranıyla değil öneri sayısıyla ölçülüyor.",
+      "kok_neden": "Öneriler onaydan sonra sahipsiz kalıyor. Uygulama sorumlusu ve tarih atanmıyor, başka bölümün yapması gereken öneriler bekliyor ve sistem uygulanma oranıyla değil öneri sayısıyla ölçülüyor.",
       "kok_neden_kelimeler": [
         "sahip",
         "sorumlu",
@@ -131,7 +131,7 @@
           ]
         }
       ],
-      "kok_neden": "Öneriler bütçe ve BT sırasına takılıyor: küçük bir harcama ya da ekran değişikliği gerektiren öneri bile normal satın alma ve BT talebine dönüşüp sıraya giriyor; önerilere ayrılmış küçük bir bütçe ya da hızlı yol yok.",
+      "kok_neden": "Öneriler bütçe ve BT sırasına takılıyor. Küçük bir harcama ya da ekran değişikliği gerektiren öneri bile normal satın alma ve BT talebine dönüşüp sıraya giriyor; önerilere ayrılmış küçük bir bütçe ya da hızlı yol yok.",
       "kok_neden_kelimeler": [
         "bütçe",
         "bt",
@@ -188,7 +188,7 @@
           ]
         }
       ],
-      "kok_neden": "Onay gerçek bir değerlendirme değil: teşvik için önerilerin %90'ı onaylanıyor, uygulanamaz ve tekrar eden öneriler listede kalıyor ve uygulayacak bölüme onaydan önce danışılmıyor.",
+      "kok_neden": "Onay gerçek bir değerlendirme değil. Teşvik için önerilerin %90'ı onaylanıyor, uygulanamaz ve tekrar eden öneriler listede kalıyor ve uygulayacak bölüme onaydan önce danışılmıyor.",
       "kok_neden_kelimeler": [
         "onay",
         "uygulanamaz",

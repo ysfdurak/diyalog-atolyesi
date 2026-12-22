@@ -1,18 +1,18 @@
 {
   "id": "hata-onleme-devre-disi",
-  "baslik": "Hata önleme düzeneği neden devre dışı bırakıldı?",
+  "baslik": "Hata önleme düzeneği devre dışı bırakıldı",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "Kalite ve iyileştirme",
   "sure_dk": 7,
-  "acilis": "Paketleme istasyonlarına, yanlış ürün koliye girince bandı durduran bir barkod kontrolü kuruldu. Üç ay sonra istasyonların yarısında düzeneğin kablosunun çıkarıldığı ve hataların yeniden arttığı görüldü. Paketleme vardiya amiriyle konuşuyorsun.",
-  "rolun": "Kalite ve iyileştirmeden sorumlu yöneticisin. Amacın kabloyu çıkaranı bulmak değil, düzeneğin neden devre dışı bırakıldığını anlamak.",
+  "acilis": "Paketleme istasyonlarına, yanlış ürün koliye girince bandı durduran bir barkod kontrolü kuruldu. Üç ay sonra istasyonların yarısında düzeneğin kablosunun çıkarıldığı ve hataların yeniden arttığı görüldü.",
+  "rolun": "Kalite ve iyileştirmeden sorumlusun. Sarp'la sökülmüş kablonun başındasınız.",
   "karakter": {
     "ad": "Sarp",
     "rol": "Paketleme vardiya amiri",
     "tavir": "Ekibini koruyan ve dürüst; \"o düzenek iş görmüyor\" diyor. Sahadaki deneyimi soran birine açık konuşuyor.",
-    "ilk_soz": "Kablo çıkarıldı, biliyorum. Ama o düzenekle o hızda çalışmak mümkün değildi."
+    "ilk_soz": "Çıkardık, evet. O hızda bununla çalışılmıyor."
   },
   "yaniltici_ipuclari": [
     "Çalışanlar kontrolden kaçıyor.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "Düzenek devre dışı bırakıldı çünkü çoğu zaman yanlış alarm veriyor: bandı hatalı üründen çok okunamayan barkodlar yüzünden durduruyor, yeniden başlatmak amir şifresi istiyor ve deneme yalnızca düz kutulu ürünlerle yapıldı.",
+      "kok_neden": "Düzenek devre dışı bırakıldı çünkü çoğu zaman yanlış alarm veriyor. Bandı hatalı üründen çok okunamayan barkodlar yüzünden durduruyor, yeniden başlatmak amir şifresi istiyor ve deneme yalnızca düz kutulu ürünlerle yapıldı.",
       "kok_neden_kelimeler": [
         "yanlış alarm",
         "barkod",
@@ -130,7 +130,7 @@
           ]
         }
       ],
-      "kok_neden": "Düzenek devre dışı bırakıldı çünkü hedef değişmedi: düzenek her koliye saniyeler ekledi ve her duruş iki dakika sürüyor, ama saatlik koli hedefi aynı kaldı ve duruş süresi istasyonun verimine yazılıyor.",
+      "kok_neden": "Düzenek devre dışı bırakıldı çünkü hedef değişmedi. Düzenek her koliye saniyeler ekledi ve her duruş iki dakika sürüyor, ama saatlik koli hedefi aynı kaldı ve duruş süresi istasyonun verimine yazılıyor.",
       "kok_neden_kelimeler": [
         "hedef",
         "verim",
@@ -187,7 +187,7 @@
           ]
         }
       ],
-      "kok_neden": "Düzenek devre dışı bırakıldı çünkü ekip onu bir ceza aracı olarak gördü: amacı anlatılmadan kuruldu, her duruş istasyon adıyla amirin ekranına düşüyor ve duruş sayıları toplantıda tek tek okunuyor; hatayı yakalamak övülmek yerine suçlanmak demek.",
+      "kok_neden": "Düzenek devre dışı bırakıldı çünkü ekip onu bir ceza aracı olarak gördü. Amacı anlatılmadan kuruldu, her duruş istasyon adıyla amirin ekranına düşüyor ve duruş sayıları toplantıda tek tek okunuyor; hatayı yakalamak övülmek yerine suçlanmak demek.",
       "kok_neden_kelimeler": [
         "ceza",
         "anlatılmadan",

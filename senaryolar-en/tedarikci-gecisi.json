@@ -54,7 +54,7 @@
      ]
     }
    ],
-   "kok_neden": "The specification measured the wrong thing: the choice was based on price and thickness, the film's holding force wasn't in the specification, and since the product wasn't tested on the floor, nobody saw it fall short on heavy long-haul pallets.",
+   "kok_neden": "The specification measured the wrong thing. The choice was based on price and thickness, the film's holding force wasn't in the specification, and since the product wasn't tested on the floor, nobody saw it fall short on heavy long-haul pallets.",
    "kok_neden_kelimeler": [
     "specification",
     "holding force",
@@ -106,7 +106,7 @@
      ]
     }
    ],
-   "kok_neden": "The problem is the machine, not the product: the warehouse team wasn't involved in the switch, the stretch wrapping machine wasn't adjusted for the new film, and since samples were only tested in a lab, the problem on machine-wrapped pallets wasn't seen beforehand.",
+   "kok_neden": "The problem is the machine, not the product. The warehouse team wasn't involved in the switch, the stretch wrapping machine wasn't adjusted for the new film, and since samples were only tested in a lab, the problem on machine-wrapped pallets wasn't seen beforehand.",
    "kok_neden_kelimeler": [
     "machine",
     "adjust",
@@ -159,7 +159,7 @@
      ]
     }
    ],
-   "kok_neden": "The problem is the pallets: the new supplier meets the specification but uses thinner boards, load capacity isn't defined in the specification, and the warehouse team's report of cracking pallets never reached purchasing.",
+   "kok_neden": "The problem is the pallets. The new supplier meets the specification but uses thinner boards, load capacity isn't defined in the specification, and the warehouse team's report of cracking pallets never reached purchasing.",
    "kok_neden_kelimeler": [
     "pallet",
     "thin",

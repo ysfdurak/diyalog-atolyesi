@@ -1,18 +1,18 @@
 {
   "id": "iyilestirme-kalici-degil",
-  "baslik": "İyileştirmenin kazanımı neden kayboldu?",
+  "baslik": "İyileştirmenin kazanımı kayboldu",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "Proje yönetimi",
   "sure_dk": 7,
-  "acilis": "Geçen yıl toplama alanında yapılan 5S ve yerleşim çalışması ilk ay verimi %12 artırdı. Altı ay sonra ölçümler eski seviyeye döndü. Çalışmayı yürüten iyileştirme uzmanıyla konuşuyorsun.",
-  "rolun": "İyileştirme programından sorumlu yöneticisin. Amacın \"saha disiplinsiz\" demek değil, kazanımın neden kalıcı olmadığını anlamak.",
+  "acilis": "Geçen yıl toplama alanında yapılan 5S ve yerleşim çalışması ilk ay verimi %12 artırdı. Altı ay sonra ölçümler eski seviyeye döndü.",
+  "rolun": "İyileştirme programı sende. Çalışmayı Deniz yürütmüştü.",
   "karakter": {
     "ad": "Deniz",
     "rol": "Sürekli iyileştirme uzmanı",
     "tavir": "Hayal kırıklığına uğramış ve kendini savunuyor; sorgulandığını hissedince \"biz işimizi yaptık\" der. Merak eden birine ayrıntı verir.",
-    "ilk_soz": "Proje teslim edildiğinde her şey yerindeydi, fotoğrafları var. Sonrası bizim elimizde değildi."
+    "ilk_soz": "Teslim ettiğimizde her şey yerindeydi, fotoğrafı var. Ondan sonrasına ben bakmadım."
   },
   "yaniltici_ipuclari": [
     "Saha ekibi eski alışkanlıklarına döndü.",
@@ -75,7 +75,7 @@
           ]
         }
       ],
-      "kok_neden": "Kazanım sahipsiz kaldığı için kayboldu: proje kapanınca alanın sahibi tanımlanmadı, denetimler bırakıldı ve yeni düzen günlük kontrollere ya da standart talimata bağlanmadı.",
+      "kok_neden": "Kazanım sahipsiz kaldığı için kayboldu. Proje kapanınca alanın sahibi tanımlanmadı, denetimler bırakıldı ve yeni düzen günlük kontrollere ya da standart talimata bağlanmadı.",
       "kok_neden_kelimeler": [
         "sahip",
         "denetim",
@@ -133,7 +133,7 @@
           ]
         }
       ],
-      "kok_neden": "Kazanım kalıcı olmadı çünkü değişiklik saha ekibine rağmen yapıldı: toplayıcılar çalışmaya katılmadı, yeni yerleşim ağır ürünleri üst raflara koyarak işlerini zorlaştırdı ve itirazlarını iletecek bir yol olmadığı için eski düzene döndüler.",
+      "kok_neden": "Kazanım kalıcı olmadı çünkü değişiklik saha ekibine rağmen yapıldı. Toplayıcılar çalışmaya katılmadı, yeni yerleşim ağır ürünleri üst raflara koyarak işlerini zorlaştırdı ve itirazlarını iletecek bir yol olmadığı için eski düzene döndüler.",
       "kok_neden_kelimeler": [
         "katıl",
         "saha ekibi",
@@ -192,7 +192,7 @@
           ]
         }
       ],
-      "kok_neden": "Disiplin değil yerleşim eskidi: düzen korunuyor ama yerleşim yaz sezonunun ürünlerine göre yapılmıştı, sezon değişince ürün karması değişti ve hız sınıflaması yeniden yapılmadığı için sık satan ürünler uzak raflarda kaldı.",
+      "kok_neden": "Disiplin değil yerleşim eskidi. Düzen korunuyor ama yerleşim yaz sezonunun ürünlerine göre yapılmıştı, sezon değişince ürün karması değişti ve hız sınıflaması yeniden yapılmadığı için sık satan ürünler uzak raflarda kaldı.",
       "kok_neden_kelimeler": [
         "sezon",
         "yerleşim",

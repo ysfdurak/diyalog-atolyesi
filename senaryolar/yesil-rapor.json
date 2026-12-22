@@ -6,13 +6,13 @@
   "zorluk": 3,
   "alan": "Proje yönetimi",
   "sure_dk": 8,
-  "acilis": "Depo yönetim sistemi geçiş projesinin haftalık durum raporu altı aydır hep yeşil. Canlıya geçişe iki hafta kala test ekibi 140 açık hata bildirdi ve geçiş ertelendi. Projenin iş tarafındaki ekip liderlerinden biriyle konuşuyorsun.",
-  "rolun": "Projenin yönlendirme kurulundasın. Amacın kimin yanlış raporladığını bulmak değil, risklerin neden rapora yansımadığını anlamak.",
+  "acilis": "Depo yönetim sistemi geçiş projesinin haftalık durum raporu altı aydır hep yeşil. Canlıya geçişe iki hafta kala test ekibi 140 açık hata bildirdi ve geçiş ertelendi.",
+  "rolun": "Yönlendirme kurulundasın. İş tarafından Okan'la, toplantıdan sonra.",
   "karakter": {
     "ad": "Okan",
     "rol": "İş tarafı ekip lideri",
     "tavir": "Temkinli; kimseyi ele vermek istemiyor. Güvende hissedince anlatıyor.",
-    "ilk_soz": "Rapor yeşildi, evet. Herkes biliyordu ki tam öyle değil."
+    "ilk_soz": "Yeşildi, evet. Öyle olmadığını bilmeyen yoktu."
   },
   "yaniltici_ipuclari": [
     "Test ekibi çok titiz davrandı.",
@@ -73,7 +73,7 @@
           ]
         }
       ],
-      "kok_neden": "Rapor yeşildi çünkü renk yalnızca takvime bakıyor: kilometre taşları tarihinde teslim edildikçe rapor yeşil kaldı, sorunlar rapora girmeyen ayrı bir risk listesinde birikti ve testler son aya sıkıştığı için kalite geç görüldü.",
+      "kok_neden": "Rapor yeşildi çünkü renk yalnızca takvime bakıyor. Kilometre taşları tarihinde teslim edildikçe rapor yeşil kaldı, sorunlar rapora girmeyen ayrı bir risk listesinde birikti ve testler son aya sıkıştığı için kalite geç görüldü.",
       "kok_neden_kelimeler": [
         "takvim",
         "kilometre taşı",
@@ -130,7 +130,7 @@
           ]
         }
       ],
-      "kok_neden": "Rapor yeşildi çünkü kırmızı cezalandırılıyor: ilk kırmızı raporlayan lider eleştirilip projeden alındı, renk doğrulanmayan beyana dayanıyor ve sorunlar yazılı rapora 'takipte' diye giriyor.",
+      "kok_neden": "Rapor yeşildi çünkü kırmızı cezalandırılıyor. İlk kırmızı raporlayan lider eleştirilip projeden alındı, renk doğrulanmayan beyana dayanıyor ve sorunlar yazılı rapora 'takipte' diye giriyor.",
       "kok_neden_kelimeler": [
         "ceza",
         "kırmızı",
@@ -187,7 +187,7 @@
           ]
         }
       ],
-      "kok_neden": "Rapor yeşildi çünkü bilgi yukarı çıkarken yumuşuyor: sorunlar üç katmandan geçiyor, her katman önce kendi çözmeye çalışıyor ve ekiplerin turuncu verdiği maddeler kurul sunumunda yeşile dönüyor; hatalar aylardır ekip düzeyinde biliniyordu.",
+      "kok_neden": "Rapor yeşildi çünkü bilgi yukarı çıkarken yumuşuyor. Sorunlar üç katmandan geçiyor, her katman önce kendi çözmeye çalışıyor ve ekiplerin turuncu verdiği maddeler kurul sunumunda yeşile dönüyor; hatalar aylardır ekip düzeyinde biliniyordu.",
       "kok_neden_kelimeler": [
         "katman",
         "turuncu",

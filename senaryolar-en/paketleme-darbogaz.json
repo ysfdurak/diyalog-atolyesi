@@ -56,7 +56,7 @@
      ]
     }
    ],
-   "kok_neden": "The bottleneck is in the stations, not the people: there are six tables and six slow printers, the added people wait for printers, and picking targets were raised without looking at packing capacity.",
+   "kok_neden": "The bottleneck is in the stations, not the people. There are six tables and six slow printers, the added people wait for printers, and picking targets were raised without looking at packing capacity.",
    "kok_neden_kelimeler": [
     "table",
     "printer",
@@ -110,7 +110,7 @@
      ]
     }
    ],
-   "kok_neden": "The bottleneck comes from the flow: picking waves finish at the same time and pile onto packing, stations sit idle in between, and because the two departments are planned separately, waves aren't released according to packing capacity.",
+   "kok_neden": "The bottleneck comes from the flow. Picking waves finish at the same time and pile onto packing, stations sit idle in between, and because the two departments are planned separately, waves aren't released according to packing capacity.",
    "kok_neden_kelimeler": [
     "wave",
     "flow",
@@ -164,7 +164,7 @@
      ]
     }
    ],
-   "kok_neden": "The bottleneck shows up in packing but starts in picking: a fifth of orders are short-picked, the packer goes to the shelf to complete them, and because picking is measured on speed, short picks don't count as picking errors.",
+   "kok_neden": "The bottleneck shows up in packing but starts in picking. A fifth of orders are short-picked, the packer goes to the shelf to complete them, and because picking is measured on speed, short picks don't count as picking errors.",
    "kok_neden_kelimeler": [
     "missing",
     "picking",

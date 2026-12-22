@@ -1,18 +1,18 @@
 {
   "id": "tedarikciye-iade",
-  "baslik": "Tedarikçiye iadeler neden aylarca bekliyor?",
+  "baslik": "Tedarikçiye iadeler aylarca bekliyor",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "Tedarik ve satın alma",
   "sure_dk": 7,
-  "acilis": "Tedarikçiye geri gönderilmesi gereken hatalı ve fazla ürünler depoda ortalama dört ay bekliyor; iade alanı 120 paleti aştı ve bu ürünlerin bedeli hâlâ tahsil edilmedi. İade sürecini yöneten satın alma uzmanıyla konuşuyorsun.",
-  "rolun": "Tedarik zincirinden sorumlu yöneticisin. Amacın kimseyi sıkıştırmak değil, iadelerin neden beklediğini anlamak.",
+  "acilis": "Tedarikçiye geri gönderilmesi gereken hatalı ve fazla ürünler depoda ortalama dört ay bekliyor; iade alanı 120 paleti aştı ve bu ürünlerin bedeli hâlâ tahsil edilmedi.",
+  "rolun": "Tedarik zincirinden sorumlusun. İade yazışmaları Feyza'da.",
   "karakter": {
     "ad": "Feyza",
     "rol": "Satın alma uzmanı",
     "tavir": "Bunalmış ve dağınık; \"tedarikçiler yavaş\" diyor. Sürecin işleyişini soran birine açık konuşuyor.",
-    "ilk_soz": "Tedarikçilere yazıyoruz ama cevap gelmiyor. Paletler de öylece bekliyor."
+    "ilk_soz": "Yazıyoruz, dönen yok. Palet de duruyor öyle."
   },
   "yaniltici_ipuclari": [
     "Tedarikçiler iadeyi kabul etmek istemiyor.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "İadeler kanıt eksikliğinden bekliyor: mal kabulde hasar belgelenmiyor, tedarikçi fotoğraf ve tutanak istiyor ve sözleşmedeki yedi günlük belgeleme süresi kaçırıldığı için tedarikçi iadeyi kabul etmiyor.",
+      "kok_neden": "İadeler kanıt eksikliğinden bekliyor. Mal kabulde hasar belgelenmiyor, tedarikçi fotoğraf ve tutanak istiyor ve sözleşmedeki yedi günlük belgeleme süresi kaçırıldığı için tedarikçi iadeyi kabul etmiyor.",
       "kok_neden_kelimeler": [
         "kanıt",
         "belge",
@@ -130,7 +130,7 @@
           ]
         }
       ],
-      "kok_neden": "İadeler çıkışın sahibi olmadığı için bekliyor: tedarikçi onayı gelmiş iadeler araç bekliyor, satın alma ve depo taşımayı birbirine bırakıyor ve sözleşmelerde iade nakliyesinin kimde olduğu tanımlı değil.",
+      "kok_neden": "İadeler çıkışın sahibi olmadığı için bekliyor. Tedarikçi onayı gelmiş iadeler araç bekliyor, satın alma ve depo taşımayı birbirine bırakıyor ve sözleşmelerde iade nakliyesinin kimde olduğu tanımlı değil.",
       "kok_neden_kelimeler": [
         "sahibi",
         "araç",
@@ -187,7 +187,7 @@
           ]
         }
       ],
-      "kok_neden": "İadeler toplu gönderme kuralı yüzünden bekliyor: ürünler tedarikçi başına bir tır dolana kadar biriktiriliyor, küçük tedarikçilerin iadeleri aylarca bekliyor ve sözleşmedeki altı aylık süre dolmak üzere olduğu için bedeller kaybedilebilir.",
+      "kok_neden": "İadeler toplu gönderme kuralı yüzünden bekliyor. Ürünler tedarikçi başına bir tır dolana kadar biriktiriliyor, küçük tedarikçilerin iadeleri aylarca bekliyor ve sözleşmedeki altı aylık süre dolmak üzere olduğu için bedeller kaybedilebilir.",
       "kok_neden_kelimeler": [
         "tır",
         "biriktir",

@@ -1,19 +1,19 @@
 {
   "id": "ajans-son-dakika",
-  "baslik": "Ajansla işler neden hep son dakikaya kalıyor?",
+  "baslik": "Ajansla işler hep son dakikaya kalıyor",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "Tedarik ve satın alma",
   "sektor": "Pazarlama",
   "sure_dk": 7,
-  "acilis": "Reklam ajansıyla yürütülen son altı kampanyanın beşi son gün teslim edildi; ikisinde yayın ertelendi ve medya bedeli boşa gitti. Ajansla ilişkiyi yöneten marka yöneticisiyle konuşuyorsun.",
-  "rolun": "Pazarlama direktörüsün. Amacın ajansı değiştirmek değil, işlerin neden son dakikaya kaldığını anlamak.",
+  "acilis": "Reklam ajansıyla yürütülen son altı kampanyanın beşi son gün teslim edildi; ikisinde yayın ertelendi ve medya bedeli boşa gitti.",
+  "rolun": "Pazarlama direktörüsün. Ajansla her gün Tuğçe konuşuyor.",
   "karakter": {
     "ad": "Tuğçe",
     "rol": "Marka yöneticisi",
     "tavir": "Yorgun ve arada kalmış; \"ajans yavaş\" diyor. Süreci adım adım soran birine dürüst konuşuyor.",
-    "ilk_soz": "Ajans her işi son güne bırakıyor. Ben de aradan çıkamıyorum."
+    "ilk_soz": "Yine son güne kaldı, biliyorum. Vallahi aradan çıkamıyorum."
   },
   "yaniltici_ipuclari": [
     "Ajans bizi önemsemiyor.",
@@ -75,7 +75,7 @@
           ]
         }
       ],
-      "kok_neden": "İşler son dakikaya kalıyor çünkü brif belirsiz: hedef ve mesaj yazılı değil, onaylayan direktör brifte yok ve son tasarımda yönü değiştiriyor; ajans ne istendiğini beş tur revizyonla öğreniyor.",
+      "kok_neden": "İşler son dakikaya kalıyor çünkü brif belirsiz. Hedef ve mesaj yazılı değil, onaylayan direktör brifte yok ve son tasarımda yönü değiştiriyor; ajans ne istendiğini beş tur revizyonla öğreniyor.",
       "kok_neden_kelimeler": [
         "brif",
         "revizyon",
@@ -132,7 +132,7 @@
           ]
         }
       ],
-      "kok_neden": "İşler son dakikaya kalıyor çünkü iç onay zinciri uzun: tasarımlar beş onaycıdan sırayla geçiyor, onaycılar birbirinin tersini istiyor, son sözün kimde olduğu belli değil ve ajans sürenin yarısını onay beklemekle geçiriyor.",
+      "kok_neden": "İşler son dakikaya kalıyor çünkü iç onay zinciri uzun. Tasarımlar beş onaycıdan sırayla geçiyor, onaycılar birbirinin tersini istiyor, son sözün kimde olduğu belli değil ve ajans sürenin yarısını onay beklemekle geçiriyor.",
       "kok_neden_kelimeler": [
         "onay",
         "zincir",
@@ -188,7 +188,7 @@
           ]
         }
       ],
-      "kok_neden": "İşler son dakikaya kalıyor çünkü ajans kapasite ayırmıyor: sözleşme bütçesi küçülünce markaya yalnızca yarı zamanlı bir tasarımcı kaldı, tasarımcı büyük müşterilerin acil işlerine kayıyor ve ilk taslak teslimden iki gün önce geliyor.",
+      "kok_neden": "İşler son dakikaya kalıyor çünkü ajans kapasite ayırmıyor. Sözleşme bütçesi küçülünce markaya yalnızca yarı zamanlı bir tasarımcı kaldı, tasarımcı büyük müşterilerin acil işlerine kayıyor ve ilk taslak teslimden iki gün önce geliyor.",
       "kok_neden_kelimeler": [
         "kapasite",
         "yarı zamanlı",

@@ -60,7 +60,7 @@
      ]
     }
    ],
-   "kok_neden": "The report can't be automated because of the data: the sources don't match and come in different formats, the manual correction rules live unwritten in the analyst's head, and the automation team assumed the data would arrive clean.",
+   "kok_neden": "The report can't be automated because of the data. The sources don't match and come in different formats, the manual correction rules live unwritten in the analyst's head, and the automation team assumed the data would arrive clean.",
    "kok_neden_kelimeler": [
     "correct",
     "rule",
@@ -116,7 +116,7 @@
      ]
     }
    ],
-   "kok_neden": "The report can't be automated because it isn't fixed: management asks for new breakdowns and charts every month, no fixed core of the report was defined, and the automation is reopened for every request.",
+   "kok_neden": "The report can't be automated because it isn't fixed. Management asks for new breakdowns and charts every month, no fixed core of the report was defined, and the automation is reopened for every request.",
    "kok_neden_kelimeler": [
     "fixed",
     "core",
@@ -174,7 +174,7 @@
      ]
     }
    ],
-   "kok_neden": "The project has no owner and the wrong target: the automation is the analyst's side job so it stops during reporting time, and the presentation and commentary step, which is the real bulk of the two days, isn't in the project plan at all.",
+   "kok_neden": "The project has no owner and the wrong target. The automation is the analyst's side job so it stops during reporting time, and the presentation and commentary step, which is the real bulk of the two days, isn't in the project plan at all.",
    "kok_neden_kelimeler": [
     "side job",
     "owner",

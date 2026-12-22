@@ -54,7 +54,7 @@
      ]
     }
    ],
-   "kok_neden": "The cost comes from box selection: the warehouse has only two box sizes, the small one often runs out, small single-item orders go into big boxes, and the extra void fill and volume-based carrier charges inflate the cost.",
+   "kok_neden": "The cost comes from box selection. The warehouse has only two box sizes, the small one often runs out, small single-item orders go into big boxes, and the extra void fill and volume-based carrier charges inflate the cost.",
    "kok_neden_kelimeler": [
     "box",
     "big",
@@ -106,7 +106,7 @@
      ]
     }
    ],
-   "kok_neden": "The cost comes from marketing extras: a branded box, brochure, sample and ribbon are now added to every package; both the materials and the extra 90 seconds of labour per order are missing from the budget of that decision.",
+   "kok_neden": "The cost comes from marketing extras. A branded box, brochure, sample and ribbon are now added to every package; both the materials and the extra 90 seconds of labour per order are missing from the budget of that decision.",
    "kok_neden_kelimeler": [
     "marketing",
     "extra",
@@ -160,7 +160,7 @@
      ]
     }
    ],
-   "kok_neden": "The cost comes from breakage: the share of glass and ceramic products doubled, there's no separate packing instruction or material for fragile products, and every broken item is repacked and reshipped, so the cost is paid twice.",
+   "kok_neden": "The cost comes from breakage. The share of glass and ceramic products doubled, there's no separate packing instruction or material for fragile products, and every broken item is repacked and reshipped, so the cost is paid twice.",
    "kok_neden_kelimeler": [
     "broken",
     "reship",

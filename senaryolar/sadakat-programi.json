@@ -7,13 +7,13 @@
   "alan": "Proje yönetimi",
   "sektor": "Pazarlama",
   "sure_dk": 7,
-  "acilis": "Altı ay önce başlatılan müşteri sadakat programı ilk yıl 200 bin üye hedefliyordu; şu an 18 bin üye var ve aktif kullanan 4 bin. Programın proje yöneticisiyle konuşuyorsun.",
-  "rolun": "Programın sponsoru olan pazarlama direktörüsün. Amacın programı kapatmak değil, neden tutmadığını anlamak.",
+  "acilis": "Altı ay önce başlatılan müşteri sadakat programı ilk yıl 200 bin üye hedefliyordu; şu an 18 bin üye var ve aktif kullanan 4 bin.",
+  "rolun": "Pazarlama direktörüsün, programın sponsoru sensin. Sinem Hanım rakamları getirdi.",
   "karakter": {
     "ad": "Sinem Hanım",
     "rol": "Proje yöneticisi (sadakat programı)",
     "tavir": "İşini savunan ama dürüst biri; \"teknik olarak sorunsuz çalışıyor\" diyor. Müşteri tarafını soran birine açık.",
-    "ilk_soz": "Program teknik olarak sorunsuz çalışıyor. Müşteriler ilgilenmiyor sanırım."
+    "ilk_soz": "Sistem tıkır tıkır çalışıyor. İlgi yok sadece."
   },
   "yaniltici_ipuclari": [
     "Müşteriler kart taşımak istemiyor.",
@@ -75,7 +75,7 @@
           ]
         }
       ],
-      "kok_neden": "Program katılım zahmeti yüzünden tutmadı: üye olmak için uygulama indirip uzun bir form doldurmak gerekiyor, kasada katılmak mümkün değil ve kasiyerler kuyruk uzamasın diye programı anlatmıyor.",
+      "kok_neden": "Program katılım zahmeti yüzünden tutmadı. Üye olmak için uygulama indirip uzun bir form doldurmak gerekiyor, kasada katılmak mümkün değil ve kasiyerler kuyruk uzamasın diye programı anlatmıyor.",
       "kok_neden_kelimeler": [
         "katılım",
         "uygulama",
@@ -131,7 +131,7 @@
           ]
         }
       ],
-      "kok_neden": "Program ödül çok uzak olduğu için tutmadı: katılım kolay ama ilk indirim için büyük harcama gerekiyor, puanlar 45 gün sonra kullanılabiliyor ve tasarım müşteriye sorulmadan finansın maliyet sınırına göre yapıldı.",
+      "kok_neden": "Program ödül çok uzak olduğu için tutmadı. Katılım kolay ama ilk indirim için büyük harcama gerekiyor, puanlar 45 gün sonra kullanılabiliyor ve tasarım müşteriye sorulmadan finansın maliyet sınırına göre yapıldı.",
       "kok_neden_kelimeler": [
         "ödül",
         "puan",
@@ -188,7 +188,7 @@
           ]
         }
       ],
-      "kok_neden": "Program mağazalarda hiç başlamadı: dijital ekip tasarladı ve mağaza operasyonunu dahil etmedi, mağaza ekipleri ne eğitim aldı ne de üye kaydı hedeflerinde var; satışların çoğunun yapıldığı mağazalardan üye gelmiyor.",
+      "kok_neden": "Program mağazalarda hiç başlamadı. Dijital ekip tasarladı ve mağaza operasyonunu dahil etmedi, mağaza ekipleri ne eğitim aldı ne de üye kaydı hedeflerinde var; satışların çoğunun yapıldığı mağazalardan üye gelmiyor.",
       "kok_neden_kelimeler": [
         "mağaza",
         "eğitim",

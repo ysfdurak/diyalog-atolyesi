@@ -60,7 +60,7 @@
      ]
     }
    ],
-   "kok_neden": "The shelves are empty because of the replenishment pattern: shelves are filled only once in the morning, nobody is assigned to filling during the day, and best-sellers run out by noon; only customers notice the empty shelf.",
+   "kok_neden": "The shelves are empty because of the replenishment pattern. Shelves are filled only once in the morning, nobody is assigned to filling during the day, and best-sellers run out by noon; only customers notice the empty shelf.",
    "kok_neden_kelimeler": [
     "replenish",
     "morning",
@@ -119,7 +119,7 @@
      ]
     }
    ],
-   "kok_neden": "The shelves are empty because of the stockroom: there is no location system, products are put anywhere and cannot be found, and half the replenishment time goes into searching; even when the system shows stock, the product never reaches the shelf.",
+   "kok_neden": "The shelves are empty because of the stockroom. There is no location system, products are put anywhere and cannot be found, and half the replenishment time goes into searching; even when the system shows stock, the product never reaches the shelf.",
    "kok_neden_kelimeler": [
     "stockroom",
     "location",
@@ -178,7 +178,7 @@
      ]
     }
    ],
-   "kok_neden": "The shelves are empty because the delivery comes late: the transport route changed and the delivery now arrives in the afternoon, receiving and replenishment are done by the same small team at the busiest sales time, and by then the shelves are already empty.",
+   "kok_neden": "The shelves are empty because the delivery comes late. The transport route changed and the delivery now arrives in the afternoon, receiving and replenishment are done by the same small team at the busiest sales time, and by then the shelves are already empty.",
    "kok_neden_kelimeler": [
     "delivery",
     "afternoon",

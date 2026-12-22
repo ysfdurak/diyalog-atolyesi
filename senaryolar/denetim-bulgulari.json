@@ -1,18 +1,18 @@
 {
   "id": "denetim-bulgulari",
-  "baslik": "Kapatılan denetim bulguları neden geri geliyor?",
+  "baslik": "Kapatılan denetim bulguları geri geliyor",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "Operasyon",
   "sure_dk": 7,
-  "acilis": "Son iki iç denetimde aynı bulgular yeniden çıktı: yangın dolabının önü kapalı, raf etiketleri eksik, forklift kontrol formları boş. Bulguların hepsi geçen sefer \"kapatıldı\" diye işaretlenmişti. Düzeltici faaliyetleri takip eden kalite uzmanıyla konuşuyorsun.",
-  "rolun": "Depo operasyon yöneticisisin. Amacın sorumlu aramak değil, kapatılan bulguların neden geri geldiğini anlamak.",
+  "acilis": "Son iki iç denetimde aynı bulgular yeniden çıktı: yangın dolabının önü kapalı, raf etiketleri eksik, forklift kontrol formları boş. Bulguların hepsi geçen sefer \"kapatıldı\" diye işaretlenmişti.",
+  "rolun": "Depo operasyon yöneticisisin. Kapatma kayıtlarını Pınar tutuyor.",
   "karakter": {
     "ad": "Pınar",
     "rol": "Kalite uzmanı",
     "tavir": "Düzenli ve kurallara bağlı; \"formları biz kapatıyoruz ama sahayı ben yönetmiyorum\" der. Süreci soran birine açık konuşur.",
-    "ilk_soz": "Kayıtlara bakarsanız hepsi zamanında kapatıldı. Sahada neden geri geldiğini ben de soruyorum."
+    "ilk_soz": "Kayda bakarsan hepsi kapalı, hem de zamanında. Sahayı ben yönetmiyorum tabii."
   },
   "yaniltici_ipuclari": [
     "Sahada kurallara uyulmuyor.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "Bulgular belgede kapatılıyor, sahada değil: tek seferlik düzeltmenin fotoğrafıyla form kapanıyor, kök neden hazır 'dikkatsizlik' seçeneğiyle geçiliyor ve takip denetimi aylar sonra geldiği için tekrar görünmüyor.",
+      "kok_neden": "Bulgular belgede kapatılıyor, sahada değil. Tek seferlik düzeltmenin fotoğrafıyla form kapanıyor, kök neden hazır 'dikkatsizlik' seçeneğiyle geçiliyor ve takip denetimi aylar sonra geldiği için tekrar görünmüyor.",
       "kok_neden_kelimeler": [
         "fotoğraf",
         "form",
@@ -130,7 +130,7 @@
           ]
         }
       ],
-      "kok_neden": "Bulgular alan yetmediği için geri geliyor: yoğun haftalarda geçici alan doluyor, paletler dolap önlerine konuyor ve kök neden incelemesi kapasiteye bakmadığı için çözüm hep 'boşalt' oluyor.",
+      "kok_neden": "Bulgular alan yetmediği için geri geliyor. Yoğun haftalarda geçici alan doluyor, paletler dolap önlerine konuyor ve kök neden incelemesi kapasiteye bakmadığı için çözüm hep 'boşalt' oluyor.",
       "kok_neden_kelimeler": [
         "alan",
         "yoğun",
@@ -186,7 +186,7 @@
           ]
         }
       ],
-      "kok_neden": "Boş formlar dikkatsizlikten değil formun kendisinden: 28 maddelik form vardiya başına ayrılmamış 10 dakika istiyor, operatörlere sorulmadan tasarlandı ve bulgu yalnızca hatırlatmayla kapatıldı.",
+      "kok_neden": "Boş formlar dikkatsizlikten değil formun kendisinden. 28 maddelik form vardiya başına ayrılmamış 10 dakika istiyor, operatörlere sorulmadan tasarlandı ve bulgu yalnızca hatırlatmayla kapatıldı.",
       "kok_neden_kelimeler": [
         "form",
         "madde",

@@ -55,7 +55,7 @@
      ]
     }
    ],
-   "kok_neden": "The store is below target because the target rests on an optimistic traffic assumption: it was set using the mall management's 40,000-visitor estimate with no independent measurement, and since the mall's big stores haven't opened, traffic is half the estimate.",
+   "kok_neden": "The store is below target because the target rests on an optimistic traffic assumption. It was set using the mall management's 40,000-visitor estimate with no independent measurement, and since the mall's big stores haven't opened, traffic is half the estimate.",
    "kok_neden_kelimeler": [
     "target",
     "assumption",
@@ -107,7 +107,7 @@
      ]
     }
    ],
-   "kok_neden": "The store is below target because it opened incomplete: to hit the opening date it opened before a third of the products arrived and before the till system was stable; in the first weeks customers met empty shelves and payment problems, and the first impression was lost.",
+   "kok_neden": "The store is below target because it opened incomplete. To hit the opening date it opened before a third of the products arrived and before the till system was stable; in the first weeks customers met empty shelves and payment problems, and the first impression was lost.",
    "kok_neden_kelimeler": [
     "incomplete",
     "opening",
@@ -160,7 +160,7 @@
      ]
     }
    ],
-   "kok_neden": "The store is below target because the team wasn't ready: the team was hired three days before opening and trained in one day, nobody was experienced, there were departures in the first month, and customers gave the lowest score to staff attentiveness and knowledge.",
+   "kok_neden": "The store is below target because the team wasn't ready. The team was hired three days before opening and trained in one day, nobody was experienced, there were departures in the first month, and customers gave the lowest score to staff attentiveness and knowledge.",
    "kok_neden_kelimeler": [
     "team",
     "training",

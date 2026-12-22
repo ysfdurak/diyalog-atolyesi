@@ -1,19 +1,19 @@
 {
   "id": "deneyimli-pazarlamaci",
-  "baslik": "Pazarlama ekibine neden deneyimli aday bulunamıyor?",
+  "baslik": "Pazarlama ekibine deneyimli aday bulunamıyor",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "İK ve işe alım",
   "sektor": "Pazarlama",
   "sure_dk": 7,
-  "acilis": "Kıdemli dijital pazarlama uzmanı pozisyonu beş aydır açık; görüşülen adaylardan üçü teklif aşamasında vazgeçti. İşe alımı yürüten İK uzmanıyla konuşuyorsun.",
-  "rolun": "Pozisyonu açan pazarlama müdürüsün. Amacın İK'yı sıkıştırmak değil, deneyimli adayın neden gelmediğini anlamak.",
+  "acilis": "Kıdemli dijital pazarlama uzmanı pozisyonu beş aydır açık; görüşülen adaylardan üçü teklif aşamasında vazgeçti.",
+  "rolun": "Pazarlama müdürüsün, pozisyonu sen açtın. İşe alım Çağla'da.",
   "karakter": {
     "ad": "Çağla",
     "rol": "İK uzmanı (işe alım)",
     "tavir": "Yoğun ve dürüst; \"piyasada bu profil çok aranıyor\" diyor. Süreci soran birine açık konuşuyor.",
-    "ilk_soz": "Bu profil piyasada çok aranıyor, hepsinin elinde birkaç teklif var."
+    "ilk_soz": "Üçüncüsü de gitti, duydunuz mu? Hepsinin elinde iki üç teklif var."
   },
   "yaniltici_ipuclari": [
     "Piyasada bu profil yok.",
@@ -75,7 +75,7 @@
           ]
         }
       ],
-      "kok_neden": "Deneyimli aday gelmiyor çünkü rol gerçekçi değil: ilan sosyal medya, reklam, içerik, tasarım ve veri analizini tek kişiden istiyor, kişi ekipte yalnız kalacak ve deneyimli adaylar bunun beş ayrı iş olduğunu görüp vazgeçiyor.",
+      "kok_neden": "Deneyimli aday gelmiyor çünkü rol gerçekçi değil. İlan sosyal medya, reklam, içerik, tasarım ve veri analizini tek kişiden istiyor, kişi ekipte yalnız kalacak ve deneyimli adaylar bunun beş ayrı iş olduğunu görüp vazgeçiyor.",
       "kok_neden_kelimeler": [
         "rol",
         "tek kişi",
@@ -130,7 +130,7 @@
           ]
         }
       ],
-      "kok_neden": "Deneyimli aday kayboluyor çünkü süreç çok uzun: beş aşamalı ve yedi hafta süren süreçte, birkaç teklifi olan adaylar başka yerin teklifini kabul ediyor.",
+      "kok_neden": "Deneyimli aday kayboluyor çünkü süreç çok uzun. Beş aşamalı ve yedi hafta süren süreçte, birkaç teklifi olan adaylar başka yerin teklifini kabul ediyor.",
       "kok_neden_kelimeler": [
         "süreç",
         "uzun",
@@ -187,7 +187,7 @@
           ]
         }
       ],
-      "kok_neden": "Deneyimli aday gelmiyor çünkü teklif piyasanın gerisinde: ücret piyasanın çeyrek altında, uzaktan ya da esnek çalışma yok ve adaylar bunu ilanda değil son aşamada öğrenip vazgeçiyor.",
+      "kok_neden": "Deneyimli aday gelmiyor çünkü teklif piyasanın gerisinde. Ücret piyasanın çeyrek altında, uzaktan ya da esnek çalışma yok ve adaylar bunu ilanda değil son aşamada öğrenip vazgeçiyor.",
       "kok_neden_kelimeler": [
         "ücret",
         "piyasa",

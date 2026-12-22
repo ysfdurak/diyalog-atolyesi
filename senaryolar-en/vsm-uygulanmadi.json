@@ -57,7 +57,7 @@
      ]
     }
    ],
-   "kok_neden": "The opportunities weren't implemented because the map never became a plan: 22 opportunities were presented as an unprioritised list, no implementation plan with owners, dates and budget was made for the future state, and only small things the specialist could do alone happened.",
+   "kok_neden": "The opportunities weren't implemented because the map never became a plan. 22 opportunities were presented as an unprioritised list, no implementation plan with owners, dates and budget was made for the future state, and only small things the specialist could do alone happened.",
    "kok_neden_kelimeler": [
     "plan",
     "priorit",
@@ -110,7 +110,7 @@
      ]
     }
    ],
-   "kok_neden": "The opportunities weren't implemented because nobody owns the flow: only the warehouse took part in the mapping, the most valuable opportunities lie in sales', finance's and IT's processes, and those departments don't know about the work; only the two warehouse-only opportunities were implemented.",
+   "kok_neden": "The opportunities weren't implemented because nobody owns the flow. Only the warehouse took part in the mapping, the most valuable opportunities lie in sales', finance's and IT's processes, and those departments don't know about the work; only the two warehouse-only opportunities were implemented.",
    "kok_neden_kelimeler": [
     "owner",
     "only the warehouse",
@@ -163,7 +163,7 @@
      ]
     }
    ],
-   "kok_neden": "The opportunities weren't implemented because the sponsor changed: a plan was made and the operations director backed it, but the director left two months later, the plan wasn't explained to the new director, and the remaining opportunities' budgets are waiting for approval.",
+   "kok_neden": "The opportunities weren't implemented because the sponsor changed. A plan was made and the operations director backed it, but the director left two months later, the plan wasn't explained to the new director, and the remaining opportunities' budgets are waiting for approval.",
    "kok_neden_kelimeler": [
     "sponsor",
     "director",

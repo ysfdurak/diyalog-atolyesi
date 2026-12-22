@@ -57,7 +57,7 @@
      ]
     }
    ],
-   "kok_neden": "The site crashed because the wrong thing was tested: the load test was based on browsing, checkout and stock deduction weren't tested; at launch thousands of simultaneous payments for the same products locked the stock service, and adding servers didn't help.",
+   "kok_neden": "The site crashed because the wrong thing was tested. The load test was based on browsing, checkout and stock deduction weren't tested; at launch thousands of simultaneous payments for the same products locked the stock service, and adding servers didn't help.",
    "kok_neden_kelimeler": [
     "test",
     "checkout",
@@ -113,7 +113,7 @@
      ]
     }
    ],
-   "kok_neden": "The site crashed because of a last-minute change: the day before, the campaign was switched to a midnight launch with an extra first-hour discount, the sudden surge was never tested, and the discount code service written on the last day went live untested.",
+   "kok_neden": "The site crashed because of a last-minute change. The day before, the campaign was switched to a midnight launch with an extra first-hour discount, the sudden surge was never tested, and the discount code service written on the last day went live untested.",
    "kok_neden_kelimeler": [
     "last minute",
     "change",
@@ -168,7 +168,7 @@
      ]
     }
    ],
-   "kok_neden": "The site stayed down for long because there was no response plan: traffic exceeded the tested limit by a small margin, no protection such as a waiting room was ready, and with nobody clearly in charge of deciding, the team argued for 40 minutes about what to do.",
+   "kok_neden": "The site stayed down for long because there was no response plan. Traffic exceeded the tested limit by a small margin, no protection such as a waiting room was ready, and with nobody clearly in charge of deciding, the team argued for 40 minutes about what to do.",
    "kok_neden_kelimeler": [
     "response",
     "decision",

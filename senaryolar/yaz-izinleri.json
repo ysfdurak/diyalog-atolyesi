@@ -1,18 +1,18 @@
 {
   "id": "yaz-izinleri",
-  "baslik": "Yaz izinleri neden her yıl kriz oluyor?",
+  "baslik": "Yaz izinleri her yıl kriz oluyor",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 1,
   "alan": "İK ve işe alım",
   "sure_dk": 6,
-  "acilis": "Her yaz temmuz ve ağustosta depoda aynı anda çok kişi izinde oluyor; sevkiyatlar gecikiyor, kalanlar fazla mesaiye kalıyor. İzinleri onaylayan vardiya amiriyle konuşuyorsun.",
-  "rolun": "Depo müdürüsün. Amacın izinleri kısıtlamak değil, krizin neden her yıl tekrarlandığını anlamak.",
+  "acilis": "Her yaz temmuz ve ağustosta depoda aynı anda çok kişi izinde oluyor; sevkiyatlar gecikiyor, kalanlar fazla mesaiye kalıyor.",
+  "rolun": "Depo müdürüsün. İzin formlarını Gülay imzalıyor.",
   "karakter": {
     "ad": "Gülay",
     "rol": "Vardiya amiri",
     "tavir": "Arada kalmış; \"herkesin çocuğu okul tatilinde\" diyor. Süreci soran birine açık konuşuyor.",
-    "ilk_soz": "Herkes çocuklarıyla tatile çıkmak istiyor, ben kime hayır diyeyim?"
+    "ilk_soz": "Hepsinin çocuğu var, okul kapanınca izin istiyorlar. Kime hayır diyeyim?"
   },
   "yaniltici_ipuclari": [
     "Herkes yazın izin istiyor, yapacak bir şey yok.",
@@ -73,7 +73,7 @@
           ]
         }
       ],
-      "kok_neden": "Kriz plansızlıktan: yaz izinleri ilk gelene göre tek tek onaylanıyor, aynı anda izinde olabilecek kişi sayısı için yazılı sınır yok ve geçen yıl hiç değerlendirilmediği için aynı kriz her yıl tekrarlanıyor.",
+      "kok_neden": "Kriz plansızlıktan. Yaz izinleri ilk gelene göre tek tek onaylanıyor, aynı anda izinde olabilecek kişi sayısı için yazılı sınır yok ve geçen yıl hiç değerlendirilmediği için aynı kriz her yıl tekrarlanıyor.",
       "kok_neden_kelimeler": [
         "plan",
         "ilk gelen",
@@ -130,7 +130,7 @@
           ]
         }
       ],
-      "kok_neden": "Kriz takvim çakışmasından: yılın en yoğun dönemi yaz, izin sınırı yıllık ortalama iş yüküne göre belirlenmiş ve izinler satışın yaz tahmini gelmeden onaylanıyor.",
+      "kok_neden": "Kriz takvim çakışmasından. Yılın en yoğun dönemi yaz, izin sınırı yıllık ortalama iş yüküne göre belirlenmiş ve izinler satışın yaz tahmini gelmeden onaylanıyor.",
       "kok_neden_kelimeler": [
         "yoğun",
         "ortalama",
@@ -187,7 +187,7 @@
           ]
         }
       ],
-      "kok_neden": "Kriz kişi sayısından değil beceriden: izin sınırı yalnızca kişi sayısına bakıyor, az kişide olan beceriler (forklift) aynı anda izne çıkabiliyor ve vardiyaların izin listeleri birbirini görmüyor.",
+      "kok_neden": "Kriz kişi sayısından değil beceriden. İzin sınırı yalnızca kişi sayısına bakıyor, az kişide olan beceriler (forklift) aynı anda izne çıkabiliyor ve vardiyaların izin listeleri birbirini görmüyor.",
       "kok_neden_kelimeler": [
         "beceri",
         "forklift",

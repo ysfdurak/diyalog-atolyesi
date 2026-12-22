@@ -1,18 +1,18 @@
 {
   "id": "fazla-mesai-butcesi",
-  "baslik": "Fazla mesai bütçesi neden her ay aşılıyor?",
+  "baslik": "Fazla mesai bütçesi her ay aşılıyor",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "İş geliştirme",
   "sure_dk": 7,
-  "acilis": "Depoda fazla mesai son altı ayın her ayında bütçeyi aştı; geçen ay aşım %60'tı. Finans her ay açıklama istiyor. Personel planını yapan operasyon planlama uzmanıyla konuşuyorsun.",
-  "rolun": "Bütçe ve verimlilikten sorumlu iş geliştirme yöneticisisin. Amacın fazla mesaiyi kısmak değil, bütçeyi neden aştığını anlamak.",
+  "acilis": "Depoda fazla mesai son altı ayın her ayında bütçeyi aştı; geçen ay aşım %60'tı. Finans her ay açıklama istiyor.",
+  "rolun": "İş geliştirme yöneticisisin, bütçe takibi sende. Personel planını Cihan yapıyor.",
   "karakter": {
     "ad": "Cihan",
     "rol": "Operasyon planlama uzmanı",
     "tavir": "Rakamlara hâkim ama savunmada; \"herkes fazla mesai istiyor\" imasına sertleşiyor. Planın nasıl yapıldığını soran birine açık konuşuyor.",
-    "ilk_soz": "Aşımı biliyorum. Ama iş geliyorsa çıkması gerekiyor, ne yapalım."
+    "ilk_soz": "Aştık, evet. İş geliyor ama, geri mi çevireyim?"
   },
   "yaniltici_ipuclari": [
     "Çalışanlar fazla mesaiyi ek gelir olarak görüyor.",
@@ -73,7 +73,7 @@
           ]
         }
       ],
-      "kok_neden": "Fazla mesai gelen malın planlanmamasından: tedarikçiler randevusuz ve pazartesi yığılarak geliyor, personel planı yalnızca çıkışa göre yapılıyor ve fazla mesai araç kapıya gelince yazılıyor.",
+      "kok_neden": "Fazla mesai gelen malın planlanmamasından. Tedarikçiler randevusuz ve pazartesi yığılarak geliyor, personel planı yalnızca çıkışa göre yapılıyor ve fazla mesai araç kapıya gelince yazılıyor.",
       "kok_neden_kelimeler": [
         "randevu",
         "gelen mal",
@@ -128,7 +128,7 @@
           ]
         }
       ],
-      "kok_neden": "Aşım fazla mesaiden değil bütçeden: bütçe geçen yılın hacmine göre hesaplandı, hacim arttı ve kadro azaltıldığı için aradaki fark her gün fazla mesaiyle kapatılıyor.",
+      "kok_neden": "Aşım fazla mesaiden değil bütçeden. Bütçe geçen yılın hacmine göre hesaplandı, hacim arttı ve kadro azaltıldığı için aradaki fark her gün fazla mesaiyle kapatılıyor.",
       "kok_neden_kelimeler": [
         "bütçe",
         "hacim",
@@ -185,7 +185,7 @@
           ]
         }
       ],
-      "kok_neden": "Fazla mesai devamsızlığı kapatmak için yazılıyor: cuma ve cumartesi devamsızlık artıyor, planda izin payı yok ve yedekten ya da başka vardiyadan kişi kaydırma yetkisi olmadığı için boşluk fazla mesaiyle doluyor.",
+      "kok_neden": "Fazla mesai devamsızlığı kapatmak için yazılıyor. Cuma ve cumartesi devamsızlık artıyor, planda izin payı yok ve yedekten ya da başka vardiyadan kişi kaydırma yetkisi olmadığı için boşluk fazla mesaiyle doluyor.",
       "kok_neden_kelimeler": [
         "devamsız",
         "izin",

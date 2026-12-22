@@ -55,7 +55,7 @@
      ]
     }
    ],
-   "kok_neden": "The documents aren't read because they can't be reached on the floor: they're in the quality system's folders, you need a computer and the document number to get in, and they don't open on a phone; asking someone is the only option when needed.",
+   "kok_neden": "The documents aren't read because they can't be reached on the floor. They're in the quality system's folders, you need a computer and the document number to get in, and they don't open on a phone; asking someone is the only option when needed.",
    "kok_neden_kelimeler": [
     "access",
     "folder",
@@ -108,7 +108,7 @@
      ]
     }
    ],
-   "kok_neden": "The documents aren't read because they were written for the auditor: they're in audit format, the actual steps are at the end with no pictures, and since nobody from the floor took part, the terms differ from the language spoken on the floor.",
+   "kok_neden": "The documents aren't read because they were written for the auditor. They're in audit format, the actual steps are at the end with no pictures, and since nobody from the floor took part, the terms differ from the language spoken on the floor.",
    "kok_neden_kelimeler": [
     "audit",
     "format",
@@ -162,7 +162,7 @@
      ]
     }
    ],
-   "kok_neden": "The documents aren't read because they've become unreliable: they were written three years ago and not updated even though the WMS screens and layout changed, employees following old steps made mistakes, and nobody owns reflecting changes in the documents.",
+   "kok_neden": "The documents aren't read because they've become unreliable. They were written three years ago and not updated even though the WMS screens and layout changed, employees following old steps made mistakes, and nobody owns reflecting changes in the documents.",
    "kok_neden_kelimeler": [
     "up to date",
     "old",

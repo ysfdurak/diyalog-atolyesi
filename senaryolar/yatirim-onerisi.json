@@ -1,18 +1,18 @@
 {
   "id": "yatirim-onerisi",
-  "baslik": "Yatırım önerin neden onaylanmadı?",
+  "baslik": "Yatırım önerin onaylanmadı",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 3,
   "alan": "İş geliştirme",
   "sure_dk": 8,
-  "acilis": "Depoya otomatik koli kapatma hattı için hazırladığın yatırım önerisi, yatırım komitesinden ikinci kez onay alamadı. Karar yazısında yalnızca \"şu an öncelik değil\" yazıyor. Komitenin finans tarafındaki iş ortağıyla konuşuyorsun.",
-  "rolun": "Öneriyi hazırlayan iş geliştirme yöneticisisin. Amacın kararı tartışmak değil, neden onaylanmadığını anlamak.",
+  "acilis": "Depoya otomatik koli kapatma hattı için hazırladığın yatırım önerisi, yatırım komitesinden ikinci kez onay alamadı. Karar yazısında yalnızca \"şu an öncelik değil\" yazıyor.",
+  "rolun": "İş geliştirme yöneticisisin, öneri senin. Levent Bey komitede finans tarafında oturuyor.",
   "karakter": {
     "ad": "Levent",
     "rol": "Finans iş ortağı",
     "tavir": "Temkinli; komitenin içini anlatmak istemiyor. Karara itiraz eden birine kapanır, gerçekten anlamaya çalışan birine açılır.",
-    "ilk_soz": "Komitenin kararı belli; ben de çok bir şey ekleyemem açıkçası."
+    "ilk_soz": "Karar yazısını aldınız. Ben ne ekleyeyim ki üstüne?"
   },
   "yaniltici_ipuclari": [
     "Bu yıl bütçeler herkes için sıkı.",
@@ -78,7 +78,7 @@
           ]
         }
       ],
-      "kok_neden": "Öneri fikir olarak değil hesap olarak düştü: hacim artışı varsayımı satış planıyla çelişiyor ve gerçek hacimle geri ödeme süresi şirketin eşiğini aşıyor.",
+      "kok_neden": "Öneri fikir olarak değil hesap olarak düştü. Hacim artışı varsayımı satış planıyla çelişiyor ve gerçek hacimle geri ödeme süresi şirketin eşiğini aşıyor.",
       "kok_neden_kelimeler": [
         "varsayım",
         "hacim",
@@ -135,7 +135,7 @@
           ]
         }
       ],
-      "kok_neden": "Rakamlar değil sahiplik eksikti: yatırımı kullanacak operasyon direktörü, kurulum hattı sezonda durduracağı için öneriyi desteklemedi ve öneri hazırlanırken onunla konuşulmadı.",
+      "kok_neden": "Rakamlar değil sahiplik eksikti. Yatırımı kullanacak operasyon direktörü, kurulum hattı sezonda durduracağı için öneriyi desteklemedi ve öneri hazırlanırken onunla konuşulmadı.",
       "kok_neden_kelimeler": [
         "sahip",
         "operasyon direktörü",
@@ -195,7 +195,7 @@
           ]
         }
       ],
-      "kok_neden": "Öneri tek başına değil diğer yatırımlarla birlikte değerlendirildi: hat yeni WMS entegrasyonuna bağlı, BT kapasitesi WMS yenilemesinde ve öneri bu sıraya uyan bir alternatif (kiralama, aşamalı kurulum) sunmadı.",
+      "kok_neden": "Öneri tek başına değil diğer yatırımlarla birlikte değerlendirildi. Hat yeni WMS entegrasyonuna bağlı, BT kapasitesi WMS yenilemesinde ve öneri bu sıraya uyan bir alternatif (kiralama, aşamalı kurulum) sunmadı.",
       "kok_neden_kelimeler": [
         "wms",
         "entegrasyon",

@@ -55,7 +55,7 @@
      ]
     }
    ],
-   "kok_neden": "The breaches happen on the dock: the refrigerated dock set aside for cold products was given to normal shipping, products wait for the truck on the warm dock after leaving the room, and breaches occur on hot afternoons when the truck is late.",
+   "kok_neden": "The breaches happen on the dock. The refrigerated dock set aside for cold products was given to normal shipping, products wait for the truck on the warm dock after leaving the room, and breaches occur on hot afternoons when the truck is late.",
    "kok_neden_kelimeler": [
     "dock",
     "refrigerat",
@@ -108,7 +108,7 @@
      ]
     }
    ],
-   "kok_neden": "The breaches come from the picking method: cold and ambient products started being picked together in the same order, cold products ride on a trolley through ambient aisles for half an hour, and breaches only occur in mixed orders.",
+   "kok_neden": "The breaches come from the picking method. Cold and ambient products started being picked together in the same order, cold products ride on a trolley through ambient aisles for half an hour, and breaches only occur in mixed orders.",
    "kok_neden_kelimeler": [
     "picked together",
     "mixed",
@@ -161,7 +161,7 @@
      ]
     }
    ],
-   "kok_neden": "Most breaches aren't real but come from the settings: the new loggers came with a 6 °C alert threshold, short deviations the old devices didn't count now appear as breaches, and when an alert comes the product is rejected without considering duration.",
+   "kok_neden": "Most breaches aren't real but come from the settings. The new loggers came with a 6 °C alert threshold, short deviations the old devices didn't count now appear as breaches, and when an alert comes the product is rejected without considering duration.",
    "kok_neden_kelimeler": [
     "threshold",
     "logger",

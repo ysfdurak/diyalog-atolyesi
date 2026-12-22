@@ -60,7 +60,7 @@
      ]
     }
    ],
-   "kok_neden": "The results don't turn into anything because the action plan has no owner: the report is sent to managers and left, who prepares and follows up the action plan is not defined, and nothing was done about last year's biggest complaint, the changing and break areas.",
+   "kok_neden": "The results don't turn into anything because the action plan has no owner. The report is sent to managers and left, who prepares and follows up the action plan is not defined, and nothing was done about last year's biggest complaint, the changing and break areas.",
    "kok_neden_kelimeler": [
     "action plan",
     "owner",
@@ -116,7 +116,7 @@
      ]
     }
    ],
-   "kok_neden": "The results do turn into something, but it is invisible: the shuttle and breaks were changed based on the survey, yet employees were never shown the results or told the changes came from the survey, so they think what they wrote was wasted.",
+   "kok_neden": "The results do turn into something, but it is invisible. The shuttle and breaks were changed based on the survey, yet employees were never shown the results or told the changes came from the survey, so they think what they wrote was wasted.",
    "kok_neden_kelimeler": [
     "invisible",
     "feedback",
@@ -173,7 +173,7 @@
      ]
     }
    ],
-   "kok_neden": "The results don't turn into anything because employees don't write the truth: the results are broken down to teams of five, a supervisor asked \"who wrote this\" after a low score, and employees who don't trust the anonymity don't write about risky topics, so the plans stay shallow.",
+   "kok_neden": "The results don't turn into anything because employees don't write the truth. The results are broken down to teams of five, a supervisor asked \"who wrote this\" after a low score, and employees who don't trust the anonymity don't write about risky topics, so the plans stay shallow.",
    "kok_neden_kelimeler": [
     "anonym",
     "trust",

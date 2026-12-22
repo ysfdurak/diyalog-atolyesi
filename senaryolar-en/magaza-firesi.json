@@ -57,7 +57,7 @@
      ]
     }
    ],
-   "kok_neden": "Most shrinkage isn't theft but a recording error: damaged products are thrown away but not written off in the system, the task wasn't given to anyone when the person keeping damage records left, and the loss only shows up as shrinkage at the year-end count.",
+   "kok_neden": "Most shrinkage isn't theft but a recording error. Damaged products are thrown away but not written off in the system, the task wasn't given to anyone when the person keeping damage records left, and the loss only shows up as shrinkage at the year-end count.",
    "kok_neden_kelimeler": [
     "record",
     "damage",
@@ -111,7 +111,7 @@
      ]
     }
    ],
-   "kok_neden": "Most shrinkage comes from receiving: counting inside cases was dropped for some suppliers, the delivery note quantity goes straight into the system, and short-delivered products show up as shrinkage at year end without ever having entered the store.",
+   "kok_neden": "Most shrinkage comes from receiving. Counting inside cases was dropped for some suppliers, the delivery note quantity goes straight into the system, and short-delivered products show up as shrinkage at year end without ever having entered the store.",
    "kok_neden_kelimeler": [
     "receiving",
     "count",
@@ -165,7 +165,7 @@
      ]
     }
    ],
-   "kok_neden": "The shrinkage comes from the returns process: when the return period was extended, returns doubled, the system books returned products straight back into stock while they stay in the returns cabinet or are thrown away without being written off; since the cabinet is left out of the count, products the system shows in stock come up as missing.",
+   "kok_neden": "The shrinkage comes from the returns process. When the return period was extended, returns doubled, the system books returned products straight back into stock while they stay in the returns cabinet or are thrown away without being written off; since the cabinet is left out of the count, products the system shows in stock come up as missing.",
    "kok_neden_kelimeler": [
     "return",
     "thrown away",

@@ -56,7 +56,7 @@
      ]
     }
    ],
-   "kok_neden": "The overtime comes from inbound goods not being planned: suppliers arrive without appointments and pile up on Monday, the staffing plan is based only on outbound, and overtime is booked when the trucks reach the gate.",
+   "kok_neden": "The overtime comes from inbound goods not being planned. Suppliers arrive without appointments and pile up on Monday, the staffing plan is based only on outbound, and overtime is booked when the trucks reach the gate.",
    "kok_neden_kelimeler": [
     "appointment",
     "inbound",
@@ -109,7 +109,7 @@
      ]
     }
    ],
-   "kok_neden": "The overrun comes from the budget, not the overtime: the budget was based on last year's volume, volume went up and headcount was cut, so the gap is closed with overtime every day.",
+   "kok_neden": "The overrun comes from the budget, not the overtime. The budget was based on last year's volume, volume went up and headcount was cut, so the gap is closed with overtime every day.",
    "kok_neden_kelimeler": [
     "budget",
     "volume",
@@ -164,7 +164,7 @@
      ]
     }
    ],
-   "kok_neden": "The overtime is booked to cover absenteeism: absence rises on Fridays and Saturdays, the plan has no leave allowance, and with no authority to move people from standby or another shift, the gap is filled with overtime.",
+   "kok_neden": "The overtime is booked to cover absenteeism. Absence rises on Fridays and Saturdays, the plan has no leave allowance, and with no authority to move people from standby or another shift, the gap is filled with overtime.",
    "kok_neden_kelimeler": [
     "absen",
     "leave",

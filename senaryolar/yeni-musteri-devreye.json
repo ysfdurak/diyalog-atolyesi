@@ -1,18 +1,18 @@
 {
   "id": "yeni-musteri-devreye",
-  "baslik": "Yeni müşterinin devreye alınması neden gecikiyor?",
+  "baslik": "Yeni müşterinin devreye alınması gecikiyor",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "İş geliştirme",
   "sure_dk": 7,
-  "acilis": "Depoya yeni bir e-ticaret müşterisinin operasyonu taşınacaktı; başlangıç tarihi iki kez ertelendi ve müşteri sözleşmeden çıkmayı konuşmaya başladı. Devreye alma projesini yürüten operasyon uzmanıyla konuşuyorsun.",
-  "rolun": "Müşteriyi getiren iş geliştirme yöneticisisin. Amacın tarih koparmak değil, devreye almanın neden geciktiğini anlamak.",
+  "acilis": "Depoya yeni bir e-ticaret müşterisinin operasyonu taşınacaktı; başlangıç tarihi iki kez ertelendi ve müşteri sözleşmeden çıkmayı konuşmaya başladı.",
+  "rolun": "İş geliştirme yöneticisisin, bu müşteriyi sen getirdin. Devreye alma Arda'da.",
   "karakter": {
     "ad": "Arda",
     "rol": "Operasyon uzmanı",
     "tavir": "Yoğun ve gergin; \"her şey aynı anda isteniyor\" diyor. İşin akışını soran birine açık konuşuyor.",
-    "ilk_soz": "Biz hazırlanıyoruz ama her hafta yeni bir istek geliyor. Bu tempoda tarih vermek zor."
+    "ilk_soz": "Her hafta yeni bir istek geliyor onlardan. Tarih veremem böyle."
   },
   "yaniltici_ipuclari": [
     "Müşteri çok talepkâr.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "Gecikme satıştan: müşteriye depoda olmayan hizmetler (markalı kutu, hediye notu, aynı gün kargo) söz verildi, operasyon bunları teklif imzalandıktan sonra öğrendi ve ilk müşteri toplantısına davet edilmedi.",
+      "kok_neden": "Gecikme satıştan. Müşteriye depoda olmayan hizmetler (markalı kutu, hediye notu, aynı gün kargo) söz verildi, operasyon bunları teklif imzalandıktan sonra öğrendi ve ilk müşteri toplantısına davet edilmedi.",
       "kok_neden_kelimeler": [
         "söz",
         "satış",
@@ -131,7 +131,7 @@
           ]
         }
       ],
-      "kok_neden": "Gecikme entegrasyondan: fiziksel hazırlık bitti ama müşterinin sistemi siparişleri WMS'in istediği biçimde gönderemiyor, bağlantıyı kimin yazacağı belirlenmedi ve satışta BT'ye sormadan 'bir haftalık iş' denildi.",
+      "kok_neden": "Gecikme entegrasyondan. Fiziksel hazırlık bitti ama müşterinin sistemi siparişleri WMS'in istediği biçimde gönderemiyor, bağlantıyı kimin yazacağı belirlenmedi ve satışta BT'ye sormadan 'bir haftalık iş' denildi.",
       "kok_neden_kelimeler": [
         "entegrasyon",
         "bağlantı",
@@ -187,7 +187,7 @@
           ]
         }
       ],
-      "kok_neden": "Gecikme ürün verisinden: müşterinin 8.000 ürününün ölçü, ağırlık ve barkod verisinin yarısı eksik, hangi alanların zorunlu olduğu müşteriye baştan söylenmedi ve ürün tanımlanmadan sipariş alınamıyor.",
+      "kok_neden": "Gecikme ürün verisinden. Müşterinin 8.000 ürününün ölçü, ağırlık ve barkod verisinin yarısı eksik, hangi alanların zorunlu olduğu müşteriye baştan söylenmedi ve ürün tanımlanmadan sipariş alınamıyor.",
       "kok_neden_kelimeler": [
         "ana veri",
         "ürün",

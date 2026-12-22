@@ -1,18 +1,18 @@
 {
   "id": "testler-son-haftaya",
-  "baslik": "Kullanıcı testleri neden hep son haftaya kalıyor?",
+  "baslik": "Kullanıcı testleri hep son haftaya kalıyor",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "Proje yönetimi",
   "sure_dk": 7,
-  "acilis": "Son üç sistem projesinde kullanıcı kabul testleri canlıya geçişten önceki son haftaya sıkıştı; her seferinde geçiş ya ertelendi ya da hatalarla yapıldı. Testleri koordine eden iş analistiyle konuşuyorsun.",
-  "rolun": "Projelerin portföyünden sorumlu yöneticisin. Amacın test ekibini suçlamak değil, testlerin neden sona kaldığını anlamak.",
+  "acilis": "Son üç sistem projesinde kullanıcı kabul testleri canlıya geçişten önceki son haftaya sıkıştı; her seferinde geçiş ya ertelendi ya da hatalarla yapıldı.",
+  "rolun": "Proje portföyü sende. Testleri Nehir organize ediyor.",
   "karakter": {
     "ad": "Nehir",
     "rol": "İş analisti",
     "tavir": "Sistemli ve bıkkın; \"test ortamı hep geç geliyor\" diyor. Planlamayı soran birine açık konuşuyor.",
-    "ilk_soz": "Testi planlıyoruz ama test ortamı ve kullanıcılar hep son anda hazır oluyor."
+    "ilk_soz": "Plana koyuyorum testi. Ortam son gün hazır oluyor, kullanıcı da öyle."
   },
   "yaniltici_ipuclari": [
     "Kullanıcılar test yapmayı sevmiyor.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "Testler sona kalıyor çünkü plan testi tampon gibi kullanıyor: testler en sonda, geliştirme gecikince sabit canlı tarih yüzünden süre testten kesiliyor ve kullanıcılar ürünü ilk kez geliştirme bitince görüyor.",
+      "kok_neden": "Testler sona kalıyor çünkü plan testi tampon gibi kullanıyor. Testler en sonda, geliştirme gecikince sabit canlı tarih yüzünden süre testten kesiliyor ve kullanıcılar ürünü ilk kez geliştirme bitince görüyor.",
       "kok_neden_kelimeler": [
         "tampon",
         "en son",
@@ -130,7 +130,7 @@
           ]
         }
       ],
-      "kok_neden": "Testler sona kalıyor çünkü test kullanıcısı planlanmıyor: kullanıcılar test haftasından birkaç gün önce isteniyor, operasyon kimseyi çekemiyor ve geliştirme boyunca ürünü görmeyen kullanıcılar testte temel itirazlar çıkarıyor.",
+      "kok_neden": "Testler sona kalıyor çünkü test kullanıcısı planlanmıyor. Kullanıcılar test haftasından birkaç gün önce isteniyor, operasyon kimseyi çekemiyor ve geliştirme boyunca ürünü görmeyen kullanıcılar testte temel itirazlar çıkarıyor.",
       "kok_neden_kelimeler": [
         "test kullanıcısı",
         "planlan",
@@ -187,7 +187,7 @@
           ]
         }
       ],
-      "kok_neden": "Testler sona kalıyor çünkü test verisi hazırlanmıyor: takvimde test senaryosu ve veri hazırlığı adımı yok, gerçekçi veri test haftasında elle giriliyor ve kullanıcılar gerçek veriyle ilk kez son haftada karşılaşıyor.",
+      "kok_neden": "Testler sona kalıyor çünkü test verisi hazırlanmıyor. Takvimde test senaryosu ve veri hazırlığı adımı yok, gerçekçi veri test haftasında elle giriliyor ve kullanıcılar gerçek veriyle ilk kez son haftada karşılaşıyor.",
       "kok_neden_kelimeler": [
         "test verisi",
         "senaryo",

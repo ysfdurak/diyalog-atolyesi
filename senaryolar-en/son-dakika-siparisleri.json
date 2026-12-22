@@ -55,7 +55,7 @@
      ]
     }
    ],
-   "kok_neden": "The promise and capacity don't match: sales moved the order cut-off to 16:00 but the carrier's last truck is still at 17:00, picking and loading an order takes over an hour, and warehouse and carrier timings weren't changed for the new promise.",
+   "kok_neden": "The promise and capacity don't match. Sales moved the order cut-off to 16:00 but the carrier's last truck is still at 17:00, picking and loading an order takes over an hour, and warehouse and carrier timings weren't changed for the new promise.",
    "kok_neden_kelimeler": [
     "cut-off",
     "carrier",
@@ -107,7 +107,7 @@
      ]
     }
    ],
-   "kok_neden": "Orders get stuck in wave planning: picking is released in hourly waves, an order arriving at 16:00 waits for the 17:00 wave and misses the last truck; nearly half the orders arrive in the last two hours, but the plan assumes an even flow.",
+   "kok_neden": "Orders get stuck in wave planning. Picking is released in hourly waves, an order arriving at 16:00 waits for the 17:00 wave and misses the last truck; nearly half the orders arrive in the last two hours, but the plan assumes an even flow.",
    "kok_neden_kelimeler": [
     "wave",
     "hourly",
@@ -160,7 +160,7 @@
      ]
     }
    ],
-   "kok_neden": "The orders never reach the warehouse: corporate orders on payment terms wait for finance's credit limit approval, and approvals after 16:00 are left until the next morning; the warehouse and truck times would actually make it.",
+   "kok_neden": "The orders never reach the warehouse. Corporate orders on payment terms wait for finance's credit limit approval, and approvals after 16:00 are left until the next morning; the warehouse and truck times would actually make it.",
    "kok_neden_kelimeler": [
     "finance",
     "approval",

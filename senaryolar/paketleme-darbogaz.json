@@ -1,18 +1,18 @@
 {
   "id": "paketleme-darbogaz",
-  "baslik": "Paketleme neden darboğaz oldu?",
+  "baslik": "Paketleme darboğaz oldu",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "Operasyon",
   "sure_dk": 7,
-  "acilis": "Toplama hedefleri tutuyor ama paketleme istasyonlarının önünde her gün yüzlerce sipariş birikiyor. Paketleme ekibine iki kişi eklendi, kuyruk azalmadı. Paketleme vardiya sorumlusuyla konuşuyorsun.",
-  "rolun": "Depo operasyon yöneticisisin. Amacın paketlemeyi hızlandırmak değil, kuyruğun neden azalmadığını anlamak.",
+  "acilis": "Toplama hedefleri tutuyor ama paketleme istasyonlarının önünde her gün yüzlerce sipariş birikiyor. Paketleme ekibine iki kişi eklendi, kuyruk azalmadı.",
+  "rolun": "Depo operasyon yöneticisisin. İki kişiyi sen gönderdin; Melek'in yanındasın, kuyruk hâlâ orada.",
   "karakter": {
     "ad": "Melek",
     "rol": "Paketleme vardiya sorumlusu",
     "tavir": "Yorgun ve net; \"masa sayısı belli\" diyor. İş akışını soran birine somut örnek veriyor.",
-    "ilk_soz": "Kişi eklediniz ama masa sayısı aynı. Ben kimi nereye koyayım?"
+    "ilk_soz": "Kişi geldi, sağ olun. Nereye oturtayım, masa yok."
   },
   "yaniltici_ipuclari": [
     "Paketleme ekibi yavaş.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "Darboğaz kişide değil istasyonda: altı masa ve altı yavaş yazıcı var, eklenen kişiler yazıcı bekliyor ve toplama hedefleri paketleme kapasitesine bakılmadan artırıldı.",
+      "kok_neden": "Darboğaz kişide değil istasyonda. Altı masa ve altı yavaş yazıcı var, eklenen kişiler yazıcı bekliyor ve toplama hedefleri paketleme kapasitesine bakılmadan artırıldı.",
       "kok_neden_kelimeler": [
         "masa",
         "yazıcı",
@@ -131,7 +131,7 @@
           ]
         }
       ],
-      "kok_neden": "Darboğaz akıştan: toplama dalgaları aynı anda bitip paketlemeye yığılıyor, istasyonlar arada boş bekliyor ve iki bölüm ayrı planlandığı için dalgalar paketleme kapasitesine göre bırakılmıyor.",
+      "kok_neden": "Darboğaz akıştan. Toplama dalgaları aynı anda bitip paketlemeye yığılıyor, istasyonlar arada boş bekliyor ve iki bölüm ayrı planlandığı için dalgalar paketleme kapasitesine göre bırakılmıyor.",
       "kok_neden_kelimeler": [
         "dalga",
         "akış",
@@ -188,7 +188,7 @@
           ]
         }
       ],
-      "kok_neden": "Darboğaz paketlemede görünüyor ama toplamada başlıyor: siparişlerin beşte biri eksik toplanıyor, paketlemeci eksiği rafa gidip tamamlıyor ve toplama hızla ölçüldüğü için eksik toplama toplamanın hatası sayılmıyor.",
+      "kok_neden": "Darboğaz paketlemede görünüyor ama toplamada başlıyor. Siparişlerin beşte biri eksik toplanıyor, paketlemeci eksiği rafa gidip tamamlıyor ve toplama hızla ölçüldüğü için eksik toplama toplamanın hatası sayılmıyor.",
       "kok_neden_kelimeler": [
         "eksik",
         "toplama",

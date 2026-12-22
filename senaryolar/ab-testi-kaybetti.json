@@ -1,19 +1,19 @@
 {
   "id": "ab-testi-kaybetti",
-  "baslik": "Yeni ürün sayfası testte neden kaybetti?",
+  "baslik": "Yeni ürün sayfası testte kaybetti",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 3,
   "alan": "Veri ve raporlama",
   "sektor": "E-ticaret",
   "sure_dk": 8,
-  "acilis": "Tasarım ekibinin üç ay çalıştığı yeni ürün sayfası A/B testinde eski sayfaya kaybetti; dönüşüm %4 düştü. Ekip sonuçlara inanmıyor. Testi kuran veri analistiyle konuşuyorsun.",
-  "rolun": "E-ticaret ürün müdürüsün. Amacın tasarımı savunmak ya da gömmek değil, sonucun neden böyle çıktığını anlamak.",
+  "acilis": "Tasarım ekibinin üç ay çalıştığı yeni ürün sayfası A/B testinde eski sayfaya kaybetti; dönüşüm %4 düştü. Ekip sonuçlara inanmıyor.",
+  "rolun": "E-ticaret ürün müdürüsün; tasarımcılar \"test yanlış kurulmuş\" diye kapına geldi. Testi Engin kurdu.",
   "karakter": {
     "ad": "Engin",
     "rol": "Veri analisti (deney)",
     "tavir": "Sakin ve titiz; \"sayılar ne diyorsa o\" diyor. Test kurgusunu soran birine açık konuşuyor.",
-    "ilk_soz": "Test istatistiksel olarak anlamlı çıktı. Yeni sayfa kaybetti, bu kadar."
+    "ilk_soz": "Sonuç anlamlı çıktı, iki kere baktım. Yeni sayfa kaybetti."
   },
   "yaniltici_ipuclari": [
     "Müşteriler değişikliği sevmez.",
@@ -75,7 +75,7 @@
           ]
         }
       ],
-      "kok_neden": "Yeni sayfa tasarım yüzünden değil hız yüzünden kaybetti: kayıp tamamen mobilde, yeni sayfadaki videolar ve 360 derece görüntü mobil açılışı iki katından fazla yavaşlattı; masaüstünde yeni sayfa aslında daha iyi.",
+      "kok_neden": "Yeni sayfa tasarım yüzünden değil hız yüzünden kaybetti. Kayıp tamamen mobilde, yeni sayfadaki videolar ve 360 derece görüntü mobil açılışı iki katından fazla yavaşlattı; masaüstünde yeni sayfa aslında daha iyi.",
       "kok_neden_kelimeler": [
         "mobil",
         "hız",
@@ -132,7 +132,7 @@
           ]
         }
       ],
-      "kok_neden": "Sonuç test kurgusundan: test dört gün sürdü ve indirim haftasına denk geldi, kampanya bağlantıları yalnızca eski sayfaya gittiği için yüksek niyetli müşteriler eski sayfaya yığıldı ve gruplar karşılaştırılabilir değildi.",
+      "kok_neden": "Sonuç test kurgusundan. Test dört gün sürdü ve indirim haftasına denk geldi, kampanya bağlantıları yalnızca eski sayfaya gittiği için yüksek niyetli müşteriler eski sayfaya yığıldı ve gruplar karşılaştırılabilir değildi.",
       "kok_neden_kelimeler": [
         "test",
         "kampanya",
@@ -189,7 +189,7 @@
           ]
         }
       ],
-      "kok_neden": "Yeni sayfa güven bilgisini sakladığı için kaybetti: teslimat, kargo ücreti ve iade koşulları sayfanın en altına, katlanır bir bölüme taşındı; bu bilgiye ihtiyaç duyan ilk kez gelen müşteriler sepete eklemeden çıktı.",
+      "kok_neden": "Yeni sayfa güven bilgisini sakladığı için kaybetti. Teslimat, kargo ücreti ve iade koşulları sayfanın en altına, katlanır bir bölüme taşındı; bu bilgiye ihtiyaç duyan ilk kez gelen müşteriler sepete eklemeden çıktı.",
       "kok_neden_kelimeler": [
         "kargo",
         "iade",

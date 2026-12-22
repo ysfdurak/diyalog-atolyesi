@@ -1,19 +1,19 @@
 {
   "id": "kargo-paketleme-maliyeti",
-  "baslik": "Sipariş başına paketleme maliyeti neden arttı?",
+  "baslik": "Sipariş başına paketleme maliyeti arttı",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 1,
   "alan": "Operasyon",
   "sektor": "E-ticaret",
   "sure_dk": 6,
-  "acilis": "E-ticaret deposunda sipariş başına paketleme maliyeti bir yılda %45 arttı; sipariş hacmi yalnızca %10 arttı. Paketleme bölümünden sorumlu vardiya şefiyle konuşuyorsun.",
-  "rolun": "E-ticaret operasyon müdürüsün. Amacın kesinti yapmak değil, maliyetin neden arttığını anlamak.",
+  "acilis": "E-ticaret deposunda sipariş başına paketleme maliyeti bir yılda %45 arttı; sipariş hacmi yalnızca %10 arttı.",
+  "rolun": "E-ticaret operasyon müdürüsün. Paketlemenin başında Rasim var.",
   "karakter": {
     "ad": "Rasim",
     "rol": "Paketleme vardiya şefi",
     "tavir": "Pratik ve doğrudan; \"malzeme pahalandı\" diyor. İşin nasıl yapıldığını soran birine gösteriyor.",
-    "ilk_soz": "Malzeme pahalandı, kolilerin fiyatı ikiye katlandı. Başka ne olabilir?"
+    "ilk_soz": "Koli ikiye katlandı. Başka ne olacak?"
   },
   "yaniltici_ipuclari": [
     "Malzeme fiyatları arttı.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "Maliyet koli seçiminden: depoda yalnızca iki boy koli var, küçük boy sık bitiyor, tek ürünlü küçük siparişler büyük kolilere konuyor ve fazladan dolgu ile hacme göre kargo ücreti maliyeti şişiriyor.",
+      "kok_neden": "Maliyet koli seçiminden. Depoda yalnızca iki boy koli var, küçük boy sık bitiyor, tek ürünlü küçük siparişler büyük kolilere konuyor ve fazladan dolgu ile hacme göre kargo ücreti maliyeti şişiriyor.",
       "kok_neden_kelimeler": [
         "koli",
         "büyük",
@@ -130,7 +130,7 @@
           ]
         }
       ],
-      "kok_neden": "Maliyet pazarlama eklerinden: her pakete markalı kutu, broşür, numune ve kurdele eklenmeye başlandı; hem malzeme hem de sipariş başına 90 saniyelik ek işçilik maliyeti bu kararın bütçesinde görünmüyor.",
+      "kok_neden": "Maliyet pazarlama eklerinden. Her pakete markalı kutu, broşür, numune ve kurdele eklenmeye başlandı; hem malzeme hem de sipariş başına 90 saniyelik ek işçilik maliyeti bu kararın bütçesinde görünmüyor.",
       "kok_neden_kelimeler": [
         "pazarlama",
         "ek",
@@ -187,7 +187,7 @@
           ]
         }
       ],
-      "kok_neden": "Maliyet kırılmalardan: cam ve seramik ürünlerin payı ikiye katlandı, kırılgan ürünler için ayrı paketleme talimatı ve malzemesi yok ve kırılan her ürün yeniden paketlenip gönderildiği için maliyet iki kez ödeniyor.",
+      "kok_neden": "Maliyet kırılmalardan. Cam ve seramik ürünlerin payı ikiye katlandı, kırılgan ürünler için ayrı paketleme talimatı ve malzemesi yok ve kırılan her ürün yeniden paketlenip gönderildiği için maliyet iki kez ödeniyor.",
       "kok_neden_kelimeler": [
         "kırıl",
         "yeniden gönder",

@@ -54,7 +54,7 @@
      ]
     }
    ],
-   "kok_neden": "The team doesn't come because no time was set aside for the project: the meeting falls at the busiest time in the warehouse, the time for the project was never discussed with members' managers, and project work stayed as extra work on top of their targets.",
+   "kok_neden": "The team doesn't come because no time was set aside for the project. The meeting falls at the busiest time in the warehouse, the time for the project was never discussed with members' managers, and project work stayed as extra work on top of their targets.",
    "kok_neden_kelimeler": [
     "time",
     "slot",
@@ -106,7 +106,7 @@
      ]
     }
    ],
-   "kok_neden": "The team doesn't come because the meeting produces no value: statuses are read out one by one for an hour, no decisions are made, and since the same information can be read in the notes, people stay away on purpose.",
+   "kok_neden": "The team doesn't come because the meeting produces no value. Statuses are read out one by one for an hour, no decisions are made, and since the same information can be read in the notes, people stay away on purpose.",
    "kok_neden_kelimeler": [
     "decision",
     "status reading",
@@ -158,7 +158,7 @@
      ]
     }
    ],
-   "kok_neden": "The team doesn't come because they don't know their role: members were signed up \"so one of us is there\", nobody was told their role or what they decide on, and the meetings are spent on details that don't concern them.",
+   "kok_neden": "The team doesn't come because they don't know their role. Members were signed up \"so one of us is there\", nobody was told their role or what they decide on, and the meetings are spent on details that don't concern them.",
    "kok_neden_kelimeler": [
     "role",
     "unclear",

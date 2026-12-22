@@ -1,18 +1,18 @@
 {
   "id": "5s-puanlari",
-  "baslik": "5S puanları yüksek, alan neden dağınık?",
+  "baslik": "5S puanları yüksek, alan dağınık",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "Kalite ve iyileştirme",
   "sure_dk": 7,
-  "acilis": "Aylık 5S denetimlerinde depo bölümleri ortalama 92 puan alıyor. Müşteri ziyaretinde ise koridorlar dağınık bulundu ve rapora yazıldı. 5S denetimlerini yapan denetçilerden biriyle konuşuyorsun.",
-  "rolun": "Kalite ve iyileştirmeden sorumlu yöneticisin. Amacın denetçileri suçlamak değil, puanlarla gerçeğin neden ayrıştığını anlamak.",
+  "acilis": "Aylık 5S denetimlerinde depo bölümleri ortalama 92 puan alıyor. Müşteri ziyaretinde ise koridorlar dağınık bulundu ve rapora yazıldı.",
+  "rolun": "Kalite ve iyileştirme sende. O denetimlerin çoğunu Hülya yapmış, şimdi karşında oturuyor.",
   "karakter": {
     "ad": "Hülya",
     "rol": "5S denetçisi",
     "tavir": "Kurallara bağlı; \"kontrol listesine göre puanlıyorum\" diyor. Denetimin nasıl yapıldığını soran birine açık konuşuyor.",
-    "ilk_soz": "Ben listeye göre puanlıyorum. Denetim günü alanlar gayet düzenliydi."
+    "ilk_soz": "Denetim günü gittiğimde alanlar düzenliydi. Listede ne yazıyorsa ona göre puan verdim."
   },
   "yaniltici_ipuclari": [
     "Müşteri ziyareti kötü bir güne denk geldi.",
@@ -73,7 +73,7 @@
           ]
         }
       ],
-      "kok_neden": "Puan denetim gününü ölçüyor, işi değil: denetim takvimi önceden biliniyor, ekipler bir gün önce alanı topluyor ve puan müdürlerin primine girdiği için denetim gününe hazırlanmak ödüllendiriliyor.",
+      "kok_neden": "Puan denetim gününü ölçüyor, işi değil. Denetim takvimi önceden biliniyor, ekipler bir gün önce alanı topluyor ve puan müdürlerin primine girdiği için denetim gününe hazırlanmak ödüllendiriliyor.",
       "kok_neden_kelimeler": [
         "önceden",
         "denetim gün",
@@ -130,7 +130,7 @@
           ]
         }
       ],
-      "kok_neden": "Liste yanlış şeyi ölçüyor: maddeler tabela, çizgi ve etiket gibi sabit unsurları soruyor, dağınıklığın asıl kaynağı olan yoğun saatlerdeki geçici paletler sabah yapılan denetimde görünmüyor ve puanlar aksiyona dönüşmüyor.",
+      "kok_neden": "Liste yanlış şeyi ölçüyor. Maddeler tabela, çizgi ve etiket gibi sabit unsurları soruyor, dağınıklığın asıl kaynağı olan yoğun saatlerdeki geçici paletler sabah yapılan denetimde görünmüyor ve puanlar aksiyona dönüşmüyor.",
       "kok_neden_kelimeler": [
         "tabela",
         "sabit",
@@ -187,7 +187,7 @@
           ]
         }
       ],
-      "kok_neden": "Dağınıklık disiplin değil kapasite sorunu: depo %95 dolu ve koridorlar her gün palet tutmak zorunda; 5S listesi işaretli geçici alanları puandan düşmüyor ve doluluk bilgisi 5S raporunda olmadığı için sorun 5S ile çözülmeye çalışılıyor.",
+      "kok_neden": "Dağınıklık disiplin değil kapasite sorunu. Depo %95 dolu ve koridorlar her gün palet tutmak zorunda; 5S listesi işaretli geçici alanları puandan düşmüyor ve doluluk bilgisi 5S raporunda olmadığı için sorun 5S ile çözülmeye çalışılıyor.",
       "kok_neden_kelimeler": [
         "kapasite",
         "doluluk",

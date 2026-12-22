@@ -55,7 +55,7 @@
      ]
     }
    ],
-   "kok_neden": "Control of consignment stock was lost because there's no physical separation: the same product sits on the same shelf in two statuses, on a sale the system picks the status automatically, and the difference builds up in products held in both statuses.",
+   "kok_neden": "Control of consignment stock was lost because there's no physical separation. The same product sits on the same shelf in two statuses, on a sale the system picks the status automatically, and the difference builds up in products held in both statuses.",
    "kok_neden_kelimeler": [
     "separat",
     "same shelf",
@@ -109,7 +109,7 @@
      ]
     }
    ],
-   "kok_neden": "Control of consignment stock was lost because reconciliation is rare: it's done only at year end, and since count adjustments and returns and damage write-offs never reached the consignment records or the supplier report, the differences built up month by month.",
+   "kok_neden": "Control of consignment stock was lost because reconciliation is rare. It's done only at year end, and since count adjustments and returns and damage write-offs never reached the consignment records or the supplier report, the differences built up month by month.",
    "kok_neden_kelimeler": [
     "reconcil",
     "year end",
@@ -162,7 +162,7 @@
      ]
     }
    ],
-   "kok_neden": "The consignment difference comes from undefined responsibility: the contract doesn't say who pays for consignment items damaged in the warehouse, damaged items are written off in the system but not reported to the supplier, and the supplier still counts them as sellable.",
+   "kok_neden": "The consignment difference comes from undefined responsibility. The contract doesn't say who pays for consignment items damaged in the warehouse, damaged items are written off in the system but not reported to the supplier, and the supplier still counts them as sellable.",
    "kok_neden_kelimeler": [
     "contract",
     "damage",

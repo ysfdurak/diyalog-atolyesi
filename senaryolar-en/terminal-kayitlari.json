@@ -55,7 +55,7 @@
      ]
     }
    ],
-   "kok_neden": "The records are distorted by the network: the wireless network drops in the back aisles, pickers batch-scan products at the first point with signal, and the analysts using the reports misinterpret the times because they don't know the reason.",
+   "kok_neden": "The records are distorted by the network. The wireless network drops in the back aisles, pickers batch-scan products at the first point with signal, and the analysts using the reports misinterpret the times because they don't know the reason.",
    "kok_neden_kelimeler": [
     "network",
     "wireless",
@@ -108,7 +108,7 @@
      ]
     }
    ],
-   "kok_neden": "The records are distorted by speed pressure: scanning one by one adds seconds to every item because of the confirmation screen, the bonus is tied to the hourly target, and since batch scanners look faster, the records show the target rather than the real flow.",
+   "kok_neden": "The records are distorted by speed pressure. Scanning one by one adds seconds to every item because of the confirmation screen, the bonus is tied to the hourly target, and since batch scanners look faster, the records show the target rather than the real flow.",
    "kok_neden_kelimeler": [
     "speed",
     "bonus",
@@ -161,7 +161,7 @@
      ]
     }
    ],
-   "kok_neden": "The records don't match the process: the warehouse moved to multi-order picking but the terminal supports a single-order flow, pickers scan orders back to back, and this process change was never communicated to those who designed the report.",
+   "kok_neden": "The records don't match the process. The warehouse moved to multi-order picking but the terminal supports a single-order flow, pickers scan orders back to back, and this process change was never communicated to those who designed the report.",
    "kok_neden_kelimeler": [
     "process",
     "multi-order",

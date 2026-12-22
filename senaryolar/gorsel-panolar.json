@@ -1,18 +1,18 @@
 {
   "id": "gorsel-panolar",
-  "baslik": "Görsel yönetim panoları neden güncellenmiyor?",
+  "baslik": "Görsel yönetim panoları güncellenmiyor",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 1,
   "alan": "Kalite ve iyileştirme",
   "sure_dk": 6,
-  "acilis": "Her ekibin alanına bir yıl önce görsel yönetim panoları kuruldu: günlük hedef, sorunlar, aksiyonlar. Gözlemde panoların çoğunda bilgiler üç-dört hafta eski. Panoların sahibi olan ekip liderlerinden biriyle konuşuyorsun.",
-  "rolun": "Kalite ve iyileştirmeden sorumlu yöneticisin. Amacın ekip liderlerini uyarmak değil, panoların neden güncellenmediğini anlamak.",
+  "acilis": "Her ekibin alanına bir yıl önce görsel yönetim panoları kuruldu: günlük hedef, sorunlar, aksiyonlar. Gözlemde panoların çoğunda bilgiler üç-dört hafta eski.",
+  "rolun": "Kalite ve iyileştirmeden sorumlusun. Duygu'nun panosunda geçen ayın tarihi duruyor, sen de onun yanındasın.",
   "karakter": {
     "ad": "Duygu",
     "rol": "Ekip lideri",
     "tavir": "İşine özenli ama yorgun; \"panoyu güncellemek ayrı bir iş\" diyor. Gerçekten merak eden birine anlatıyor.",
-    "ilk_soz": "Panoyu güncellemek istiyorum aslında, ama her gün ayrı bir iş oluyor."
+    "ilk_soz": "Biliyorum, eski o. Bir türlü sıra gelmiyor."
   },
   "yaniltici_ipuclari": [
     "Ekip liderleri tembellik ediyor.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "Panolar güncellenmiyor çünkü çift iş ve kimse kullanmıyor: rakamlar her gün sistemden elle kopyalanıyor, yöneticiler aynı veriyi kendi ekranlarından görüyor ve pano tasarımı ekip liderlerine sorulmadan merkezden geldi.",
+      "kok_neden": "Panolar güncellenmiyor çünkü çift iş ve kimse kullanmıyor. Rakamlar her gün sistemden elle kopyalanıyor, yöneticiler aynı veriyi kendi ekranlarından görüyor ve pano tasarımı ekip liderlerine sorulmadan merkezden geldi.",
       "kok_neden_kelimeler": [
         "çift iş",
         "elle",
@@ -131,7 +131,7 @@
           ]
         }
       ],
-      "kok_neden": "Panolar güncellenmiyor çünkü panoya yazılan sorunlar çözülmüyor: sorunların çoğu ekip liderinin yetkisi dışında, yöneticiler panoya hiç gelmiyor ve aynı sorunları her hafta yeniden yazmak anlamsız hâle geldi.",
+      "kok_neden": "Panolar güncellenmiyor çünkü panoya yazılan sorunlar çözülmüyor. Sorunların çoğu ekip liderinin yetkisi dışında, yöneticiler panoya hiç gelmiyor ve aynı sorunları her hafta yeniden yazmak anlamsız hâle geldi.",
       "kok_neden_kelimeler": [
         "çözülmüyor",
         "yetki",
@@ -187,7 +187,7 @@
           ]
         }
       ],
-      "kok_neden": "Panolar güncellenmiyor çünkü rutin kurulmadı: ilk iki ay iyileştirme ekibinin her sabah yaptığı pano toplantıları bırakıldı, güncellemenin kimde ve ne zaman olduğu tanımlanmadı ve pano günlük işin parçası olmadı.",
+      "kok_neden": "Panolar güncellenmiyor çünkü rutin kurulmadı. İlk iki ay iyileştirme ekibinin her sabah yaptığı pano toplantıları bırakıldı, güncellemenin kimde ve ne zaman olduğu tanımlanmadı ve pano günlük işin parçası olmadı.",
       "kok_neden_kelimeler": [
         "rutin",
         "sabah toplantı",

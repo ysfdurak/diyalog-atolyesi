@@ -1,18 +1,18 @@
 {
   "id": "orneklem-kontrol",
-  "baslik": "Kalite kontrol örneklemesi neden hataları yakalamıyor?",
+  "baslik": "Kalite kontrol örneklemesi hataları yakalamıyor",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "Kalite ve iyileştirme",
   "sure_dk": 7,
-  "acilis": "Sevkiyat öncesi kalite kontrol her gün 50 sipariş örnekliyor ve hata oranı %0,5 çıkıyor. Aynı dönemde müşteri şikâyetlerinden hesaplanan hata oranı %3. Kontrolü yapan kalite kontrol sorumlusuyla konuşuyorsun.",
-  "rolun": "Kalite ve iyileştirmeden sorumlu yöneticisin. Amacın kontrolcüleri suçlamak değil, kontrolün neden hataları yakalamadığını anlamak.",
+  "acilis": "Sevkiyat öncesi kalite kontrol her gün 50 sipariş örnekliyor ve hata oranı %0,5 çıkıyor. Aynı dönemde müşteri şikâyetlerinden hesaplanan hata oranı %3.",
+  "rolun": "Kalite ve iyileştirmeden sorumlusun. Yavuz günün elli siparişini yeni bitirmiş.",
   "karakter": {
     "ad": "Yavuz",
     "rol": "Kalite kontrol sorumlusu",
     "tavir": "Yöntemine güveniyor; \"örneklem istatistiksel olarak yeterli\" diyor. Seçim yöntemini soran birine açık.",
-    "ilk_soz": "Örneklem sayısı yeterli, hesabı yapıldı. Müşteri şikâyetleri başka nedenlerden olabilir."
+    "ilk_soz": "Elli siparişte bir şey çıkmadı bugün de. Örneklem hesabı doğru, merak etmeyin."
   },
   "yaniltici_ipuclari": [
     "Müşteriler hasarlı ürünü hata diye bildiriyor.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "Kontrol hataları yakalamıyor çünkü örneklem yanlı: kontrolcü kolayca açılabilen tek ürünlü siparişleri seçiyor, hatalar ise çok kalemli büyük siparişlerde ve bunlar pratikte hiç örneklenmiyor.",
+      "kok_neden": "Kontrol hataları yakalamıyor çünkü örneklem yanlı. Kontrolcü kolayca açılabilen tek ürünlü siparişleri seçiyor, hatalar ise çok kalemli büyük siparişlerde ve bunlar pratikte hiç örneklenmiyor.",
       "kok_neden_kelimeler": [
         "yanlı",
         "seçim",
@@ -131,7 +131,7 @@
           ]
         }
       ],
-      "kok_neden": "Kontrol hataları yakalamıyor çünkü yanlış zamanda yapılıyor: örnekleme yalnızca sabah iki saatte hazırlanan siparişler arasından yapılıyor, hatalar ise yoğunluğun en yüksek olduğu öğleden sonra ve akşam siparişlerinde.",
+      "kok_neden": "Kontrol hataları yakalamıyor çünkü yanlış zamanda yapılıyor. Örnekleme yalnızca sabah iki saatte hazırlanan siparişler arasından yapılıyor, hatalar ise yoğunluğun en yüksek olduğu öğleden sonra ve akşam siparişlerinde.",
       "kok_neden_kelimeler": [
         "zaman",
         "sabah",
@@ -187,7 +187,7 @@
           ]
         }
       ],
-      "kok_neden": "Kontrol hataları yakalamıyor çünkü kapsamı dar: yalnızca ürün kodu ve adet kontrol ediliyor, müşteri şikâyetlerinin çoğunu oluşturan yanlış renk, beden ve adres etiketi hataları kontrolün dışında kalıyor.",
+      "kok_neden": "Kontrol hataları yakalamıyor çünkü kapsamı dar. Yalnızca ürün kodu ve adet kontrol ediliyor, müşteri şikâyetlerinin çoğunu oluşturan yanlış renk, beden ve adres etiketi hataları kontrolün dışında kalıyor.",
       "kok_neden_kelimeler": [
         "kapsam",
         "renk",

@@ -1,19 +1,19 @@
 {
   "id": "cagri-merkezi-tekrar",
-  "baslik": "Çağrı merkezini aynı müşteriler neden tekrar arıyor?",
+  "baslik": "Çağrı merkezini aynı müşteriler tekrar arıyor",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "Kalite ve iyileştirme",
   "sektor": "Bankacılık",
   "sure_dk": 7,
-  "acilis": "Bankanın çağrı merkezinde arayanların %38'i aynı konuda yedi gün içinde tekrar arıyor. Çağrı başına maliyet artıyor, müşteri memnuniyeti düşüyor. Çağrı merkezi kalite sorumlusuyla konuşuyorsun.",
-  "rolun": "Müşteri deneyiminden sorumlu yöneticisin. Amacın temsilcileri suçlamak değil, müşterilerin neden tekrar aradığını anlamak.",
+  "acilis": "Bankanın çağrı merkezinde arayanların %38'i aynı konuda yedi gün içinde tekrar arıyor. Çağrı başına maliyet artıyor, müşteri memnuniyeti düşüyor.",
+  "rolun": "Müşteri deneyiminden sen sorumlusun. Berk kalite ölçümlerini açmış, seni bekliyor.",
   "karakter": {
     "ad": "Berk",
     "rol": "Çağrı merkezi kalite sorumlusu",
     "tavir": "Ölçümlere hâkim; \"temsilciler kısa sürede kapatmaya odaklı\" diyor. Çağrıların içeriğini soran birine açık.",
-    "ilk_soz": "Temsilcilerimiz çağrıları hızlı kapatıyor, ortalama süremiz çok iyi."
+    "ilk_soz": "Ortalama süremiz çok iyi aslında."
   },
   "yaniltici_ipuclari": [
     "Müşteriler anlamıyor.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "Müşteriler tekrar arıyor çünkü ilk çağrıda çözüm yok: temsilcilerin ücret iadesi ve itiraz gibi işlemlerde yetkisi yok, her şey arka ofise talep olarak gidiyor ve müşteriye söz verilen geri dönüş çoğu zaman yapılmıyor.",
+      "kok_neden": "Müşteriler tekrar arıyor çünkü ilk çağrıda çözüm yok. Temsilcilerin ücret iadesi ve itiraz gibi işlemlerde yetkisi yok, her şey arka ofise talep olarak gidiyor ve müşteriye söz verilen geri dönüş çoğu zaman yapılmıyor.",
       "kok_neden_kelimeler": [
         "yetki",
         "talep",
@@ -131,7 +131,7 @@
           ]
         }
       ],
-      "kok_neden": "Müşteriler tekrar arıyor çünkü gösterge hızı ödüllendiriyor: temsilciler ortalama çağrı süresiyle prim alıyor, karmaşık sorular 'şubeye gidin' ya da 'tekrar arayın' diye kısa kesiliyor ve ilk çağrıda çözüm oranı hiç ölçülmüyor.",
+      "kok_neden": "Müşteriler tekrar arıyor çünkü gösterge hızı ödüllendiriyor. Temsilciler ortalama çağrı süresiyle prim alıyor, karmaşık sorular 'şubeye gidin' ya da 'tekrar arayın' diye kısa kesiliyor ve ilk çağrıda çözüm oranı hiç ölçülmüyor.",
       "kok_neden_kelimeler": [
         "çağrı süresi",
         "prim",
@@ -188,7 +188,7 @@
           ]
         }
       ],
-      "kok_neden": "Müşteriler tekrar arıyor çünkü cevaplar tutarsız: ürün ve ücret kuralları sık değişiyor, değişiklikler e-postayla geliyor, bilgi ekranı güncel değil ve temsilciler hafızadan farklı cevaplar verince müşteri doğrulamak için yeniden arıyor.",
+      "kok_neden": "Müşteriler tekrar arıyor çünkü cevaplar tutarsız. Ürün ve ücret kuralları sık değişiyor, değişiklikler e-postayla geliyor, bilgi ekranı güncel değil ve temsilciler hafızadan farklı cevaplar verince müşteri doğrulamak için yeniden arıyor.",
       "kok_neden_kelimeler": [
         "tutarsız",
         "bilgi ekranı",

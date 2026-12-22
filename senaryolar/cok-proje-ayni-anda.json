@@ -1,18 +1,18 @@
 {
   "id": "cok-proje-ayni-anda",
-  "baslik": "Ekip aynı anda yedi projede, neden hiçbiri bitmiyor?",
+  "baslik": "Ekip aynı anda yedi projede, hiçbiri bitmiyor",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "Proje yönetimi",
   "sure_dk": 7,
-  "acilis": "İyileştirme ekibinin dört kişisi aynı anda yedi projede çalışıyor; son altı ayda tek bir proje kapanmadı. Ekipten deneyimli proje uzmanı Batuhan'la konuşuyorsun.",
-  "rolun": "Ekibin yöneticisisin. Amacın ekibi daha çok çalıştırmak değil, işlerin neden bitmediğini anlamak.",
+  "acilis": "İyileştirme ekibinin dört kişisi aynı anda yedi projede çalışıyor; son altı ayda tek bir proje kapanmadı.",
+  "rolun": "Ekibin yöneticisisin. Batuhan bu projelerin çoğunda var.",
   "karakter": {
     "ad": "Batuhan",
     "rol": "Proje uzmanı",
     "tavir": "Yorgun ve dağınık; \"her şey acil\" diyor. Gününü merak eden birine dürüst anlatıyor.",
-    "ilk_soz": "Her proje acil, her biri birinin önceliği. Ben de hepsine biraz yetişmeye çalışıyorum."
+    "ilk_soz": "Hangisini soruyorsun? Hepsi acil şu an."
   },
   "yaniltici_ipuclari": [
     "Ekip yeterince hızlı değil.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "İşler bitmiyor çünkü projeye giriş kapısı yok: her müdür ekibe doğrudan proje veriyor, kapasiteye bakılmıyor, öncelik en son arayana göre belirleniyor ve ekip yedi projeye bölünüp hiçbirine yeterli zaman ayıramıyor.",
+      "kok_neden": "İşler bitmiyor çünkü projeye giriş kapısı yok. Her müdür ekibe doğrudan proje veriyor, kapasiteye bakılmıyor, öncelik en son arayana göre belirleniyor ve ekip yedi projeye bölünüp hiçbirine yeterli zaman ayıramıyor.",
       "kok_neden_kelimeler": [
         "kapasite",
         "öncelik",
@@ -131,7 +131,7 @@
           ]
         }
       ],
-      "kok_neden": "İşler bitmiyor çünkü kapanış tanımlı değil: projeler uygulama yapılınca 'bitmiş sayılıyor' ama ölçüm ve teslim yapılmıyor, yeni projeler eskiler kapanmadan başlıyor ve %90'daki projeler öncelikte en alta düşüyor.",
+      "kok_neden": "İşler bitmiyor çünkü kapanış tanımlı değil. Projeler uygulama yapılınca 'bitmiş sayılıyor' ama ölçüm ve teslim yapılmıyor, yeni projeler eskiler kapanmadan başlıyor ve %90'daki projeler öncelikte en alta düşüyor.",
       "kok_neden_kelimeler": [
         "kapanış",
         "ölçüm",
@@ -188,7 +188,7 @@
           ]
         }
       ],
-      "kok_neden": "İşler bitmiyor çünkü projeler dış bağımlılıklarda bekliyor: her proje BT, satın alma ya da başka bir bölümü bekliyor, ekip beklerken yeni proje alıyor ve günü hatırlatma yapmakla geçiyor.",
+      "kok_neden": "İşler bitmiyor çünkü projeler dış bağımlılıklarda bekliyor. Her proje BT, satın alma ya da başka bir bölümü bekliyor, ekip beklerken yeni proje alıyor ve günü hatırlatma yapmakla geçiyor.",
       "kok_neden_kelimeler": [
         "bekle",
         "bağımlılık",

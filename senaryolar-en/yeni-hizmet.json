@@ -61,7 +61,7 @@
      ]
     }
    ],
-   "kok_neden": "The problem isn't the product but the sales system: the bonus is tied only to storage volume and selling the package costs a rep days, so reps don't offer it; the one sale came through operations.",
+   "kok_neden": "The problem isn't the product but the sales system. The bonus is tied only to storage volume and selling the package costs a rep days, so reps don't offer it; the one sale came through operations.",
    "kok_neden_kelimeler": [
     "bonus",
     "rep",
@@ -121,7 +121,7 @@
      ]
     }
    ],
-   "kok_neden": "The package is being sold to the wrong person: the budget for the service sits with the customer's marketing side, but the proposal goes to the logistics manager; since the decision maker isn't at the table, it stalls.",
+   "kok_neden": "The package is being sold to the wrong person. The budget for the service sits with the customer's marketing side, but the proposal goes to the logistics manager; since the decision maker isn't at the table, it stalls.",
    "kok_neden_kelimeler": [
     "budget",
     "marketing",

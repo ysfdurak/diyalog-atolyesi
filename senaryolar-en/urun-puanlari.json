@@ -55,7 +55,7 @@
      ]
     }
    ],
-   "kok_neden": "The ratings fell because of product quality: the manufacturer was changed to cut costs, and towels and bed linen from the new manufacturer shrink in the first wash and shed fluff; the reviews repeat the same problems.",
+   "kok_neden": "The ratings fell because of product quality. The manufacturer was changed to cut costs, and towels and bed linen from the new manufacturer shrink in the first wash and shed fluff; the reviews repeat the same problems.",
    "kok_neden_kelimeler": [
     "manufacturer",
     "quality",
@@ -108,7 +108,7 @@
      ]
     }
    ],
-   "kok_neden": "The ratings fell because of packaging, not the product: the void fill for glass and ceramic items was changed and cases were made smaller; products arrive broken and customers rate the product.",
+   "kok_neden": "The ratings fell because of packaging, not the product. The void fill for glass and ceramic items was changed and cases were made smaller; products arrive broken and customers rate the product.",
    "kok_neden_kelimeler": [
     "packaging",
     "broken",
@@ -161,7 +161,7 @@
      ]
     }
    ],
-   "kok_neden": "The ratings fell because of an expectation gap: product descriptions were rewritten to oversell, and dimensions were moved to the end in small print; when customers get a product smaller or different than expected, they rate it low.",
+   "kok_neden": "The ratings fell because of an expectation gap. Product descriptions were rewritten to oversell, and dimensions were moved to the end in small print; when customers get a product smaller or different than expected, they rate it low.",
    "kok_neden_kelimeler": [
     "description",
     "expectation",

@@ -55,7 +55,7 @@
      ]
     }
    ],
-   "kok_neden": "There's no gain because the volume didn't come: the investment calculation assumed three full shifts, the forecast volume growth didn't arrive, the line runs one half-full shift, and manual sorting continues on the other shifts.",
+   "kok_neden": "There's no gain because the volume didn't come. The investment calculation assumed three full shifts, the forecast volume growth didn't arrive, the line runs one half-full shift, and manual sorting continues on the other shifts.",
    "kok_neden_kelimeler": [
     "volume",
     "assumption",
@@ -108,7 +108,7 @@
      ]
     }
    ],
-   "kok_neden": "The gain didn't come because some products aren't suitable for the line: the calculation assumed every order would go through, heavy, round and bagged products can't go on it, manual sorting continues, and new people were needed to feed the line.",
+   "kok_neden": "The gain didn't come because some products aren't suitable for the line. The calculation assumed every order would go through, heavy, round and bagged products can't go on it, manual sorting continues, and new people were needed to feed the line.",
    "kok_neden_kelimeler": [
     "suitab",
     "product",
@@ -161,7 +161,7 @@
      ]
     }
    ],
-   "kok_neden": "The gain is lost to downtime: the calculation assumed 98% uptime and took the maintenance contract and spare parts budget out of the cost; the line is broken down a fifth of the time, parts take weeks to arrive, and the team goes back to manual sorting.",
+   "kok_neden": "The gain is lost to downtime. The calculation assumed 98% uptime and took the maintenance contract and spare parts budget out of the cost; the line is broken down a fifth of the time, parts take weeks to arrive, and the team goes back to manual sorting.",
    "kok_neden_kelimeler": [
     "downtime",
     "maintenance",

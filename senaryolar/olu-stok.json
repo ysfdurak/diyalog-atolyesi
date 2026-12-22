@@ -1,18 +1,18 @@
 {
   "id": "olu-stok",
-  "baslik": "Depoda neden ölü stok birikiyor?",
+  "baslik": "Depoda ölü stok birikiyor",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "Tedarik ve satın alma",
   "sure_dk": 7,
-  "acilis": "Bir yıldır hiç hareket etmeyen ürünler depo alanının %18'ini kaplıyor ve her ay artıyor. Mal kabulde yer sıkıntısı başladı. Kategori satın alma uzmanıyla konuşuyorsun.",
-  "rolun": "Depo ve envanterden sorumlu yöneticisin. Amacın ürünleri imha ettirmek değil, ölü stokun neden biriktiğini anlamak.",
+  "acilis": "Bir yıldır hiç hareket etmeyen ürünler depo alanının %18'ini kaplıyor ve her ay artıyor. Mal kabulde yer sıkıntısı başladı.",
+  "rolun": "Depo ve envanterden sorumlusun. O ürünlerin siparişinde Gizem'in adı var.",
   "karakter": {
     "ad": "Gizem",
     "rol": "Kategori satın alma uzmanı",
     "tavir": "Hedef odaklı; \"satış tahmini öyleydi\" diyor. Kararların nasıl alındığını soran birine açık konuşuyor.",
-    "ilk_soz": "O ürünleri satış ekibi istedi, biz aldık. Satılmaması bizim elimizde değil."
+    "ilk_soz": "Satış istedi, aldık. Satamadılarsa ben ne yapayım?"
   },
   "yaniltici_ipuclari": [
     "Satış ekibi tahmini şişiriyor.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "Ölü stok ucuz alımın bedeli: satın alma birim fiyat tasarrufuyla ölçülüyor, asgari sipariş ve hacim indirimi yüzünden düşük satışlı ürünler bir yıllık ihtiyacın üstünde alınıyor ve stokta bekleme maliyeti hesaba girmiyor.",
+      "kok_neden": "Ölü stok ucuz alımın bedeli. Satın alma birim fiyat tasarrufuyla ölçülüyor, asgari sipariş ve hacim indirimi yüzünden düşük satışlı ürünler bir yıllık ihtiyacın üstünde alınıyor ve stokta bekleme maliyeti hesaba girmiyor.",
       "kok_neden_kelimeler": [
         "birim fiyat",
         "tasarruf",
@@ -131,7 +131,7 @@
           ]
         }
       ],
-      "kok_neden": "Ölü stok model geçişlerinden: yeni model gelince eski modeller satış kanallarından kalkıyor ama stokta 'aktif' kalıyor, tahmin model geçişlerini görmüyor ve eski stoku satışa geri sokan bir süreç yok.",
+      "kok_neden": "Ölü stok model geçişlerinden. Yeni model gelince eski modeller satış kanallarından kalkıyor ama stokta 'aktif' kalıyor, tahmin model geçişlerini görmüyor ve eski stoku satışa geri sokan bir süreç yok.",
       "kok_neden_kelimeler": [
         "model geçiş",
         "eski model",
@@ -187,7 +187,7 @@
           ]
         }
       ],
-      "kok_neden": "Ölü stok iadelerden: açılmış ya da hafif hasarlı iadeler satılabilir stoka dönmüyor, ne yapılacağına karar veren sahip yok ve sipariş hesabında stok sayılmadıkları için aynı ürün yeniden alınıyor.",
+      "kok_neden": "Ölü stok iadelerden. Açılmış ya da hafif hasarlı iadeler satılabilir stoka dönmüyor, ne yapılacağına karar veren sahip yok ve sipariş hesabında stok sayılmadıkları için aynı ürün yeniden alınıyor.",
       "kok_neden_kelimeler": [
         "iade",
         "hasar",

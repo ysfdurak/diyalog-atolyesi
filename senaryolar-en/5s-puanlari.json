@@ -61,7 +61,7 @@
      ]
     }
    ],
-   "kok_neden": "The score measures audit day, not the work: the audit schedule is known in advance, teams tidy the area the day before, and because the score feeds into the managers' bonus, preparing for audit day is rewarded.",
+   "kok_neden": "The score measures audit day, not the work. The audit schedule is known in advance, teams tidy the area the day before, and because the score feeds into the managers' bonus, preparing for audit day is rewarded.",
    "kok_neden_kelimeler": [
     "in advance",
     "audit day",
@@ -121,7 +121,7 @@
      ]
     }
    ],
-   "kok_neden": "The checklist measures the wrong thing: its items ask about fixed elements such as signs, lines and labels, the real source of the mess (temporary pallets at peak hours) is not visible in the morning audit, and the scores never turn into actions.",
+   "kok_neden": "The checklist measures the wrong thing. Its items ask about fixed elements such as signs, lines and labels, the real source of the mess (temporary pallets at peak hours) is not visible in the morning audit, and the scores never turn into actions.",
    "kok_neden_kelimeler": [
     "sign",
     "fixed",
@@ -181,7 +181,7 @@
      ]
     }
    ],
-   "kok_neden": "The mess is a capacity problem, not a discipline problem: the warehouse is 95% full and the aisles have to hold pallets every day; the 5S checklist does not deduct for marked temporary areas, and because occupancy is not in the 5S report, people try to solve the problem with 5S.",
+   "kok_neden": "The mess is a capacity problem, not a discipline problem. The warehouse is 95% full and the aisles have to hold pallets every day; the 5S checklist does not deduct for marked temporary areas, and because occupancy is not in the 5S report, people try to solve the problem with 5S.",
    "kok_neden_kelimeler": [
     "capacity",
     "occupancy",

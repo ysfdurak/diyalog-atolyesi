@@ -56,7 +56,7 @@
      ]
     }
    ],
-   "kok_neden": "The versions multiply because of email distribution: the report isn't in a shared place but goes to 40 people as a file, departments fix what they think is wrong in their own copies and forward them, and the fixes never go back to the source.",
+   "kok_neden": "The versions multiply because of email distribution. The report isn't in a shared place but goes to 40 people as a file, departments fix what they think is wrong in their own copies and forward them, and the fixes never go back to the source.",
    "kok_neden_kelimeler": [
     "email",
     "copy",
@@ -110,7 +110,7 @@
      ]
     }
    ],
-   "kok_neden": "The versions multiply because the cut-off time is undefined: month-end stock changes during the day, each department reruns the report at its own time, and which time gives the official figure isn't defined.",
+   "kok_neden": "The versions multiply because the cut-off time is undefined. Month-end stock changes during the day, each department reruns the report at its own time, and which time gives the official figure isn't defined.",
    "kok_neden_kelimeler": [
     "cut-off",
     "time",
@@ -165,7 +165,7 @@
      ]
     }
    ],
-   "kok_neden": "The versions multiply because one report doesn't fit everyone: finance, sales and the warehouse want to see stock with different definitions, the report goes out in a single view, and each department adds or removes reserved and damaged items according to its own definition.",
+   "kok_neden": "The versions multiply because one report doesn't fit everyone. Finance, sales and the warehouse want to see stock with different definitions, the report goes out in a single view, and each department adds or removes reserved and damaged items according to its own definition.",
    "kok_neden_kelimeler": [
     "definition",
     "department",

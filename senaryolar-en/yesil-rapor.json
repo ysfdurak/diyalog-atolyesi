@@ -54,7 +54,7 @@
      ]
     }
    ],
-   "kok_neden": "The report was green because the colour only looks at the schedule: as long as milestones were delivered on time, the report stayed green, problems piled up on a separate risk list that never entered the report, and since testing was squeezed into the last month, quality was seen late.",
+   "kok_neden": "The report was green because the colour only looks at the schedule. As long as milestones were delivered on time, the report stayed green, problems piled up on a separate risk list that never entered the report, and since testing was squeezed into the last month, quality was seen late.",
    "kok_neden_kelimeler": [
     "schedule",
     "milestone",
@@ -107,7 +107,7 @@
      ]
     }
    ],
-   "kok_neden": "The report was green because red is punished: the first leader to report red was criticised and removed from the project, the colour rests on unverified statements, and problems enter the written report as \"being monitored\".",
+   "kok_neden": "The report was green because red is punished. The first leader to report red was criticised and removed from the project, the colour rests on unverified statements, and problems enter the written report as \"being monitored\".",
    "kok_neden_kelimeler": [
     "punish",
     "red",
@@ -160,7 +160,7 @@
      ]
     }
    ],
-   "kok_neden": "The report was green because information softens on the way up: problems pass through three layers, each tries to solve them first, and items the teams marked amber turn green in the committee presentation; the defects had been known at team level for months.",
+   "kok_neden": "The report was green because information softens on the way up. Problems pass through three layers, each tries to solve them first, and items the teams marked amber turn green in the committee presentation; the defects had been known at team level for months.",
    "kok_neden_kelimeler": [
     "layer",
     "amber",

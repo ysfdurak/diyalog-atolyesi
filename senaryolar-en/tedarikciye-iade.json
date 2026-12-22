@@ -55,7 +55,7 @@
      ]
     }
    ],
-   "kok_neden": "Returns wait because of missing evidence: damage isn't documented at receiving, the supplier asks for photos and a report, and since the contract's seven-day documentation window is missed, the supplier won't accept the return.",
+   "kok_neden": "Returns wait because of missing evidence. Damage isn't documented at receiving, the supplier asks for photos and a report, and since the contract's seven-day documentation window is missed, the supplier won't accept the return.",
    "kok_neden_kelimeler": [
     "evidence",
     "document",
@@ -107,7 +107,7 @@
      ]
     }
    ],
-   "kok_neden": "Returns wait because nobody owns the dispatch: returns approved by the supplier are waiting for a truck, purchasing and the warehouse leave the transport to each other, and the contracts don't define who handles return transport.",
+   "kok_neden": "Returns wait because nobody owns the dispatch. Returns approved by the supplier are waiting for a truck, purchasing and the warehouse leave the transport to each other, and the contracts don't define who handles return transport.",
    "kok_neden_kelimeler": [
     "owner",
     "truck",
@@ -160,7 +160,7 @@
      ]
     }
    ],
-   "kok_neden": "Returns wait because of the bulk-dispatch rule: products are held until a full truck per supplier builds up, small suppliers' returns wait for months, and with the contract's six-month limit about to run out, the costs could be lost.",
+   "kok_neden": "Returns wait because of the bulk-dispatch rule. Products are held until a full truck per supplier builds up, small suppliers' returns wait for months, and with the contract's six-month limit about to run out, the costs could be lost.",
    "kok_neden_kelimeler": [
     "truck",
     "held",

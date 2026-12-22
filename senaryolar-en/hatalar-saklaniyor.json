@@ -58,7 +58,7 @@
      ]
     }
    ],
-   "kok_neden": "Errors are hidden because reporting is punished: every report brings a written warning and a bonus cut, the person who reported his error was made an example in the meeting, and since the team is evaluated on error count, reporting also hurts the team.",
+   "kok_neden": "Errors are hidden because reporting is punished. Every report brings a written warning and a bonus cut, the person who reported his error was made an example in the meeting, and since the team is evaluated on error count, reporting also hurts the team.",
    "kok_neden_kelimeler": [
     "punish",
     "written warning",
@@ -114,7 +114,7 @@
      ]
     }
    ],
-   "kok_neden": "Errors go unreported because there's no way to report them: reporting can only be done face to face with the supervisor, the supervisor isn't on the floor, and with no form or record even reported errors are forgotten; by the time someone gets through, the truck has left.",
+   "kok_neden": "Errors go unreported because there's no way to report them. Reporting can only be done face to face with the supervisor, the supervisor isn't on the floor, and with no form or record even reported errors are forgotten; by the time someone gets through, the truck has left.",
    "kok_neden_kelimeler": [
     "way",
     "face to face",
@@ -170,7 +170,7 @@
      ]
     }
    ],
-   "kok_neden": "Errors are hidden because speaking up changes nothing: no correction follows a report, the supervisor has no authority to stop a shipment, and even an error reported in time was shipped because \"the truck has to go\".",
+   "kok_neden": "Errors are hidden because speaking up changes nothing. No correction follows a report, the supervisor has no authority to stop a shipment, and even an error reported in time was shipped because \"the truck has to go\".",
    "kok_neden_kelimeler": [
     "changes nothing",
     "correction",

@@ -6,13 +6,13 @@
   "zorluk": 2,
   "alan": "Kalite ve iyileştirme",
   "sure_dk": 7,
-  "acilis": "Gece vardiyasında toplama hata oranı gündüzün iki katı. Ekip deneyimi iki vardiyada benzer. Gece vardiyası amiriyle konuşuyorsun.",
-  "rolun": "Kalite ve iyileştirmeden sorumlu yöneticisin. Amacın gece ekibini suçlamak değil, farkın nereden geldiğini anlamak.",
+  "acilis": "Gece vardiyasında toplama hata oranı gündüzün iki katı. Ekip deneyimi iki vardiyada benzer.",
+  "rolun": "Kalite ve iyileştirmeden sorumlusun. Gece on bir, Kenan'ın vardiyası yeni başlamış.",
   "karakter": {
     "ad": "Kenan",
     "rol": "Gece vardiyası amiri",
     "tavir": "Yorgun ve biraz kırgın; \"gece ekibini kimse görmüyor\" diyor. Gece koşullarını merak eden birine açılıyor.",
-    "ilk_soz": "Gece ekibi hep kötü örnek olarak gösteriliyor. Ama burada işler gündüz gibi değil."
+    "ilk_soz": "Bu saatte gelen olmaz pek. Hatalar için mi?"
   },
   "yaniltici_ipuclari": [
     "Gece çalışanlar uykulu.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "Gece hatası yorgunluktan değil ışıktan: tasarruf için koridor aydınlatmasının yarısı kapatılıyor, üst raflardaki etiketler zor okunuyor ve benzer kodlar karışıyor; ekip kararı veren tesis yönetimine ulaşamıyor.",
+      "kok_neden": "Gece hatası yorgunluktan değil ışıktan. Tasarruf için koridor aydınlatmasının yarısı kapatılıyor, üst raflardaki etiketler zor okunuyor ve benzer kodlar karışıyor; ekip kararı veren tesis yönetimine ulaşamıyor.",
       "kok_neden_kelimeler": [
         "aydınlatma",
         "ışık",
@@ -131,7 +131,7 @@
           ]
         }
       ],
-      "kok_neden": "Gece hatası destek yokluğundan: gündüz her sorunda başvurulacak sorumlu ve destek var, gece tek amir var ve stok ya da sistem sorunu çıkınca toplayıcılar benzer ürünü alıp sorunu atlatıyor.",
+      "kok_neden": "Gece hatası destek yokluğundan. Gündüz her sorunda başvurulacak sorumlu ve destek var, gece tek amir var ve stok ya da sistem sorunu çıkınca toplayıcılar benzer ürünü alıp sorunu atlatıyor.",
       "kok_neden_kelimeler": [
         "destek",
         "sorumlu",
@@ -188,7 +188,7 @@
           ]
         }
       ],
-      "kok_neden": "Fark ekipten değil işten: gündüz ekibi karmaşık ve çok kalemli siparişleri geceye bırakıyor, hatalar devralınan bu siparişlerde yoğunlaşıyor ve iki vardiya sipariş zorluğuna bakılmadan karşılaştırılıyor.",
+      "kok_neden": "Fark ekipten değil işten. Gündüz ekibi karmaşık ve çok kalemli siparişleri geceye bırakıyor, hatalar devralınan bu siparişlerde yoğunlaşıyor ve iki vardiya sipariş zorluğuna bakılmadan karşılaştırılıyor.",
       "kok_neden_kelimeler": [
         "devral",
         "çok kalemli",

@@ -55,7 +55,7 @@
      ]
     }
    ],
-   "kok_neden": "The system isn't used because it slows the supervisor's work: allocating work takes five times longer than on paper, supervisors weren't part of the design, and since the project was measured by go-live date rather than usage, the problem wasn't seen.",
+   "kok_neden": "The system isn't used because it slows the supervisor's work. Allocating work takes five times longer than on paper, supervisors weren't part of the design, and since the project was measured by go-live date rather than usage, the problem wasn't seen.",
    "kok_neden_kelimeler": [
     "slow",
     "minutes",
@@ -108,7 +108,7 @@
      ]
     }
    ],
-   "kok_neden": "The system isn't used because there's no support on the floor: training was a one-off long before go-live, there are no super users, and since help arrives days after an error, supervisors go back to paper.",
+   "kok_neden": "The system isn't used because there's no support on the floor. Training was a one-off long before go-live, there are no super users, and since help arrives days after an error, supervisors go back to paper.",
    "kok_neden_kelimeler": [
     "support",
     "training",
@@ -160,7 +160,7 @@
      ]
     }
    ],
-   "kok_neden": "The system isn't used because the old system wasn't switched off: a signed paper list is still mandatory for audits, supervisors do the same work twice, and nobody owns the decision to remove paper.",
+   "kok_neden": "The system isn't used because the old system wasn't switched off. A signed paper list is still mandatory for audits, supervisors do the same work twice, and nobody owns the decision to remove paper.",
    "kok_neden_kelimeler": [
     "paper",
     "sign",

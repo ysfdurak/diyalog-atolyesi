@@ -6,13 +6,13 @@
   "zorluk": 3,
   "alan": "Veri ve raporlama",
   "sure_dk": 8,
-  "acilis": "Personel planlaması için bir yapay zekâ tahmin aracı üç ay pilot olarak denendi. Araç teknik olarak iyi sonuç verdi ama planlamacılar kararlarında neredeyse hiç kullanmadı ve pilot uzatılmadı. Pilotta yer alan planlamacılardan biriyle konuşuyorsun.",
-  "rolun": "Pilotu başlatan veri ve raporlama sorumlususun. Amacın aracı savunmak değil, neden kullanılmadığını anlamak.",
+  "acilis": "Personel planlaması için bir yapay zekâ tahmin aracı üç ay pilot olarak denendi. Araç teknik olarak iyi sonuç verdi ama planlamacılar kararlarında neredeyse hiç kullanmadı ve pilot uzatılmadı.",
+  "rolun": "Veri ve raporlama sende, pilotu sen başlattın. Pelin üç ay kullanması gerekenlerden biriydi.",
   "karakter": {
     "ad": "Pelin",
     "rol": "Personel planlamacısı",
     "tavir": "Merak eden ama temkinli biri; \"araç ilginçti\" diyor. Yargılanmadığını hissedince düşündüğünü açıkça söylüyor.",
-    "ilk_soz": "Araç ilginçti, rakamları da fena değildi. Ama ben planı yine kendi tablomla yaptım."
+    "ilk_soz": "İlginçti araç, rakamı da fena değildi. Planı kendi tablomla yaptım yine."
   },
   "yaniltici_ipuclari": [
     "Planlamacılar yeniliğe kapalı.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "Araç kullanılmadı çünkü kara kutuydu: tahminin hangi etkenden geldiğini göstermiyordu, kendi tablosuyla çeliştiğinde planlamacı hangisinin doğru olduğunu anlayamadı ve plan yanlış çıkarsa sorumluluk yine onda olduğu için anlamadığı rakama güvenmedi.",
+      "kok_neden": "Araç kullanılmadı çünkü kara kutuydu. Tahminin hangi etkenden geldiğini göstermiyordu, kendi tablosuyla çeliştiğinde planlamacı hangisinin doğru olduğunu anlayamadı ve plan yanlış çıkarsa sorumluluk yine onda olduğu için anlamadığı rakama güvenmedi.",
       "kok_neden_kelimeler": [
         "kara kutu",
         "açıkla",
@@ -130,7 +130,7 @@
           ]
         }
       ],
-      "kok_neden": "Araç kullanılmadı çünkü iş akışına girmedi: ayrı bir sayfada, ayrı şifreyle açılıyordu, tahminler planlama tablosuna elle aktarılmalıydı ve yoğun sabahlarda bu ek adım atlandı.",
+      "kok_neden": "Araç kullanılmadı çünkü iş akışına girmedi. Ayrı bir sayfada, ayrı şifreyle açılıyordu, tahminler planlama tablosuna elle aktarılmalıydı ve yoğun sabahlarda bu ek adım atlandı.",
       "kok_neden_kelimeler": [
         "iş akışı",
         "ayrı",
@@ -187,7 +187,7 @@
           ]
         }
       ],
-      "kok_neden": "Araç kullanılmadı çünkü pilot kurgulanmadı: planlamacılara pilotun amacı ve onlardan ne beklendiği anlatılmadı, araç ile kendi tablolarını karşılaştırmaları ve kararlarını kaydetmeleri istenmedi ve süre boyunca kimse sonuç sormadı.",
+      "kok_neden": "Araç kullanılmadı çünkü pilot kurgulanmadı. Planlamacılara pilotun amacı ve onlardan ne beklendiği anlatılmadı, araç ile kendi tablolarını karşılaştırmaları ve kararlarını kaydetmeleri istenmedi ve süre boyunca kimse sonuç sormadı.",
       "kok_neden_kelimeler": [
         "pilot",
         "amaç",

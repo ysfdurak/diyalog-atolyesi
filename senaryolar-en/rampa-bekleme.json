@@ -55,7 +55,7 @@
      ]
     }
    ],
-   "kok_neden": "Trucks wait because the order isn't ready: the picking plan changed but truck times stayed fixed to a year-old plan, the order isn't picked yet when the truck arrives, and loading doesn't start until the missing line comes.",
+   "kok_neden": "Trucks wait because the order isn't ready. The picking plan changed but truck times stayed fixed to a year-old plan, the order isn't picked yet when the truck arrives, and loading doesn't start until the missing line comes.",
    "kok_neden_kelimeler": [
     "order",
     "picking",
@@ -108,7 +108,7 @@
      ]
     }
    ],
-   "kok_neden": "Trucks wait for paperwork: the orders are ready, but loading doesn't start until the delivery note is issued, only one clerk can issue it, and a queue forms when the clerk is away at shift change and lunch.",
+   "kok_neden": "Trucks wait for paperwork. The orders are ready, but loading doesn't start until the delivery note is issued, only one clerk can issue it, and a queue forms when the clerk is away at shift change and lunch.",
    "kok_neden_kelimeler": [
     "delivery note",
     "paperwork",
@@ -160,7 +160,7 @@
      ]
     }
    ],
-   "kok_neden": "Trucks wait for equipment: one of the forklifts needed to load a truck is given to receiving in the mornings, the two departments don't plan forklift sharing, and truck times are set without looking at equipment availability.",
+   "kok_neden": "Trucks wait for equipment. One of the forklifts needed to load a truck is given to receiving in the mornings, the two departments don't plan forklift sharing, and truck times are set without looking at equipment availability.",
    "kok_neden_kelimeler": [
     "forklift",
     "equipment",

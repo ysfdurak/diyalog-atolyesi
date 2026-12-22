@@ -55,7 +55,7 @@
      ]
     }
    ],
-   "kok_neden": "The complaints come from switching to a single cheap carrier: all volume went to one low-cost company, its small branches hold parcels on busy days, and couriers mark parcels \"delivered\" without delivering them to hit their targets.",
+   "kok_neden": "The complaints come from switching to a single cheap carrier. All volume went to one low-cost company, its small branches hold parcels on busy days, and couriers mark parcels \"delivered\" without delivering them to hit their targets.",
    "kok_neden_kelimeler": [
     "single carrier",
     "capacity",
@@ -107,7 +107,7 @@
      ]
     }
    ],
-   "kok_neden": "The complaints come from the promise: deliveries take the normal time, but by marketing's decision the site tells every order \"at your door tomorrow\"; a promise made without changing warehouse and carrier times makes even normal deliveries look late.",
+   "kok_neden": "The complaints come from the promise. Deliveries take the normal time, but by marketing's decision the site tells every order \"at your door tomorrow\"; a promise made without changing warehouse and carrier times makes even normal deliveries look late.",
    "kok_neden_kelimeler": [
     "promise",
     "tomorrow",
@@ -160,7 +160,7 @@
      ]
     }
    ],
-   "kok_neden": "The complaints come from address and contact details: the phone field was made optional, and block and flat numbers aren't asked for separately for housing complexes and apartments; when the courier can't reach the customer, the parcel is left with a neighbour or returned as undeliverable.",
+   "kok_neden": "The complaints come from address and contact details. The phone field was made optional, and block and flat numbers aren't asked for separately for housing complexes and apartments; when the courier can't reach the customer, the parcel is left with a neighbour or returned as undeliverable.",
    "kok_neden_kelimeler": [
     "address",
     "phone",

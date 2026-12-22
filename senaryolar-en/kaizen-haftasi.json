@@ -55,7 +55,7 @@
      ]
     }
    ],
-   "kok_neden": "The results disappeared because the work was considered done when the event ended: most actions were left \"for after the event\" with no owner, that week's temporary fixes weren't made permanent, and the facilitator moved to another area.",
+   "kok_neden": "The results disappeared because the work was considered done when the event ended. Most actions were left \"for after the event\" with no owner, that week's temporary fixes weren't made permanent, and the facilitator moved to another area.",
    "kok_neden_kelimeler": [
     "action",
     "owner",
@@ -109,7 +109,7 @@
      ]
     }
    ],
-   "kok_neden": "The results didn't disappear, they were never real: the event was held in the quietest week, the improvement team actually helped with receiving, and the 35% gain was never measured at normal volume and staffing.",
+   "kok_neden": "The results didn't disappear, they were never real. The event was held in the quietest week, the improvement team actually helped with receiving, and the 35% gain was never measured at normal volume and staffing.",
    "kok_neden_kelimeler": [
     "quiet",
     "volume",
@@ -161,7 +161,7 @@
      ]
     }
    ],
-   "kok_neden": "The results disappeared because the change stayed with one shift: the kaizen team only had the morning shift, the new method was never shown to the evening shift and operators, and the times went back to the old level mostly on the evening shift.",
+   "kok_neden": "The results disappeared because the change stayed with one shift. The kaizen team only had the morning shift, the new method was never shown to the evening shift and operators, and the times went back to the old level mostly on the evening shift.",
    "kok_neden_kelimeler": [
     "shift",
     "didn't take part",

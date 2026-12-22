@@ -1,18 +1,18 @@
 {
   "id": "fayda-olculemiyor",
-  "baslik": "Teslim edilen projenin faydası neden ölçülemiyor?",
+  "baslik": "Teslim edilen projenin faydası ölçülemiyor",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "Proje yönetimi",
   "sure_dk": 7,
-  "acilis": "Bir yıl önce tamamlanan depo içi taşıma optimizasyonu projesi için yönetim kazancın ne olduğunu soruyor. Proje ekibi \"verim arttı\" diyor ama kimse bir rakam veremiyor. Projeyi yürüten proje yöneticisiyle konuşuyorsun.",
-  "rolun": "İyileştirme portföyünden sorumlu yöneticisin. Amacın projeyi değersiz ilan etmek değil, faydanın neden ölçülemediğini anlamak.",
+  "acilis": "Bir yıl önce tamamlanan depo içi taşıma optimizasyonu projesi için yönetim kazancın ne olduğunu soruyor. Proje ekibi \"verim arttı\" diyor ama kimse bir rakam veremiyor.",
+  "rolun": "İyileştirme portföyü sende. Yönetim rakam istiyor, sen de Kerem Bey'e soruyorsun.",
   "karakter": {
     "ad": "Kerem Bey",
     "rol": "Proje yöneticisi",
     "tavir": "Projesiyle gurur duyuyor ama rakam sorusunda geriliyor. Ölçüm sürecini soran birine dürüst.",
-    "ilk_soz": "Proje başarılı oldu, sahadakiler de söylüyor. Rakam istenince işler zorlaşıyor."
+    "ilk_soz": "Sahaya sorun, herkes memnun. Rakam derseniz, orası biraz karışık."
   },
   "yaniltici_ipuclari": [
     "Bu tür faydalar zaten ölçülemez.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "Fayda ölçülemiyor çünkü başlangıç ölçülmedi: hedef rakamsız yazıldı, proje başında başlangıç durumu ölçülmedi ve sonradan yapılan ölçümü karşılaştıracak bir değer yok.",
+      "kok_neden": "Fayda ölçülemiyor çünkü başlangıç ölçülmedi. Hedef rakamsız yazıldı, proje başında başlangıç durumu ölçülmedi ve sonradan yapılan ölçümü karşılaştıracak bir değer yok.",
       "kok_neden_kelimeler": [
         "başlangıç",
         "ölçülmedi",
@@ -131,7 +131,7 @@
           ]
         }
       ],
-      "kok_neden": "Fayda ölçülemiyor çünkü sonuç takip edilmedi: başlangıç ölçülmüştü ve hedef rakamla tanımlıydı, ama proje kapanınca ekip dağıldı, göstergenin sahibi belirlenmedi ve gösterge raporlardan kaldırıldı.",
+      "kok_neden": "Fayda ölçülemiyor çünkü sonuç takip edilmedi. Başlangıç ölçülmüştü ve hedef rakamla tanımlıydı, ama proje kapanınca ekip dağıldı, göstergenin sahibi belirlenmedi ve gösterge raporlardan kaldırıldı.",
       "kok_neden_kelimeler": [
         "takip",
         "sahibi",
@@ -188,7 +188,7 @@
           ]
         }
       ],
-      "kok_neden": "Fayda ölçülemiyor çünkü etkisi başka değişikliklerle karıştı: aynı dönemde yeni forkliftler, yeni vardiya düzeni ve sipariş yapısı değişti; yalnızca toplam verim ölçüldü ve projenin payını ayıracak bir yöntem belirlenmedi.",
+      "kok_neden": "Fayda ölçülemiyor çünkü etkisi başka değişikliklerle karıştı. Aynı dönemde yeni forkliftler, yeni vardiya düzeni ve sipariş yapısı değişti; yalnızca toplam verim ölçüldü ve projenin payını ayıracak bir yöntem belirlenmedi.",
       "kok_neden_kelimeler": [
         "karıştı",
         "toplam verim",

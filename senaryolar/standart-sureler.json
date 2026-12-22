@@ -1,18 +1,18 @@
 {
   "id": "standart-sureler",
-  "baslik": "Standart süreler neden gerçeği yansıtmıyor?",
+  "baslik": "Standart süreler gerçeği yansıtmıyor",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "Veri ve raporlama",
   "sure_dk": 7,
-  "acilis": "Personel planı, iki yıl önce yapılan zaman etüdünden çıkan standart sürelere dayanıyor. Plan her gün gerçekleşenden %25 sapıyor ve amirler planı \"zaten tutmuyor\" diye kullanmıyor. Zaman etüdünü yapan endüstri mühendisiyle konuşuyorsun.",
-  "rolun": "Veri ve raporlama sorumlususun. Amacın etüdü yanlış ilan etmek değil, sürelerin neden tutmadığını anlamak.",
+  "acilis": "Personel planı, iki yıl önce yapılan zaman etüdünden çıkan standart sürelere dayanıyor. Plan her gün gerçekleşenden %25 sapıyor ve amirler planı \"zaten tutmuyor\" diye kullanmıyor.",
+  "rolun": "Veri ve raporlama sende. Etüdü Fikret yapmıştı.",
   "karakter": {
     "ad": "Fikret",
     "rol": "Endüstri mühendisi",
     "tavir": "Yöntemine güveniyor; \"ölçüm doğruydu\" diyor. Ölçümün nasıl yapıldığını soran birine açık konuşuyor.",
-    "ilk_soz": "Ölçümler doğru yapıldı, yüzlerce gözlem var. Bir şeyler sonradan değişmiş olmalı."
+    "ilk_soz": "Yüzlerce gözlem aldım ben orada. Ölçüm doğruydu."
   },
   "yaniltici_ipuclari": [
     "Çalışanlar yavaşladı.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "Süreler tutmuyor çünkü özel bir koşulda ölçüldü: etüt sakin dönemde, izlendiğini bilen en deneyimli toplayıcılarla yapıldı; yeni çalışan, yoğunluk, öğrenme ve yorgunluk payı hesaba katılmadı ve süreler hiç güncellenmedi.",
+      "kok_neden": "Süreler tutmuyor çünkü özel bir koşulda ölçüldü. Etüt sakin dönemde, izlendiğini bilen en deneyimli toplayıcılarla yapıldı; yeni çalışan, yoğunluk, öğrenme ve yorgunluk payı hesaba katılmadı ve süreler hiç güncellenmedi.",
       "kok_neden_kelimeler": [
         "koşul",
         "deneyimli",
@@ -130,7 +130,7 @@
           ]
         }
       ],
-      "kok_neden": "Süreler tutmuyor çünkü iş değişti: etüt tek bir ortalama süre verdi, sonradan artan tek ürünlü e-ticaret siparişlerinde ürün başına süre üç kat fazla ve sipariş tipine göre ayrı süreler hiç belirlenmedi.",
+      "kok_neden": "Süreler tutmuyor çünkü iş değişti. Etüt tek bir ortalama süre verdi, sonradan artan tek ürünlü e-ticaret siparişlerinde ürün başına süre üç kat fazla ve sipariş tipine göre ayrı süreler hiç belirlenmedi.",
       "kok_neden_kelimeler": [
         "sipariş tipi",
         "e-ticaret",
@@ -187,7 +187,7 @@
           ]
         }
       ],
-      "kok_neden": "Süreler tutmuyor çünkü görünmeyen işleri içermiyor: etüt yalnızca doğrudan toplama hareketini ölçtü, ürün arama ve ekipman ile ikmal bekleme süreleri hiç ölçülmedi ve güncellemeler de aynı yöntemle yapılıyor.",
+      "kok_neden": "Süreler tutmuyor çünkü görünmeyen işleri içermiyor. Etüt yalnızca doğrudan toplama hareketini ölçtü, ürün arama ve ekipman ile ikmal bekleme süreleri hiç ölçülmedi ve güncellemeler de aynı yöntemle yapılıyor.",
       "kok_neden_kelimeler": [
         "bekleme",
         "arama",

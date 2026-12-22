@@ -58,7 +58,7 @@
      ]
     }
    ],
-   "kok_neden": "The objection comes from the wrong allocation key: the whole cost is allocated by pallet count, departments that barely use labour pay for it, and one found the same storage cheaper outside.",
+   "kok_neden": "The objection comes from the wrong allocation key. The whole cost is allocated by pallet count, departments that barely use labour pay for it, and one found the same storage cheaper outside.",
    "kok_neden_kelimeler": [
     "key",
     "pallet count",
@@ -113,7 +113,7 @@
      ]
     }
    ],
-   "kok_neden": "The objection comes from the method: the model was prepared without talking to the departments, the first invoice arrived mid-year after budgets were fixed, and departments without a warehouse budget line either objected or moved the cost to other lines.",
+   "kok_neden": "The objection comes from the method. The model was prepared without talking to the departments, the first invoice arrived mid-year after budgets were fixed, and departments without a warehouse budget line either objected or moved the cost to other lines.",
    "kok_neden_kelimeler": [
     "without talking",
     "budget",
@@ -168,7 +168,7 @@
      ]
     }
    ],
-   "kok_neden": "The objection comes from a lack of transparency: the invoice is a single line, half of it is \"overheads\" without saying what it covers, departments can't see what they're paying for, and the outside firm's itemised pricing was seen as more trustworthy.",
+   "kok_neden": "The objection comes from a lack of transparency. The invoice is a single line, half of it is \"overheads\" without saying what it covers, departments can't see what they're paying for, and the outside firm's itemised pricing was seen as more trustworthy.",
    "kok_neden_kelimeler": [
     "transparen",
     "overhead",

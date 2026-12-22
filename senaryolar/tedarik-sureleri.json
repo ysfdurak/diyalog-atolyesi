@@ -1,18 +1,18 @@
 {
   "id": "tedarik-sureleri",
-  "baslik": "Tedarik süreleri neden uzadı?",
+  "baslik": "Tedarik süreleri uzadı",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "Tedarik ve satın alma",
   "sure_dk": 7,
-  "acilis": "Depoya gelen malların sipariş verildikten sonra gelme süresi bir yılda ortalama 9 günden 16 güne çıktı. Stok seviyeleri artırılmak zorunda kalındı. Tedarik planlama uzmanıyla konuşuyorsun.",
-  "rolun": "Tedarik zincirinden sorumlu yöneticisin. Amacın tedarikçileri suçlamak değil, sürelerin neden uzadığını anlamak.",
+  "acilis": "Depoya gelen malların sipariş verildikten sonra gelme süresi bir yılda ortalama 9 günden 16 güne çıktı. Stok seviyeleri artırılmak zorunda kalındı.",
+  "rolun": "Tedarik zincirinden sorumlusun. Siparişleri Orhan planlıyor.",
   "karakter": {
     "ad": "Orhan",
     "rol": "Tedarik planlama uzmanı",
     "tavir": "Analitik ve sakin; \"piyasa koşulları\" diyor. Süreyi parça parça soran birine açık konuşuyor.",
-    "ilk_soz": "Piyasada herkesin süreleri uzadı, bunu söyleyebilirim. Ama hepsi o değil."
+    "ilk_soz": "Herkeste uzadı bu süreler. Hepsi ondan mı, orası ayrı."
   },
   "yaniltici_ipuclari": [
     "Piyasa koşulları kötüleşti.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "Süre tedarikçide değil bizde uzadı: siparişler günlükten haftalık toplu gönderime geçti, ihtiyaç ile sipariş arasında ortalama dört gün kayboluyor ve tedarikçilerin kendi süreleri aslında değişmedi.",
+      "kok_neden": "Süre tedarikçide değil bizde uzadı. Siparişler günlükten haftalık toplu gönderime geçti, ihtiyaç ile sipariş arasında ortalama dört gün kayboluyor ve tedarikçilerin kendi süreleri aslında değişmedi.",
       "kok_neden_kelimeler": [
         "haftalık",
         "toplu gönderim",
@@ -130,7 +130,7 @@
           ]
         }
       ],
-      "kok_neden": "Süre mal kabulden sonra uzadı: mal zamanında geliyor ama kalite kontrol ve sisteme giriş beş gün sürüyor; kontrol eden iki kişiden biri ayrıldı ve yerine kimse alınmadı.",
+      "kok_neden": "Süre mal kabulden sonra uzadı. Mal zamanında geliyor ama kalite kontrol ve sisteme giriş beş gün sürüyor; kontrol eden iki kişiden biri ayrıldı ve yerine kimse alınmadı.",
       "kok_neden_kelimeler": [
         "kalite kontrol",
         "beş gün",
@@ -187,7 +187,7 @@
           ]
         }
       ],
-      "kok_neden": "Süre yolda uzadı: nakliye maliyetini düşürmek için uzak tedarikçilerin malları aktarma merkezinde toplanıp haftada bir getirilmeye başlandı ve yolda geçen süre iki günden yediye çıktı.",
+      "kok_neden": "Süre yolda uzadı. Nakliye maliyetini düşürmek için uzak tedarikçilerin malları aktarma merkezinde toplanıp haftada bir getirilmeye başlandı ve yolda geçen süre iki günden yediye çıktı.",
       "kok_neden_kelimeler": [
         "yolda",
         "konsolide",

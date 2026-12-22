@@ -55,7 +55,7 @@
      ]
     }
    ],
-   "kok_neden": "Supervisors can't reach data because of devices and access: the reporting system doesn't open on a phone, there's no computer for supervisors in the warehouse, and an expired password needs an IT ticket, so the easiest route is to message the data team.",
+   "kok_neden": "Supervisors can't reach data because of devices and access. The reporting system doesn't open on a phone, there's no computer for supervisors in the warehouse, and an expired password needs an IT ticket, so the easiest route is to message the data team.",
    "kok_neden_kelimeler": [
     "phone",
     "computer",
@@ -108,7 +108,7 @@
      ]
     }
    ],
-   "kok_neden": "The system wasn't built for the supervisor's question: he wants to see yesterday's performance by person, but the system is by warehouse and department, full of filters, and there's no view or training prepared for supervisors.",
+   "kok_neden": "The system wasn't built for the supervisor's question. He wants to see yesterday's performance by person, but the system is by warehouse and department, full of filters, and there's no view or training prepared for supervisors.",
    "kok_neden_kelimeler": [
     "by person",
     "view",
@@ -161,7 +161,7 @@
      ]
     }
    ],
-   "kok_neden": "Supervisors want the data team's approval, not the system: the manager only counts the data team's report as official, the one time a supervisor's own figure differed he had to explain himself, and since then he doesn't trust what he looks up.",
+   "kok_neden": "Supervisors want the data team's approval, not the system. The manager only counts the data team's report as official, the one time a supervisor's own figure differed he had to explain himself, and since then he doesn't trust what he looks up.",
    "kok_neden_kelimeler": [
     "official",
     "trust",

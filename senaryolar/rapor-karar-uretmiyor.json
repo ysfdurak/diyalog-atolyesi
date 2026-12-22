@@ -1,18 +1,18 @@
 {
   "id": "rapor-karar-uretmiyor",
-  "baslik": "Haftalık rapor neden hiçbir karara yol açmıyor?",
+  "baslik": "Haftalık rapor hiçbir karara yol açmıyor",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "Veri ve raporlama",
   "sure_dk": 7,
-  "acilis": "Her pazartesi yönetime 25 sayfalık operasyon raporu gidiyor. Raporu hazırlamak bir günü alıyor; toplantı tutanaklarına bakınca son üç ayda rapora dayanan tek bir karar yok. Raporu sunan operasyon müdürüyle konuşuyorsun.",
-  "rolun": "Raporlama sorumlususun. Amacın raporu kısaltmak değil, neden karar üretmediğini anlamak.",
+  "acilis": "Her pazartesi yönetime 25 sayfalık operasyon raporu gidiyor. Raporu hazırlamak bir günü alıyor; toplantı tutanaklarına bakınca son üç ayda rapora dayanan tek bir karar yok.",
+  "rolun": "Raporlama sorumlususun. Raporu her pazartesi Sinan sunuyor.",
   "karakter": {
     "ad": "Sinan",
     "rol": "Operasyon müdürü",
     "tavir": "Pragmatik; \"rapor istendi, hazırlıyoruz\" diyor. Toplantının nasıl geçtiğini soran birine dürüst davranıyor.",
-    "ilk_soz": "Rapor istendiği gibi her hafta zamanında gidiyor. Gerisi yönetimin işi."
+    "ilk_soz": "Rapor her hafta zamanında gidiyor. Gerisi yönetimin işi."
   },
   "yaniltici_ipuclari": [
     "Yönetim raporu okumuyor.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "Rapor geçmişi anlatıyor, karara çağırmıyor: toplantıda grafikler okunuyor ama raporda öneri ya da karar seçeneği yok, içerik iki yıl önceki bir istekle belirlendi ve hiç gözden geçirilmedi.",
+      "kok_neden": "Rapor geçmişi anlatıyor, karara çağırmıyor. Toplantıda grafikler okunuyor ama raporda öneri ya da karar seçeneği yok, içerik iki yıl önceki bir istekle belirlendi ve hiç gözden geçirilmedi.",
       "kok_neden_kelimeler": [
         "öneri",
         "karar seçeneği",
@@ -131,7 +131,7 @@
           ]
         }
       ],
-      "kok_neden": "Rapor yönetimin kararlarıyla bağlantısız: yönetim kararlarını maliyet bilgisiyle veriyor ama raporda maliyet yok, içerik yönetime sorulmadan operasyonun göstergelerinden seçildi ve rapor gündemin sonuna kalıyor.",
+      "kok_neden": "Rapor yönetimin kararlarıyla bağlantısız. Yönetim kararlarını maliyet bilgisiyle veriyor ama raporda maliyet yok, içerik yönetime sorulmadan operasyonun göstergelerinden seçildi ve rapor gündemin sonuna kalıyor.",
       "kok_neden_kelimeler": [
         "maliyet",
         "sorulmadı",
@@ -187,7 +187,7 @@
           ]
         }
       ],
-      "kok_neden": "Rapor sorunu gösteriyor ama sahiplendirmiyor: kırmızı göstergelere sorumlu ve tarih atanmıyor, toplantıda kimin üstleneceği sorulmuyor ve karar ancak sorun müşteri şikâyetine dönüşünce veriliyor.",
+      "kok_neden": "Rapor sorunu gösteriyor ama sahiplendirmiyor. Kırmızı göstergelere sorumlu ve tarih atanmıyor, toplantıda kimin üstleneceği sorulmuyor ve karar ancak sorun müşteri şikâyetine dönüşünce veriliyor.",
       "kok_neden_kelimeler": [
         "sorumlu",
         "sahip",

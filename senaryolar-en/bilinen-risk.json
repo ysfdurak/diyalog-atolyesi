@@ -59,7 +59,7 @@
      ]
     }
    ],
-   "kok_neden": "The risk was known but not managed: it was put on the list without an owner, a mitigation or a \"stop if this date passes\" trigger, the list was not read in meetings, and the overrun was noticed when two dock doors had already been removed.",
+   "kok_neden": "The risk was known but not managed. It was put on the list without an owner, a mitigation or a \"stop if this date passes\" trigger, the list was not read in meetings, and the overrun was noticed when two dock doors had already been removed.",
    "kok_neden_kelimeler": [
     "owner",
     "trigger",
@@ -114,7 +114,7 @@
      ]
     }
    ],
-   "kok_neden": "The risk was taken knowingly: the overrun was spotted two months earlier and passed to the sponsor, but the work was not postponed because the budget had to be spent before the year ended; moving it after the campaign would have pushed the budget into the next year.",
+   "kok_neden": "The risk was taken knowingly. The overrun was spotted two months earlier and passed to the sponsor, but the work was not postponed because the budget had to be spent before the year ended; moving it after the campaign would have pushed the budget into the next year.",
    "kok_neden_kelimeler": [
     "budget",
     "knowingly",
@@ -170,7 +170,7 @@
      ]
     }
    ],
-   "kok_neden": "The risk happened because nobody knew the campaign date had changed: the plan was built on last year's calendar, marketing brought the campaign forward two weeks without telling the project team, and the date on the list was never verified.",
+   "kok_neden": "The risk happened because nobody knew the campaign date had changed. The plan was built on last year's calendar, marketing brought the campaign forward two weeks without telling the project team, and the date on the list was never verified.",
    "kok_neden_kelimeler": [
     "campaign",
     "date",

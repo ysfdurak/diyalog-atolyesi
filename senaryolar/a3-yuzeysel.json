@@ -6,13 +6,13 @@
   "zorluk": 3,
   "alan": "Kalite ve iyileştirme",
   "sure_dk": 8,
-  "acilis": "Son altı ayda hazırlanan 24 A3 çalışmasının 19'unda kök neden \"eğitim eksikliği\" ya da \"dikkatsizlik\", çözüm \"eğitim verilmesi\". Aynı sorunlar tekrar ediyor. A3'leri hazırlayan ekip liderlerinden biriyle konuşuyorsun.",
-  "rolun": "A3 çalışmalarını değerlendiren iyileştirme yöneticisisin. Amacın A3'leri reddetmek değil, neden kök nedene inilmediğini anlamak.",
+  "acilis": "Son altı ayda hazırlanan 24 A3 çalışmasının 19'unda kök neden \"eğitim eksikliği\" ya da \"dikkatsizlik\", çözüm \"eğitim verilmesi\". Aynı sorunlar tekrar ediyor.",
+  "rolun": "İyileştirme yöneticisisin, A3'ler onay için sana geliyor. Serdar'ınkini de sen onaylamıştın.",
   "karakter": {
     "ad": "Serdar",
     "rol": "Ekip lideri",
     "tavir": "İşini yapmış olmak istiyor; \"formu doldurduk\" diyor. Nasıl çalıştığını soran birine açık konuşuyor.",
-    "ilk_soz": "A3'ü istenen şekilde hazırladık, onaylandı da. Başka ne yapabilirdik bilmiyorum."
+    "ilk_soz": "A3'te bir eksik mi var? Onaylanmıştı o."
   },
   "yaniltici_ipuclari": [
     "Ekip liderleri A3'ü ciddiye almıyor.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "A3'ler masa başında yazılıyor: sahaya gidilmiyor ve veri toplanmıyor, sorunu yaşayan operatörler analize katılmıyor ve değerlendirme kök nedenin doğrulanmasını değil formun dolu olmasını istiyor.",
+      "kok_neden": "A3'ler masa başında yazılıyor. Sahaya gidilmiyor ve veri toplanmıyor, sorunu yaşayan operatörler analize katılmıyor ve değerlendirme kök nedenin doğrulanmasını değil formun dolu olmasını istiyor.",
       "kok_neden_kelimeler": [
         "saha",
         "veri",
@@ -131,7 +131,7 @@
           ]
         }
       ],
-      "kok_neden": "A3'ler güvenli kök nedende duruyor: sahada asıl nedeni (eksik personel planı) gördüler ama yönetim kararlarını ya da başka bölümleri işaret eden bir neden yazmak riskli bulundu; 'eğitim eksikliği' kimseyi rahatsız etmiyor.",
+      "kok_neden": "A3'ler güvenli kök nedende duruyor. Sahada asıl nedeni (eksik personel planı) gördüler ama yönetim kararlarını ya da başka bölümleri işaret eden bir neden yazmak riskli bulundu; 'eğitim eksikliği' kimseyi rahatsız etmiyor.",
       "kok_neden_kelimeler": [
         "risk",
         "yönetim",
@@ -188,7 +188,7 @@
           ]
         }
       ],
-      "kok_neden": "A3'ler sayı hedefi için üretiliyor: ayda dört A3 hedefi var, kısa sürede yetiştirmek için önceki A3'ler kopyalanıyor ve analiz tek başına şablondaki örnek cevaplarla yapılıyor.",
+      "kok_neden": "A3'ler sayı hedefi için üretiliyor. Ayda dört A3 hedefi var, kısa sürede yetiştirmek için önceki A3'ler kopyalanıyor ve analiz tek başına şablondaki örnek cevaplarla yapılıyor.",
       "kok_neden_kelimeler": [
         "sayı",
         "hedef",

@@ -54,7 +54,7 @@
      ]
     }
    ],
-   "kok_neden": "The complaint repeats because the customer's expectation was never defined: the store wants cases split by department, the system has no department information and cases are split by volume; every time the action was \"be careful\" training.",
+   "kok_neden": "The complaint repeats because the customer's expectation was never defined. The store wants cases split by department, the system has no department information and cases are split by volume; every time the action was \"be careful\" training.",
    "kok_neden_kelimeler": [
     "department",
     "expectation",
@@ -107,7 +107,7 @@
      ]
     }
    ],
-   "kok_neden": "The complaint repeats because the action didn't stick: department-coded labels were used in the first week, then dropped; nobody ever checked that the action continued, and the form closed itself when the date passed.",
+   "kok_neden": "The complaint repeats because the action didn't stick. Department-coded labels were used in the first week, then dropped; nobody ever checked that the action continued, and the form closed itself when the date passed.",
    "kok_neden_kelimeler": [
     "check",
     "stick",
@@ -159,7 +159,7 @@
      ]
     }
    ],
-   "kok_neden": "The root of the complaint is consolidation, not picking: to save costs the store's orders were merged into one shipment, so different department orders went into the same cases; the actions targeted the picking team, and transport planning, which made the decision, was never told about the complaint.",
+   "kok_neden": "The root of the complaint is consolidation, not picking. To save costs the store's orders were merged into one shipment, so different department orders went into the same cases; the actions targeted the picking team, and transport planning, which made the decision, was never told about the complaint.",
    "kok_neden_kelimeler": [
     "merg",
     "transport planning",

@@ -59,7 +59,7 @@
      ]
     }
    ],
-   "kok_neden": "The requests are waiting in operations, not in IT: they are written without business rules or examples, and because the questions asked in analysis go unanswered, they stay in \"awaiting information\" status.",
+   "kok_neden": "The requests are waiting in operations, not in IT. They are written without business rules or examples, and because the questions asked in analysis go unanswered, they stay in \"awaiting information\" status.",
    "kok_neden_kelimeler": [
     "missing",
     "answer",
@@ -115,7 +115,7 @@
      ]
     }
    ],
-   "kok_neden": "The requests are waiting because of prioritisation: the order is decided by vote without measurable criteria, urgent jobs from senior management break the plan, and small operations requests always fall behind because they are not packaged.",
+   "kok_neden": "The requests are waiting because of prioritisation. The order is decided by vote without measurable criteria, urgent jobs from senior management break the plan, and small operations requests always fall behind because they are not packaged.",
    "kok_neden_kelimeler": [
     "priorit",
     "criteri",
@@ -174,7 +174,7 @@
      ]
     }
    ],
-   "kok_neden": "The requests are waiting because of capacity, not unwillingness: most operations requests touch the WMS, only the external vendor can change the WMS, the contract hours ran out, and the requesters were never told.",
+   "kok_neden": "The requests are waiting because of capacity, not unwillingness. Most operations requests touch the WMS, only the external vendor can change the WMS, the contract hours ran out, and the requesters were never told.",
    "kok_neden_kelimeler": [
     "wms",
     "vendor",

@@ -56,7 +56,7 @@
      ]
     }
    ],
-   "kok_neden": "The gaps repeat because the system allows them: an account can be opened before documents are uploaded, \"to be completed later\" gets forgotten, and while last year's recommended mandatory field check waits in the IT queue, only training was given.",
+   "kok_neden": "The gaps repeat because the system allows them. An account can be opened before documents are uploaded, \"to be completed later\" gets forgotten, and while last year's recommended mandatory field check waits in the IT queue, only training was given.",
    "kok_neden_kelimeler": [
     "system",
     "allow",
@@ -109,7 +109,7 @@
      ]
     }
    ],
-   "kok_neden": "The gaps repeat because of time pressure: during campaigns employees are expected to open 15 accounts a day, a full due diligence interview doesn't fit that pace, and since targets are set without consulting compliance, training alone doesn't work.",
+   "kok_neden": "The gaps repeat because of time pressure. During campaigns employees are expected to open 15 accounts a day, a full due diligence interview doesn't fit that pace, and since targets are set without consulting compliance, training alone doesn't work.",
    "kok_neden_kelimeler": [
     "time",
     "campaign",
@@ -163,7 +163,7 @@
      ]
     }
    ],
-   "kok_neden": "The gaps repeat because the rule is unclear: the documents required for foreign national and company accounts change often, no written document list by account type was handed out, and since the system doesn't recognise the extra documents, missing ones slip through.",
+   "kok_neden": "The gaps repeat because the rule is unclear. The documents required for foreign national and company accounts change often, no written document list by account type was handed out, and since the system doesn't recognise the extra documents, missing ones slip through.",
    "kok_neden_kelimeler": [
     "unclear",
     "document list",

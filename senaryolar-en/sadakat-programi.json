@@ -55,7 +55,7 @@
      ]
     }
    ],
-   "kok_neden": "The programme didn't take off because joining is a hassle: to become a member you have to download an app and fill in a long form, joining at the till isn't possible, and cashiers don't explain the programme so the queue doesn't grow.",
+   "kok_neden": "The programme didn't take off because joining is a hassle. To become a member you have to download an app and fill in a long form, joining at the till isn't possible, and cashiers don't explain the programme so the queue doesn't grow.",
    "kok_neden_kelimeler": [
     "join",
     "app",
@@ -108,7 +108,7 @@
      ]
     }
    ],
-   "kok_neden": "The programme didn't take off because the reward is too far off: joining is easy, but the first discount needs heavy spending, points can only be used after 45 days, and the design was based on finance's cost limit without asking customers.",
+   "kok_neden": "The programme didn't take off because the reward is too far off. Joining is easy, but the first discount needs heavy spending, points can only be used after 45 days, and the design was based on finance's cost limit without asking customers.",
    "kok_neden_kelimeler": [
     "reward",
     "point",
@@ -161,7 +161,7 @@
      ]
     }
    ],
-   "kok_neden": "The programme never started in the stores: the digital team designed it without involving store operations, store teams were neither trained nor given sign-up targets, and no members come from the stores, where most sales happen.",
+   "kok_neden": "The programme never started in the stores. The digital team designed it without involving store operations, store teams were neither trained nor given sign-up targets, and no members come from the stores, where most sales happen.",
    "kok_neden_kelimeler": [
     "store",
     "training",

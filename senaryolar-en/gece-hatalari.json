@@ -59,7 +59,7 @@
      ]
     }
    ],
-   "kok_neden": "The night errors come from light, not fatigue: half the aisle lighting is switched off to save energy, labels on the top racks are hard to read and similar codes get mixed up; the team can't reach facilities management, who made the decision.",
+   "kok_neden": "The night errors come from light, not fatigue. Half the aisle lighting is switched off to save energy, labels on the top racks are hard to read and similar codes get mixed up; the team can't reach facilities management, who made the decision.",
    "kok_neden_kelimeler": [
     "lighting",
     "light",
@@ -115,7 +115,7 @@
      ]
     }
    ],
-   "kok_neden": "The night errors come from a lack of support: in the day there is someone to turn to for every problem, at night there is one supervisor, and when a stock or system problem comes up pickers take a similar product and work around it.",
+   "kok_neden": "The night errors come from a lack of support. In the day there is someone to turn to for every problem, at night there is one supervisor, and when a stock or system problem comes up pickers take a similar product and work around it.",
    "kok_neden_kelimeler": [
     "support",
     "person in charge",
@@ -171,7 +171,7 @@
      ]
     }
    ],
-   "kok_neden": "The difference comes from the work, not the team: the day team leaves complex, multi-line orders for the night, errors concentrate in these handed-over orders, and the two shifts are compared without looking at order difficulty.",
+   "kok_neden": "The difference comes from the work, not the team. The day team leaves complex, multi-line orders for the night, errors concentrate in these handed-over orders, and the two shifts are compared without looking at order difficulty.",
    "kok_neden_kelimeler": [
     "handed over",
     "multi-line",

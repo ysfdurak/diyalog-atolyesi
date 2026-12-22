@@ -58,7 +58,7 @@
      ]
     }
    ],
-   "kok_neden": "Returns pile up because they're waiting for a decision: there's no written rule for resellability, every doubtful product waits for the category manager's approval, and approvals are looked at once a week.",
+   "kok_neden": "Returns pile up because they're waiting for a decision. There's no written rule for resellability, every doubtful product waits for the category manager's approval, and approvals are looked at once a week.",
    "kok_neden_kelimeler": [
     "rule",
     "approv",
@@ -114,7 +114,7 @@
      ]
     }
    ],
-   "kok_neden": "Returns wait because people are moved away: the returns team isn't measured separately or treated as a priority, half the team is moved to picking when shipping gets busy, and parcels pile up unopened.",
+   "kok_neden": "Returns wait because people are moved away. The returns team isn't measured separately or treated as a priority, half the team is moved to picking when shipping gets busy, and parcels pile up unopened.",
    "kok_neden_kelimeler": [
     "moved",
     "priority",
@@ -170,7 +170,7 @@
      ]
     }
    ],
-   "kok_neden": "Returns wait because of the record: customer service has to open a return record before a parcel can be processed, the courier brings parcels to the warehouse before the record exists, and parcels without a record don't count in the measures, so they're nobody's priority.",
+   "kok_neden": "Returns wait because of the record. Customer service has to open a return record before a parcel can be processed, the courier brings parcels to the warehouse before the record exists, and parcels without a record don't count in the measures, so they're nobody's priority.",
    "kok_neden_kelimeler": [
     "record",
     "customer service",

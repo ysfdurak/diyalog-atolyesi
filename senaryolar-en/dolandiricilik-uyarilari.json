@@ -59,7 +59,7 @@
      ]
     }
    ],
-   "kok_neden": "The system misses cases because of the flood of alerts: almost all alerts are false alarms, analysts review them in order of arrival, the customer notices real cases before they are reached, and false alarm information never feeds back into the rules.",
+   "kok_neden": "The system misses cases because of the flood of alerts. Almost all alerts are false alarms, analysts review them in order of arrival, the customer notices real cases before they are reached, and false alarm information never feeds back into the rules.",
    "kok_neden_kelimeler": [
     "false alarm",
     "queue",
@@ -115,7 +115,7 @@
      ]
     }
    ],
-   "kok_neden": "The system misses cases because the rules are outdated: they were written three years ago for card skimming, today's cases are small transactions made by customers tricked on the phone, and these get low risk scores so they never generate an alert.",
+   "kok_neden": "The system misses cases because the rules are outdated. They were written three years ago for card skimming, today's cases are small transactions made by customers tricked on the phone, and these get low risk scores so they never generate an alert.",
    "kok_neden_kelimeler": [
     "rule",
     "outdated",
@@ -171,7 +171,7 @@
      ]
     }
    ],
-   "kok_neden": "The system misses cases because the data is disconnected: fraud complaints to the call centre don't reach the monitoring team, and even though the same fake sites keep coming up in complaints, they only reach the rules months later.",
+   "kok_neden": "The system misses cases because the data is disconnected. Fraud complaints to the call centre don't reach the monitoring team, and even though the same fake sites keep coming up in complaints, they only reach the rules months later.",
    "kok_neden_kelimeler": [
     "complaint",
     "disconnect",

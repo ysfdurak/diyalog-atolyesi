@@ -1,18 +1,18 @@
 {
   "id": "geciken-teslimler",
-  "baslik": "Mert'in teslimleri neden gecikiyor?",
+  "baslik": "Mert'in teslimleri gecikiyor",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 1,
   "alan": "Ekip yönetimi",
   "sure_dk": 6,
-  "acilis": "Ekibindeki analist Mert son bir ayda 4 raporu geç teslim etti. Önceden en güvenilir kişilerden biriydi. Birebir görüşmedesiniz.",
-  "rolun": "Mert'in yöneticisisin. Amacın hesap sormak değil, neyin değiştiğini anlamak.",
+  "acilis": "Ekibindeki analist Mert son bir ayda 4 raporu geç teslim etti. Önceden en güvenilir kişilerden biriydi.",
+  "rolun": "Mert'in yöneticisisin. Görüşmeyi sen istedin, konuyu tahmin ediyor.",
   "karakter": {
     "ad": "Mert",
     "rol": "Ekibindeki analist",
     "tavir": "Yorgun ve çekingen. Şikâyetçi görünmek istemiyor, sorunu kendi üstüne alıyor. Yargılanmadığını hissedince anlatıyor.",
-    "ilk_soz": "Raporlar için görüşeceğimizi tahmin etmiştim. Kusura bakmayın, toparlayacağım."
+    "ilk_soz": "Raporlar için, değil mi? Kusura bakmayın, toparlayacağım."
   },
   "yaniltici_ipuclari": [
     "Biraz motivasyonum düştü sanırım.",
@@ -91,7 +91,7 @@
           ]
         }
       ],
-      "kok_neden": "Belirsiz önceliklendirme ve araç eksikliği: iki yöneticiden gelen işler çakışıyor ve raporlar elle hazırlanıyor. Motivasyon düşüşü bunun sonucu, sebebi değil.",
+      "kok_neden": "Belirsiz önceliklendirme ve araç eksikliği. İki yöneticiden gelen işler çakışıyor ve raporlar elle hazırlanıyor. Motivasyon düşüşü bunun sonucu, sebebi değil.",
       "kok_neden_kelimeler": [
         "öncelik",
         "iki yönetici",
@@ -156,7 +156,7 @@
           ]
         }
       ],
-      "kok_neden": "Gecikme Mert'ten değil veriden: veri ambarı taşındıktan sonra veri geç ve hatalı geliyor, Mert her raporu elle düzeltiyor ve veri ekibinden dönüş alamadığı sorunu yöneticisine de taşımadı.",
+      "kok_neden": "Gecikme Mert'ten değil veriden. Veri ambarı taşındıktan sonra veri geç ve hatalı geliyor, Mert her raporu elle düzeltiyor ve veri ekibinden dönüş alamadığı sorunu yöneticisine de taşımadı.",
       "kok_neden_kelimeler": [
         "veri",
         "geç",
@@ -220,7 +220,7 @@
           ]
         }
       ],
-      "kok_neden": "Gecikme Mert'in işinden değil onay sürecinden: raporlar zamanında bitiyor ama yeni müdürün onay turu günler sürüyor ve teslim tarihi onay günü sayıldığı için bekleme Mert'in gecikmesi gibi görünüyor.",
+      "kok_neden": "Gecikme Mert'in işinden değil onay sürecinden. Raporlar zamanında bitiyor ama yeni müdürün onay turu günler sürüyor ve teslim tarihi onay günü sayıldığı için bekleme Mert'in gecikmesi gibi görünüyor.",
       "kok_neden_kelimeler": [
         "onay",
         "müdür",

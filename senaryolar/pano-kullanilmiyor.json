@@ -6,13 +6,13 @@
   "zorluk": 2,
   "alan": "Veri ve raporlama",
   "sure_dk": 7,
-  "acilis": "Üç ay önce depo müdürleri için Power BI'da bir operasyon panosu hazırlandı. Kullanım kayıtlarına göre son ayda panoyu yalnızca iki kişi açtı. Panoyu en çok kullanması beklenen depo müdürlerinden biriyle konuşuyorsun.",
-  "rolun": "Panoyu hazırlatan raporlama sorumlususun. Amacın panoyu savunmak değil, neden kullanılmadığını anlamak.",
+  "acilis": "Üç ay önce depo müdürleri için Power BI'da bir operasyon panosu hazırlandı. Kullanım kayıtlarına göre son ayda panoyu yalnızca iki kişi açtı.",
+  "rolun": "Raporlama sorumlususun, panoyu sen hazırlattın. Güney deposunda Rıza Bey'in odasındasın.",
   "karakter": {
     "ad": "Rıza",
     "rol": "Güney depo müdürü",
     "tavir": "Nazik ama ilgisiz; \"vakit bulamıyorum\" deyip geçiyor. İşini nasıl yönettiğini soran birine açılıyor.",
-    "ilk_soz": "Panoya bakmak istiyorum aslında, ama gün içinde hiç fırsat olmuyor."
+    "ilk_soz": "Bakacağım, aklımda. Gün içinde bir türlü fırsat olmuyor."
   },
   "yaniltici_ipuclari": [
     "Müdürler teknolojiye uzak.",
@@ -73,7 +73,7 @@
           ]
         }
       ],
-      "kok_neden": "Pano kullanılmıyor çünkü kararın hızına yetişmiyor: müdürün kararları gün içi ve anlık, pano ise bir önceki günün verisini gösteriyor; anlık bilgi WhatsApp grubundan ve sahadan geliyor.",
+      "kok_neden": "Pano kullanılmıyor çünkü kararın hızına yetişmiyor. Müdürün kararları gün içi ve anlık, pano ise bir önceki günün verisini gösteriyor; anlık bilgi WhatsApp grubundan ve sahadan geliyor.",
       "kok_neden_kelimeler": [
         "önceki gün",
         "anlık",
@@ -129,7 +129,7 @@
           ]
         }
       ],
-      "kok_neden": "Pano kullanılmıyor çünkü müdürün sorusuna cevap vermiyor: eldeki bütün veri kırk grafiğe döküldü, müdüre ne bilmek istediği sorulmadı ve en önemli soru olan yetişmeyecek siparişler panoda yok.",
+      "kok_neden": "Pano kullanılmıyor çünkü müdürün sorusuna cevap vermiyor. Eldeki bütün veri kırk grafiğe döküldü, müdüre ne bilmek istediği sorulmadı ve en önemli soru olan yetişmeyecek siparişler panoda yok.",
       "kok_neden_kelimeler": [
         "soru",
         "grafik",
@@ -185,7 +185,7 @@
           ]
         }
       ],
-      "kok_neden": "Pano kullanılmıyor çünkü müdür rakamlara güvenmiyor: ilk açtığında sevkiyat sayısı bildiğinden farklıydı, farkın nedeni olan tanım ne açıklandı ne panoya yazıldı ve müdür kendi Excel'ine döndü.",
+      "kok_neden": "Pano kullanılmıyor çünkü müdür rakamlara güvenmiyor. İlk açtığında sevkiyat sayısı bildiğinden farklıydı, farkın nedeni olan tanım ne açıklandı ne panoya yazıldı ve müdür kendi Excel'ine döndü.",
       "kok_neden_kelimeler": [
         "güven",
         "tanım",

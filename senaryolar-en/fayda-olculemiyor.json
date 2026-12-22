@@ -60,7 +60,7 @@
      ]
     }
    ],
-   "kok_neden": "The benefit can't be measured because the baseline wasn't measured: the goal was written without a number, the starting situation wasn't measured at the beginning, and there is no value to compare the later measurement with.",
+   "kok_neden": "The benefit can't be measured because the baseline wasn't measured. The goal was written without a number, the starting situation wasn't measured at the beginning, and there is no value to compare the later measurement with.",
    "kok_neden_kelimeler": [
     "baseline",
     "not measured",
@@ -117,7 +117,7 @@
      ]
     }
    ],
-   "kok_neden": "The benefit can't be measured because the results weren't followed up: the baseline had been measured and the goal defined with a number, but when the project closed the team dispersed, no owner was set for the metric, and it was removed from the reports.",
+   "kok_neden": "The benefit can't be measured because the results weren't followed up. The baseline had been measured and the goal defined with a number, but when the project closed the team dispersed, no owner was set for the metric, and it was removed from the reports.",
    "kok_neden_kelimeler": [
     "follow",
     "owner",
@@ -174,7 +174,7 @@
      ]
     }
    ],
-   "kok_neden": "The benefit can't be measured because its effect got mixed up with other changes: new forklifts, a new shift pattern and a different order mix came in the same period; only overall productivity was measured, and no method was set to separate the project's share.",
+   "kok_neden": "The benefit can't be measured because its effect got mixed up with other changes. New forklifts, a new shift pattern and a different order mix came in the same period; only overall productivity was measured, and no method was set to separate the project's share.",
    "kok_neden_kelimeler": [
     "mixed",
     "overall productivity",

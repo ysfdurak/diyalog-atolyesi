@@ -59,7 +59,7 @@
      ]
     }
    ],
-   "kok_neden": "Suggestions have no owner after approval: no implementer or date is assigned, suggestions that another department has to do sit waiting, and the system is measured by the number of suggestions, not the implementation rate.",
+   "kok_neden": "Suggestions have no owner after approval. No implementer or date is assigned, suggestions that another department has to do sit waiting, and the system is measured by the number of suggestions, not the implementation rate.",
    "kok_neden_kelimeler": [
     "owner",
     "responsible",
@@ -115,7 +115,7 @@
      ]
     }
    ],
-   "kok_neden": "Suggestions get stuck in budget and IT queues: even a suggestion needing a small expense or a screen change turns into a normal purchasing or IT request and joins the queue; there's no small budget or fast track set aside for suggestions.",
+   "kok_neden": "Suggestions get stuck in budget and IT queues. Even a suggestion needing a small expense or a screen change turns into a normal purchasing or IT request and joins the queue; there's no small budget or fast track set aside for suggestions.",
    "kok_neden_kelimeler": [
     "budget",
     "it",
@@ -171,7 +171,7 @@
      ]
     }
    ],
-   "kok_neden": "Approval isn't a real evaluation: 90% of suggestions are approved to encourage people, impossible and duplicate suggestions stay on the list, and the department that has to implement them isn't consulted before approval.",
+   "kok_neden": "Approval isn't a real evaluation. 90% of suggestions are approved to encourage people, impossible and duplicate suggestions stay on the list, and the department that has to implement them isn't consulted before approval.",
    "kok_neden_kelimeler": [
     "approv",
     "impossible",

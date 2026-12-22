@@ -6,13 +6,13 @@
   "zorluk": 2,
   "alan": "Veri ve raporlama",
   "sure_dk": 7,
-  "acilis": "Yönetim toplantısında operasyonun raporu siparişlerin %96'sının zamanında gittiğini, müşteri hizmetlerinin raporu ise %81'ini gösterdi. Toplantı rakam tartışmasıyla geçti. Operasyon raporunu hazırlayan analistle konuşuyorsun.",
-  "rolun": "Raporlama sorumlususun. Amacın hangi rakamın doğru olduğuna karar vermek değil, farkın nereden geldiğini anlamak.",
+  "acilis": "Yönetim toplantısında operasyonun raporu siparişlerin %96'sının zamanında gittiğini, müşteri hizmetlerinin raporu ise %81'ini gösterdi. Toplantı rakam tartışmasıyla geçti.",
+  "rolun": "Raporlama sorumlususun. Yüzde 96'yı Burcu hesapladı.",
   "karakter": {
     "ad": "Burcu",
     "rol": "Operasyon veri analisti",
     "tavir": "Kendi raporundan emin; \"bizim rakam sistemden geliyor\" diyor. Hesabın nasıl yapıldığını soran birine ayrıntı veriyor.",
-    "ilk_soz": "Bizim rakam doğrudan WMS'ten geliyor. Müşteri hizmetleri nereden ne çekiyor, bilmiyorum."
+    "ilk_soz": "Bizimki doğrudan WMS'ten. Onlar nereden çekiyor, bilmiyorum."
   },
   "yaniltici_ipuclari": [
     "Müşteri hizmetleri rakamı şişiriyor.",
@@ -73,7 +73,7 @@
           ]
         }
       ],
-      "kok_neden": "Fark tanımdan: operasyon zamanında olmayı depodan çıkışa, müşteri hizmetleri müşteriye varışa göre ölçüyor; kargo gecikmesi yalnızca ikincisinde görünüyor ve iki ekip aynı adı taşıyan iki farklı göstergeyi hiç konuşmadı.",
+      "kok_neden": "Fark tanımdan. Operasyon zamanında olmayı depodan çıkışa, müşteri hizmetleri müşteriye varışa göre ölçüyor; kargo gecikmesi yalnızca ikincisinde görünüyor ve iki ekip aynı adı taşıyan iki farklı göstergeyi hiç konuşmadı.",
       "kok_neden_kelimeler": [
         "tanım",
         "çıkış",
@@ -130,7 +130,7 @@
           ]
         }
       ],
-      "kok_neden": "Fark kapsamdan: operasyon kısmi gönderilen siparişi ilk çıkışta zamanında sayıyor ve iptal edilip yeniden verilen siparişte saati sıfırlıyor; müşteri hizmetleri ise bütün kalemler teslim edilince tamam sayıyor.",
+      "kok_neden": "Fark kapsamdan. Operasyon kısmi gönderilen siparişi ilk çıkışta zamanında sayıyor ve iptal edilip yeniden verilen siparişte saati sıfırlıyor; müşteri hizmetleri ise bütün kalemler teslim edilince tamam sayıyor.",
       "kok_neden_kelimeler": [
         "kısmi",
         "iptal",
@@ -186,7 +186,7 @@
           ]
         }
       ],
-      "kok_neden": "Fark dönem ve kaynaktan: raporlar farklı dönemlere bakıyor, biri WMS'ten diğeri şikâyet kayıtlarından türetiliyor ve hangisinin resmî rakam olduğuna karar verecek bir gösterge sahibi yok.",
+      "kok_neden": "Fark dönem ve kaynaktan. Raporlar farklı dönemlere bakıyor, biri WMS'ten diğeri şikâyet kayıtlarından türetiliyor ve hangisinin resmî rakam olduğuna karar verecek bir gösterge sahibi yok.",
       "kok_neden_kelimeler": [
         "dönem",
         "kaynak",

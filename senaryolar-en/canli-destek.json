@@ -58,7 +58,7 @@
      ]
     }
    ],
-   "kok_neden": "Response time grew because of a repeated question: the order tracking page has not shown courier information for three months, half the chats are \"where is my order\", and in each one the agent checks the courier's site separately.",
+   "kok_neden": "Response time grew because of a repeated question. The order tracking page has not shown courier information for three months, half the chats are \"where is my order\", and in each one the agent checks the courier's site separately.",
    "kok_neden_kelimeler": [
     "where is my order",
     "tracking",
@@ -113,7 +113,7 @@
      ]
     }
    ],
-   "kok_neden": "Response time grew because of a lack of knowledge: half the team was replaced, there is no written knowledge base or ready answers, and new agents ask the team leader every question they don't know and then wait.",
+   "kok_neden": "Response time grew because of a lack of knowledge. Half the team was replaced, there is no written knowledge base or ready answers, and new agents ask the team leader every question they don't know and then wait.",
    "kok_neden_kelimeler": [
     "knowledge base",
     "new agent",
@@ -168,7 +168,7 @@
      ]
     }
    ],
-   "kok_neden": "Response time grew because of the concurrent chat limit: to save costs the limit per agent was raised to five, agents make mistakes while switching between chats, and the same customer comes back a second time with the same problem, growing the queue.",
+   "kok_neden": "Response time grew because of the concurrent chat limit. To save costs the limit per agent was raised to five, agents make mistakes while switching between chats, and the same customer comes back a second time with the same problem, growing the queue.",
    "kok_neden_kelimeler": [
     "concurrent",
     "five",

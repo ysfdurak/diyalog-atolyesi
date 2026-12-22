@@ -60,7 +60,7 @@
      ]
     }
    ],
-   "kok_neden": "The urgent purchases come from dropping planned maintenance: parts with a known lifetime are noticed only when they fail, the planned maintenance schedule was dropped when staff fell, and since no spare stock is kept, every failure becomes an urgent purchase.",
+   "kok_neden": "The urgent purchases come from dropping planned maintenance. Parts with a known lifetime are noticed only when they fail, the planned maintenance schedule was dropped when staff fell, and since no spare stock is kept, every failure becomes an urgent purchase.",
    "kok_neden_kelimeler": [
     "planned maintenance",
     "breakdown",
@@ -117,7 +117,7 @@
      ]
     }
    ],
-   "kok_neden": "The urgent request became a shortcut: the normal process takes five weeks with three approval steps, needs known in advance are opened as urgent because they would arrive late, and even non-urgent consumables are bought through the urgent route.",
+   "kok_neden": "The urgent request became a shortcut. The normal process takes five weeks with three approval steps, needs known in advance are opened as urgent because they would arrive late, and even non-urgent consumables are bought through the urgent route.",
    "kok_neden_kelimeler": [
     "approval",
     "shortcut",
@@ -174,7 +174,7 @@
      ]
     }
    ],
-   "kok_neden": "The urgent purchases come from lost stock: spare parts are kept in three places without records, so even when a part is in the warehouse it cannot be found and a new one is requested urgently; some parts later turn up on a shelf.",
+   "kok_neden": "The urgent purchases come from lost stock. Spare parts are kept in three places without records, so even when a part is in the warehouse it cannot be found and a new one is requested urgently; some parts later turn up on a shelf.",
    "kok_neden_kelimeler": [
     "record",
     "spare",

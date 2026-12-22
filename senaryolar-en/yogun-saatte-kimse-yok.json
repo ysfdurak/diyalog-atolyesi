@@ -54,7 +54,7 @@
      ]
     }
    ],
-   "kok_neden": "There's nobody at peak hours because the contract structure isn't flexible: everyone is full-time on one of two fixed shifts, there are no part-time or evening contracts, and the plan can't cover the day's busiest hours with extra people.",
+   "kok_neden": "There's nobody at peak hours because the contract structure isn't flexible. Everyone is full-time on one of two fixed shifts, there are no part-time or evening contracts, and the plan can't cover the day's busiest hours with extra people.",
    "kok_neden_kelimeler": [
     "contract",
     "full-time",
@@ -107,7 +107,7 @@
      ]
     }
    ],
-   "kok_neden": "There's nobody at peak hours because the plan rests on habit, not data: footfall counter data stays at head office, the plan is copied from last month, and even though there are people wanting part-time evening work, they aren't used because nobody knows which hours are busy.",
+   "kok_neden": "There's nobody at peak hours because the plan rests on habit, not data. Footfall counter data stays at head office, the plan is copied from last month, and even though there are people wanting part-time evening work, they aren't used because nobody knows which hours are busy.",
    "kok_neden_kelimeler": [
     "data",
     "footfall",
@@ -159,7 +159,7 @@
      ]
     }
    ],
-   "kok_neden": "There's nobody at peak hours because the evening shift isn't attractive: transport is hard after 21:30, there's no extra pay or staff bus for evenings, an attempt to spread evenings evenly was reversed after resignation threats, and the plan is limited to the number of volunteers.",
+   "kok_neden": "There's nobody at peak hours because the evening shift isn't attractive. Transport is hard after 21:30, there's no extra pay or staff bus for evenings, an attempt to spread evenings evenly was reversed after resignation threats, and the plan is limited to the number of volunteers.",
    "kok_neden_kelimeler": [
     "evening",
     "transport",

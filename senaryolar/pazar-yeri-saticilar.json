@@ -1,19 +1,19 @@
 {
   "id": "pazar-yeri-saticilar",
-  "baslik": "Pazar yerindeki satıcılar neden ayrılıyor?",
+  "baslik": "Pazar yerindeki satıcılar ayrılıyor",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 3,
   "alan": "İş geliştirme",
   "sektor": "E-ticaret",
   "sure_dk": 8,
-  "acilis": "Şirketin pazar yerine son altı ayda katılan 300 satıcının 120'si ilk üç ayda satışı bıraktı. Satıcı kazanma bütçesi her ay artıyor. Satıcı ilişkilerinden sorumlu kategori yöneticisiyle konuşuyorsun.",
-  "rolun": "Pazar yeri iş geliştirme müdürüsün. Amacın yeni satıcı bulmak değil, satıcıların neden ayrıldığını anlamak.",
+  "acilis": "Şirketin pazar yerine son altı ayda katılan 300 satıcının 120'si ilk üç ayda satışı bıraktı. Satıcı kazanma bütçesi her ay artıyor.",
+  "rolun": "Pazar yerinin iş geliştirme müdürüsün. Satıcılarla Tunç ilgileniyor.",
   "karakter": {
     "ad": "Tunç",
     "rol": "Kategori yöneticisi (pazar yeri)",
     "tavir": "Hızlı ve hedef odaklı; \"satıcı bulmak sorun değil\" diyor. Satıcı deneyimini merak eden birine dürüst.",
-    "ilk_soz": "Satıcı bulmak sorun değil, her ay yenileri geliyor. Tutmak başka mesele."
+    "ilk_soz": "Satıcı bulurum, o kolay. Tutamıyoruz."
   },
   "yaniltici_ipuclari": [
     "Küçük satıcılar dayanamıyor.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "Satıcılar nakit akışından ayrılıyor: ödeme teslimattan 45 gün sonra yapılıyor, küçük üreticiler bu sürede stoğu finanse edemiyor ve yalnızca sermayesi olan büyük satıcılar kalıyor.",
+      "kok_neden": "Satıcılar nakit akışından ayrılıyor. Ödeme teslimattan 45 gün sonra yapılıyor, küçük üreticiler bu sürede stoğu finanse edemiyor ve yalnızca sermayesi olan büyük satıcılar kalıyor.",
       "kok_neden_kelimeler": [
         "ödeme",
         "45 gün",
@@ -131,7 +131,7 @@
           ]
         }
       ],
-      "kok_neden": "Satıcılar görünmezlikten ayrılıyor: sıralama geçmiş satış ve yoruma dayandığı için yeni satıcı aramada en alta düşüyor, ilk aylarda neredeyse hiç satış yapamıyor; yalnızca reklama para verenler kalıyor.",
+      "kok_neden": "Satıcılar görünmezlikten ayrılıyor. Sıralama geçmiş satış ve yoruma dayandığı için yeni satıcı aramada en alta düşüyor, ilk aylarda neredeyse hiç satış yapamıyor; yalnızca reklama para verenler kalıyor.",
       "kok_neden_kelimeler": [
         "görünür",
         "arama",
@@ -187,7 +187,7 @@
           ]
         }
       ],
-      "kok_neden": "Satıcılar kurallar yüzünden ayrılıyor: kurallar baştan anlatılmıyor, ilk hafta geç kargo ve iptal yüzünden puan ve ceza bedeli kaybediyorlar ve puan düşünce ürünleri listeden kalkıyor.",
+      "kok_neden": "Satıcılar kurallar yüzünden ayrılıyor. Kurallar baştan anlatılmıyor, ilk hafta geç kargo ve iptal yüzünden puan ve ceza bedeli kaybediyorlar ve puan düşünce ürünleri listeden kalkıyor.",
       "kok_neden_kelimeler": [
         "kural",
         "ceza",

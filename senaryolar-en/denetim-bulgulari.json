@@ -58,7 +58,7 @@
      ]
     }
    ],
-   "kok_neden": "The findings are closed on paper, not on the floor: the form is closed with a photo of a one-off fix, the root cause is filled with the stock \"carelessness\" option, and because the follow-up audit comes months later, the recurrence isn't seen.",
+   "kok_neden": "The findings are closed on paper, not on the floor. The form is closed with a photo of a one-off fix, the root cause is filled with the stock \"carelessness\" option, and because the follow-up audit comes months later, the recurrence isn't seen.",
    "kok_neden_kelimeler": [
     "photo",
     "form",
@@ -112,7 +112,7 @@
      ]
     }
    ],
-   "kok_neden": "The findings come back because there isn't enough space: temporary space fills up in busy weeks, pallets are put in front of cabinets, and since the root cause review never looks at capacity, the fix is always \"clear it\".",
+   "kok_neden": "The findings come back because there isn't enough space. Temporary space fills up in busy weeks, pallets are put in front of cabinets, and since the root cause review never looks at capacity, the fix is always \"clear it\".",
    "kok_neden_kelimeler": [
     "space",
     "busy",
@@ -166,7 +166,7 @@
      ]
     }
    ],
-   "kok_neden": "The blank forms come from the form itself, not carelessness: the 28-item form needs 10 minutes per shift that were never set aside, it was designed without asking operators, and the finding was closed with just a reminder.",
+   "kok_neden": "The blank forms come from the form itself, not carelessness. The 28-item form needs 10 minutes per shift that were never set aside, it was designed without asking operators, and the finding was closed with just a reminder.",
    "kok_neden_kelimeler": [
     "form",
     "item",

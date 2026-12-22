@@ -55,7 +55,7 @@
      ]
     }
    ],
-   "kok_neden": "The departures come from constant urgent work: priority is set by whichever unit asks loudest, there's no product manager or ranking, and the team can only do planned work by staying late; developers burn out and leave.",
+   "kok_neden": "The departures come from constant urgent work. Priority is set by whichever unit asks loudest, there's no product manager or ranking, and the team can only do planned work by staying late; developers burn out and leave.",
    "kok_neden_kelimeler": [
     "urgent",
     "priorit",
@@ -107,7 +107,7 @@
      ]
     }
    ],
-   "kok_neden": "The departures come from losing growth: the system runs on ten-year-old infrastructure, modernisation proposals were rejected, most time goes on patching old code, and developers think they'll fall behind in the market if they stay.",
+   "kok_neden": "The departures come from losing growth. The system runs on ten-year-old infrastructure, modernisation proposals were rejected, most time goes on patching old code, and developers think they'll fall behind in the market if they stay.",
    "kok_neden_kelimeler": [
     "old",
     "technology",
@@ -159,7 +159,7 @@
      ]
     }
    ],
-   "kok_neden": "The departures come from having no career path: the only way up for technical people is management, the team lead position was filled from outside, and developers' technical proposals aren't taken into decision meetings.",
+   "kok_neden": "The departures come from having no career path. The only way up for technical people is management, the team lead position was filled from outside, and developers' technical proposals aren't taken into decision meetings.",
    "kok_neden_kelimeler": [
     "career",
     "promot",

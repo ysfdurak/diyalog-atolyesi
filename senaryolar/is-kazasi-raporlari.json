@@ -1,18 +1,18 @@
 {
   "id": "is-kazasi-raporlari",
-  "baslik": "İş kazası raporları neden hep aynı sonuca varıyor?",
+  "baslik": "İş kazası raporları hep aynı sonuca varıyor",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 3,
   "alan": "Kalite ve iyileştirme",
   "sure_dk": 8,
-  "acilis": "Son bir yıldaki 14 iş kazası raporunun 13'ünde kök neden \"çalışanın dikkatsizliği\", alınan önlem \"çalışana uyarı ve eğitim\". Aynı tip kazalar tekrar ediyor. Raporları hazırlayan iş güvenliği uzmanıyla konuşuyorsun.",
-  "rolun": "Kalite ve iyileştirmeden sorumlu yöneticisin. Amacın uzmanı eleştirmek değil, raporların neden hep aynı sonuca vardığını anlamak.",
+  "acilis": "Son bir yıldaki 14 iş kazası raporunun 13'ünde kök neden \"çalışanın dikkatsizliği\", alınan önlem \"çalışana uyarı ve eğitim\". Aynı tip kazalar tekrar ediyor.",
+  "rolun": "Kalite ve iyileştirmeden sorumlusun. On dört raporu üst üste okudun, sonra Taner'i aradın.",
   "karakter": {
     "ad": "Taner",
     "rol": "İş güvenliği uzmanı",
     "tavir": "Deneyimli ve yorgun; \"raporu kurallara göre yazıyorum\" diyor. Yöntemi soran birine açık konuşuyor.",
-    "ilk_soz": "Raporlar mevzuata uygun, formun her alanı dolu. Sonuç da çoğu zaman gerçekten dikkatsizlik."
+    "ilk_soz": "Raporlarda eksik mi var? Mevzuata uygun hepsi. Çoğu da gerçekten dikkatsizlik."
   },
   "yaniltici_ipuclari": [
     "Çalışanlar kurallara uymuyor.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "Raporlar aynı sonuca varıyor çünkü inceleme kazazedeyle sınırlı: olay yeri ve tanıklar incelenmiyor, kök neden alanında hazır 'dikkatsizlik' seçeneği var ve kazaların aynı koridor ve köşelerde yığıldığı görülmüyor.",
+      "kok_neden": "Raporlar aynı sonuca varıyor çünkü inceleme kazazedeyle sınırlı. Olay yeri ve tanıklar incelenmiyor, kök neden alanında hazır 'dikkatsizlik' seçeneği var ve kazaların aynı koridor ve köşelerde yığıldığı görülmüyor.",
       "kok_neden_kelimeler": [
         "inceleme",
         "olay yeri",
@@ -131,7 +131,7 @@
           ]
         }
       ],
-      "kok_neden": "Raporlar aynı sonuca varıyor çünkü sistem sorununu yazmanın bedeli var: rapor genel müdürlüğe ve sigortaya gidiyor, ekipman sorunu yazılırsa yatırım ve sorumluluk tartışması başlıyor ve müdür 'çalışan kaynaklı' yazılmasını tercih ediyor; kazalar ise aynı eski forkliftlerde.",
+      "kok_neden": "Raporlar aynı sonuca varıyor çünkü sistem sorununu yazmanın bedeli var. Rapor genel müdürlüğe ve sigortaya gidiyor, ekipman sorunu yazılırsa yatırım ve sorumluluk tartışması başlıyor ve müdür 'çalışan kaynaklı' yazılmasını tercih ediyor; kazalar ise aynı eski forkliftlerde.",
       "kok_neden_kelimeler": [
         "bedel",
         "sigorta",
@@ -188,7 +188,7 @@
           ]
         }
       ],
-      "kok_neden": "Raporlar aynı sonuca varıyor çünkü her kaza tek başına inceleniyor: ramak kala olaylar hiç raporlanmıyor, kazalar arasında örüntü aranmıyor ve hepsinin son saatlerdeki acele işlerde yığıldığı görülmüyor.",
+      "kok_neden": "Raporlar aynı sonuca varıyor çünkü her kaza tek başına inceleniyor. Ramak kala olaylar hiç raporlanmıyor, kazalar arasında örüntü aranmıyor ve hepsinin son saatlerdeki acele işlerde yığıldığı görülmüyor.",
       "kok_neden_kelimeler": [
         "ramak kala",
         "örüntü",

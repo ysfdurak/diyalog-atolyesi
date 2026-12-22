@@ -55,7 +55,7 @@
      ]
     }
    ],
-   "kok_neden": "The tool wasn't used because it was a black box: it didn't show what drove the forecast, when it contradicted her own spreadsheet the planner couldn't tell which was right, and since she'd still be responsible if the plan went wrong, she didn't trust a number she didn't understand.",
+   "kok_neden": "The tool wasn't used because it was a black box. It didn't show what drove the forecast, when it contradicted her own spreadsheet the planner couldn't tell which was right, and since she'd still be responsible if the plan went wrong, she didn't trust a number she didn't understand.",
    "kok_neden_kelimeler": [
     "black box",
     "explain",
@@ -107,7 +107,7 @@
      ]
     }
    ],
-   "kok_neden": "The tool wasn't used because it never entered the workflow: it opened on a separate page with a separate password, forecasts had to be copied into the planning spreadsheet by hand, and on busy mornings that extra step was skipped.",
+   "kok_neden": "The tool wasn't used because it never entered the workflow. It opened on a separate page with a separate password, forecasts had to be copied into the planning spreadsheet by hand, and on busy mornings that extra step was skipped.",
    "kok_neden_kelimeler": [
     "workflow",
     "separate",
@@ -160,7 +160,7 @@
      ]
     }
    ],
-   "kok_neden": "The tool wasn't used because the pilot wasn't designed: planners weren't told its purpose or what was expected of them, they weren't asked to compare the tool with their own spreadsheets or record their decisions, and nobody asked for results throughout.",
+   "kok_neden": "The tool wasn't used because the pilot wasn't designed. Planners weren't told its purpose or what was expected of them, they weren't asked to compare the tool with their own spreadsheets or record their decisions, and nobody asked for results throughout.",
    "kok_neden_kelimeler": [
     "pilot",
     "purpose",

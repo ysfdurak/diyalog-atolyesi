@@ -55,7 +55,7 @@
      ]
     }
    ],
-   "kok_neden": "The off-system purchases come from an incomplete catalogue: most technical parts and custom-size materials aren't in it, getting an item added takes three weeks, and when the need is urgent the lead buys it with a card from the nearest shop.",
+   "kok_neden": "The off-system purchases come from an incomplete catalogue. Most technical parts and custom-size materials aren't in it, getting an item added takes three weeks, and when the need is urgent the lead buys it with a card from the nearest shop.",
    "kok_neden_kelimeler": [
     "catalogue",
     "missing",
@@ -108,7 +108,7 @@
      ]
     }
    ],
-   "kok_neden": "The off-system purchases come from the system's slowness: even a low-value, urgent part goes through five approvals and takes two weeks, when the work stops the lead has to buy with a card, and there's no fast route for small urgent purchases.",
+   "kok_neden": "The off-system purchases come from the system's slowness. Even a low-value, urgent part goes through five approvals and takes two weeks, when the work stops the lead has to buy with a card, and there's no fast route for small urgent purchases.",
    "kok_neden_kelimeler": [
     "approval",
     "slow",
@@ -161,7 +161,7 @@
      ]
     }
    ],
-   "kok_neden": "The off-system purchases come from the contracted supplier failing to deliver: the single contracted supplier delivers a third of orders short or late, departments go outside the system when the need is urgent, and the supplier's performance isn't tracked.",
+   "kok_neden": "The off-system purchases come from the contracted supplier failing to deliver. The single contracted supplier delivers a third of orders short or late, departments go outside the system when the need is urgent, and the supplier's performance isn't tracked.",
    "kok_neden_kelimeler": [
     "contracted supplier",
     "deliver",

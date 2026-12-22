@@ -1,19 +1,19 @@
 {
   "id": "teslimat-sikayetleri",
-  "baslik": "Teslimat şikâyetleri neden arttı?",
+  "baslik": "Teslimat şikâyetleri arttı",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "Tedarik ve satın alma",
   "sektor": "E-ticaret",
   "sure_dk": 7,
-  "acilis": "Müşteri şikâyetlerinin yarısı artık teslimatla ilgili: \"kapıya gelmeden teslim edildi göründü\", \"kargo geç geldi\". Bir yılda şikâyetler iki katına çıktı. Kargo firmalarıyla ilişkiyi yöneten lojistik uzmanıyla konuşuyorsun.",
-  "rolun": "E-ticaret operasyon müdürüsün. Amacın kargo firmasını değiştirmek değil, şikâyetlerin neden arttığını anlamak.",
+  "acilis": "Müşteri şikâyetlerinin yarısı artık teslimatla ilgili: \"kapıya gelmeden teslim edildi göründü\", \"kargo geç geldi\". Bir yılda şikâyetler iki katına çıktı.",
+  "rolun": "E-ticaret operasyon müdürüsün. Kargo firmalarıyla Ayşen görüşüyor.",
   "karakter": {
     "ad": "Ayşen",
     "rol": "Lojistik uzmanı (kargo ilişkileri)",
     "tavir": "Pratik ve yorgun; \"kargo firmaları her yerde böyle\" diyor. Verileri soran birine açık konuşuyor.",
-    "ilk_soz": "Bütün kargo firmaları aynı, değiştirsek de bir şey değişmez bence."
+    "ilk_soz": "Hepsi aynı bu firmaların. Değiştirsek de aynı olur."
   },
   "yaniltici_ipuclari": [
     "Kargo sektörü hep kötü.",
@@ -75,7 +75,7 @@
           ]
         }
       ],
-      "kok_neden": "Şikâyetler tek ve ucuz kargoya geçişten: bütün hacim fiyatı düşük tek firmaya verildi, firmanın küçük şubeleri yoğun günlerde paketleri bekletiyor ve kuryeler hedef için paket teslim edilmeden 'teslim edildi' giriyor.",
+      "kok_neden": "Şikâyetler tek ve ucuz kargoya geçişten. Bütün hacim fiyatı düşük tek firmaya verildi, firmanın küçük şubeleri yoğun günlerde paketleri bekletiyor ve kuryeler hedef için paket teslim edilmeden 'teslim edildi' giriyor.",
       "kok_neden_kelimeler": [
         "tek firma",
         "kapasite",
@@ -131,7 +131,7 @@
           ]
         }
       ],
-      "kok_neden": "Şikâyetler sözden: teslimat normal sürede yapılıyor ama site pazarlama kararıyla her siparişe 'yarın kapında' diyor; depo ve kargo süreleri değişmeden verilen söz, normal teslimatı bile gecikme gibi gösteriyor.",
+      "kok_neden": "Şikâyetler sözden. Teslimat normal sürede yapılıyor ama site pazarlama kararıyla her siparişe 'yarın kapında' diyor; depo ve kargo süreleri değişmeden verilen söz, normal teslimatı bile gecikme gibi gösteriyor.",
       "kok_neden_kelimeler": [
         "söz",
         "yarın",
@@ -188,7 +188,7 @@
           ]
         }
       ],
-      "kok_neden": "Şikâyetler adres ve iletişimden: telefon alanı isteğe bağlı yapıldı, site ve apartman adreslerinde blok ve daire bilgisi ayrı sorulmuyor; kurye müşteriye ulaşamayınca paketi komşuya bırakıyor ya da teslim edilemedi diye dönüyor.",
+      "kok_neden": "Şikâyetler adres ve iletişimden. Telefon alanı isteğe bağlı yapıldı, site ve apartman adreslerinde blok ve daire bilgisi ayrı sorulmuyor; kurye müşteriye ulaşamayınca paketi komşuya bırakıyor ya da teslim edilemedi diye dönüyor.",
       "kok_neden_kelimeler": [
         "adres",
         "telefon",

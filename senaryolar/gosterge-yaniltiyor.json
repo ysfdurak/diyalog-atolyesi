@@ -1,18 +1,18 @@
 {
   "id": "gosterge-yaniltiyor",
-  "baslik": "Gösterge iyileşti, iş neden kötüleşti?",
+  "baslik": "Gösterge iyileşti, iş kötüleşti",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 3,
   "alan": "Veri ve raporlama",
   "sure_dk": 8,
-  "acilis": "Depo verimlilik göstergesi altı ayda %15 iyileşti; aynı dönemde müşteri şikâyetleri ve iadeler arttı. Göstergeyi tasarlayan performans analistiyle konuşuyorsun.",
-  "rolun": "Operasyon performansından sorumlu yöneticisin. Amacın göstergeyi kaldırmak değil, iyileşmenin neden işe yansımadığını anlamak.",
+  "acilis": "Depo verimlilik göstergesi altı ayda %15 iyileşti; aynı dönemde müşteri şikâyetleri ve iadeler arttı.",
+  "rolun": "Operasyon performansından sorumlusun. Göstergeyi Kaan tasarladı.",
   "karakter": {
     "ad": "Kaan",
     "rol": "Performans analisti",
     "tavir": "Göstergesiyle gurur duyuyor; \"rakam yalan söylemez\" diyor. Hesabın ayrıntısını soran birine dürüst davranıyor.",
-    "ilk_soz": "Verimlilik rekor seviyede. Şikâyetler başka bir konu bence."
+    "ilk_soz": "Rekor kırdık bu ay, gördünüz mü? Şikâyetler ayrı konu."
   },
   "yaniltici_ipuclari": [
     "Şikâyetler kargodan kaynaklanıyor.",
@@ -73,7 +73,7 @@
           ]
         }
       ],
-      "kok_neden": "Gösterge hızı ödüllendiriyor, kaliteyi değil: saatlik kalem sayısı hatalı toplamayı da sayıyor, ilk %20'ye prim veriliyor ve iadeleri artıran yanlış ve eksik toplamalar göstergede görünmüyor.",
+      "kok_neden": "Gösterge hızı ödüllendiriyor, kaliteyi değil. Saatlik kalem sayısı hatalı toplamayı da sayıyor, ilk %20'ye prim veriliyor ve iadeleri artıran yanlış ve eksik toplamalar göstergede görünmüyor.",
       "kok_neden_kelimeler": [
         "hız",
         "kalite",
@@ -129,7 +129,7 @@
           ]
         }
       ],
-      "kok_neden": "Gösterge zor işi cezalandırıyor: sipariş zorluğuna göre ağırlıklandırılmadığı için toplayıcılar kolay siparişleri seçiyor, ağır ve çok kalemli siparişler sarkıyor ve şikâyetler bu siparişlerden geliyor.",
+      "kok_neden": "Gösterge zor işi cezalandırıyor. Sipariş zorluğuna göre ağırlıklandırılmadığı için toplayıcılar kolay siparişleri seçiyor, ağır ve çok kalemli siparişler sarkıyor ve şikâyetler bu siparişlerden geliyor.",
       "kok_neden_kelimeler": [
         "ağırlık",
         "kolay",
@@ -184,7 +184,7 @@
           ]
         }
       ],
-      "kok_neden": "İyileşme gerçek değil, paydadan geliyor: gösterge kalem sayısını çalışılan saate bölüyor, amirler değerlendirildikleri için bekleme ve eğitim saatlerini dolaylı iş diye göstergeden çıkarıyor; iş aynı kaldı, rakam iyileşti.",
+      "kok_neden": "İyileşme gerçek değil, paydadan geliyor. Gösterge kalem sayısını çalışılan saate bölüyor, amirler değerlendirildikleri için bekleme ve eğitim saatlerini dolaylı iş diye göstergeden çıkarıyor; iş aynı kaldı, rakam iyileşti.",
       "kok_neden_kelimeler": [
         "payda",
         "saat",

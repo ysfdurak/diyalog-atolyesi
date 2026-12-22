@@ -1,18 +1,18 @@
 {
   "id": "satinalma-onay-suresi",
-  "baslik": "Satın alma talepleri neden haftalarca onay bekliyor?",
+  "baslik": "Satın alma talepleri haftalarca onay bekliyor",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "Tedarik ve satın alma",
   "sure_dk": 7,
-  "acilis": "Depodan açılan satın alma taleplerinin onaylanması ortalama 18 gün sürüyor; küçük tutarlı talepler bile. Depo ekipleri gerekli malzemeyi ya kendi cebinden alıyor ya da işi bekletiyor. Talepleri yöneten satın alma koordinatörüyle konuşuyorsun.",
-  "rolun": "Satın alma müdürüsün. Amacın onay kurallarını kaldırmak değil, taleplerin neden bu kadar beklediğini anlamak.",
+  "acilis": "Depodan açılan satın alma taleplerinin onaylanması ortalama 18 gün sürüyor; küçük tutarlı talepler bile. Depo ekipleri gerekli malzemeyi ya kendi cebinden alıyor ya da işi bekletiyor.",
+  "rolun": "Satın alma müdürüsün. Bekleyen talepleri Sezer takip ediyor.",
   "karakter": {
     "ad": "Sezer",
     "rol": "Satın alma koordinatörü",
     "tavir": "Yorgun ve kurallara bağlı; \"herkes onay zincirinde\" diyor. Akışı soran birine açık konuşuyor.",
-    "ilk_soz": "Talepler bizde değil aslında, onay zincirinde. Ben sadece takip ediyorum."
+    "ilk_soz": "Bende bekleyen yok. Hepsi onayda."
   },
   "yaniltici_ipuclari": [
     "Satın alma ekibi yavaş.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "Talepler bekliyor çünkü tutara göre ayrım yok: taleplerin çoğu küçük tutarlı ama hepsi dört onaydan geçiyor ve bütçe kontrol küçük talepleri büyüklerle aynı sırada bekletiyor.",
+      "kok_neden": "Talepler bekliyor çünkü tutara göre ayrım yok. Taleplerin çoğu küçük tutarlı ama hepsi dört onaydan geçiyor ve bütçe kontrol küçük talepleri büyüklerle aynı sırada bekletiyor.",
       "kok_neden_kelimeler": [
         "tutar",
         "dört onay",
@@ -130,7 +130,7 @@
           ]
         }
       ],
-      "kok_neden": "Talepler bekliyor çünkü onaylayanlar onları görmüyor: sistem bildirim göndermiyor, depo müdürü sisteme haftada bir giriyor ve talep her halkada birinin gidip bakmasını bekliyor.",
+      "kok_neden": "Talepler bekliyor çünkü onaylayanlar onları görmüyor. Sistem bildirim göndermiyor, depo müdürü sisteme haftada bir giriyor ve talep her halkada birinin gidip bakmasını bekliyor.",
       "kok_neden_kelimeler": [
         "bildirim",
         "görmüyor",
@@ -187,7 +187,7 @@
           ]
         }
       ],
-      "kok_neden": "Talepler bekliyor çünkü eksik geliyor ve geç fark ediliyor: formda zorunlu bilgiler tanımlı değil, talep teklif ve açıklama olmadan açılıyor ve eksiklik zincirin sonunda görülünce talep baştan açılıyor.",
+      "kok_neden": "Talepler bekliyor çünkü eksik geliyor ve geç fark ediliyor. Formda zorunlu bilgiler tanımlı değil, talep teklif ve açıklama olmadan açılıyor ve eksiklik zincirin sonunda görülünce talep baştan açılıyor.",
       "kok_neden_kelimeler": [
         "eksik",
         "zorunlu",

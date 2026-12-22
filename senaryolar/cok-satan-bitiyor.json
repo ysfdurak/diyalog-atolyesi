@@ -6,13 +6,13 @@
   "zorluk": 2,
   "alan": "Tedarik ve satın alma",
   "sure_dk": 7,
-  "acilis": "En çok satan 50 ürünün beşte biri her hafta en az bir gün stoksuz kalıyor ve siparişler eksik gidiyor. Aynı dönemde toplam stok değeri arttı. Stok planlama uzmanıyla konuşuyorsun.",
-  "rolun": "Tedarik zincirinden sorumlu yöneticisin. Amacın stoğu artırmak değil, çok satanların neden bittiğini anlamak.",
+  "acilis": "En çok satan 50 ürünün beşte biri her hafta en az bir gün stoksuz kalıyor ve siparişler eksik gidiyor. Aynı dönemde toplam stok değeri arttı.",
+  "rolun": "Tedarik zincirinden sorumlusun. Sipariş önerilerini her sabah Bora onaylıyor.",
   "karakter": {
     "ad": "Bora",
     "rol": "Stok planlama uzmanı",
     "tavir": "Hesap kitap insanı; \"sistem öneriyor, biz onaylıyoruz\" diyor. Parametreleri soran birine açık konuşuyor.",
-    "ilk_soz": "Sipariş önerilerini sistem üretiyor, biz onaylıyoruz. Bitiyorsa sistem az öneriyordur."
+    "ilk_soz": "Öneriyi sistem veriyor, ben onaylıyorum. Bitiyorsa az öneriyordur."
   },
   "yaniltici_ipuclari": [
     "Tedarikçiler geç teslim ediyor.",
@@ -72,7 +72,7 @@
           ]
         }
       ],
-      "kok_neden": "Çok satanlar eski parametreler yüzünden bitiyor: emniyet stoku ve yeniden sipariş noktaları iki yıl önce belirlendi ve hiç güncellenmedi; satışı ikiye katlanan ürünler için sistem hâlâ eski talebe göre öneri üretiyor.",
+      "kok_neden": "Çok satanlar eski parametreler yüzünden bitiyor. Emniyet stoku ve yeniden sipariş noktaları iki yıl önce belirlendi ve hiç güncellenmedi; satışı ikiye katlanan ürünler için sistem hâlâ eski talebe göre öneri üretiyor.",
       "kok_neden_kelimeler": [
         "parametre",
         "emniyet stoku",
@@ -129,7 +129,7 @@
           ]
         }
       ],
-      "kok_neden": "Stok bitmiyor, yerinde değil: hızlı ürünler rezerv alanda duruyor ama ikmal günde bir kez sabah yapılıyor, toplama gözü boşalınca ürün 'yok' görünüyor ve sipariş eksik gidiyor.",
+      "kok_neden": "Stok bitmiyor, yerinde değil. Hızlı ürünler rezerv alanda duruyor ama ikmal günde bir kez sabah yapılıyor, toplama gözü boşalınca ürün 'yok' görünüyor ve sipariş eksik gidiyor.",
       "kok_neden_kelimeler": [
         "ikmal",
         "rezerv",
@@ -185,7 +185,7 @@
           ]
         }
       ],
-      "kok_neden": "Çok satanlar tır doluluk kuralı yüzünden bekliyor: sipariş tedarikçi bazında, tır dolacak kadar ürün birikince onaylanıyor; az satanlarla aynı tedarikçiden gelen çok satanlar için istisna tanımlanmadı.",
+      "kok_neden": "Çok satanlar tır doluluk kuralı yüzünden bekliyor. Sipariş tedarikçi bazında, tır dolacak kadar ürün birikince onaylanıyor; az satanlarla aynı tedarikçiden gelen çok satanlar için istisna tanımlanmadı.",
       "kok_neden_kelimeler": [
         "tır",
         "doluluk",

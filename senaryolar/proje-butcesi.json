@@ -1,18 +1,18 @@
 {
   "id": "proje-butcesi",
-  "baslik": "Proje bütçesi neden aşıldı?",
+  "baslik": "Proje bütçesi aşıldı",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 3,
   "alan": "Proje yönetimi",
   "sure_dk": 8,
-  "acilis": "Yeni raf sistemi kurulum projesi bütçeyi %35 aştı. Proje kapanış toplantısı yarın ve finans ayrıntılı açıklama istiyor. Proje yöneticisiyle konuşuyorsun.",
-  "rolun": "Projenin sponsorusun. Amacın suçlu bulmak değil, bütçenin neden aşıldığını anlamak.",
+  "acilis": "Yeni raf sistemi kurulum projesi bütçeyi %35 aştı. Proje kapanış toplantısı yarın ve finans ayrıntılı açıklama istiyor.",
+  "rolun": "Projenin sponsorusun. Yarınki toplantıdan önce Nazlı'yla son kez oturdunuz.",
   "karakter": {
     "ad": "Nazlı",
     "rol": "Proje yöneticisi",
     "tavir": "Gergin ve hesap vermeye hazırlanmış; \"beklenmedik şeyler oldu\" diyor. Ayrıntı soran birine açık konuşuyor.",
-    "ilk_soz": "Rakamları hazırladım. Kısaca söyleyeyim, beklenmedik şeyler oldu."
+    "ilk_soz": "Rakamlar hazır. Beklemediğimiz şeyler çıktı, özeti bu."
   },
   "yaniltici_ipuclari": [
     "Malzeme fiyatları arttı.",
@@ -73,7 +73,7 @@
           ]
         }
       ],
-      "kok_neden": "Aşım öngörülmeyen zeminden: bütçe zemin etüdü yapılmadan standart fiyatla hazırlandı, zemin güçlendirme en büyük kalem oldu ve aşım erken görülse de sponsora proje sonunda raporlandı.",
+      "kok_neden": "Aşım öngörülmeyen zeminden. Bütçe zemin etüdü yapılmadan standart fiyatla hazırlandı, zemin güçlendirme en büyük kalem oldu ve aşım erken görülse de sponsora proje sonunda raporlandı.",
       "kok_neden_kelimeler": [
         "zemin",
         "etüd",
@@ -129,7 +129,7 @@
           ]
         }
       ],
-      "kok_neden": "Aşım kapsamdan: kurulum sırasında sözlü onayla ek raf sırası ve ara kat eklendi, değişiklik talebi süreci olmadığı için bütçe revize edilmedi ve aşım ancak kapanışta görünür oldu.",
+      "kok_neden": "Aşım kapsamdan. Kurulum sırasında sözlü onayla ek raf sırası ve ara kat eklendi, değişiklik talebi süreci olmadığı için bütçe revize edilmedi ve aşım ancak kapanışta görünür oldu.",
       "kok_neden_kelimeler": [
         "kapsam",
         "ara kat",
@@ -186,7 +186,7 @@
           ]
         }
       ],
-      "kok_neden": "Aşım takvim ve çalışma koşullarından: bütçe gündüz kurulum varsayımıyla hazırlandı, operasyon durdurulamadığı için iş geceye kaydı ve tedarikçi gecikmesi boyunca dış depo kirası ödendi.",
+      "kok_neden": "Aşım takvim ve çalışma koşullarından. Bütçe gündüz kurulum varsayımıyla hazırlandı, operasyon durdurulamadığı için iş geceye kaydı ve tedarikçi gecikmesi boyunca dış depo kirası ödendi.",
       "kok_neden_kelimeler": [
         "gece",
         "gündüz",

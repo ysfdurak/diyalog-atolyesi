@@ -6,13 +6,13 @@
   "zorluk": 2,
   "alan": "İş geliştirme",
   "sure_dk": 7,
-  "acilis": "Üç yıldır deponun bakım ve iyileştirme bütçesi talebi finans tarafından %40 kırpılıyor. Bu yıl da aynısı oldu ve iki kritik iş ertelendi. Bütçe sürecini yöneten finans iş ortağıyla konuşuyorsun.",
-  "rolun": "Deponun bütçe talebini hazırlayan iş geliştirme yöneticisisin. Amacın kırpmaya itiraz etmek değil, talebin neden kırpıldığını anlamak.",
+  "acilis": "Üç yıldır deponun bakım ve iyileştirme bütçesi talebi finans tarafından %40 kırpılıyor. Bu yıl da aynısı oldu ve iki kritik iş ertelendi.",
+  "rolun": "İş geliştirme yöneticisisin, deponun bütçe talebini sen hazırladın. Finansta muhatabın Burak Bey.",
   "karakter": {
     "ad": "Burak Bey",
     "rol": "Finans iş ortağı",
     "tavir": "Rakamcı ve nazik; \"herkesin talebi kırpılıyor\" diyor. Değerlendirme yöntemini soran birine açık konuşuyor.",
-    "ilk_soz": "Sadece sizin değil, herkesin talebi kırpılıyor. Bütçe sınırlı."
+    "ilk_soz": "Sizden kesildi diye düşünmeyin, herkesten kesildi."
   },
   "yaniltici_ipuclari": [
     "Finans operasyonu anlamıyor.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "Talep gerekçesiz olduğu için kırpılıyor: depo bütçesi geçen yıla enflasyon eklenerek hazırlanıyor, finans gerekçe ve getiri bekliyor ve komitede kalemleri savunacak kimse olmadığı için kırpma önce bu talebe düşüyor.",
+      "kok_neden": "Talep gerekçesiz olduğu için kırpılıyor. Depo bütçesi geçen yıla enflasyon eklenerek hazırlanıyor, finans gerekçe ve getiri bekliyor ve komitede kalemleri savunacak kimse olmadığı için kırpma önce bu talebe düşüyor.",
       "kok_neden_kelimeler": [
         "gerekçe",
         "enflasyon",
@@ -130,7 +130,7 @@
           ]
         }
       ],
-      "kok_neden": "Talep geçmiş performans yüzünden kırpılıyor: geçen yıl onaylanan bütçenin yalnızca %55'i harcandı ve finans bir sonraki talebi harcanma oranına göre otomatik düşürüyor; harcanamamanın nedeni satın almada takılan işler.",
+      "kok_neden": "Talep geçmiş performans yüzünden kırpılıyor. Geçen yıl onaylanan bütçenin yalnızca %55'i harcandı ve finans bir sonraki talebi harcanma oranına göre otomatik düşürüyor; harcanamamanın nedeni satın almada takılan işler.",
       "kok_neden_kelimeler": [
         "harcan",
         "%55",
@@ -187,7 +187,7 @@
           ]
         }
       ],
-      "kok_neden": "Talep risk anlatılmadığı için kırpılıyor: finans ertelenince büyüyen kalemleri koruyor, depo talebinde ertelemenin bedeli yazmıyor ve geçen yıl ertelenip iki kat maliyetle yapılan iş komiteye hiç anlatılmadı.",
+      "kok_neden": "Talep risk anlatılmadığı için kırpılıyor. Finans ertelenince büyüyen kalemleri koruyor, depo talebinde ertelemenin bedeli yazmıyor ve geçen yıl ertelenip iki kat maliyetle yapılan iş komiteye hiç anlatılmadı.",
       "kok_neden_kelimeler": [
         "risk",
         "erteleme",

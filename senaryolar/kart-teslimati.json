@@ -7,13 +7,13 @@
   "alan": "Tedarik ve satın alma",
   "sektor": "Bankacılık",
   "sure_dk": 7,
-  "acilis": "Yeni ya da yenilenen kartların müşteriye ulaşması ortalama 14 gün sürüyor; hedef 5 gün. Kart ulaşmadan aranan çağrı merkezi aramaları ve iptal edilen başvurular artıyor. Kart üretim ve dağıtım tedarikçileriyle ilişkiyi yöneten uzmanla konuşuyorsun.",
-  "rolun": "Kart operasyonlarından sorumlu yöneticisin. Amacın tedarikçiyi değiştirmek değil, kartların neden geç ulaştığını anlamak.",
+  "acilis": "Yeni ya da yenilenen kartların müşteriye ulaşması ortalama 14 gün sürüyor; hedef 5 gün. Kart ulaşmadan aranan çağrı merkezi aramaları ve iptal edilen başvurular artıyor.",
+  "rolun": "Kart operasyonlarından sorumlusun. Basımcı ve kuryeyle Efe ilgileniyor.",
   "karakter": {
     "ad": "Efe",
     "rol": "Kart operasyon uzmanı",
     "tavir": "Bilgili ve sabırlı; \"kurye geç teslim ediyor\" diyor. Süreci parça parça soran birine açık.",
-    "ilk_soz": "Kartlar zamanında basılıyor bence. Sorun kuryede."
+    "ilk_soz": "Basım tarafında sorun yok bence. Kuryede takılıyor."
   },
   "yaniltici_ipuclari": [
     "Kurye firması yavaş.",
@@ -75,7 +75,7 @@
           ]
         }
       ],
-      "kok_neden": "Kartlar basım düzeni yüzünden geç ulaşıyor: basım talepleri maliyet için haftada bir toplu gönderiliyor, hafta başında onaylanan kart basıma gitmek için cumayı bekliyor ve sürenin yaklaşık altı günü bu beklemede geçiyor.",
+      "kok_neden": "Kartlar basım düzeni yüzünden geç ulaşıyor. Basım talepleri maliyet için haftada bir toplu gönderiliyor, hafta başında onaylanan kart basıma gitmek için cumayı bekliyor ve sürenin yaklaşık altı günü bu beklemede geçiyor.",
       "kok_neden_kelimeler": [
         "basım",
         "haftada bir",
@@ -132,7 +132,7 @@
           ]
         }
       ],
-      "kok_neden": "Kartlar teslim düzeni yüzünden geç ulaşıyor: kurye kartı ancak elden ve tek denemede teslim edebiliyor, gündüz evde olmayan çalışan müşteriler ıskalanıyor ve geri dönen kartlar şubeye bir hafta sonra ulaşıyor.",
+      "kok_neden": "Kartlar teslim düzeni yüzünden geç ulaşıyor. Kurye kartı ancak elden ve tek denemede teslim edebiliyor, gündüz evde olmayan çalışan müşteriler ıskalanıyor ve geri dönen kartlar şubeye bir hafta sonra ulaşıyor.",
       "kok_neden_kelimeler": [
         "teslim",
         "tek deneme",
@@ -189,7 +189,7 @@
           ]
         }
       ],
-      "kok_neden": "Kartlar eski adrese gittiği için geç ulaşıyor: adres güncellemeleri kart sistemine aktarılmıyor, taşınmış müşterilerin kartı eski adrese gidiyor, teslim edilemeyince imha ediliyor ve müşteri arayınca süre baştan başlıyor.",
+      "kok_neden": "Kartlar eski adrese gittiği için geç ulaşıyor. Adres güncellemeleri kart sistemine aktarılmıyor, taşınmış müşterilerin kartı eski adrese gidiyor, teslim edilemeyince imha ediliyor ve müşteri arayınca süre baştan başlıyor.",
       "kok_neden_kelimeler": [
         "adres",
         "güncel",

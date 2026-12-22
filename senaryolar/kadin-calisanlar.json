@@ -6,13 +6,13 @@
   "zorluk": 2,
   "alan": "İK ve işe alım",
   "sure_dk": 7,
-  "acilis": "Depoda kadın çalışanların ilk altı ayda ayrılma oranı erkeklerin iki katı. Kadın çalışan sayısını artırma hedefi var ama işe alınanlar kısa sürede ayrılıyor. Depoda üç yıldır çalışan ve ekip lideri olan Esma'yla konuşuyorsun.",
-  "rolun": "Depo müdürüsün. Amacın varsayımlarla açıklamak değil, kadın çalışanların neden ayrıldığını anlamak.",
+  "acilis": "Depoda kadın çalışanların ilk altı ayda ayrılma oranı erkeklerin iki katı. Kadın çalışan sayısını artırma hedefi var ama işe alınanlar kısa sürede ayrılıyor.",
+  "rolun": "Depo müdürüsün. Esma üç yıldır burada, ekip lideri; ayrılanların çoğuyla çalıştı.",
   "karakter": {
     "ad": "Esma",
     "rol": "Ekip lideri",
     "tavir": "Açık sözlü ve temkinli; \"söyleyince şikâyet sanılıyor\" diyor. Ciddiye alındığını hissedince somut örnekler veriyor.",
-    "ilk_soz": "Söylesem şikâyet ediyor sanılacak. Ama ayrılanların çoğunu ben de tanıyorum."
+    "ilk_soz": "Söylesem şikâyet ediyor derler. Ama çoğunu tanırdım gidenlerin."
   },
   "yaniltici_ipuclari": [
     "Depo işi kadınlara ağır geliyor.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "Kadın çalışanlar tesis yüzünden ayrılıyor: kadınlar için soyunma odası ve tuvalet idari binada, gidip gelmek molanın yarısını alıyor ve bu hem günlük hayatı zorlaştırıyor hem verimlerine yansıyor.",
+      "kok_neden": "Kadın çalışanlar tesis yüzünden ayrılıyor. Kadınlar için soyunma odası ve tuvalet idari binada, gidip gelmek molanın yarısını alıyor ve bu hem günlük hayatı zorlaştırıyor hem verimlerine yansıyor.",
       "kok_neden_kelimeler": [
         "tesis",
         "tuvalet",
@@ -131,7 +131,7 @@
           ]
         }
       ],
-      "kok_neden": "Kadın çalışanlar güvenlik kaygısıyla ayrılıyor: yeni başlayanlar dönüşümlü gece vardiyasına veriliyor, gece çıkışında servis yalnızca ana yolda bırakıyor ve karanlıkta eve yürümek zorunda kalan çalışanlar kendini güvende hissetmiyor.",
+      "kok_neden": "Kadın çalışanlar güvenlik kaygısıyla ayrılıyor. Yeni başlayanlar dönüşümlü gece vardiyasına veriliyor, gece çıkışında servis yalnızca ana yolda bırakıyor ve karanlıkta eve yürümek zorunda kalan çalışanlar kendini güvende hissetmiyor.",
       "kok_neden_kelimeler": [
         "güvenlik",
         "servis",
@@ -188,7 +188,7 @@
           ]
         }
       ],
-      "kok_neden": "Kadın çalışanlar ilerleyemedikleri için ayrılıyor: çoğu paketlemede tutuluyor, toplama ve forklift eğitimine başvuruları 'ağır iş' denerek geri çevriliyor, ekipman tek tip ve kendilerini ekipte misafir gibi hissediyorlar.",
+      "kok_neden": "Kadın çalışanlar ilerleyemedikleri için ayrılıyor. Çoğu paketlemede tutuluyor, toplama ve forklift eğitimine başvuruları 'ağır iş' denerek geri çevriliyor, ekipman tek tip ve kendilerini ekipte misafir gibi hissediyorlar.",
       "kok_neden_kelimeler": [
         "ilerleme",
         "forklift",

@@ -1,18 +1,18 @@
 {
   "id": "musteri-denetimi",
-  "baslik": "Müşteri denetiminden neden kötü not aldık?",
+  "baslik": "Müşteri denetiminden kötü not aldık",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 3,
   "alan": "Kalite ve iyileştirme",
   "sure_dk": 8,
-  "acilis": "En büyük müşterinin yıllık tedarikçi denetiminde depo 100 üzerinden 61 aldı; geçen yıl 84'tü. İç denetimlerde aynı alanlar yüksek puan almıştı. Denetime eşlik eden kalite müdürüyle konuşuyorsun.",
-  "rolun": "Operasyon direktörüsün. Amacın denetçiye itiraz etmek değil, puanın neden düştüğünü anlamak.",
+  "acilis": "En büyük müşterinin yıllık tedarikçi denetiminde depo 100 üzerinden 61 aldı; geçen yıl 84'tü. İç denetimlerde aynı alanlar yüksek puan almıştı.",
+  "rolun": "Operasyon direktörüsün. Denetçiyi iki gün boyunca Selçuk gezdirdi.",
   "karakter": {
     "ad": "Selçuk",
     "rol": "Kalite müdürü",
     "tavir": "Kırgın ve savunmada; \"denetçi çok katıydı\" diyor. Ayrıntı soran birine dürüst davranıyor.",
-    "ilk_soz": "Denetçi bu yıl değişti ve çok katıydı. Bence puan haksız."
+    "ilk_soz": "Denetçi değişti bu yıl, çok katıydı. Haksız buldum ben puanı."
   },
   "yaniltici_ipuclari": [
     "Yeni denetçi çok katı.",
@@ -73,7 +73,7 @@
           ]
         }
       ],
-      "kok_neden": "Puan kriter değişikliğinden düştü: müşteri bu yıl izlenebilirlik ve parti takibi maddelerini ekledi, yeni liste e-postayla geldi ama kimse okumadı ve hazırlık geçen yılın listesiyle yapıldı.",
+      "kok_neden": "Puan kriter değişikliğinden düştü. Müşteri bu yıl izlenebilirlik ve parti takibi maddelerini ekledi, yeni liste e-postayla geldi ama kimse okumadı ve hazırlık geçen yılın listesiyle yapıldı.",
       "kok_neden_kelimeler": [
         "kriter",
         "izlenebilirlik",
@@ -130,7 +130,7 @@
           ]
         }
       ],
-      "kok_neden": "Puan iç denetimin kâğıt üzerinde kalmasından düştü: iç denetim prosedürlerin yazılı olmasına bakıyor, uygulanıp uygulanmadığına bakmıyor; yeni denetçi sahada çalışanlara sordu ve hazırlık yalnızca belgelerdeydi.",
+      "kok_neden": "Puan iç denetimin kâğıt üzerinde kalmasından düştü. İç denetim prosedürlerin yazılı olmasına bakıyor, uygulanıp uygulanmadığına bakmıyor; yeni denetçi sahada çalışanlara sordu ve hazırlık yalnızca belgelerdeydi.",
       "kok_neden_kelimeler": [
         "kâğıt",
         "yazılı",
@@ -187,7 +187,7 @@
           ]
         }
       ],
-      "kok_neden": "Puan geçen yılın yarım kalan aksiyonlarından düştü: düzeltici faaliyetlerin yarısı sorumlusu ayrılınca kaldı, hazırlıkta hiç gözden geçirilmedi ve müşteri tekrar eden bulguya iki kat puan kırdı.",
+      "kok_neden": "Puan geçen yılın yarım kalan aksiyonlarından düştü. Düzeltici faaliyetlerin yarısı sorumlusu ayrılınca kaldı, hazırlıkta hiç gözden geçirilmedi ve müşteri tekrar eden bulguya iki kat puan kırdı.",
       "kok_neden_kelimeler": [
         "düzeltici",
         "tekrar eden",

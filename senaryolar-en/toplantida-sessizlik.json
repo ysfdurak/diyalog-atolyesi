@@ -54,7 +54,7 @@
      ]
     }
    ],
-   "kok_neden": "The team is silent because speaking up is punished: whoever raises a problem is assigned to fix it without time or support, and if they can't, it's counted as their failing; everyone says \"if you speak up, it lands on you\".",
+   "kok_neden": "The team is silent because speaking up is punished. Whoever raises a problem is assigned to fix it without time or support, and if they can't, it's counted as their failing; everyone says \"if you speak up, it lands on you\".",
    "kok_neden_kelimeler": [
     "speaks up",
     "assigned",
@@ -107,7 +107,7 @@
      ]
     }
    ],
-   "kok_neden": "The team is silent because the meeting is built for listening: the manager sets the agenda, most of the time goes on announcements and numbers, five minutes are left for questions, and problems raised aren't noted or followed up.",
+   "kok_neden": "The team is silent because the meeting is built for listening. The manager sets the agenda, most of the time goes on announcements and numbers, five minutes are left for questions, and problems raised aren't noted or followed up.",
    "kok_neden_kelimeler": [
     "agenda",
     "announcement",
@@ -160,7 +160,7 @@
      ]
     }
    ],
-   "kok_neden": "The team is silent because most problems concern supervisors, and the supervisors are in the meeting: someone who criticised their supervisor was put on the heaviest job the next week, and a problem about a supervisor is followed up by that supervisor.",
+   "kok_neden": "The team is silent because most problems concern supervisors, and the supervisors are in the meeting. Someone who criticised their supervisor was put on the heaviest job the next week, and a problem about a supervisor is followed up by that supervisor.",
    "kok_neden_kelimeler": [
     "supervisor",
     "criticis",

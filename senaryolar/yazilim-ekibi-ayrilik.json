@@ -7,13 +7,13 @@
   "alan": "İK ve işe alım",
   "sektor": "E-ticaret",
   "sure_dk": 7,
-  "acilis": "E-ticaret şirketinin 14 kişilik yazılım ekibinden son altı ayda beş kişi ayrıldı; yeni alımlar da ilk yılını doldurmadan gidiyor. Ekipten ayrılmak üzere olduğu duyulan kıdemli geliştirici Kaya'yla konuşuyorsun.",
-  "rolun": "Teknoloji ekibinin bağlı olduğu İK iş ortağısın. Amacın Kaya'yı tutmak değil, ayrılıkların nedenini anlamak.",
+  "acilis": "E-ticaret şirketinin 14 kişilik yazılım ekibinden son altı ayda beş kişi ayrıldı; yeni alımlar da ilk yılını doldurmadan gidiyor.",
+  "rolun": "İK iş ortağısın, teknoloji ekibi sende. Kaya'nın gideceğini koridorda duydun.",
   "karakter": {
     "ad": "Kaya",
     "rol": "Kıdemli yazılım geliştirici",
     "tavir": "Kibar ve mesafeli; \"teklif aldım\" diye kısa kesiyor. Gerçekten dinlendiğini hissedince açık konuşuyor.",
-    "ilk_soz": "Bir teklif aldım, düşünüyorum. Burada kötü bir şey yok aslında."
+    "ilk_soz": "Teklif aldım, düşünüyorum. Burayla bir sorunum yok."
   },
   "yaniltici_ipuclari": [
     "Yazılımcılar hep daha yüksek maaşa gider.",
@@ -75,7 +75,7 @@
           ]
         }
       ],
-      "kok_neden": "Ayrılıklar sürekli acil işten: öncelik en yüksek sesle isteyen birime göre belirleniyor, ürün yöneticisi ya da sıralama yok ve ekip planlı işi ancak gece kalarak yapabiliyor; geliştiriciler tükenip gidiyor.",
+      "kok_neden": "Ayrılıklar sürekli acil işten. Öncelik en yüksek sesle isteyen birime göre belirleniyor, ürün yöneticisi ya da sıralama yok ve ekip planlı işi ancak gece kalarak yapabiliyor; geliştiriciler tükenip gidiyor.",
       "kok_neden_kelimeler": [
         "acil",
         "öncelik",
@@ -131,7 +131,7 @@
           ]
         }
       ],
-      "kok_neden": "Ayrılıklar gelişim kaybından: sistem on yıllık bir altyapıda, yenileme önerileri reddedildi, zamanın çoğu eski kodu yamamakla geçiyor ve geliştiriciler burada kalırsa piyasada geri kalacağını düşünüyor.",
+      "kok_neden": "Ayrılıklar gelişim kaybından. Sistem on yıllık bir altyapıda, yenileme önerileri reddedildi, zamanın çoğu eski kodu yamamakla geçiyor ve geliştiriciler burada kalırsa piyasada geri kalacağını düşünüyor.",
       "kok_neden_kelimeler": [
         "eski",
         "teknoloji",
@@ -187,7 +187,7 @@
           ]
         }
       ],
-      "kok_neden": "Ayrılıklar kariyer yolu olmamasından: teknik insan için tek yükselme yolu yöneticilik, ekip lideri pozisyonu dışarıdan dolduruldu ve geliştiricilerin teknik önerileri karar toplantılarına alınmıyor.",
+      "kok_neden": "Ayrılıklar kariyer yolu olmamasından. Teknik insan için tek yükselme yolu yöneticilik, ekip lideri pozisyonu dışarıdan dolduruldu ve geliştiricilerin teknik önerileri karar toplantılarına alınmıyor.",
       "kok_neden_kelimeler": [
         "kariyer",
         "yükselme",

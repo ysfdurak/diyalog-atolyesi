@@ -1,18 +1,18 @@
 {
   "id": "yerel-tedarikci",
-  "baslik": "Yerel tedarikçiye geçiş neden yarıda kaldı?",
+  "baslik": "Yerel tedarikçiye geçiş yarıda kaldı",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "Tedarik ve satın alma",
   "sure_dk": 7,
-  "acilis": "Nakliye maliyetini ve süresini kısaltmak için ambalaj malzemelerinin yarısını yerel bir tedarikçiye kaydırma kararı alındı. Altı ay sonra yerel tedarikçinin payı %10'da kaldı ve geçiş fiilen durdu. Geçişi yöneten satın alma uzmanıyla konuşuyorsun.",
-  "rolun": "Satın alma müdürüsün. Amacın geçişi zorla sürdürmek değil, neden yarıda kaldığını anlamak.",
+  "acilis": "Nakliye maliyetini ve süresini kısaltmak için ambalaj malzemelerinin yarısını yerel bir tedarikçiye kaydırma kararı alındı. Altı ay sonra yerel tedarikçinin payı %10'da kaldı ve geçiş fiilen durdu.",
+  "rolun": "Satın alma müdürüsün. Geçişi Lale üstlenmişti.",
   "karakter": {
     "ad": "Lale",
     "rol": "Satın alma uzmanı",
     "tavir": "Hevesli başlamış ama hayal kırıklığına uğramış; \"herkes eski tedarikçiyi istiyor\" diyor. Süreci soran birine açık.",
-    "ilk_soz": "Ben geçişe inanıyordum. Ama her adımda biri eski tedarikçiye geri dönmek istedi."
+    "ilk_soz": "Ben inanıyordum bu işe. Her adımda biri eskisine dönelim dedi."
   },
   "yaniltici_ipuclari": [
     "Ekipler alışkanlıklarını bırakmıyor.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "Geçiş kapasite yüzünden durdu: yerel tedarikçi hacmin yalnızca küçük bir kısmını üretebiliyor, plan fabrika ziyaret edilmeden beyana göre yapıldı ve bölünmüş teslimatlar depoda iş yükü yaratınca geri dönüş istendi.",
+      "kok_neden": "Geçiş kapasite yüzünden durdu. Yerel tedarikçi hacmin yalnızca küçük bir kısmını üretebiliyor, plan fabrika ziyaret edilmeden beyana göre yapıldı ve bölünmüş teslimatlar depoda iş yükü yaratınca geri dönüş istendi.",
       "kok_neden_kelimeler": [
         "kapasite",
         "ziyaret",
@@ -131,7 +131,7 @@
           ]
         }
       ],
-      "kok_neden": "Geçiş kalite uyumsuzluğundan durdu: yerel tedarikçinin kolileri şartnameye uygun ama bant makinesinde sıkışıyor, numuneler makinede denenmedi, paketleme planlamaya katılmadı ve tedarikçiye uyum için gereken makine bilgisi verilmedi.",
+      "kok_neden": "Geçiş kalite uyumsuzluğundan durdu. Yerel tedarikçinin kolileri şartnameye uygun ama bant makinesinde sıkışıyor, numuneler makinede denenmedi, paketleme planlamaya katılmadı ve tedarikçiye uyum için gereken makine bilgisi verilmedi.",
       "kok_neden_kelimeler": [
         "makine",
         "numune",
@@ -187,7 +187,7 @@
           ]
         }
       ],
-      "kok_neden": "Geçiş eski tedarikçinin karşılık vermesiyle durdu: geçiş yalnızca fiyat avantajına dayanıyordu, eski tedarikçi fiyatını düşürüp depoya hızlı teslim sözü verdi ve nakliye süresi ve risk dağıtma gibi diğer gerekçeler kimseye anlatılmadığı için geçişin anlamı kalmadı.",
+      "kok_neden": "Geçiş eski tedarikçinin karşılık vermesiyle durdu. Geçiş yalnızca fiyat avantajına dayanıyordu, eski tedarikçi fiyatını düşürüp depoya hızlı teslim sözü verdi ve nakliye süresi ve risk dağıtma gibi diğer gerekçeler kimseye anlatılmadığı için geçişin anlamı kalmadı.",
       "kok_neden_kelimeler": [
         "fiyat",
         "eski tedarikçi",

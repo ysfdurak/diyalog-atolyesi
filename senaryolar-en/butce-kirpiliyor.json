@@ -59,7 +59,7 @@
      ]
     }
    ],
-   "kok_neden": "The request is cut because it has no justification: the warehouse budget is last year's figure plus inflation, finance expects a justification and return, and with nobody in the committee to defend the lines, the cut lands on this request first.",
+   "kok_neden": "The request is cut because it has no justification. The warehouse budget is last year's figure plus inflation, finance expects a justification and return, and with nobody in the committee to defend the lines, the cut lands on this request first.",
    "kok_neden_kelimeler": [
     "justif",
     "inflation",
@@ -115,7 +115,7 @@
      ]
     }
    ],
-   "kok_neden": "The request is cut because of past performance: only 55% of last year's approved budget was spent, and finance automatically lowers the next request by the spending rate; the money went unspent because work got stuck in purchasing.",
+   "kok_neden": "The request is cut because of past performance. Only 55% of last year's approved budget was spent, and finance automatically lowers the next request by the spending rate; the money went unspent because work got stuck in purchasing.",
    "kok_neden_kelimeler": [
     "spent",
     "55%",
@@ -172,7 +172,7 @@
      ]
     }
    ],
-   "kok_neden": "The request is cut because the risk is not explained: finance protects lines that grow when postponed, the warehouse request doesn't state the cost of postponing, and the work that was postponed last year and then done at twice the cost was never shown to the committee.",
+   "kok_neden": "The request is cut because the risk is not explained. Finance protects lines that grow when postponed, the warehouse request doesn't state the cost of postponing, and the work that was postponed last year and then done at twice the cost was never shown to the committee.",
    "kok_neden_kelimeler": [
     "risk",
     "postpon",

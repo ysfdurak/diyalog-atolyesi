@@ -7,13 +7,13 @@
   "alan": "İş geliştirme",
   "sektor": "Bankacılık",
   "sure_dk": 8,
-  "acilis": "On yıllık bir kurumsal müşteri, son altı ayda nakit yönetimi ve dış ticaret işlemlerinin %70'ini başka bir bankaya taşıdı. Kredi limitleri ve fiyatlar değişmedi. Müşterinin ilişki yöneticisiyle konuşuyorsun.",
-  "rolun": "Kurumsal bankacılık bölge müdürüsün. Amacın fiyat indirimi vermek değil, müşterinin neden işlemlerini taşıdığını anlamak.",
+  "acilis": "On yıllık bir kurumsal müşteri, son altı ayda nakit yönetimi ve dış ticaret işlemlerinin %70'ini başka bir bankaya taşıdı. Kredi limitleri ve fiyatlar değişmedi.",
+  "rolun": "Kurumsal bankacılıkta bölge müdürüsün. Bu müşteriye on yıldır Tülin bakıyor.",
   "karakter": {
     "ad": "Tülin",
     "rol": "Kurumsal ilişki yöneticisi",
     "tavir": "Deneyimli ve kırgın; \"fiyatımız rekabetçi\" diyor. Müşterinin günlük deneyimini soran birine açık.",
-    "ilk_soz": "Fiyatlarımız rekabetçi, limitleri de koruduk. Neden gittiklerini tam anlayamadım."
+    "ilk_soz": "Fiyatımız iyi, limiti de koruduk. Niye gittiler, tam bilmiyorum."
   },
   "yaniltici_ipuclari": [
     "Rakip bankalar fiyat kırıyor.",
@@ -75,7 +75,7 @@
           ]
         }
       ],
-      "kok_neden": "Müşteri dijital eksiklik yüzünden işlemlerini taşıyor: müşteri büyüdü ve 300 tedarikçiye ödemeyi tek tek girmek zorunda kaldı; bankanın toplu ödeme ve ERP entegrasyonu yok, rakip banka ödemeleri muhasebe sistemine bağlayıp otomatikleştirdi.",
+      "kok_neden": "Müşteri dijital eksiklik yüzünden işlemlerini taşıyor. Müşteri büyüdü ve 300 tedarikçiye ödemeyi tek tek girmek zorunda kaldı; bankanın toplu ödeme ve ERP entegrasyonu yok, rakip banka ödemeleri muhasebe sistemine bağlayıp otomatikleştirdi.",
       "kok_neden_kelimeler": [
         "dijital",
         "toplu ödeme",
@@ -132,7 +132,7 @@
           ]
         }
       ],
-      "kok_neden": "Müşteri ilişki koptuğu için işlemlerini taşıyor: ilişki yöneticisinin portföyü neredeyse üç katına çıktı, müşteriyle yalnızca limit yenilemede görüşülüyor ve müşterinin ihracata başladığını rakip banka erkenden fark edip dış ticaret uzmanı atadı.",
+      "kok_neden": "Müşteri ilişki koptuğu için işlemlerini taşıyor. İlişki yöneticisinin portföyü neredeyse üç katına çıktı, müşteriyle yalnızca limit yenilemede görüşülüyor ve müşterinin ihracata başladığını rakip banka erkenden fark edip dış ticaret uzmanı atadı.",
       "kok_neden_kelimeler": [
         "ilişki",
         "görüşme",
@@ -189,7 +189,7 @@
           ]
         }
       ],
-      "kok_neden": "Müşteri hizmet hataları yüzünden işlemlerini taşıyor: dış ticaret ödemeleri belge kontrolünde günlerce bekledi ve bir sevkiyat gümrükte kaldı, ilişki yöneticisi çözüm sözü veremedi ve rakip banka aynı gün işlem garantisi sundu.",
+      "kok_neden": "Müşteri hizmet hataları yüzünden işlemlerini taşıyor. Dış ticaret ödemeleri belge kontrolünde günlerce bekledi ve bir sevkiyat gümrükte kaldı, ilişki yöneticisi çözüm sözü veremedi ve rakip banka aynı gün işlem garantisi sundu.",
       "kok_neden_kelimeler": [
         "hizmet",
         "dış ticaret",

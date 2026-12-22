@@ -6,13 +6,13 @@
   "zorluk": 3,
   "alan": "Proje yönetimi",
   "sure_dk": 8,
-  "acilis": "Yeni WMS'e geçilen pazartesi günü depo öğlene kadar hiç sevkiyat yapamadı; iki gün boyunca siparişlerin yarısı gecikti. Geçişi planlayan proje müdürüyle konuşuyorsun.",
-  "rolun": "Projenin sponsorusun. Amacın suçlu bulmak değil, geçişin neden kaosa döndüğünü anlamak.",
+  "acilis": "Yeni WMS'e geçilen pazartesi günü depo öğlene kadar hiç sevkiyat yapamadı; iki gün boyunca siparişlerin yarısı gecikti.",
+  "rolun": "Projenin sponsorusun. Geçişi Melis planladı; iki gündür doğru düzgün uyumamış.",
   "karakter": {
     "ad": "Melis",
     "rol": "Proje müdürü",
     "tavir": "Bitkin ve savunmada; \"teknik olarak her şey hazırdı\" diyor. Geçiş planını soran birine açık konuşuyor.",
-    "ilk_soz": "Teknik olarak her şey hazırdı, testlerden geçmişti. Sahada beklemediğimiz şeyler oldu."
+    "ilk_soz": "Testlerden geçmişti. Pazartesi sabahı sahada başka bir şey oldu."
   },
   "yaniltici_ipuclari": [
     "Ekip yeni sisteme alışamadı.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "Geçiş veri aktarımı yüzünden çöktü: stok ve adresler hafta sonu yalnızca toplam adetle doğrulanarak aktarıldı, adreslerin %15'i yanlıştı ve planda aktarım sonrası raf sayımı gibi bir doğrulama adımı yoktu.",
+      "kok_neden": "Geçiş veri aktarımı yüzünden çöktü. Stok ve adresler hafta sonu yalnızca toplam adetle doğrulanarak aktarıldı, adreslerin %15'i yanlıştı ve planda aktarım sonrası raf sayımı gibi bir doğrulama adımı yoktu.",
       "kok_neden_kelimeler": [
         "veri",
         "aktarım",
@@ -131,7 +131,7 @@
           ]
         }
       ],
-      "kok_neden": "Geçiş geri dönüş ve karar planı olmadığı için kaosa döndü: eski sistem cuma kapatıldı ve elle çalışma seçeneği yoktu, sabah karar verecek kişiler ulaşılamadı ve sahadaki destek ekibinin karar yetkisi yoktu.",
+      "kok_neden": "Geçiş geri dönüş ve karar planı olmadığı için kaosa döndü. Eski sistem cuma kapatıldı ve elle çalışma seçeneği yoktu, sabah karar verecek kişiler ulaşılamadı ve sahadaki destek ekibinin karar yetkisi yoktu.",
       "kok_neden_kelimeler": [
         "geri dönüş",
         "karar",
@@ -188,7 +188,7 @@
           ]
         }
       ],
-      "kok_neden": "Geçiş zamanlama ve hazırlıktan çöktü: geçiş haftanın en yoğun günü pazartesiye konuldu, toplayıcılar ekranı ilk kez o sabah gördü ve sahadaki destek depo süreçlerini bilmeyen BT ekibinden oluşuyordu.",
+      "kok_neden": "Geçiş zamanlama ve hazırlıktan çöktü. Geçiş haftanın en yoğun günü pazartesiye konuldu, toplayıcılar ekranı ilk kez o sabah gördü ve sahadaki destek depo süreçlerini bilmeyen BT ekibinden oluşuyordu.",
       "kok_neden_kelimeler": [
         "pazartesi",
         "yoğun",

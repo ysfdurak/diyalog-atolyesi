@@ -59,7 +59,7 @@
      ]
     }
    ],
-   "kok_neden": "Nothing finishes because there is no entry gate for projects: every manager gives the team projects directly, capacity is never checked, priority follows whoever called last, and the team is split across seven projects without enough time for any.",
+   "kok_neden": "Nothing finishes because there is no entry gate for projects. Every manager gives the team projects directly, capacity is never checked, priority follows whoever called last, and the team is split across seven projects without enough time for any.",
    "kok_neden_kelimeler": [
     "capacity",
     "priority",
@@ -115,7 +115,7 @@
      ]
     }
    ],
-   "kok_neden": "Nothing finishes because closing is not defined: projects \"count as done\" once implemented, but measurement and handover never happen, new projects start before old ones close, and projects at 90% drop to the bottom of the priority list.",
+   "kok_neden": "Nothing finishes because closing is not defined. Projects \"count as done\" once implemented, but measurement and handover never happen, new projects start before old ones close, and projects at 90% drop to the bottom of the priority list.",
    "kok_neden_kelimeler": [
     "closing",
     "measure",
@@ -171,7 +171,7 @@
      ]
     }
    ],
-   "kok_neden": "Nothing finishes because projects wait on outside dependencies: every project is waiting for IT, purchasing or another department, the team takes on new projects while it waits, and his day goes on sending reminders.",
+   "kok_neden": "Nothing finishes because projects wait on outside dependencies. Every project is waiting for IT, purchasing or another department, the team takes on new projects while it waits, and his day goes on sending reminders.",
    "kok_neden_kelimeler": [
     "wait",
     "dependenc",

@@ -55,7 +55,7 @@
      ]
     }
    ],
-   "kok_neden": "The differences aren't caught because the tare is wrong: the packaging got thicker but the tare in the system is defined for the old packaging, check weighing subtracts the old tare from the gross, and the product passes even when the contents are short.",
+   "kok_neden": "The differences aren't caught because the tare is wrong. The packaging got thicker but the tare in the system is defined for the old packaging, check weighing subtracts the old tare from the gross, and the product passes even when the contents are short.",
    "kok_neden_kelimeler": [
     "tare",
     "packaging",
@@ -108,7 +108,7 @@
      ]
     }
    ],
-   "kok_neden": "The differences aren't caught because sampling is insufficient: only one case per batch is weighed a day, the filling machine drifts during the day, and since the morning setting isn't checked again, underfilled products are shipped.",
+   "kok_neden": "The differences aren't caught because sampling is insufficient. Only one case per batch is weighed a day, the filling machine drifts during the day, and since the morning setting isn't checked again, underfilled products are shipped.",
    "kok_neden_kelimeler": [
     "sampling",
     "one case",
@@ -160,7 +160,7 @@
      ]
     }
    ],
-   "kok_neden": "The differences aren't caught because the scale can't be trusted: it hasn't been calibrated for a year but its label was renewed, checks are done on a single scale, and that scale sits next to the forklift route exposed to vibration; the error grows on light packs.",
+   "kok_neden": "The differences aren't caught because the scale can't be trusted. It hasn't been calibrated for a year but its label was renewed, checks are done on a single scale, and that scale sits next to the forklift route exposed to vibration; the error grows on light packs.",
    "kok_neden_kelimeler": [
     "calibration",
     "scale",

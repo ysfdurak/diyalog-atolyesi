@@ -1,18 +1,18 @@
 {
   "id": "en-ucuz-teklif",
-  "baslik": "En ucuz teklif neden en pahalıya geldi?",
+  "baslik": "En ucuz teklif en pahalıya geldi",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 3,
   "alan": "Tedarik ve satın alma",
   "sure_dk": 8,
-  "acilis": "Forklift kiralama ihalesinde en düşük aylık fiyatı veren firma seçildi. Bir yılın sonunda toplam maliyet ikinci en iyi teklifin %22 üzerinde çıktı. İhaleyi yürüten satın alma uzmanıyla konuşuyorsun.",
-  "rolun": "Satın alma müdürüsün. Amacın kararı eleştirmek değil, ucuz teklifin neden pahalıya geldiğini anlamak.",
+  "acilis": "Forklift kiralama ihalesinde en düşük aylık fiyatı veren firma seçildi. Bir yılın sonunda toplam maliyet ikinci en iyi teklifin %22 üzerinde çıktı.",
+  "rolun": "Satın alma müdürüsün. İhaleyi Doruk yürüttü, imzayı sen attın.",
   "karakter": {
     "ad": "Doruk",
     "rol": "Satın alma uzmanı",
     "tavir": "Hesaplarına güveniyor ama sarsılmış; \"teklif şartnameye uygundu\" diyor. Toplam maliyeti soran birine açık konuşuyor.",
-    "ilk_soz": "Teklif şartnameye birebir uygundu ve açık ara en ucuzdu. Sonradan çıkan kalemleri biz de beklemiyorduk."
+    "ilk_soz": "Şartnameye uyuyordu, açık ara da en ucuzuydu. Sonradan çıkanları biz nereden bilelim?"
   },
   "yaniltici_ipuclari": [
     "Kiralama firması fırsatçılık yaptı.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "Ucuz teklif pahalıya geldi çünkü yalnızca aylık kira karşılaştırıldı: şartname depoya sorulmadan hazırlandı, gerçek kullanım saati bilinmedi ve iki vardiyada her ay aşılan 200 saat sınırının saat başı ücretleri toplam maliyeti şişirdi.",
+      "kok_neden": "Ucuz teklif pahalıya geldi çünkü yalnızca aylık kira karşılaştırıldı. Şartname depoya sorulmadan hazırlandı, gerçek kullanım saati bilinmedi ve iki vardiyada her ay aşılan 200 saat sınırının saat başı ücretleri toplam maliyeti şişirdi.",
       "kok_neden_kelimeler": [
         "toplam maliyet",
         "aylık kira",
@@ -131,7 +131,7 @@
           ]
         }
       ],
-      "kok_neden": "Ucuz teklif duruşlardan pahalıya geldi: makine yaşı ve servis süresi kriter değildi, eski makineler sık arızalandı, yedek makine 72 saatte geldi ve arıza günlerinin fazla mesai ile dış kiralama maliyeti faturada görünmedi.",
+      "kok_neden": "Ucuz teklif duruşlardan pahalıya geldi. Makine yaşı ve servis süresi kriter değildi, eski makineler sık arızalandı, yedek makine 72 saatte geldi ve arıza günlerinin fazla mesai ile dış kiralama maliyeti faturada görünmedi.",
       "kok_neden_kelimeler": [
         "arıza",
         "makine yaşı",
@@ -188,7 +188,7 @@
           ]
         }
       ],
-      "kok_neden": "Ucuz teklif şartname dışı kalemlerden pahalıya geldi: şartname eski bir ihaleden kopyalandığı için gereken ataşmanlar yazılmadı, bu ataşmanlar ve aşınma hasarı ayrıca faturalandı ve diğer teklif bunları fiyata dahil ettiği hâlde fark görülmedi.",
+      "kok_neden": "Ucuz teklif şartname dışı kalemlerden pahalıya geldi. Şartname eski bir ihaleden kopyalandığı için gereken ataşmanlar yazılmadı, bu ataşmanlar ve aşınma hasarı ayrıca faturalandı ve diğer teklif bunları fiyata dahil ettiği hâlde fark görülmedi.",
       "kok_neden_kelimeler": [
         "şartname",
         "ataşman",

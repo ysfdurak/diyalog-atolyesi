@@ -55,7 +55,7 @@
      ]
     }
    ],
-   "kok_neden": "The overrun comes from an unforeseen floor: the budget was prepared at standard prices without a floor survey, floor reinforcement became the biggest item, and although the overrun was seen early, it was reported to the sponsor at the end of the project.",
+   "kok_neden": "The overrun comes from an unforeseen floor. The budget was prepared at standard prices without a floor survey, floor reinforcement became the biggest item, and although the overrun was seen early, it was reported to the sponsor at the end of the project.",
    "kok_neden_kelimeler": [
     "floor",
     "survey",
@@ -108,7 +108,7 @@
      ]
     }
    ],
-   "kok_neden": "The overrun comes from scope: extra rack rows and a mezzanine were added with verbal approval during installation, the budget wasn't revised because there was no change request process, and the overrun only became visible at closing.",
+   "kok_neden": "The overrun comes from scope. Extra rack rows and a mezzanine were added with verbal approval during installation, the budget wasn't revised because there was no change request process, and the overrun only became visible at closing.",
    "kok_neden_kelimeler": [
     "scope",
     "mezzanine",
@@ -162,7 +162,7 @@
      ]
     }
    ],
-   "kok_neden": "The overrun comes from schedule and working conditions: the budget assumed daytime installation, the work moved to nights because operations couldn't stop, and outside storage rent was paid throughout the supplier's delay.",
+   "kok_neden": "The overrun comes from schedule and working conditions. The budget assumed daytime installation, the work moved to nights because operations couldn't stop, and outside storage rent was paid throughout the supplier's delay.",
    "kok_neden_kelimeler": [
     "night",
     "daytime",

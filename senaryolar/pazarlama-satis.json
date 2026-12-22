@@ -1,19 +1,19 @@
 {
   "id": "pazarlama-satis",
-  "baslik": "Pazarlama ve satış neden birbirini suçluyor?",
+  "baslik": "Pazarlama ve satış birbirini suçluyor",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "Ekip yönetimi",
   "sektor": "Pazarlama",
   "sure_dk": 7,
-  "acilis": "Pazarlama ekibi \"verdiğimiz potansiyel müşterilerle satış ilgilenmiyor\", satış ekibi \"gelen müşteri adayları işe yaramıyor\" diyor. Son çeyrekte pazarlamanın getirdiği 1.200 adaydan yalnızca 30'u satışa döndü. Satış ekip lideriyle konuşuyorsun.",
-  "rolun": "İki ekibin de bağlı olduğu ticari direktörsün. Amacın haklıyı bulmak değil, kopukluğun nereden doğduğunu anlamak.",
+  "acilis": "Pazarlama ekibi \"verdiğimiz potansiyel müşterilerle satış ilgilenmiyor\", satış ekibi \"gelen müşteri adayları işe yaramıyor\" diyor. Son çeyrekte pazarlamanın getirdiği 1.200 adaydan yalnızca 30'u satışa döndü.",
+  "rolun": "Ticari direktörsün, iki ekip de sana bağlı. Bugün satışı, Hakan'ı dinliyorsun.",
   "karakter": {
     "ad": "Hakan Yılmaz",
     "rol": "Satış ekip lideri",
     "tavir": "Sert ve sabırsız; \"bize çöp liste geliyor\" diyor. Somut örnek isteyen birine açık konuşuyor.",
-    "ilk_soz": "Bize gelen listeler çöp. Arıyoruz, kimse almayı düşünmüyor."
+    "ilk_soz": "Çöp liste geliyor bize. Arıyorum, adam bizi hatırlamıyor bile."
   },
   "yaniltici_ipuclari": [
     "Pazarlama satışı anlamıyor.",
@@ -75,7 +75,7 @@
           ]
         }
       ],
-      "kok_neden": "Kopukluk tanımdan: pazarlama formu dolduran herkesi aday sayıyor, satış yalnızca bütçesi ve niyeti olanı; ekipler farklı göstergelerle ölçülüyor ve satışın notları pazarlamaya hiç dönmüyor.",
+      "kok_neden": "Kopukluk tanımdan. Pazarlama formu dolduran herkesi aday sayıyor, satış yalnızca bütçesi ve niyeti olanı; ekipler farklı göstergelerle ölçülüyor ve satışın notları pazarlamaya hiç dönmüyor.",
       "kok_neden_kelimeler": [
         "tanım",
         "aday",
@@ -131,7 +131,7 @@
           ]
         }
       ],
-      "kok_neden": "Kopukluk hızdan: tanım ortak ama adaylar haftalık listeyle aktarılıyor ve formu doldurduktan bir hafta sonra aranıyor; o arada müşteri rakipten alıyor ya da ilgisini kaybediyor.",
+      "kok_neden": "Kopukluk hızdan. Tanım ortak ama adaylar haftalık listeyle aktarılıyor ve formu doldurduktan bir hafta sonra aranıyor; o arada müşteri rakipten alıyor ya da ilgisini kaybediyor.",
       "kok_neden_kelimeler": [
         "hız",
         "haftada bir",
@@ -188,7 +188,7 @@
           ]
         }
       ],
-      "kok_neden": "Kopukluk teşvikten: yönetim pazarlamaya küçük işletmeleri hedefletiyor, satışın primi ise yalnızca büyük satışlardan geliyor; küçük işletme adayları sıranın sonuna konup hiç aranmıyor.",
+      "kok_neden": "Kopukluk teşvikten. Yönetim pazarlamaya küçük işletmeleri hedefletiyor, satışın primi ise yalnızca büyük satışlardan geliyor; küçük işletme adayları sıranın sonuna konup hiç aranmıyor.",
       "kok_neden_kelimeler": [
         "prim",
         "teşvik",

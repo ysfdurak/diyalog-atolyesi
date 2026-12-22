@@ -54,7 +54,7 @@
      ]
     }
    ],
-   "kok_neden": "The forecast doesn't see campaigns: marketing doesn't share its campaign calendar, the model works only from past sales, and because past campaigns sit in the data as normal sales, the deviation piles up in campaign weeks.",
+   "kok_neden": "The forecast doesn't see campaigns. Marketing doesn't share its campaign calendar, the model works only from past sales, and because past campaigns sit in the data as normal sales, the deviation piles up in campaign weeks.",
    "kok_neden_kelimeler": [
     "campaign",
     "calendar",
@@ -107,7 +107,7 @@
      ]
     }
    ],
-   "kok_neden": "Not the forecast but the conversion is wrong: the order count forecast holds, but the lines-per-order factor used to convert it into workload hasn't been updated for two years; the shift to e-commerce changed the order structure.",
+   "kok_neden": "Not the forecast but the conversion is wrong. The order count forecast holds, but the lines-per-order factor used to convert it into workload hasn't been updated for two years; the shift to e-commerce changed the order structure.",
    "kok_neden_kelimeler": [
     "factor",
     "lines",
@@ -160,7 +160,7 @@
      ]
     }
    ],
-   "kok_neden": "The forecast doesn't use known information: large customers' bulk orders are known weeks in advance in the sales team's CRM but don't flow into the forecast, and because the forecast error is never measured or reviewed, it doesn't get corrected.",
+   "kok_neden": "The forecast doesn't use known information. Large customers' bulk orders are known weeks in advance in the sales team's CRM but don't flow into the forecast, and because the forecast error is never measured or reviewed, it doesn't get corrected.",
    "kok_neden_kelimeler": [
     "crm",
     "sales team",

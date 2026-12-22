@@ -7,13 +7,13 @@
   "alan": "Veri ve raporlama",
   "sektor": "Pazarlama",
   "sure_dk": 7,
-  "acilis": "Müşteri verisine göre kişiselleştirilen kampanya e-postalarına geçildi; açılma oranı %22'den %13'e, tıklama %3'ten %1'e düştü. Kişiselleştirme altyapısını kuran CRM analistiyle konuşuyorsun.",
-  "rolun": "Pazarlama müdürüsün. Amacın kişiselleştirmeden vazgeçmek değil, sonuçların neden kötüleştiğini anlamak.",
+  "acilis": "Müşteri verisine göre kişiselleştirilen kampanya e-postalarına geçildi; açılma oranı %22'den %13'e, tıklama %3'ten %1'e düştü.",
+  "rolun": "Pazarlama müdürüsün. Altyapıyı Utku kurdu.",
   "karakter": {
     "ad": "Utku",
     "rol": "CRM analisti",
     "tavir": "Teknik ve hevesli; \"algoritma doğru çalışıyor\" diyor. Verinin nereden geldiğini soran birine açık konuşuyor.",
-    "ilk_soz": "Algoritma tam istediğimiz gibi çalışıyor. Neden açılmıyor, ben de şaşırdım."
+    "ilk_soz": "Algoritma istediğimizi yapıyor. Açmıyorlar, ben de şaştım."
   },
   "yaniltici_ipuclari": [
     "Müşteriler e-postadan sıkıldı.",
@@ -75,7 +75,7 @@
           ]
         }
       ],
-      "kok_neden": "E-postalar daha az açılıyor çünkü kişiselleştirme eksik veriyle yapılıyor: öneriler gezinme ve sepet verisine dayanıyor, satın alma verisi eşleşmediği için müşteriye zaten aldığı ürün tekrar tekrar öneriliyor.",
+      "kok_neden": "E-postalar daha az açılıyor çünkü kişiselleştirme eksik veriyle yapılıyor. Öneriler gezinme ve sepet verisine dayanıyor, satın alma verisi eşleşmediği için müşteriye zaten aldığı ürün tekrar tekrar öneriliyor.",
       "kok_neden_kelimeler": [
         "satın alma verisi",
         "eşleş",
@@ -131,7 +131,7 @@
           ]
         }
       ],
-      "kok_neden": "E-postalar daha az açılıyor çünkü sıklık patladı: her görüntüleme ve sepet hareketi bir e-posta tetikliyor, bazı müşteriler haftada on e-posta alıyor, e-postalar spam klasörüne düşmeye başladı ve abonelikten çıkış arttı.",
+      "kok_neden": "E-postalar daha az açılıyor çünkü sıklık patladı. Her görüntüleme ve sepet hareketi bir e-posta tetikliyor, bazı müşteriler haftada on e-posta alıyor, e-postalar spam klasörüne düşmeye başladı ve abonelikten çıkış arttı.",
       "kok_neden_kelimeler": [
         "sıklık",
         "tetik",
@@ -188,7 +188,7 @@
           ]
         }
       ],
-      "kok_neden": "E-postalar daha az açılıyor çünkü kişiselleştirme ürkütücü: konu satırlarında müşterinin adı, baktığı ürün ve baktığı saat kullanılıyor, müşteriler izlendiğini hissediyor ve e-postaları açmadan siliyor ya da şikâyet ediyor.",
+      "kok_neden": "E-postalar daha az açılıyor çünkü kişiselleştirme ürkütücü. Konu satırlarında müşterinin adı, baktığı ürün ve baktığı saat kullanılıyor, müşteriler izlendiğini hissediyor ve e-postaları açmadan siliyor ya da şikâyet ediyor.",
       "kok_neden_kelimeler": [
         "ürkütücü",
         "izlendiğini",

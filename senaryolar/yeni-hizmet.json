@@ -1,18 +1,18 @@
 {
   "id": "yeni-hizmet",
-  "baslik": "Yeni hizmet paketi neden satılmıyor?",
+  "baslik": "Yeni hizmet paketi satılmıyor",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "İş geliştirme",
   "sure_dk": 7,
-  "acilis": "Altı ay önce mevcut müşterilere katma değerli bir hizmet paketi (etiketleme, set hazırlama, iade yönetimi) sunmaya başladınız. Hedef 10 müşteriydi; yalnızca 1 müşteri aldı. Satış ekibinin en deneyimli temsilcisiyle konuşuyorsun.",
-  "rolun": "İş geliştirme yöneticisisin ve paketi sen tasarladın. Amacın paketi savunmak değil, neden satılmadığını anlamak.",
+  "acilis": "Altı ay önce mevcut müşterilere katma değerli bir hizmet paketi (etiketleme, set hazırlama, iade yönetimi) sunmaya başladınız. Hedef 10 müşteriydi; yalnızca 1 müşteri aldı.",
+  "rolun": "İş geliştirme yöneticisisin, paketi sen tasarladın. Burak satışın en eskilerinden.",
   "karakter": {
     "ad": "Burak",
     "rol": "Kıdemli müşteri temsilcisi",
     "tavir": "Samimi ve işini bilen biri. \"Satış ekibi çabalamıyor\" imasına alınır. Müşterinin gözünden soran birine sahada olanları anlatır.",
-    "ilk_soz": "Paket güzel, söyleyeyim. Ama sahada işler göründüğü gibi değil."
+    "ilk_soz": "Paket güzel. Müşterinin karşısında biraz farklı oluyor."
   },
   "yaniltici_ipuclari": [
     "Müşteriler yeni şeye hep temkinli yaklaşır.",
@@ -80,7 +80,7 @@
           ]
         }
       ],
-      "kok_neden": "Sorun ürün değil satış sistemi: prim yalnızca depolama hacmine bağlı ve paket satmak temsilciye günler kaybettiriyor, bu yüzden temsilciler paketi önermiyor; tek satış da operasyon üzerinden geldi.",
+      "kok_neden": "Sorun ürün değil satış sistemi. Prim yalnızca depolama hacmine bağlı ve paket satmak temsilciye günler kaybettiriyor, bu yüzden temsilciler paketi önermiyor; tek satış da operasyon üzerinden geldi.",
       "kok_neden_kelimeler": [
         "prim",
         "temsilci",
@@ -144,7 +144,7 @@
           ]
         }
       ],
-      "kok_neden": "Paket yanlış kişiye satılıyor: hizmetin bütçesi müşterinin pazarlama tarafında, teklif ise lojistik müdürüne gidiyor; karar verici masada olmadığı için konu askıda kalıyor.",
+      "kok_neden": "Paket yanlış kişiye satılıyor. Hizmetin bütçesi müşterinin pazarlama tarafında, teklif ise lojistik müdürüne gidiyor; karar verici masada olmadığı için konu askıda kalıyor.",
       "kok_neden_kelimeler": [
         "bütçe",
         "pazarlama",

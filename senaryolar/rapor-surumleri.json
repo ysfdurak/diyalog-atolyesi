@@ -1,18 +1,18 @@
 {
   "id": "rapor-surumleri",
-  "baslik": "Aynı raporun neden on farklı sürümü dolaşıyor?",
+  "baslik": "Aynı raporun on farklı sürümü dolaşıyor",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "Veri ve raporlama",
   "sure_dk": 7,
-  "acilis": "Aylık stok raporunun aynı ay için birbirinden farklı rakamlar içeren en az on sürümü e-postalarda dolaşıyor. Toplantılarda hangi rakamın doğru olduğu tartışılıyor. Raporu ilk hazırlayan stok analistiyle konuşuyorsun.",
-  "rolun": "Veri ve raporlama sorumlususun. Amacın kopyalayanları uyarmak değil, sürümlerin neden çoğaldığını anlamak.",
+  "acilis": "Aylık stok raporunun aynı ay için birbirinden farklı rakamlar içeren en az on sürümü e-postalarda dolaşıyor. Toplantılarda hangi rakamın doğru olduğu tartışılıyor.",
+  "rolun": "Veri ve raporlama sende. İlk dosya her ay Taylan'dan çıkıyor.",
   "karakter": {
     "ad": "Taylan",
     "rol": "Stok analisti",
     "tavir": "Titiz ve bıkkın; \"ben bir kere gönderiyorum\" diyor. Raporun yolculuğunu merak eden birine anlatıyor.",
-    "ilk_soz": "Ben raporu ayda bir kere gönderiyorum. Sonra kimin neyi değiştirdiğini ben de bilmiyorum."
+    "ilk_soz": "Ben ayda bir kere yolluyorum. Sonra kim neresini değiştiriyor, haberim yok."
   },
   "yaniltici_ipuclari": [
     "İnsanlar raporu kendi işine göre değiştiriyor.",
@@ -73,7 +73,7 @@
           ]
         }
       ],
-      "kok_neden": "Sürümler e-postayla dağıtımdan çoğalıyor: rapor ortak bir yerde değil, 40 kişiye dosya olarak gidiyor; bölümler hatalı gördüklerini kendi kopyalarında düzeltip iletiyor ve düzeltmeler kaynağa hiç dönmüyor.",
+      "kok_neden": "Sürümler e-postayla dağıtımdan çoğalıyor. Rapor ortak bir yerde değil, 40 kişiye dosya olarak gidiyor; bölümler hatalı gördüklerini kendi kopyalarında düzeltip iletiyor ve düzeltmeler kaynağa hiç dönmüyor.",
       "kok_neden_kelimeler": [
         "e-posta",
         "kopya",
@@ -129,7 +129,7 @@
           ]
         }
       ],
-      "kok_neden": "Sürümler kesim zamanının tanımsız olmasından çoğalıyor: ay sonu stok gün içinde değişiyor, raporu her bölüm kendi saatinde yeniden çalıştırıyor ve hangi saatin resmî rakam olduğu tanımlı değil.",
+      "kok_neden": "Sürümler kesim zamanının tanımsız olmasından çoğalıyor. Ay sonu stok gün içinde değişiyor, raporu her bölüm kendi saatinde yeniden çalıştırıyor ve hangi saatin resmî rakam olduğu tanımlı değil.",
       "kok_neden_kelimeler": [
         "kesim",
         "saat",
@@ -186,7 +186,7 @@
           ]
         }
       ],
-      "kok_neden": "Sürümler tek raporun herkese uymamasından çoğalıyor: finans, satış ve depo stoku farklı tanımlarla görmek istiyor, rapor tek bir görünümle gidiyor ve her bölüm rezerve ve hasarlı ürünleri kendi tanımına göre ekleyip çıkarıyor.",
+      "kok_neden": "Sürümler tek raporun herkese uymamasından çoğalıyor. Finans, satış ve depo stoku farklı tanımlarla görmek istiyor, rapor tek bir görünümle gidiyor ve her bölüm rezerve ve hasarlı ürünleri kendi tanımına göre ekleyip çıkarıyor.",
       "kok_neden_kelimeler": [
         "tanım",
         "bölüm",

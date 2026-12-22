@@ -6,13 +6,13 @@
   "zorluk": 2,
   "alan": "İş geliştirme",
   "sure_dk": 7,
-  "acilis": "Bir depoda pilot olarak başlatılan sesli toplama sistemi toplama hatalarını yarıya indirdi. Yönetim diğer dört depoya da yayılmasını istedi; altı ay geçti, hiçbirinde başlamadı. Pilotu yürüten depo müdürüyle konuşuyorsun.",
-  "rolun": "Yaygınlaştırmadan sorumlu iş geliştirme yöneticisisin. Amacın diğer depoları sıkıştırmak değil, pilotun neden yayılmadığını anlamak.",
+  "acilis": "Bir depoda pilot olarak başlatılan sesli toplama sistemi toplama hatalarını yarıya indirdi. Yönetim diğer dört depoya da yayılmasını istedi; altı ay geçti, hiçbirinde başlamadı.",
+  "rolun": "İş geliştirme yöneticisisin, yaygınlaştırma sende. Pilotu Aylin'in deposu yaptı.",
   "karakter": {
     "ad": "Aylin",
     "rol": "Pilot deponun müdürü",
     "tavir": "Pilotla gurur duyuyor ama yorgun; \"diğerleri istemiyor\" diye özetliyor. Ayrıntı soran birine dürüstçe anlatıyor.",
-    "ilk_soz": "Pilot başarılıydı, rakamlar ortada. Diğer depolar neden almıyor, onu da onlara sormak lazım."
+    "ilk_soz": "Bizde çalışıyor, rakamı var. Öbürleri niye almıyor, onlara sormak lazım."
   },
   "yaniltici_ipuclari": [
     "Diğer depo müdürleri yeniliğe kapalı.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "Pilot tekrarlanamayan koşullarla başarıldı: en düzenli bölümde, en deneyimli ekiple ve tedarikçinin ücretsiz uzman desteğiyle yapıldı; diğer depolarda bu koşullar ve destek bütçesi yok.",
+      "kok_neden": "Pilot tekrarlanamayan koşullarla başarıldı. En düzenli bölümde, en deneyimli ekiple ve tedarikçinin ücretsiz uzman desteğiyle yapıldı; diğer depolarda bu koşullar ve destek bütçesi yok.",
       "kok_neden_kelimeler": [
         "koşul",
         "deneyimli",
@@ -131,7 +131,7 @@
           ]
         }
       ],
-      "kok_neden": "Yaygınlaştırma sahipsiz kaldı: proje sorumlusu atanmadı, bedel depoların bütçesine yazıldı ama bütçelere konmadı ve pilottaki takip ile yönetim ilgisi devam etmedi.",
+      "kok_neden": "Yaygınlaştırma sahipsiz kaldı. Proje sorumlusu atanmadı, bedel depoların bütçesine yazıldı ama bütçelere konmadı ve pilottaki takip ile yönetim ilgisi devam etmedi.",
       "kok_neden_kelimeler": [
         "sahip",
         "sorumlu",
@@ -188,7 +188,7 @@
           ]
         }
       ],
-      "kok_neden": "Pilot teknik olarak yayılamıyor: sesli sistem yeni WMS sürümüne bağlı, diğer depolar eski sürümde ve onların geçişi BT takviminde gelecek yıla konmuşken yaygınlaştırma planı bu takvime bakılmadan yapıldı.",
+      "kok_neden": "Pilot teknik olarak yayılamıyor. Sesli sistem yeni WMS sürümüne bağlı, diğer depolar eski sürümde ve onların geçişi BT takviminde gelecek yıla konmuşken yaygınlaştırma planı bu takvime bakılmadan yapıldı.",
       "kok_neden_kelimeler": [
         "wms",
         "sürüm",

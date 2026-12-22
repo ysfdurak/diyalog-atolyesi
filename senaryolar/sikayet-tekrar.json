@@ -6,13 +6,13 @@
   "zorluk": 2,
   "alan": "Kalite ve iyileştirme",
   "sure_dk": 7,
-  "acilis": "Büyük bir mağaza zinciri son dört ayda üçüncü kez aynı şikâyeti iletti: koliler mağazaya karışık geliyor, rafa yerleştirme uzuyor. Her seferinde düzeltici faaliyet kapatıldı. Şikâyetleri yöneten müşteri kalite sorumlusuyla konuşuyorsun.",
-  "rolun": "Kalite ve iyileştirmeden sorumlu yöneticisin. Amacın müşteriyi yatıştırmak değil, şikâyetin neden tekrar ettiğini anlamak.",
+  "acilis": "Büyük bir mağaza zinciri son dört ayda üçüncü kez aynı şikâyeti iletti: koliler mağazaya karışık geliyor, rafa yerleştirme uzuyor. Her seferinde düzeltici faaliyet kapatıldı.",
+  "rolun": "Kalite ve iyileştirmeden sorumlusun. Üç formun üçünü de Esra kapatmış.",
   "karakter": {
     "ad": "Esra",
     "rol": "Müşteri kalite sorumlusu",
     "tavir": "Baskı altında ve savunmada; \"her seferinde aksiyon aldık\" diyor. Sürece meraklı birine açık konuşuyor.",
-    "ilk_soz": "Her şikâyette aksiyon aldık, formlar kapandı. Müşteri yine de memnun değil."
+    "ilk_soz": "Her seferinde aksiyon aldık, formu da var. Adam yine memnun değil."
   },
   "yaniltici_ipuclari": [
     "Müşteri çok talepkâr.",
@@ -73,7 +73,7 @@
           ]
         }
       ],
-      "kok_neden": "Şikâyet tekrar ediyor çünkü müşterinin beklentisi hiç tanımlanmadı: mağaza kolilerin reyona göre ayrılmasını istiyor, sistemde reyon bilgisi yok ve koliler hacme göre bölünüyor; aksiyon her seferinde 'dikkatli olun' eğitimi oldu.",
+      "kok_neden": "Şikâyet tekrar ediyor çünkü müşterinin beklentisi hiç tanımlanmadı. Mağaza kolilerin reyona göre ayrılmasını istiyor, sistemde reyon bilgisi yok ve koliler hacme göre bölünüyor; aksiyon her seferinde 'dikkatli olun' eğitimi oldu.",
       "kok_neden_kelimeler": [
         "reyon",
         "beklenti",
@@ -130,7 +130,7 @@
           ]
         }
       ],
-      "kok_neden": "Şikâyet tekrar ediyor çünkü aksiyon kalıcı olmadı: reyon kodlu etiket ilk hafta uygulandı, sonra bırakıldı; aksiyonun sürdüğü hiç kontrol edilmedi ve form tarihi geçince kendiliğinden kapandı.",
+      "kok_neden": "Şikâyet tekrar ediyor çünkü aksiyon kalıcı olmadı. Reyon kodlu etiket ilk hafta uygulandı, sonra bırakıldı; aksiyonun sürdüğü hiç kontrol edilmedi ve form tarihi geçince kendiliğinden kapandı.",
       "kok_neden_kelimeler": [
         "kontrol",
         "kalıcı",
@@ -186,7 +186,7 @@
           ]
         }
       ],
-      "kok_neden": "Şikâyetin kökü toplamada değil birleştirmede: maliyet için mağazanın siparişleri tek sevkiyatta birleştirilince farklı reyon siparişleri aynı kolilere girdi; aksiyonlar toplama ekibine yönelik oldu, kararı veren nakliye planlama şikâyetten haberdar edilmedi.",
+      "kok_neden": "Şikâyetin kökü toplamada değil birleştirmede. Maliyet için mağazanın siparişleri tek sevkiyatta birleştirilince farklı reyon siparişleri aynı kolilere girdi; aksiyonlar toplama ekibine yönelik oldu, kararı veren nakliye planlama şikâyetten haberdar edilmedi.",
       "kok_neden_kelimeler": [
         "birleştir",
         "nakliye planlama",

@@ -1,18 +1,18 @@
 {
   "id": "soguk-zincir",
-  "baslik": "Soğuk zincir ihlalleri neden arttı?",
+  "baslik": "Soğuk zincir ihlalleri arttı",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 3,
   "alan": "Operasyon",
   "sure_dk": 8,
-  "acilis": "Soğuk zincirli ürünlerde sıcaklık kaydedicilerin uyarı verdiği sevkiyatlar son üç ayda %2'den %9'a çıktı. Bir müşteri bir sevkiyatı reddetti. Soğuk oda sorumlusuyla konuşuyorsun.",
-  "rolun": "Depo operasyon yöneticisisin. Amacın ekibi uyarmak değil, ihlallerin neden arttığını anlamak.",
+  "acilis": "Soğuk zincirli ürünlerde sıcaklık kaydedicilerin uyarı verdiği sevkiyatlar son üç ayda %2'den %9'a çıktı. Bir müşteri bir sevkiyatı reddetti.",
+  "rolun": "Depo operasyon yöneticisisin. Soğuk odanın kapısında Hilal'lesin.",
   "karakter": {
     "ad": "Hilal",
     "rol": "Soğuk oda sorumlusu",
     "tavir": "Dikkatli ve endişeli; \"odaların sıcaklığı normal\" diyor. Ürünün yolculuğunu soran birine ayrıntı veriyor.",
-    "ilk_soz": "Odalarımızın sıcaklık kayıtları temiz. Sorun bizde olamaz diye düşünüyorum."
+    "ilk_soz": "Oda kayıtları burada, tertemiz. Bizden değildir bu."
   },
   "yaniltici_ipuclari": [
     "Kaydediciler hatalı ölçüyor.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "İhlaller rampada: soğuk ürünlere ayrılmış soğutmalı rampa normal sevkiyata verildi, ürün odadan çıkınca sıcak rampada aracı bekliyor ve araç geciktiği sıcak öğleden sonralarında ihlal oluşuyor.",
+      "kok_neden": "İhlaller rampada. Soğuk ürünlere ayrılmış soğutmalı rampa normal sevkiyata verildi, ürün odadan çıkınca sıcak rampada aracı bekliyor ve araç geciktiği sıcak öğleden sonralarında ihlal oluşuyor.",
       "kok_neden_kelimeler": [
         "rampa",
         "soğutmalı",
@@ -131,7 +131,7 @@
           ]
         }
       ],
-      "kok_neden": "İhlaller toplama yönteminden: soğuk ve kuru ürünler aynı siparişte birlikte toplanmaya başlandı, soğuk ürün kuru koridorlarda yarım saat arabada dolaşıyor ve ihlaller yalnızca karışık siparişlerde çıkıyor.",
+      "kok_neden": "İhlaller toplama yönteminden. Soğuk ve kuru ürünler aynı siparişte birlikte toplanmaya başlandı, soğuk ürün kuru koridorlarda yarım saat arabada dolaşıyor ve ihlaller yalnızca karışık siparişlerde çıkıyor.",
       "kok_neden_kelimeler": [
         "birlikte toplan",
         "karışık",
@@ -188,7 +188,7 @@
           ]
         }
       ],
-      "kok_neden": "İhlallerin çoğu gerçek değil, ayardan: yeni kaydediciler uyarı eşiği 6 °C'ye ayarlı geldi, eski cihazların saymadığı kısa sapmalar artık ihlal görünüyor ve uyarı gelince süreye bakılmadan ürün reddediliyor.",
+      "kok_neden": "İhlallerin çoğu gerçek değil, ayardan. Yeni kaydediciler uyarı eşiği 6 °C'ye ayarlı geldi, eski cihazların saymadığı kısa sapmalar artık ihlal görünüyor ve uyarı gelince süreye bakılmadan ürün reddediliyor.",
       "kok_neden_kelimeler": [
         "eşik",
         "kaydedici",

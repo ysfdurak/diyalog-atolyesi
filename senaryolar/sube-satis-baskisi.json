@@ -1,19 +1,19 @@
 {
   "id": "sube-satis-baskisi",
-  "baslik": "Şube satış hedefleri neden müşteri şikâyeti getiriyor?",
+  "baslik": "Şube satış hedefleri müşteri şikâyeti getiriyor",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "Ekip yönetimi",
   "sektor": "Bankacılık",
   "sure_dk": 7,
-  "acilis": "Şubede sigorta ve yatırım ürünü satış hedefleri tutuyor; ama aynı dönemde \"istemediğim ürün satıldı\" şikâyetleri üç katına çıktı ve iki çalışan hakkında inceleme açıldı. Şubenin satış ekip lideriyle konuşuyorsun.",
-  "rolun": "Şube müdürüsün. Amacın çalışanları cezalandırmak değil, satış davranışının neden bu yöne gittiğini anlamak.",
+  "acilis": "Şubede sigorta ve yatırım ürünü satış hedefleri tutuyor; ama aynı dönemde \"istemediğim ürün satıldı\" şikâyetleri üç katına çıktı ve iki çalışan hakkında inceleme açıldı.",
+  "rolun": "Şube müdürüsün. Satış ekibinin başında Sevda var.",
   "karakter": {
     "ad": "Sevda",
     "rol": "Şube satış ekip lideri",
     "tavir": "Ekibini savunan ve gergin biri; \"hedefler bize yukarıdan geliyor\" diyor. Baskının kaynağını soran birine dürüst.",
-    "ilk_soz": "Hedefler bize yukarıdan geliyor. Ekip tutturmak için elinden geleni yapıyor."
+    "ilk_soz": "Hedefi ben koymuyorum, yukarıdan geliyor. Çocuklar tutturmaya çalışıyor."
   },
   "yaniltici_ipuclari": [
     "Bazı çalışanlar etik değil.",
@@ -75,7 +75,7 @@
           ]
         }
       ],
-      "kok_neden": "Şikâyetler hedef baskısından: hedefler her gün sıralamayla takip ediliyor, geride kalan çalışan adıyla anılıp prim kaybediyor ve ay sonunda çalışanlar sigortayı krediyle birlikte paket hâlinde müşteriye 'zorunluymuş gibi' satıyor.",
+      "kok_neden": "Şikâyetler hedef baskısından. Hedefler her gün sıralamayla takip ediliyor, geride kalan çalışan adıyla anılıp prim kaybediyor ve ay sonunda çalışanlar sigortayı krediyle birlikte paket hâlinde müşteriye 'zorunluymuş gibi' satıyor.",
       "kok_neden_kelimeler": [
         "baskı",
         "hedef",
@@ -132,7 +132,7 @@
           ]
         }
       ],
-      "kok_neden": "Şikâyetler bilgi eksikliğinden: yeni yatırım ürünleri hedeflere eğitimden önce ekleniyor, çalışanlar riskleri anlatabilecek kadar bilmiyor ve müşteriler riskli ürünü garanti sanarak alıyor.",
+      "kok_neden": "Şikâyetler bilgi eksikliğinden. Yeni yatırım ürünleri hedeflere eğitimden önce ekleniyor, çalışanlar riskleri anlatabilecek kadar bilmiyor ve müşteriler riskli ürünü garanti sanarak alıyor.",
       "kok_neden_kelimeler": [
         "eğitim",
         "risk",
@@ -189,7 +189,7 @@
           ]
         }
       ],
-      "kok_neden": "Şikâyetler teşvik yapısından: prim satış adedine göre ödeniyor, iptal ve şikâyet primi etkilemiyor ve en yüksek satıcılara verilen ödül bir yarış yaratıyor; müşteriye uymayan ürünü satmak çalışana hiçbir bedel getirmiyor.",
+      "kok_neden": "Şikâyetler teşvik yapısından. Prim satış adedine göre ödeniyor, iptal ve şikâyet primi etkilemiyor ve en yüksek satıcılara verilen ödül bir yarış yaratıyor; müşteriye uymayan ürünü satmak çalışana hiçbir bedel getirmiyor.",
       "kok_neden_kelimeler": [
         "teşvik",
         "prim",

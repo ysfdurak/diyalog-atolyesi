@@ -6,13 +6,13 @@
   "zorluk": 3,
   "alan": "İş geliştirme",
   "sure_dk": 8,
-  "acilis": "Bir yıl önce devreye alınan otomatik sıralama (sorter) hattının yatırım kararında yılda %30 işçilik tasarrufu öngörülmüştü. Gerçekleşen tasarruf %8. Hattı işleten operasyon müdürüyle konuşuyorsun.",
-  "rolun": "Yatırım önerisini hazırlayan iş geliştirme yöneticisisin. Amacın operasyonu suçlamak değil, kazancın neden gelmediğini anlamak.",
+  "acilis": "Bir yıl önce devreye alınan otomatik sıralama (sorter) hattının yatırım kararında yılda %30 işçilik tasarrufu öngörülmüştü. Gerçekleşen tasarruf %8.",
+  "rolun": "İş geliştirme yöneticisisin, yüzde otuzu yazan sensin. Hattı Hakan Bey işletiyor.",
   "karakter": {
     "ad": "Hakan Bey",
     "rol": "Operasyon müdürü",
     "tavir": "Deneyimli ve sabırsız; \"hat çalışıyor, sorun hesapta\" diyor. Sahayı merak eden birine somut konuşuyor.",
-    "ilk_soz": "Hat çalışıyor, makine olarak bir sorunu yok. Hesaplar kâğıt üzerinde biraz iyimserdi."
+    "ilk_soz": "Hat çalışıyor, gelin bakın. Hesap biraz iyimserdi, onu diyeyim."
   },
   "yaniltici_ipuclari": [
     "Makine beklenenden yavaş.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "Kazanç hacim gelmediği için yok: yatırım hesabı hattın üç vardiya dolu çalışacağını varsaydı, öngörülen hacim artışı gelmedi, hat bir vardiya yarı dolu çalışıyor ve diğer vardiyalarda elle ayırma sürüyor.",
+      "kok_neden": "Kazanç hacim gelmediği için yok. Yatırım hesabı hattın üç vardiya dolu çalışacağını varsaydı, öngörülen hacim artışı gelmedi, hat bir vardiya yarı dolu çalışıyor ve diğer vardiyalarda elle ayırma sürüyor.",
       "kok_neden_kelimeler": [
         "hacim",
         "varsayım",
@@ -131,7 +131,7 @@
           ]
         }
       ],
-      "kok_neden": "Kazanç gelmedi çünkü ürünlerin bir kısmı hatta uygun değil: hesap bütün siparişlerin hattan geçeceğini varsaydı, ağır, yuvarlak ve torbalı ürünler girmiyor, elle ayırma sürüyor ve hattı beslemek için yeni kişiler gerekti.",
+      "kok_neden": "Kazanç gelmedi çünkü ürünlerin bir kısmı hatta uygun değil. Hesap bütün siparişlerin hattan geçeceğini varsaydı, ağır, yuvarlak ve torbalı ürünler girmiyor, elle ayırma sürüyor ve hattı beslemek için yeni kişiler gerekti.",
       "kok_neden_kelimeler": [
         "uygun",
         "ürün",
@@ -188,7 +188,7 @@
           ]
         }
       ],
-      "kok_neden": "Kazanç duruşlarda kayboluyor: hesap %98 çalışırlık varsaydı ve bakım sözleşmesiyle yedek parça bütçesi maliyetten çıkarıldı; hat zamanın beşte birinde arızada, parça haftalarca geliyor ve ekip elle ayırmaya dönüyor.",
+      "kok_neden": "Kazanç duruşlarda kayboluyor. Hesap %98 çalışırlık varsaydı ve bakım sözleşmesiyle yedek parça bütçesi maliyetten çıkarıldı; hat zamanın beşte birinde arızada, parça haftalarca geliyor ve ekip elle ayırmaya dönüyor.",
       "kok_neden_kelimeler": [
         "duruş",
         "bakım",

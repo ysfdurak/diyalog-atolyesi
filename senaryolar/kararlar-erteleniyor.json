@@ -1,18 +1,18 @@
 {
   "id": "kararlar-erteleniyor",
-  "baslik": "Projede kararlar neden sürekli erteleniyor?",
+  "baslik": "Projede kararlar sürekli erteleniyor",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "Proje yönetimi",
   "sure_dk": 7,
-  "acilis": "Depo yerleşim projesinde yönlendirme kurulu son üç toplantıda raf tipi kararını erteledi. Proje ekibi iki aydır bu kararı bekliyor ve tedarikçi teklifinin süresi doldu. Kurul sekreterliğini yapan proje koordinatörüyle konuşuyorsun.",
-  "rolun": "Projenin proje yöneticisisin. Amacın kurulu sıkıştırmak değil, kararın neden çıkmadığını anlamak.",
+  "acilis": "Depo yerleşim projesinde yönlendirme kurulu son üç toplantıda raf tipi kararını erteledi. Proje ekibi iki aydır bu kararı bekliyor ve tedarikçi teklifinin süresi doldu.",
+  "rolun": "Projenin yöneticisisin. Kurulun tutanaklarını Tülay yazıyor.",
   "karakter": {
     "ad": "Tülay",
     "rol": "Proje koordinatörü",
     "tavir": "Düzenli ve diplomatik; kurul üyelerini eleştirmekten kaçınıyor. Süreci soran birine açık konuşuyor.",
-    "ilk_soz": "Kurul konuyu önemsiyor, inanın. Ama her toplantıda yeni sorular çıkıyor."
+    "ilk_soz": "Önemsemiyorlar değil, inanın. Her toplantıda başka bir soru çıkıyor."
   },
   "yaniltici_ipuclari": [
     "Kurul üyeleri kararsız.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "Karar ertelemesi sunumdan: kurula seçenekler ve önerilen tercih yerine uzun bir teknik analiz sunuldu, karar sorusu hiç net sorulmadı ve her ertelemede analiz daha da büyüdü.",
+      "kok_neden": "Karar ertelemesi sunumdan. Kurula seçenekler ve önerilen tercih yerine uzun bir teknik analiz sunuldu, karar sorusu hiç net sorulmadı ve her ertelemede analiz daha da büyüdü.",
       "kok_neden_kelimeler": [
         "seçenek",
         "öneri",
@@ -131,7 +131,7 @@
           ]
         }
       ],
-      "kok_neden": "Karar ertelemesi karar sahibinin belirsizliğinden: kurulda son sözün kimde olduğu tanımlı değil, iki direktör farklı seçenekleri savunuyor ve uzlaşmayı sağlayacak bir ara görüşme yapılmıyor.",
+      "kok_neden": "Karar ertelemesi karar sahibinin belirsizliğinden. Kurulda son sözün kimde olduğu tanımlı değil, iki direktör farklı seçenekleri savunuyor ve uzlaşmayı sağlayacak bir ara görüşme yapılmıyor.",
       "kok_neden_kelimeler": [
         "karar sahibi",
         "belirsiz",
@@ -187,7 +187,7 @@
           ]
         }
       ],
-      "kok_neden": "Karar başka bir karara bağlı: kurul önce deponun kira sözleşmesinin uzayıp uzamayacağını bilmek istiyor, bu bağımlılık proje planında yok ve raf seçenekleri kira kararının olası sonuçlarına göre hazırlanmadı.",
+      "kok_neden": "Karar başka bir karara bağlı. Kurul önce deponun kira sözleşmesinin uzayıp uzamayacağını bilmek istiyor, bu bağımlılık proje planında yok ve raf seçenekleri kira kararının olası sonuçlarına göre hazırlanmadı.",
       "kok_neden_kelimeler": [
         "kira",
         "bağımlı",

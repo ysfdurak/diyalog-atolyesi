@@ -1,19 +1,19 @@
 {
   "id": "urun-puanlari",
-  "baslik": "Ürün puanları neden düştü?",
+  "baslik": "Ürün puanları düştü",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "Kalite ve iyileştirme",
   "sektor": "E-ticaret",
   "sure_dk": 7,
-  "acilis": "Kendi markalı ürünlerin ortalama müşteri puanı altı ayda 4,5'ten 3,7'ye düştü; satışlar da geriliyor. Yorumları izleyen kalite uzmanıyla konuşuyorsun.",
-  "rolun": "Ürün kalitesinden sorumlu yöneticisin. Amacın kötü yorumları sildirmek değil, puanların neden düştüğünü anlamak.",
+  "acilis": "Kendi markalı ürünlerin ortalama müşteri puanı altı ayda 4,5'ten 3,7'ye düştü; satışlar da geriliyor.",
+  "rolun": "Ürün kalitesinden sorumlusun. Yorumları Aras okuyor.",
   "karakter": {
     "ad": "Aras",
     "rol": "Ürün kalite uzmanı",
     "tavir": "Dikkatli ve endişeli; \"rakipler sahte yorum yazıyor olabilir\" diyor. Yorumların içeriğini soran birine açık.",
-    "ilk_soz": "Rakiplerin sahte yorum yazdığından şüpheleniyorum açıkçası."
+    "ilk_soz": "Rakip yazdırıyor olabilir bunları. Bana öyle geliyor."
   },
   "yaniltici_ipuclari": [
     "Rakipler sahte yorum yazıyor.",
@@ -75,7 +75,7 @@
           ]
         }
       ],
-      "kok_neden": "Puanlar ürün kalitesinden düştü: maliyet için üretici değiştirildi, yeni üreticiden gelen havlu ve nevresimler ilk yıkamada çekiyor ve tüy bırakıyor; yorumlar aynı sorunları tekrarlıyor.",
+      "kok_neden": "Puanlar ürün kalitesinden düştü. Maliyet için üretici değiştirildi, yeni üreticiden gelen havlu ve nevresimler ilk yıkamada çekiyor ve tüy bırakıyor; yorumlar aynı sorunları tekrarlıyor.",
       "kok_neden_kelimeler": [
         "üretici",
         "kalite",
@@ -132,7 +132,7 @@
           ]
         }
       ],
-      "kok_neden": "Puanlar ürün değil paketleme yüzünden düştü: cam ve seramik ürünler için dolgu malzemesi değiştirildi ve koliler küçültüldü; ürünler kırık geliyor ve müşteriler puanı ürüne veriyor.",
+      "kok_neden": "Puanlar ürün değil paketleme yüzünden düştü. Cam ve seramik ürünler için dolgu malzemesi değiştirildi ve koliler küçültüldü; ürünler kırık geliyor ve müşteriler puanı ürüne veriyor.",
       "kok_neden_kelimeler": [
         "paketleme",
         "kırık",
@@ -189,7 +189,7 @@
           ]
         }
       ],
-      "kok_neden": "Puanlar beklenti açığından düştü: ürün açıklamaları satış için abartılı yeniden yazıldı, ölçüler küçük yazıyla sona taşındı; müşteri beklediğinden küçük ya da farklı bir ürünle karşılaşınca düşük puan veriyor.",
+      "kok_neden": "Puanlar beklenti açığından düştü. Ürün açıklamaları satış için abartılı yeniden yazıldı, ölçüler küçük yazıyla sona taşındı; müşteri beklediğinden küçük ya da farklı bir ürünle karşılaşınca düşük puan veriyor.",
       "kok_neden_kelimeler": [
         "açıklama",
         "beklenti",

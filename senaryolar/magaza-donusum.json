@@ -1,19 +1,19 @@
 {
   "id": "magaza-donusum",
-  "baslik": "Ziyaretçi aynıyken mağaza satışı neden düşüyor?",
+  "baslik": "Ziyaretçi aynıyken mağaza satışı düşüyor",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "İş geliştirme",
   "sektor": "Perakende mağaza",
   "sure_dk": 7,
-  "acilis": "Mağazaya giren ziyaretçi sayısı geçen yılla aynı; ama alışveriş yapan ziyaretçi oranı %32'den %24'e düştü. Mağazanın satış ekip lideriyle konuşuyorsun.",
-  "rolun": "Bölge satış müdürüsün. Amacın kampanya vermek değil, ziyaretçilerin neden almadan çıktığını anlamak.",
+  "acilis": "Mağazaya giren ziyaretçi sayısı geçen yılla aynı; ama alışveriş yapan ziyaretçi oranı %32'den %24'e düştü.",
+  "rolun": "Bölge satış müdürüsün, bugün bu mağazadasın. Hüseyin'le girişte duruyorsunuz.",
   "karakter": {
     "ad": "Hüseyin",
     "rol": "Mağaza satış ekip lideri",
     "tavir": "Deneyimli ve biraz bıkkın; \"müşteri bakıp internetten alıyor\" diyor. Mağazada olanı soran birine açık.",
-    "ilk_soz": "Müşteri mağazada bakıp internetten daha ucuza alıyor, ne yapalım."
+    "ilk_soz": "Bak, şu telefondan fiyat bakıyor. İnternetten alacak."
   },
   "yaniltici_ipuclari": [
     "Müşteriler internette daha ucuz buluyor.",
@@ -75,7 +75,7 @@
           ]
         }
       ],
-      "kok_neden": "Satış düşüyor çünkü yardım edecek kimse yok: satış danışmanlarının yarısı kasa ve depoya kaydırıldı, danışmanlık gerektiren mobilya ve beyaz eşya reyonlarında müşteri soracak kimseyi bulamayıp çıkıyor.",
+      "kok_neden": "Satış düşüyor çünkü yardım edecek kimse yok. Satış danışmanlarının yarısı kasa ve depoya kaydırıldı, danışmanlık gerektiren mobilya ve beyaz eşya reyonlarında müşteri soracak kimseyi bulamayıp çıkıyor.",
       "kok_neden_kelimeler": [
         "danışman",
         "yardım",
@@ -131,7 +131,7 @@
           ]
         }
       ],
-      "kok_neden": "Satış düşüyor çünkü ürün stokta yok: mağazada model sayısı arttı ama her modelden stok azaldı, müşteri teşhirde beğendiği ürünü alamıyor ve danışmanın internet önerisi çoğu zaman satışa dönmüyor.",
+      "kok_neden": "Satış düşüyor çünkü ürün stokta yok. Mağazada model sayısı arttı ama her modelden stok azaldı, müşteri teşhirde beğendiği ürünü alamıyor ve danışmanın internet önerisi çoğu zaman satışa dönmüyor.",
       "kok_neden_kelimeler": [
         "stok",
         "teşhir",
@@ -188,7 +188,7 @@
           ]
         }
       ],
-      "kok_neden": "Satış düşüyor çünkü fiyat görünmüyor: raf etiketleri dijital ekranlara geçti, ekranların bir kısmı çalışmıyor ya da yanlış ürünü gösteriyor ve fiyatı göremeyen müşteri sormaya çekinip ürünü bırakıyor.",
+      "kok_neden": "Satış düşüyor çünkü fiyat görünmüyor. Raf etiketleri dijital ekranlara geçti, ekranların bir kısmı çalışmıyor ya da yanlış ürünü gösteriyor ve fiyatı göremeyen müşteri sormaya çekinip ürünü bırakıyor.",
       "kok_neden_kelimeler": [
         "fiyat",
         "etiket",

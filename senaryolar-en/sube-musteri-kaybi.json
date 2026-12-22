@@ -55,7 +55,7 @@
      ]
     }
    ],
-   "kok_neden": "Customers leave when the relationship breaks: the experienced advisers were moved to the regional office and replaced by frequently changing new staff; retirees who had worked with the same person for years felt like strangers and left.",
+   "kok_neden": "Customers leave when the relationship breaks. The experienced advisers were moved to the regional office and replaced by frequently changing new staff; retirees who had worked with the same person for years felt like strangers and left.",
    "kok_neden_kelimeler": [
     "adviser",
     "relationship",
@@ -108,7 +108,7 @@
      ]
     }
    ],
-   "kok_neden": "Customers leave because of waiting: the number of counters was halved assuming a shift to digital, but customers keep coming for things they can't do digitally, and the waiting time more than tripled.",
+   "kok_neden": "Customers leave because of waiting. The number of counters was halved assuming a shift to digital, but customers keep coming for things they can't do digitally, and the waiting time more than tripled.",
    "kok_neden_kelimeler": [
     "wait",
     "counter",
@@ -161,7 +161,7 @@
      ]
     }
    ],
-   "kok_neden": "Customers leave because of an unannounced fee: a monthly fee was introduced for low-balance accounts and announced only in a small note on the statement; when customers see money \"taken without warning\", they close the account.",
+   "kok_neden": "Customers leave because of an unannounced fee. A monthly fee was introduced for low-balance accounts and announced only in a small note on the statement; when customers see money \"taken without warning\", they close the account.",
    "kok_neden_kelimeler": [
     "fee",
     "unannounced",

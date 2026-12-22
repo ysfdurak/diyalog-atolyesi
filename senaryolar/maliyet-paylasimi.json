@@ -1,18 +1,18 @@
 {
   "id": "maliyet-paylasimi",
-  "baslik": "Departmanlar depo maliyet paylaşımına neden itiraz ediyor?",
+  "baslik": "Departmanlar depo maliyet paylaşımına itiraz ediyor",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 3,
   "alan": "İş geliştirme",
   "sure_dk": 8,
-  "acilis": "Depo maliyetleri bu yıl ilk kez kullanan departmanlara paylaştırıldı. Üç departman faturalarına itiraz etti; biri depoyu kullanmayı azaltıp dışarıdan hizmet almaya başladı. Paylaşım modelini hazırlayan maliyet analistiyle konuşuyorsun.",
-  "rolun": "Modelin sahibi olan iş geliştirme yöneticisisin. Amacın modeli savunmak değil, itirazların nedenini anlamak.",
+  "acilis": "Depo maliyetleri bu yıl ilk kez kullanan departmanlara paylaştırıldı. Üç departman faturalarına itiraz etti; biri depoyu kullanmayı azaltıp dışarıdan hizmet almaya başladı.",
+  "rolun": "İş geliştirme yöneticisisin, model senin adınla çıktı. Hesabı Ozan Bey yaptı.",
   "karakter": {
     "ad": "Ozan Bey",
     "rol": "Maliyet analisti",
     "tavir": "Hesaplarına güveniyor; \"model tutarlı\" diyor. Varsayımları soran birine açık konuşuyor.",
-    "ilk_soz": "Model tutarlı, her kuruşun nereden geldiği belli. İtirazlar bence alışkanlıktan."
+    "ilk_soz": "Her kuruşun yeri belli modelde. İtiraz etmeleri normal, alışık değiller."
   },
   "yaniltici_ipuclari": [
     "Departmanlar bedava hizmete alışmış.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "İtiraz yanlış dağıtım anahtarından: bütün maliyet palet sayısına göre dağıtılıyor, işçiliği az kullanan departmanlar işçilik maliyetini ödüyor ve biri aynı depolamayı dışarıda daha ucuza buldu.",
+      "kok_neden": "İtiraz yanlış dağıtım anahtarından. Bütün maliyet palet sayısına göre dağıtılıyor, işçiliği az kullanan departmanlar işçilik maliyetini ödüyor ve biri aynı depolamayı dışarıda daha ucuza buldu.",
       "kok_neden_kelimeler": [
         "anahtar",
         "palet sayısı",
@@ -130,7 +130,7 @@
           ]
         }
       ],
-      "kok_neden": "İtiraz yöntemden: model departmanlarla konuşulmadan hazırlandı, ilk fatura bütçeler kesinleştikten sonra yıl ortasında geldi ve depo maliyeti için kalemi olmayan departmanlar ya itiraz etti ya da başka kalemlere kaçtı.",
+      "kok_neden": "İtiraz yöntemden. Model departmanlarla konuşulmadan hazırlandı, ilk fatura bütçeler kesinleştikten sonra yıl ortasında geldi ve depo maliyeti için kalemi olmayan departmanlar ya itiraz etti ya da başka kalemlere kaçtı.",
       "kok_neden_kelimeler": [
         "konuşulmadan",
         "bütçe",
@@ -186,7 +186,7 @@
           ]
         }
       ],
-      "kok_neden": "İtiraz şeffaflık eksikliğinden: fatura tek satır, yarısı neyi kapsadığı yazmayan 'genel giderler' ve departmanlar ne için ödediğini göremiyor; dış firmanın kalem kalem fiyatı daha güvenilir bulundu.",
+      "kok_neden": "İtiraz şeffaflık eksikliğinden. Fatura tek satır, yarısı neyi kapsadığı yazmayan 'genel giderler' ve departmanlar ne için ödediğini göremiyor; dış firmanın kalem kalem fiyatı daha güvenilir bulundu.",
       "kok_neden_kelimeler": [
         "şeffaf",
         "genel gider",

@@ -57,7 +57,7 @@
      ]
     }
    ],
-   "kok_neden": "The same problems come back because calls are closed with temporary fixes: the team is measured on a 30-minute closing target, root causes aren't sought, and since a repeat call counts as a new one, the repetition isn't visible.",
+   "kok_neden": "The same problems come back because calls are closed with temporary fixes. The team is measured on a 30-minute closing target, root causes aren't sought, and since a repeat call counts as a new one, the repetition isn't visible.",
    "kok_neden_kelimeler": [
     "temporary",
     "target",
@@ -111,7 +111,7 @@
      ]
     }
    ],
-   "kok_neden": "The knowledge of the fix sits with one person: only Nihat knows the permanent fix and it isn't written anywhere; when he's not there, others apply temporary fixes, and since calls go into the \"other\" category, the repetition isn't visible.",
+   "kok_neden": "The knowledge of the fix sits with one person. Only Nihat knows the permanent fix and it isn't written anywhere; when he's not there, others apply temporary fixes, and since calls go into the \"other\" category, the repetition isn't visible.",
    "kok_neden_kelimeler": [
     "one person",
     "not written",
@@ -168,7 +168,7 @@
      ]
     }
    ],
-   "kok_neden": "The source of the problem isn't the devices but the environment: there's no wireless signal behind the new racks, the cheap label roll jams in the printer, and the support team has no way to pass these root causes to the relevant department.",
+   "kok_neden": "The source of the problem isn't the devices but the environment. There's no wireless signal behind the new racks, the cheap label roll jams in the printer, and the support team has no way to pass these root causes to the relevant department.",
    "kok_neden_kelimeler": [
     "wireless",
     "network",

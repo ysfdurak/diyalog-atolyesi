@@ -1,19 +1,19 @@
 {
   "id": "tiklanan-kampanya",
-  "baslik": "Kampanya çok tıklandı, neden satış getirmedi?",
+  "baslik": "Kampanya çok tıklandı, satış getirmedi",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "Veri ve raporlama",
   "sektor": "Pazarlama",
   "sure_dk": 7,
-  "acilis": "Yeni ürün serisi için yapılan dijital kampanya iki haftada 400 bin tıklama aldı; hedeflenen satışın yalnızca %12'si gerçekleşti. Kampanyayı yöneten performans pazarlama uzmanıyla konuşuyorsun.",
-  "rolun": "Pazarlama müdürüsün. Amacın bütçeyi kesmek değil, tıklamanın neden satışa dönmediğini anlamak.",
+  "acilis": "Yeni ürün serisi için yapılan dijital kampanya iki haftada 400 bin tıklama aldı; hedeflenen satışın yalnızca %12'si gerçekleşti.",
+  "rolun": "Pazarlama müdürüsün. Kampanya Defne'nin.",
   "karakter": {
     "ad": "Defne",
     "rol": "Performans pazarlama uzmanı",
     "tavir": "Rakamlara hâkim ve gururlu; \"tıklama hedefini aştık\" diyor. Yolculuğu soran birine dürüst konuşuyor.",
-    "ilk_soz": "Tıklama hedefini iki katına çıkardık. Satış tarafında bir sorun var bence."
+    "ilk_soz": "Tıklamada hedefi ikiye katladık. Satış tarafında bir şey var bence."
   },
   "yaniltici_ipuclari": [
     "Ürün pahalı.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "Tıklama satışa dönmüyor çünkü yanlış kitleden geliyor: kampanya en ucuz tıklamayı getirecek şekilde ayarlandı, tıklamaların çoğu ürünü almayacak kullanıcılardan ve uygulama içi reklamlardan geldi ve başarı satış değil tıklama sayısıyla ölçülüyor.",
+      "kok_neden": "Tıklama satışa dönmüyor çünkü yanlış kitleden geliyor. Kampanya en ucuz tıklamayı getirecek şekilde ayarlandı, tıklamaların çoğu ürünü almayacak kullanıcılardan ve uygulama içi reklamlardan geldi ve başarı satış değil tıklama sayısıyla ölçülüyor.",
       "kok_neden_kelimeler": [
         "kitle",
         "ucuz",
@@ -129,7 +129,7 @@
           ]
         }
       ],
-      "kok_neden": "Tıklama satışa dönmüyor çünkü reklam ile sayfa kopuk: reklam belirli bir ürün ve indirimi gösteriyor ama tıklayan kişi genel ana sayfaya düşüyor, ürünü bulamıyor ve çıkıyor; doğru kitle boşa harcanıyor.",
+      "kok_neden": "Tıklama satışa dönmüyor çünkü reklam ile sayfa kopuk. Reklam belirli bir ürün ve indirimi gösteriyor ama tıklayan kişi genel ana sayfaya düşüyor, ürünü bulamıyor ve çıkıyor; doğru kitle boşa harcanıyor.",
       "kok_neden_kelimeler": [
         "sayfa",
         "ana sayfa",
@@ -185,7 +185,7 @@
           ]
         }
       ],
-      "kok_neden": "Tıklama satışa dönmüyor çünkü ürün hazır değil: üretim gecikti ama medya alanları önceden alındığı için kampanya ertelenmedi; ilgilenen müşteriler '6 hafta sonra teslim' yazısını görünce vazgeçiyor.",
+      "kok_neden": "Tıklama satışa dönmüyor çünkü ürün hazır değil. Üretim gecikti ama medya alanları önceden alındığı için kampanya ertelenmedi; ilgilenen müşteriler '6 hafta sonra teslim' yazısını görünce vazgeçiyor.",
       "kok_neden_kelimeler": [
         "stok",
         "ön sipariş",

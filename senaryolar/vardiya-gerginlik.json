@@ -1,18 +1,18 @@
 {
   "id": "vardiya-gerginlik",
-  "baslik": "İki vardiya arasında neden gerginlik var?",
+  "baslik": "İki vardiya arasında gerginlik var",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "Ekip yönetimi",
   "sure_dk": 7,
-  "acilis": "Sabah ve akşam vardiyası arasındaki gerginlik büyüyor: devir sırasında tartışmalar çıkıyor, iki ekip de birbirini \"işi yarım bırakmakla\" suçluyor. Akşam vardiyasının amiri Cem'le konuşuyorsun.",
-  "rolun": "İki vardiyanın da yöneticisisin. Amacın haklıyı bulmak değil, gerginliğin nereden doğduğunu anlamak.",
+  "acilis": "Sabah ve akşam vardiyası arasındaki gerginlik büyüyor: devir sırasında tartışmalar çıkıyor, iki ekip de birbirini \"işi yarım bırakmakla\" suçluyor.",
+  "rolun": "İki vardiyanın da yöneticisisin. Akşamcıların amiri Cem'i dinliyorsun.",
   "karakter": {
     "ad": "Cem",
     "rol": "Akşam vardiyası amiri",
     "tavir": "Savunmada, \"sabahçılar\" diye konuşuyor. Taraf tutulmadığını hissedince sakinleşip anlatıyor.",
-    "ilk_soz": "Sabahçılar yine şikâyet etmiş herhalde. Bizim de söyleyeceklerimiz var."
+    "ilk_soz": "Sabahçılar şikâyet etmiştir yine. Bizim de diyeceklerimiz var."
   },
   "yaniltici_ipuclari": [
     "Sabah ekibi bizi küçümsüyor.",
@@ -72,7 +72,7 @@
           ]
         }
       ],
-      "kok_neden": "Gerginlik kişisel değil ölçümden: prim vardiyada kapatılan sipariş sayısına bağlandı, yarım işler onu bitiren vardiyaya yazılıyor ve ekipler son saatte iş açmayıp birbirine yük bırakıyor.",
+      "kok_neden": "Gerginlik kişisel değil ölçümden. Prim vardiyada kapatılan sipariş sayısına bağlandı, yarım işler onu bitiren vardiyaya yazılıyor ve ekipler son saatte iş açmayıp birbirine yük bırakıyor.",
       "kok_neden_kelimeler": [
         "prim",
         "ölçüm",
@@ -129,7 +129,7 @@
           ]
         }
       ],
-      "kok_neden": "Gerginlik devirden: vardiyalar arasındaki örtüşme süresi kaldırıldı, devir tek bir mesajla yapılıyor ve arızalı ekipman ile eksik malzeme bilgisi akşam ekibine ancak iş başında ulaşıyor.",
+      "kok_neden": "Gerginlik devirden. Vardiyalar arasındaki örtüşme süresi kaldırıldı, devir tek bir mesajla yapılıyor ve arızalı ekipman ile eksik malzeme bilgisi akşam ekibine ancak iş başında ulaşıyor.",
       "kok_neden_kelimeler": [
         "devir",
         "örtüşme",
@@ -186,7 +186,7 @@
           ]
         }
       ],
-      "kok_neden": "Gerginlik kaynak dağılımından: deneyimli operatörler ve sağlam forkliftler sabah vardiyasında toplandı, akşam ekibi daha zayıf kaynakla aynı hedefle ölçülüyor ve hedefi tutturamayınca suçlanıyor.",
+      "kok_neden": "Gerginlik kaynak dağılımından. Deneyimli operatörler ve sağlam forkliftler sabah vardiyasında toplandı, akşam ekibi daha zayıf kaynakla aynı hedefle ölçülüyor ve hedefi tutturamayınca suçlanıyor.",
       "kok_neden_kelimeler": [
         "kaynak",
         "deneyimli",

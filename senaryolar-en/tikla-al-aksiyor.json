@@ -55,7 +55,7 @@
      ]
     }
    ],
-   "kok_neden": "The service stalls because preparation is nobody's job: someone is pulled from the shop floor to prepare orders, nobody can be spared at busy times, and since the system sends an automatic \"ready\" message after an hour, customers arrive for orders that haven't been prepared.",
+   "kok_neden": "The service stalls because preparation is nobody's job. Someone is pulled from the shop floor to prepare orders, nobody can be spared at busy times, and since the system sends an automatic \"ready\" message after an hour, customers arrive for orders that haven't been prepared.",
    "kok_neden_kelimeler": [
     "preparation",
     "person",
@@ -108,7 +108,7 @@
      ]
     }
    ],
-   "kok_neden": "The service stalls because site and store stock don't match: store stock is transferred to the site once a day, the site sells products that aren't on the shelf, and when the customer arrives there's no rule for missing items, so the manager is called every time.",
+   "kok_neden": "The service stalls because site and store stock don't match. Store stock is transferred to the site once a day, the site sells products that aren't on the shelf, and when the customer arrives there's no rule for missing items, so the manager is called every time.",
    "kok_neden_kelimeler": [
     "stock",
     "once a day",
@@ -160,7 +160,7 @@
      ]
     }
    ],
-   "kok_neden": "The service stalls because the handover wasn't designed: orders are usually ready but the collection point is at the very back of the store with nobody there; the customer walks round the store looking for someone and waits.",
+   "kok_neden": "The service stalls because the handover wasn't designed. Orders are usually ready but the collection point is at the very back of the store with nobody there; the customer walks round the store looking for someone and waits.",
    "kok_neden_kelimeler": [
     "collection point",
     "nobody",

@@ -1,18 +1,18 @@
 {
   "id": "dusuk-performans-uyarisi",
-  "baslik": "Sistem bu çalışan için neden düşük performans uyarısı veriyor?",
+  "baslik": "Sistem bu çalışan için düşük performans uyarısı veriyor",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "Ekip yönetimi",
   "sure_dk": 7,
-  "acilis": "Depo yönetim sistemi toplayıcıların saatlik satır sayısını ölçüyor. Murat üç haftadır ekip ortalamasının %25 altında ve sistem otomatik \"düşük performans\" uyarısı üretti. İK, uyarıyı imzalatmak için görüşme istiyor. Önce sen Murat'la konuşuyorsun.",
-  "rolun": "Vardiya amirisin. Amacın uyarıyı tebliğ etmek değil, sayının arkasında ne olduğunu suçlamadan anlamak.",
+  "acilis": "Depo yönetim sistemi toplayıcıların saatlik satır sayısını ölçüyor. Murat üç haftadır ekip ortalamasının %25 altında ve sistem otomatik \"düşük performans\" uyarısı üretti. İK, uyarıyı imzalatmak için görüşme istiyor.",
+  "rolun": "Vardiya amirisin. İK'dan önce sen konuşmak istedin, Murat'ı mola odasına çağırdın.",
   "karakter": {
     "ad": "Murat",
     "rol": "Toplayıcı",
     "tavir": "Savunmada ve gergin; \"yine mi ben\" diye başlıyor. Suçlayıcı soruda kısa cevap veriyor, merak edilince ayrıntı anlatıyor.",
-    "ilk_soz": "Uyarıyı gördüm. Elimden geleni yapıyorum ama sistem öyle diyorsa ne diyeyim."
+    "ilk_soz": "Uyarıyı gördüm. Sistem öyle diyorsa ne diyeyim ben."
   },
   "yaniltici_ipuclari": [
     "Motivasyonu düşmüş.",
@@ -78,7 +78,7 @@
           ]
         }
       ],
-      "kok_neden": "Düşük sayı kişiden değil görevden: Murat hacimli ürün bölgesine kaydırıldı, satır başına iş üç kat ve ekipman yetersiz; sistem her bölgeyi aynı satır/saat hedefiyle kıyasladığı için uyarı yanlış kişiyi işaret ediyor.",
+      "kok_neden": "Düşük sayı kişiden değil görevden. Murat hacimli ürün bölgesine kaydırıldı, satır başına iş üç kat ve ekipman yetersiz; sistem her bölgeyi aynı satır/saat hedefiyle kıyasladığı için uyarı yanlış kişiyi işaret ediyor.",
       "kok_neden_kelimeler": [
         "bölge",
         "hacimli",
@@ -137,7 +137,7 @@
           ]
         }
       ],
-      "kok_neden": "Düşük sayı ekipmandan: düşen el terminali barkodu zor okuyor, tekrar okutma her turda dakikalar yiyor ve arıza kaydına rağmen değiştirilmedi; sistem okuma hatasını görmeden kişiyi uyarıyor.",
+      "kok_neden": "Düşük sayı ekipmandan. Düşen el terminali barkodu zor okuyor, tekrar okutma her turda dakikalar yiyor ve arıza kaydına rağmen değiştirilmedi; sistem okuma hatasını görmeden kişiyi uyarıyor.",
       "kok_neden_kelimeler": [
         "terminal",
         "okuma",
@@ -196,7 +196,7 @@
           ]
         }
       ],
-      "kok_neden": "Düşük sayı görünmeyen bir görevden: Murat üç haftadır yeni gelenleri yanında yetiştiriyor, bu iş sistemde kayıtlı değil ve hedefi düşürülmedi; uyarı aslında ekibe katkısını cezalandırıyor.",
+      "kok_neden": "Düşük sayı görünmeyen bir görevden. Murat üç haftadır yeni gelenleri yanında yetiştiriyor, bu iş sistemde kayıtlı değil ve hedefi düşürülmedi; uyarı aslında ekibe katkısını cezalandırıyor.",
       "kok_neden_kelimeler": [
         "eğitim",
         "yetiştir",

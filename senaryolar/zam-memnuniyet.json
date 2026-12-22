@@ -6,13 +6,13 @@
   "zorluk": 2,
   "alan": "İK ve işe alım",
   "sure_dk": 7,
-  "acilis": "Depo çalışanlarına enflasyonun üzerinde %35 zam yapıldı. Zamdan bir ay sonra yapılan ankette ücret memnuniyeti düştü ve iki kıdemli çalışan istifa etti. İK iş ortağıyla konuşuyorsun.",
-  "rolun": "Depo müdürüsün. Amacın zammı savunmak değil, neden memnuniyet getirmediğini anlamak.",
+  "acilis": "Depo çalışanlarına enflasyonun üzerinde %35 zam yapıldı. Zamdan bir ay sonra yapılan ankette ücret memnuniyeti düştü ve iki kıdemli çalışan istifa etti.",
+  "rolun": "Depo müdürüsün. Anket sonucunu Özgür getirdi, masana bıraktı.",
   "karakter": {
     "ad": "Özgür",
     "rol": "İK iş ortağı",
     "tavir": "Şaşkın ve biraz kırgın; \"piyasanın üstünde zam yaptık\" diyor. Ayrıntıyı soran birine açık konuşuyor.",
-    "ilk_soz": "Piyasanın üstünde bir zam yaptık. Bu tepkiyi ben de anlamakta zorlanıyorum."
+    "ilk_soz": "Yüzde otuz beş yaptık, piyasanın üstünde. Tepkiyi ben de anlamadım."
   },
   "yaniltici_ipuclari": [
     "Çalışanlar hiçbir zaman memnun olmaz.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "Zam memnuniyet getirmedi çünkü kıdemi eritti: sabit tutarlı zam ve kıdem priminin kaldırılmasıyla yeni başlayanla on yıllık çalışan arasındaki fark neredeyse kapandı ve kıdemliler emeklerinin değersizleştiğini hissetti.",
+      "kok_neden": "Zam memnuniyet getirmedi çünkü kıdemi eritti. Sabit tutarlı zam ve kıdem priminin kaldırılmasıyla yeni başlayanla on yıllık çalışan arasındaki fark neredeyse kapandı ve kıdemliler emeklerinin değersizleştiğini hissetti.",
       "kok_neden_kelimeler": [
         "kıdem",
         "fark",
@@ -131,7 +131,7 @@
           ]
         }
       ],
-      "kok_neden": "Zam memnuniyet getirmedi çünkü söz ile cebe giren farklıydı: '%35' diye duyurulan zamla yemek kartı, yol yardımı ve fazla mesai katsayısı ücrete katıldı, net gelirdeki artış %12'de kaldı ve bu açıklanmadı.",
+      "kok_neden": "Zam memnuniyet getirmedi çünkü söz ile cebe giren farklıydı. '%35' diye duyurulan zamla yemek kartı, yol yardımı ve fazla mesai katsayısı ücrete katıldı, net gelirdeki artış %12'de kaldı ve bu açıklanmadı.",
       "kok_neden_kelimeler": [
         "net gelir",
         "ek ödeme",
@@ -188,7 +188,7 @@
           ]
         }
       ],
-      "kok_neden": "Zam memnuniyet getirmedi çünkü karşılaştırma adaletsiz göründü: depo zammı aynı gün aynı e-postayla ofise yapılan daha yüksek zamla duyuruldu, farkın nedeni açıklanmadı ve depo çalışanları emeklerinin daha az değerli görüldüğünü düşündü.",
+      "kok_neden": "Zam memnuniyet getirmedi çünkü karşılaştırma adaletsiz göründü. Depo zammı aynı gün aynı e-postayla ofise yapılan daha yüksek zamla duyuruldu, farkın nedeni açıklanmadı ve depo çalışanları emeklerinin daha az değerli görüldüğünü düşündü.",
       "kok_neden_kelimeler": [
         "adalet",
         "ofis",

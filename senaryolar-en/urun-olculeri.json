@@ -54,7 +54,7 @@
      ]
     }
    ],
-   "kok_neden": "The dimensions are wrong at the source: the supplier list is bulk-loaded without checks, many products hold the outer case dimensions instead of the single item, and the master data team is measured on record count rather than accuracy.",
+   "kok_neden": "The dimensions are wrong at the source. The supplier list is bulk-loaded without checks, many products hold the outer case dimensions instead of the single item, and the master data team is measured on record count rather than accuracy.",
    "kok_neden_kelimeler": [
     "supplier",
     "outer case",
@@ -106,7 +106,7 @@
      ]
     }
    ],
-   "kok_neden": "The error is permanent because there's no correction loop: packers know the 200 products with wrong dimensions and change the case themselves, but the correction never goes back to the system; requests can only go by email, and they have no email.",
+   "kok_neden": "The error is permanent because there's no correction loop. Packers know the 200 products with wrong dimensions and change the case themselves, but the correction never goes back to the system; requests can only go by email, and they have no email.",
    "kok_neden_kelimeler": [
     "correction",
     "loop",
@@ -158,7 +158,7 @@
      ]
     }
    ],
-   "kok_neden": "The dimensions are out of date: products whose packaging changed keep the same code, so their cards aren't updated, dimensions are only entered at first setup, and the measuring device at receiving can't catch and report the difference to the system.",
+   "kok_neden": "The dimensions are out of date. Products whose packaging changed keep the same code, so their cards aren't updated, dimensions are only entered at first setup, and the measuring device at receiving can't catch and report the difference to the system.",
    "kok_neden_kelimeler": [
     "packaging",
     "updat",

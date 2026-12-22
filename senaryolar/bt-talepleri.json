@@ -1,18 +1,18 @@
 {
   "id": "bt-talepleri",
-  "baslik": "BT talepleri neden birikiyor?",
+  "baslik": "BT talepleri birikiyor",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "İş geliştirme",
   "sure_dk": 7,
-  "acilis": "Operasyonun BT'ye açtığı geliştirme taleplerinden 60'ı bekliyor; bazıları bir yılı geçti. Ekipler \"BT bizi dinlemiyor\" diyor. BT'de talepleri önceliklendiren iş analistiyle konuşuyorsun.",
-  "rolun": "Operasyon taleplerini toplayıp BT'ye ileten iş geliştirme yöneticisisin. Amacın BT'yi suçlamak değil, taleplerin neden ilerlemediğini anlamak.",
+  "acilis": "Operasyonun BT'ye açtığı geliştirme taleplerinden 60'ı bekliyor; bazıları bir yılı geçti. Ekipler \"BT bizi dinlemiyor\" diyor.",
+  "rolun": "İş geliştirme yöneticisisin, operasyonun taleplerini BT'ye sen iletiyorsun. Tuba sıralamayı yapan kişi.",
   "karakter": {
     "ad": "Tuba",
     "rol": "BT iş analisti",
     "tavir": "İşini savunuyor; \"BT yavaş\" imasına sertleşiyor. Sürecin nasıl işlediğini merak eden birine açık konuşuyor.",
-    "ilk_soz": "Liste bende de var. Ama her talep bize geldiği gibi kalmıyor, onu söyleyeyim."
+    "ilk_soz": "Liste bende de var. Ama talep geldiği gibi kalmıyor, onu söyleyeyim."
   },
   "yaniltici_ipuclari": [
     "BT'de kaynak hep az.",
@@ -75,7 +75,7 @@
           ]
         }
       ],
-      "kok_neden": "Talepler BT'de değil operasyonda bekliyor: talepler iş kuralı ve örnek olmadan yazılıyor, analizde sorulan sorulara cevap gelmediği için 'bilgi bekleniyor' durumunda kalıyor.",
+      "kok_neden": "Talepler BT'de değil operasyonda bekliyor. Talepler iş kuralı ve örnek olmadan yazılıyor, analizde sorulan sorulara cevap gelmediği için 'bilgi bekleniyor' durumunda kalıyor.",
       "kok_neden_kelimeler": [
         "eksik",
         "cevap",
@@ -133,7 +133,7 @@
           ]
         }
       ],
-      "kok_neden": "Talepler önceliklendirme yüzünden bekliyor: sıra ölçülebilir bir kriter olmadan oyla belirleniyor, üst yönetimden gelen acil işler planı bozuyor ve küçük operasyon talepleri paketlenmediği için hep geride kalıyor.",
+      "kok_neden": "Talepler önceliklendirme yüzünden bekliyor. Sıra ölçülebilir bir kriter olmadan oyla belirleniyor, üst yönetimden gelen acil işler planı bozuyor ve küçük operasyon talepleri paketlenmediği için hep geride kalıyor.",
       "kok_neden_kelimeler": [
         "öncelik",
         "kriter",
@@ -193,7 +193,7 @@
           ]
         }
       ],
-      "kok_neden": "Talepler isteksizlikten değil kapasiteden bekliyor: operasyon taleplerinin çoğu WMS'e dokunuyor, WMS değişikliğini yalnızca dış tedarikçi yapabiliyor, sözleşmedeki saatler bitti ve bu talep sahiplerine söylenmedi.",
+      "kok_neden": "Talepler isteksizlikten değil kapasiteden bekliyor. Operasyon taleplerinin çoğu WMS'e dokunuyor, WMS değişikliğini yalnızca dış tedarikçi yapabiliyor, sözleşmedeki saatler bitti ve bu talep sahiplerine söylenmedi.",
       "kok_neden_kelimeler": [
         "wms",
         "tedarikçi",

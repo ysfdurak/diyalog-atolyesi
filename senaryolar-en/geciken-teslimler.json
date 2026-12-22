@@ -71,7 +71,7 @@
      ]
     }
    ],
-   "kok_neden": "Unclear prioritisation and a missing tool: work from two managers clashes and reports are built by hand. The drop in motivation is the result, not the cause.",
+   "kok_neden": "Unclear prioritisation and a missing tool. Work from two managers clashes and reports are built by hand. The drop in motivation is the result, not the cause.",
    "kok_neden_kelimeler": [
     "priorit",
     "two managers",
@@ -132,7 +132,7 @@
      ]
     }
    ],
-   "kok_neden": "The delay comes from the data, not Mert: since the data warehouse was migrated, data arrives late and wrong, Mert fixes every report by hand, and he never took the problem of the data team not replying to his manager.",
+   "kok_neden": "The delay comes from the data, not Mert. Since the data warehouse was migrated, data arrives late and wrong, Mert fixes every report by hand, and he never took the problem of the data team not replying to his manager.",
    "kok_neden_kelimeler": [
     "data",
     "late",
@@ -192,7 +192,7 @@
      ]
     }
    ],
-   "kok_neden": "The delay comes from the approval process, not Mert's work: reports are finished on time, but the new manager's approval round takes days, and because the delivery date is the approval date, the waiting looks like Mert's delay.",
+   "kok_neden": "The delay comes from the approval process, not Mert's work. Reports are finished on time, but the new manager's approval round takes days, and because the delivery date is the approval date, the waiting looks like Mert's delay.",
    "kok_neden_kelimeler": [
     "approv",
     "manager",

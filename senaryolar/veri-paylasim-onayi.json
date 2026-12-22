@@ -1,18 +1,18 @@
 {
   "id": "veri-paylasim-onayi",
-  "baslik": "Veri paylaşım talepleri neden haftalarca onay bekliyor?",
+  "baslik": "Veri paylaşım talepleri haftalarca onay bekliyor",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "Veri ve raporlama",
   "sure_dk": 7,
-  "acilis": "Bölümlerin analiz için başka bölümlerin verisine erişim talepleri ortalama dört hafta onay bekliyor. Bazı ekipler artık verileri e-postayla Excel olarak gayriresmî paylaşıyor. Erişim taleplerini değerlendiren veri yönetişim uzmanıyla konuşuyorsun.",
-  "rolun": "Veri ve raporlama sorumlususun. Amacın onay sürecini kaldırmak değil, taleplerin neden beklediğini anlamak.",
+  "acilis": "Bölümlerin analiz için başka bölümlerin verisine erişim talepleri ortalama dört hafta onay bekliyor. Bazı ekipler artık verileri e-postayla Excel olarak gayriresmî paylaşıyor.",
+  "rolun": "Veri ve raporlama sende. Talepleri tek tek İpek inceliyor.",
   "karakter": {
     "ad": "İpek",
     "rol": "Veri yönetişim uzmanı",
     "tavir": "Kurallara bağlı ve endişeli; \"kişisel veri var, dikkatli olmak zorundayız\" diyor. Süreci merak eden birine açık konuşuyor.",
-    "ilk_soz": "Kişisel veri olan tablolar var, dikkatli olmak zorundayız. Hızlı onay riskli."
+    "ilk_soz": "Kişisel veri var bazılarında. Hemen onaylarsam sonra başımız ağrır."
   },
   "yaniltici_ipuclari": [
     "Bölümler sabırsız.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "Talepler bekliyor çünkü risk ayrımı yok: kişisel veri içermeyen basit operasyon verisi talepleri de hukuk, BT güvenlik ve veri sahibi onayından sırayla geçiyor ve hukuk bunlara ayda bir bakıyor.",
+      "kok_neden": "Talepler bekliyor çünkü risk ayrımı yok. Kişisel veri içermeyen basit operasyon verisi talepleri de hukuk, BT güvenlik ve veri sahibi onayından sırayla geçiyor ve hukuk bunlara ayda bir bakıyor.",
       "kok_neden_kelimeler": [
         "risk",
         "ayrım",
@@ -130,7 +130,7 @@
           ]
         }
       ],
-      "kok_neden": "Talepler bekliyor çünkü veri sahipliği belirsiz: tabloların çoğunun sahibi tanımlanmadı, talepler kimin bakacağı belli olmayan ortak bir e-posta kutusunda bekliyor ve talep sahibi durumunu öğrenemeyince gayriresmî yola gidiyor.",
+      "kok_neden": "Talepler bekliyor çünkü veri sahipliği belirsiz. Tabloların çoğunun sahibi tanımlanmadı, talepler kimin bakacağı belli olmayan ortak bir e-posta kutusunda bekliyor ve talep sahibi durumunu öğrenemeyince gayriresmî yola gidiyor.",
       "kok_neden_kelimeler": [
         "sahip",
         "belirsiz",
@@ -187,7 +187,7 @@
           ]
         }
       ],
-      "kok_neden": "Talepler bekliyor çünkü eksik geliyor: formda amaç, alanlar ve süre sorulmuyor, talepler gereksiz yere bütün tabloyu istiyor ve onay verenler amacı anlamak için talebi tur tur geri gönderiyor.",
+      "kok_neden": "Talepler bekliyor çünkü eksik geliyor. Formda amaç, alanlar ve süre sorulmuyor, talepler gereksiz yere bütün tabloyu istiyor ve onay verenler amacı anlamak için talebi tur tur geri gönderiyor.",
       "kok_neden_kelimeler": [
         "amaç",
         "form",

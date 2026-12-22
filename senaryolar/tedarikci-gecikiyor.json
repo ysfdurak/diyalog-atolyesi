@@ -1,18 +1,18 @@
 {
   "id": "tedarikci-gecikiyor",
-  "baslik": "Ana tedarikçinin teslimatları neden gecikiyor?",
+  "baslik": "Ana tedarikçinin teslimatları gecikiyor",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "Tedarik ve satın alma",
   "sure_dk": 7,
-  "acilis": "En büyük ambalaj malzemesi tedarikçisinin teslimatlarının üçte biri son iki ayda gecikti. Depo birkaç kez koli bitme noktasına geldi. Tedarikçiyle ilişkiyi yöneten satın alma uzmanıyla konuşuyorsun.",
-  "rolun": "Tedarik zincirinden sorumlu yöneticisin. Amacın tedarikçiyi değiştirmek değil, gecikmelerin nedenini anlamak.",
+  "acilis": "En büyük ambalaj malzemesi tedarikçisinin teslimatlarının üçte biri son iki ayda gecikti. Depo birkaç kez koli bitme noktasına geldi.",
+  "rolun": "Tedarik zincirinden sorumlusun. Tedarikçiyle yıllardır Seda konuşuyor.",
   "karakter": {
     "ad": "Seda",
     "rol": "Satın alma uzmanı",
     "tavir": "Tedarikçiyi koruyor; \"yıllardır sorun çıkarmadılar\" diyor. Süreci soran birine açık konuşuyor.",
-    "ilk_soz": "Bu tedarikçiyle yıllardır çalışıyoruz, sorun çıkarmazlardı. Bu dönem bir şeyler oldu."
+    "ilk_soz": "Yıllardır bir kere aksatmadılar. Bu ara bir şey oldu."
   },
   "yaniltici_ipuclari": [
     "Tedarikçi bizi artık önemsemiyor.",
@@ -73,7 +73,7 @@
           ]
         }
       ],
-      "kok_neden": "Gecikme tedarikçiden değil bizim sipariş düzenimizden: sipariş haftalıktan 'stok bitince'ye geçti, siparişler düzensiz ve büyük partilerle kısa sürede isteniyor; tedarikçi iki haftalık üretim planına bunları sokamıyor.",
+      "kok_neden": "Gecikme tedarikçiden değil bizim sipariş düzenimizden. Sipariş haftalıktan 'stok bitince'ye geçti, siparişler düzensiz ve büyük partilerle kısa sürede isteniyor; tedarikçi iki haftalık üretim planına bunları sokamıyor.",
       "kok_neden_kelimeler": [
         "sipariş",
         "düzensiz",
@@ -130,7 +130,7 @@
           ]
         }
       ],
-      "kok_neden": "Tedarikçi bizi sıranın sonuna aldı: finans ödeme vadesini habersiz 90 güne uzattı, tedarikçi yoğun dönemlerde vadesi kısa müşterilere öncelik veriyor ve resmî olarak kapasite sorunu diyor.",
+      "kok_neden": "Tedarikçi bizi sıranın sonuna aldı. Finans ödeme vadesini habersiz 90 güne uzattı, tedarikçi yoğun dönemlerde vadesi kısa müşterilere öncelik veriyor ve resmî olarak kapasite sorunu diyor.",
       "kok_neden_kelimeler": [
         "vade",
         "ödeme",
@@ -186,7 +186,7 @@
           ]
         }
       ],
-      "kok_neden": "Gecikme koli ölçüsü değişikliğinden: iki koli tipinin ölçüsü değişti, tedarikçiye yalnızca çizim gönderildi ve yeni kalıbın bedeli konuşulmadığı için tedarikçi bu siparişleri bekletiyor.",
+      "kok_neden": "Gecikme koli ölçüsü değişikliğinden. İki koli tipinin ölçüsü değişti, tedarikçiye yalnızca çizim gönderildi ve yeni kalıbın bedeli konuşulmadığı için tedarikçi bu siparişleri bekletiyor.",
       "kok_neden_kelimeler": [
         "ölçü",
         "kalıp",

@@ -55,7 +55,7 @@
      ]
     }
    ],
-   "kok_neden": "The disconnection comes from invisibility: there's been no visit from the main warehouse for nine months, announcements come by email that most of the team can't access, and the remote warehouse is never mentioned in recognition.",
+   "kok_neden": "The disconnection comes from invisibility. There's been no visit from the main warehouse for nine months, announcements come by email that most of the team can't access, and the remote warehouse is never mentioned in recognition.",
    "kok_neden_kelimeler": [
     "invisible",
     "visit",
@@ -107,7 +107,7 @@
      ]
     }
    ],
-   "kok_neden": "The disconnection comes from unequal support: the remote warehouse's breakdowns and requests wait for weeks while the main warehouse gets same-day support, and the team feels second class.",
+   "kok_neden": "The disconnection comes from unequal support. The remote warehouse's breakdowns and requests wait for weeks while the main warehouse gets same-day support, and the team feels second class.",
    "kok_neden_kelimeler": [
     "support",
     "two weeks",
@@ -159,7 +159,7 @@
      ]
     }
    ],
-   "kok_neden": "The disconnection comes from having no future: promotion and training are only at the main warehouse, remote applicants use their own leave and pay their own travel, and nobody from the remote warehouse has been promoted in two years.",
+   "kok_neden": "The disconnection comes from having no future. Promotion and training are only at the main warehouse, remote applicants use their own leave and pay their own travel, and nobody from the remote warehouse has been promoted in two years.",
    "kok_neden_kelimeler": [
     "promot",
     "training",

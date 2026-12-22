@@ -56,7 +56,7 @@
      ]
     }
    ],
-   "kok_neden": "Nil can't get work done because project time was never secured from the managers: team members' time wasn't discussed with their line managers, only their own managers evaluate them, and Nil has no tool other than reminders.",
+   "kok_neden": "Nil can't get work done because project time was never secured from the managers. Team members' time wasn't discussed with their line managers, only their own managers evaluate them, and Nil has no tool other than reminders.",
    "kok_neden_kelimeler": [
     "manager",
     "time",
@@ -110,7 +110,7 @@
      ]
     }
    ],
-   "kok_neden": "Nil can't get work done because the sponsor is invisible: the sponsor didn't attend the kick-off, said \"you handle it\" when asked for support, and since he doesn't react to delays, the team thinks the project's priority isn't real.",
+   "kok_neden": "Nil can't get work done because the sponsor is invisible. The sponsor didn't attend the kick-off, said \"you handle it\" when asked for support, and since he doesn't react to delays, the team thinks the project's priority isn't real.",
    "kok_neden_kelimeler": [
     "sponsor",
     "invisible",
@@ -164,7 +164,7 @@
      ]
     }
    ],
-   "kok_neden": "Nil can't get work done because the tasks are unclear: they're handed out verbally with only a title and a date, what's wanted and what \"done\" means aren't defined, and the team delays each task according to its own interpretation.",
+   "kok_neden": "Nil can't get work done because the tasks are unclear. They're handed out verbally with only a title and a date, what's wanted and what \"done\" means aren't defined, and the team delays each task according to its own interpretation.",
    "kok_neden_kelimeler": [
     "unclear",
     "definition",

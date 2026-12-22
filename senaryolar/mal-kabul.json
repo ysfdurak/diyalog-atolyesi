@@ -6,13 +6,13 @@
   "zorluk": 2,
   "alan": "Operasyon",
   "sure_dk": 7,
-  "acilis": "Yoğun haftalarda mal kabulde kuyruk oluşuyor; araçlar rampada saatlerce bekliyor, gelen ürünler raflara bir gün geç giriyor. Kapasite hesabına göre ekip yetmeliydi. Mal kabul amiriyle konuşuyorsun.",
-  "rolun": "Depo operasyon yöneticisisin. Amacın ekibi hızlandırmak değil, kabulün neden yetişmediğini anlamak.",
+  "acilis": "Yoğun haftalarda mal kabulde kuyruk oluşuyor; araçlar rampada saatlerce bekliyor, gelen ürünler raflara bir gün geç giriyor. Kapasite hesabına göre ekip yetmeliydi.",
+  "rolun": "Depo operasyon yöneticisisin. Rampada üç araç bekliyor, Kemal telsizle konuşuyor.",
   "karakter": {
     "ad": "Kemal",
     "rol": "Mal kabul amiri",
     "tavir": "Pratik; \"ekip yetmiyor\" diye özetliyor. İşin nasıl yapıldığını soran birine ayrıntı veriyor.",
-    "ilk_soz": "Bize iki kişi daha verin, kuyruk biter. Başka söyleyecek pek bir şey yok."
+    "ilk_soz": "İki kişi verin, biter bu kuyruk. Başka diyecek lafım yok."
   },
   "yaniltici_ipuclari": [
     "Ekip yetmiyor, o kadar.",
@@ -73,7 +73,7 @@
           ]
         }
       ],
-      "kok_neden": "Kabul ekip azlığından değil kolinin hâlinden yetişmiyor: tedarikçiler etiketsiz ve karışık koli gönderiyor, süre koli başına 30 saniyeden 45 saniyeye çıkıyor ve depoda etiket basma adımı kapasite hesabında yok.",
+      "kok_neden": "Kabul ekip azlığından değil kolinin hâlinden yetişmiyor. Tedarikçiler etiketsiz ve karışık koli gönderiyor, süre koli başına 30 saniyeden 45 saniyeye çıkıyor ve depoda etiket basma adımı kapasite hesabında yok.",
       "kok_neden_kelimeler": [
         "etiket",
         "karışık",
@@ -130,7 +130,7 @@
           ]
         }
       ],
-      "kok_neden": "Kabul gün içine yayılmadığı için yetişmiyor: randevu sistemi kullanılmıyor, araçların yarısı sabah ilk iki saatte geliyor ve kapasite günlük toplama göre hesaplandığı için sabahki yığılma görünmüyor.",
+      "kok_neden": "Kabul gün içine yayılmadığı için yetişmiyor. Randevu sistemi kullanılmıyor, araçların yarısı sabah ilk iki saatte geliyor ve kapasite günlük toplama göre hesaplandığı için sabahki yığılma görünmüyor.",
       "kok_neden_kelimeler": [
         "randevu",
         "sabah",
@@ -187,7 +187,7 @@
           ]
         }
       ],
-      "kok_neden": "Kabul yerleşimden tıkanıyor: raflar eski stokla dolu, kabul edilen ürüne adres atanamıyor ve rampada bekleyen paletler yeni aracın yanaşmasını engelliyor.",
+      "kok_neden": "Kabul yerleşimden tıkanıyor. Raflar eski stokla dolu, kabul edilen ürüne adres atanamıyor ve rampada bekleyen paletler yeni aracın yanaşmasını engelliyor.",
       "kok_neden_kelimeler": [
         "raf",
         "adres",

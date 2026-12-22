@@ -53,7 +53,7 @@
      ]
     }
    ],
-   "kok_neden": "The tension isn't personal but comes from measurement: the bonus was tied to orders closed in the shift, half-finished work is credited to whoever finishes it, and teams avoid starting work in the last hour and leave the load to each other.",
+   "kok_neden": "The tension isn't personal but comes from measurement. The bonus was tied to orders closed in the shift, half-finished work is credited to whoever finishes it, and teams avoid starting work in the last hour and leave the load to each other.",
    "kok_neden_kelimeler": [
     "bonus",
     "measur",
@@ -106,7 +106,7 @@
      ]
     }
    ],
-   "kok_neden": "The tension comes from the handover: the overlap between shifts was removed, the handover is a single message, and information about faulty equipment and missing materials only reaches the evening team when they start work.",
+   "kok_neden": "The tension comes from the handover. The overlap between shifts was removed, the handover is a single message, and information about faulty equipment and missing materials only reaches the evening team when they start work.",
    "kok_neden_kelimeler": [
     "handover",
     "overlap",
@@ -159,7 +159,7 @@
      ]
     }
    ],
-   "kok_neden": "The tension comes from resource allocation: experienced operators and reliable forklifts were concentrated on the morning shift, the evening team is measured against the same target with weaker resources, and gets blamed when it misses the target.",
+   "kok_neden": "The tension comes from resource allocation. Experienced operators and reliable forklifts were concentrated on the morning shift, the evening team is measured against the same target with weaker resources, and gets blamed when it misses the target.",
    "kok_neden_kelimeler": [
     "resource",
     "experienced",

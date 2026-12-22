@@ -1,19 +1,19 @@
 {
   "id": "kampanya-uygulamasi",
-  "baslik": "Merkezin kampanyası mağazada neden yanlış uygulanıyor?",
+  "baslik": "Merkezin kampanyası mağazada yanlış uygulanıyor",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "Proje yönetimi",
   "sektor": "Perakende mağaza",
   "sure_dk": 7,
-  "acilis": "Merkezden gönderilen son üç kampanyanın mağazaların yarısında ilk iki günü yanlış uygulandığı görüldü: eksik raf düzeni, yanlış fiyat, kampanya ürünü depoda. Kampanya uygulama projesini koordine eden bölge görsel düzenleme sorumlusuyla konuşuyorsun.",
-  "rolun": "Kampanyalardan sorumlu merkez proje yöneticisisin. Amacın mağazaları uyarmak değil, kampanyanın neden yanlış uygulandığını anlamak.",
+  "acilis": "Merkezden gönderilen son üç kampanyanın mağazaların yarısında ilk iki günü yanlış uygulandığı görüldü: eksik raf düzeni, yanlış fiyat, kampanya ürünü depoda.",
+  "rolun": "Merkezde kampanya projelerini yönetiyorsun. Mağazalarla Zerrin ilgileniyor.",
   "karakter": {
     "ad": "Zerrin",
     "rol": "Bölge görsel düzenleme sorumlusu",
     "tavir": "Mağazaları savunan ve yorgun biri; \"bilgi geç geliyor\" diyor. Akışı soran birine açık.",
-    "ilk_soz": "Mağazalar elinden geleni yapıyor. Ama kampanya bilgisi bize hep son anda geliyor."
+    "ilk_soz": "Mağazaya bir şey demeyin, uğraşıyorlar. Bilgi bize de son dakika geliyor."
   },
   "yaniltici_ipuclari": [
     "Mağaza müdürleri talimatı okumuyor.",
@@ -75,7 +75,7 @@
           ]
         }
       ],
-      "kok_neden": "Kampanya yanlış uygulanıyor çünkü talimat çok geç ve dağınık geliyor: bir gün önce akşam 40 sayfalık PDF ile ayrı fiyat dosyası geliyor, ekip hazırlığa yalnızca kampanya sabahı bir saat ayırabiliyor ve talimatı kendi düzenine uyarlayamıyor.",
+      "kok_neden": "Kampanya yanlış uygulanıyor çünkü talimat çok geç ve dağınık geliyor. Bir gün önce akşam 40 sayfalık PDF ile ayrı fiyat dosyası geliyor, ekip hazırlığa yalnızca kampanya sabahı bir saat ayırabiliyor ve talimatı kendi düzenine uyarlayamıyor.",
       "kok_neden_kelimeler": [
         "talimat",
         "geç",
@@ -131,7 +131,7 @@
           ]
         }
       ],
-      "kok_neden": "Kampanya yanlış uygulanıyor çünkü ürünler geç geliyor: talimat zamanında ama kampanya ürünleri normal sevkiyatla gönderiliyor, mağazaların yarısına ilk gün öğleden sonra ulaşıyor ve kurulum satış saatinde aceleyle yapılıyor.",
+      "kok_neden": "Kampanya yanlış uygulanıyor çünkü ürünler geç geliyor. Talimat zamanında ama kampanya ürünleri normal sevkiyatla gönderiliyor, mağazaların yarısına ilk gün öğleden sonra ulaşıyor ve kurulum satış saatinde aceleyle yapılıyor.",
       "kok_neden_kelimeler": [
         "ürün",
         "sevkiyat",
@@ -188,7 +188,7 @@
           ]
         }
       ],
-      "kok_neden": "Kampanya yanlış uygulanıyor çünkü plan tek tip: talimat büyük mağaza düzenine göre hazırlanıyor, küçük mağazalarda bu alan yok ve ekipler ürünleri bölüp bir kısmını depoda bırakıyor; mağaza büyüklüğüne göre bir seçenek yok.",
+      "kok_neden": "Kampanya yanlış uygulanıyor çünkü plan tek tip. Talimat büyük mağaza düzenine göre hazırlanıyor, küçük mağazalarda bu alan yok ve ekipler ürünleri bölüp bir kısmını depoda bırakıyor; mağaza büyüklüğüne göre bir seçenek yok.",
       "kok_neden_kelimeler": [
         "tek tip",
         "büyük mağaza",

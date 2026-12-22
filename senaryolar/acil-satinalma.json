@@ -1,18 +1,18 @@
 {
   "id": "acil-satinalma",
-  "baslik": "Acil satın almalar neden üç katına çıktı?",
+  "baslik": "Acil satın almalar üç katına çıktı",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "Tedarik ve satın alma",
   "sure_dk": 7,
-  "acilis": "Planlı sipariş yerine \"acil\" işaretiyle yapılan satın almalar son altı ayda üç katına çıktı. Acil alımlar ortalama %25 daha pahalı. Acil talepleri en çok açan bakım şefiyle konuşuyorsun.",
-  "rolun": "Satın alma müdürüsün. Amacın acil talepleri yasaklamak değil, neden bu kadar arttığını anlamak.",
+  "acilis": "Planlı sipariş yerine \"acil\" işaretiyle yapılan satın almalar son altı ayda üç katına çıktı. Acil alımlar ortalama %25 daha pahalı.",
+  "rolun": "Satın alma müdürüsün. Acil taleplerin altında hep Ferhat'ın adı var, sen de atölyeye indin.",
   "karakter": {
     "ad": "Ferhat",
     "rol": "Bakım şefi",
     "tavir": "Telaşlı ve savunmada; \"makine durursa kim sorumlu?\" diyor. Planlamayı soran birine açık konuşuyor.",
-    "ilk_soz": "Forklift yatarsa depo durur. Acil istemeyip ne yapayım?"
+    "ilk_soz": "Forklift yatarsa depo durur. Acil yazmayayım da ne yapayım?"
   },
   "yaniltici_ipuclari": [
     "Ekipman eskidi.",
@@ -73,7 +73,7 @@
           ]
         }
       ],
-      "kok_neden": "Acil alımlar planlı bakımın bırakılmasından: ömrü belli parçalar arıza olunca fark ediliyor, planlı bakım takvimi personel azalınca bırakıldı ve yedek parça stoku tutulmadığı için her arıza acil alıma dönüyor.",
+      "kok_neden": "Acil alımlar planlı bakımın bırakılmasından. Ömrü belli parçalar arıza olunca fark ediliyor, planlı bakım takvimi personel azalınca bırakıldı ve yedek parça stoku tutulmadığı için her arıza acil alıma dönüyor.",
       "kok_neden_kelimeler": [
         "planlı bakım",
         "arıza",
@@ -129,7 +129,7 @@
           ]
         }
       ],
-      "kok_neden": "Acil talep kestirme yol oldu: normal süreç üç onay basamağıyla beş hafta sürüyor, ihtiyaç önceden bilinse de geç geleceği için acil açılıyor ve acil olmayan sarf malzemeleri bile acil yoldan alınıyor.",
+      "kok_neden": "Acil talep kestirme yol oldu. Normal süreç üç onay basamağıyla beş hafta sürüyor, ihtiyaç önceden bilinse de geç geleceği için acil açılıyor ve acil olmayan sarf malzemeleri bile acil yoldan alınıyor.",
       "kok_neden_kelimeler": [
         "onay",
         "kestirme",
@@ -185,7 +185,7 @@
           ]
         }
       ],
-      "kok_neden": "Acil alımlar kayıp stoktan: yedek parçalar üç ayrı yerde kayıtsız tutuluyor, parça depoda olsa da bulunamadığı için yenisi acil isteniyor; bazı parçalar sonradan rafta çıkıyor.",
+      "kok_neden": "Acil alımlar kayıp stoktan. Yedek parçalar üç ayrı yerde kayıtsız tutuluyor, parça depoda olsa da bulunamadığı için yenisi acil isteniyor; bazı parçalar sonradan rafta çıkıyor.",
       "kok_neden_kelimeler": [
         "kayıt",
         "yedek",

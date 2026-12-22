@@ -1,19 +1,19 @@
 {
   "id": "magaza-firesi",
-  "baslik": "Mağaza firesi neden arttı?",
+  "baslik": "Mağaza firesi arttı",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "Kalite ve iyileştirme",
   "sektor": "Perakende mağaza",
   "sure_dk": 7,
-  "acilis": "Mağazanın yıllık sayımında fire (kayıp) oranı %1,2'den %2,9'a çıktı. Güvenlik kamerası sayısı artırıldı ama fire düşmedi. Mağazanın kayıp önleme sorumlusuyla konuşuyorsun.",
-  "rolun": "Mağaza müdürüsün. Amacın hırsız aramak değil, firenin nereden geldiğini anlamak.",
+  "acilis": "Mağazanın yıllık sayımında fire (kayıp) oranı %1,2'den %2,9'a çıktı. Güvenlik kamerası sayısı artırıldı ama fire düşmedi.",
+  "rolun": "Mağaza müdürüsün. Sayım sonucu dün çıktı, Necati'yi çağırdın.",
   "karakter": {
     "ad": "Necati",
     "rol": "Kayıp önleme sorumlusu",
     "tavir": "Şüpheci ve deneyimli; \"hırsızlık arttı\" diyor. Verileri soran birine açık konuşuyor.",
-    "ilk_soz": "Hırsızlık her yerde arttı, kameralar da yetmiyor."
+    "ilk_soz": "Hırsızlık her yerde arttı. Kamera da bir yere kadar."
   },
   "yaniltici_ipuclari": [
     "Hırsızlık arttı.",
@@ -75,7 +75,7 @@
           ]
         }
       ],
-      "kok_neden": "Firenin çoğu hırsızlık değil kayıt hatası: hasar gören ürünler atılıyor ama sistemden düşülmüyor, hasar kaydını tutan çalışan ayrılınca görev kimseye verilmedi ve kayıp ancak yıl sonu sayımında fire olarak görünüyor.",
+      "kok_neden": "Firenin çoğu hırsızlık değil kayıt hatası. Hasar gören ürünler atılıyor ama sistemden düşülmüyor, hasar kaydını tutan çalışan ayrılınca görev kimseye verilmedi ve kayıp ancak yıl sonu sayımında fire olarak görünüyor.",
       "kok_neden_kelimeler": [
         "kayıt",
         "hasar",
@@ -132,7 +132,7 @@
           ]
         }
       ],
-      "kok_neden": "Firenin çoğu mal kabulden: bazı tedarikçiler için koli içi sayım kaldırıldı, irsaliyedeki adet doğrudan sisteme giriliyor ve eksik gelen ürünler hiç mağazaya girmeden yıl sonunda fire olarak çıkıyor.",
+      "kok_neden": "Firenin çoğu mal kabulden. Bazı tedarikçiler için koli içi sayım kaldırıldı, irsaliyedeki adet doğrudan sisteme giriliyor ve eksik gelen ürünler hiç mağazaya girmeden yıl sonunda fire olarak çıkıyor.",
       "kok_neden_kelimeler": [
         "mal kabul",
         "sayım",
@@ -189,7 +189,7 @@
           ]
         }
       ],
-      "kok_neden": "Fire iade sürecinden: iade süresi uzayınca iadeler ikiye katlandı, iade edilen ürün sistemde hemen stoka giriyor ama iade dolabında kalıyor ya da kayıt düşülmeden atılıyor; dolap sayıma girmediği için sistemde görünen ürünler sayımda kayıp çıkıyor.",
+      "kok_neden": "Fire iade sürecinden. İade süresi uzayınca iadeler ikiye katlandı, iade edilen ürün sistemde hemen stoka giriyor ama iade dolabında kalıyor ya da kayıt düşülmeden atılıyor; dolap sayıma girmediği için sistemde görünen ürünler sayımda kayıp çıkıyor.",
       "kok_neden_kelimeler": [
         "iade",
         "kayıt düş",

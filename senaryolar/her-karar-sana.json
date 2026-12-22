@@ -1,18 +1,18 @@
 {
   "id": "her-karar-sana",
-  "baslik": "Neden her karar sana geliyor?",
+  "baslik": "Her karar sana geliyor",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "Ekip yönetimi",
   "sure_dk": 7,
-  "acilis": "Vardiya sorumluların küçük kararlar için bile seni arıyor: hangi rampa önce, kim molaya çıkacak, arızalı forklift kime gidecek. Sen izindeyken bir vardiya iki saat bekledi. Vardiya sorumlularından Ozan'la birebir görüşüyorsun.",
-  "rolun": "Ekibin yöneticisisin. Amacın \"neden kendin karar vermiyorsun\" demek değil, kararların neden sana geldiğini anlamak.",
+  "acilis": "Vardiya sorumluların küçük kararlar için bile seni arıyor: hangi rampa önce, kim molaya çıkacak, arızalı forklift kime gidecek. Sen izindeyken bir vardiya iki saat bekledi.",
+  "rolun": "Ekibin yöneticisisin. Tatilden döndün, ilk iş Ozan'la konuşuyorsun.",
   "karakter": {
     "ad": "Ozan",
     "rol": "Vardiya sorumlusu",
     "tavir": "Saygılı ve temkinli. Eleştiri gibi duyduğu soruya \"haklısınız, dikkat ederim\" deyip kapanır; gerçekten merak eden birine anlatır.",
-    "ilk_soz": "Sizi çok aradığımı biliyorum. Haklısınız, bundan sonra dikkat ederim."
+    "ilk_soz": "İzinde de aradım sizi, kusura bakmayın. Dikkat ederim bundan sonra."
   },
   "yaniltici_ipuclari": [
     "Ben biraz çekingen biriyim.",
@@ -76,7 +76,7 @@
           ]
         }
       ],
-      "kok_neden": "Kararlar yöneticiye geliyor çünkü yönetici öyle öğretti: Ozan'ın kararı ekibin önünde geri alındı, yönetici her soruda cevabı hemen verip Ozan'a ne düşündüğünü sormuyor ve kararların sınırı hiç konuşulmadı.",
+      "kok_neden": "Kararlar yöneticiye geliyor çünkü yönetici öyle öğretti. Ozan'ın kararı ekibin önünde geri alındı, yönetici her soruda cevabı hemen verip Ozan'a ne düşündüğünü sormuyor ve kararların sınırı hiç konuşulmadı.",
       "kok_neden_kelimeler": [
         "geri al",
         "cevab",
@@ -134,7 +134,7 @@
           ]
         }
       ],
-      "kok_neden": "Kararlar yöneticiye geliyor çünkü karar vermek cezalandırılıyor: önceki sorumlu kendi kararı yüzünden tutanak yedi, yazılı yetki tanımı yok ve sonuç kötüyse kararı veren tek başına sorumlu tutuluyor.",
+      "kok_neden": "Kararlar yöneticiye geliyor çünkü karar vermek cezalandırılıyor. Önceki sorumlu kendi kararı yüzünden tutanak yedi, yazılı yetki tanımı yok ve sonuç kötüyse kararı veren tek başına sorumlu tutuluyor.",
       "kok_neden_kelimeler": [
         "ceza",
         "tutanak",
@@ -194,7 +194,7 @@
           ]
         }
       ],
-      "kok_neden": "Kararlar yöneticiye geliyor çünkü karar için gereken bilgi yöneticide: müşteri öncelik listesi yalnızca yöneticiye geliyor, Ozan'ın raporlara erişim yetkisi yok ve tahmin etmek yerine sormak zorunda kalıyor.",
+      "kok_neden": "Kararlar yöneticiye geliyor çünkü karar için gereken bilgi yöneticide. Müşteri öncelik listesi yalnızca yöneticiye geliyor, Ozan'ın raporlara erişim yetkisi yok ve tahmin etmek yerine sormak zorunda kalıyor.",
       "kok_neden_kelimeler": [
         "bilgi",
         "erişim",

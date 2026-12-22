@@ -1,18 +1,18 @@
 {
   "id": "cevapsiz-teklif",
-  "baslik": "Teklifimiz neden cevapsız kaldı?",
+  "baslik": "Teklifimiz cevapsız kaldı",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "İş geliştirme",
   "sure_dk": 7,
-  "acilis": "Potansiyel bir müşteriye üç hafta önce depolama ve dağıtım teklifi gönderdin. İlk görüşme çok iyi geçmişti ama o günden beri ses yok. Lojistik müdürünü telefonla yakaladın.",
-  "rolun": "İş geliştirme yöneticisisin. Amacın teklifi yeniden anlatmak değil, karşı tarafta gerçekte ne olduğunu anlamak.",
+  "acilis": "Potansiyel bir müşteriye üç hafta önce depolama ve dağıtım teklifi gönderdin. İlk görüşme çok iyi geçmişti ama o günden beri ses yok.",
+  "rolun": "İş geliştirme yöneticisisin. Üç haftadır aradığın Kerem Bey bu sefer telefonu açtı.",
   "karakter": {
     "ad": "Kerem",
     "rol": "Potansiyel müşterinin lojistik müdürü",
     "tavir": "Nazik ama oyalayıcı; \"değerlendiriyoruz\" deyip geçmek istiyor. Satış baskısı hissedince kapanıyor. Kendi derdini soran birine açık konuşuyor.",
-    "ilk_soz": "Merhaba, kusura bakmayın dönemedim. Teklifiniz bizde, değerlendiriyoruz."
+    "ilk_soz": "Alo, merhaba. Kusura bakmayın, dönemedim size. Teklif bizde, değerlendiriyoruz."
   },
   "yaniltici_ipuclari": [
     "Bu aralar çok yoğunuz, sıra gelmedi.",
@@ -154,7 +154,7 @@
           ]
         }
       ],
-      "kok_neden": "Sessizliğin nedeni teklif değil karar yetkisi: şirket bir grup tarafından satın alındı, lojistik kararları grubun merkezine geçti ve yeni tedarikçi ancak grubun yıllık ihalesinde değerlendirilebilir.",
+      "kok_neden": "Sessizliğin nedeni teklif değil karar yetkisi. Şirket bir grup tarafından satın alındı, lojistik kararları grubun merkezine geçti ve yeni tedarikçi ancak grubun yıllık ihalesinde değerlendirilebilir.",
       "kok_neden_kelimeler": [
         "satın alın",
         "grup",
@@ -217,7 +217,7 @@
           ]
         }
       ],
-      "kok_neden": "Sessizliğin nedeni iç direnç ve çalışanların devri: kendi depo ekipleri dış kaynağa karşı, depo müdürü karşı rapor hazırladı ve teklif mevcut 40 çalışana ne olacağını hiç ele almıyor.",
+      "kok_neden": "Sessizliğin nedeni iç direnç ve çalışanların devri. Kendi depo ekipleri dış kaynağa karşı, depo müdürü karşı rapor hazırladı ve teklif mevcut 40 çalışana ne olacağını hiç ele almıyor.",
       "kok_neden_kelimeler": [
         "çalışan",
         "iç direnç",

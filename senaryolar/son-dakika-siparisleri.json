@@ -1,18 +1,18 @@
 {
   "id": "son-dakika-siparisleri",
-  "baslik": "Son saatte gelen siparişler neden yetişmiyor?",
+  "baslik": "Son saatte gelen siparişler yetişmiyor",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "Operasyon",
   "sure_dk": 7,
-  "acilis": "Müşterilere saat 16:00'ya kadar verilen siparişin aynı gün çıkacağı söyleniyor. Bu siparişlerin %25'i ertesi güne kalıyor ve şikâyet geliyor. Akşam vardiyasının sevkiyat koordinatörüyle konuşuyorsun.",
-  "rolun": "Depo operasyon yöneticisisin. Amacın ekibi hızlandırmak değil, son saat siparişlerinin neden kaçtığını anlamak.",
+  "acilis": "Müşterilere saat 16:00'ya kadar verilen siparişin aynı gün çıkacağı söyleniyor. Bu siparişlerin %25'i ertesi güne kalıyor ve şikâyet geliyor.",
+  "rolun": "Depo operasyon yöneticisisin. Saat 16:20, Tamer koşturuyor.",
   "karakter": {
     "ad": "Tamer",
     "rol": "Sevkiyat koordinatörü",
     "tavir": "Telaşlı ama dürüst; \"son saat hep kaos\" diyor. Akışı merak eden birine anlatıyor.",
-    "ilk_soz": "16:00'dan sonrası hep kaos. Herkes koşuyor ama yetmiyor."
+    "ilk_soz": "Dörtten sonrası hep böyle. Yetişmiyor işte."
   },
   "yaniltici_ipuclari": [
     "Müşteriler son dakikaya bırakıyor.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "Söz ile kapasite uyuşmuyor: satış son sipariş saatini 16:00'ya çekti ama kargonun son aracı hâlâ 17:00'de, siparişin toplanıp yüklenmesi bir saati aşıyor ve depo ile kargo süreleri bu söze göre değişmedi.",
+      "kok_neden": "Söz ile kapasite uyuşmuyor. Satış son sipariş saatini 16:00'ya çekti ama kargonun son aracı hâlâ 17:00'de, siparişin toplanıp yüklenmesi bir saati aşıyor ve depo ile kargo süreleri bu söze göre değişmedi.",
       "kok_neden_kelimeler": [
         "son sipariş saati",
         "kargo",
@@ -130,7 +130,7 @@
           ]
         }
       ],
-      "kok_neden": "Siparişler dalga planına takılıyor: toplama saat başı dalgalarla bırakılıyor, 16:00'da gelen sipariş 17:00 dalgasına kalıp son araca yetişmiyor; siparişlerin yarıya yakını son iki saatte gelirken plan eşit akışa göre yapılmış.",
+      "kok_neden": "Siparişler dalga planına takılıyor. Toplama saat başı dalgalarla bırakılıyor, 16:00'da gelen sipariş 17:00 dalgasına kalıp son araca yetişmiyor; siparişlerin yarıya yakını son iki saatte gelirken plan eşit akışa göre yapılmış.",
       "kok_neden_kelimeler": [
         "dalga",
         "saat başı",
@@ -187,7 +187,7 @@
           ]
         }
       ],
-      "kok_neden": "Siparişler depoya hiç ulaşmıyor: vadeli kurumsal siparişler finansın kredi limiti onayını bekliyor, 16:00'dan sonraki onaylar ertesi sabaha kalıyor; depo ve araç saati aslında yetişiyor.",
+      "kok_neden": "Siparişler depoya hiç ulaşmıyor. Vadeli kurumsal siparişler finansın kredi limiti onayını bekliyor, 16:00'dan sonraki onaylar ertesi sabaha kalıyor; depo ve araç saati aslında yetişiyor.",
       "kok_neden_kelimeler": [
         "finans",
         "onay",

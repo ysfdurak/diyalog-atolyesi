@@ -56,7 +56,7 @@
      ]
     }
    ],
-   "kok_neden": "The cost overran on handling: the budget was calculated only on storage fees, assuming pallets would sit untouched for three months, but products are frequently called back, and the in/out fees in a small table in the quote became the invoice's biggest item.",
+   "kok_neden": "The cost overran on handling. The budget was calculated only on storage fees, assuming pallets would sit untouched for three months, but products are frequently called back, and the in/out fees in a small table in the quote became the invoice's biggest item.",
    "kok_neden_kelimeler": [
     "handling",
     "in and out",
@@ -109,7 +109,7 @@
      ]
     }
    ],
-   "kok_neden": "The cost comes from choosing the wrong products: the budget assumed slow sellers would be kept outside, but receiving sent the season's best sellers to free up space, and these products are moved back to the main warehouse every day.",
+   "kok_neden": "The cost comes from choosing the wrong products. The budget assumed slow sellers would be kept outside, but receiving sent the season's best sellers to free up space, and these products are moved back to the main warehouse every day.",
    "kok_neden_kelimeler": [
     "product choice",
     "best seller",
@@ -162,7 +162,7 @@
      ]
     }
    ],
-   "kok_neden": "The cost overran because of the contract: it was prepared in a hurry without legal and finance seeing it, it had a 2,000-pallet minimum volume commitment and term extension fees, but the budget was calculated only on pallets used.",
+   "kok_neden": "The cost overran because of the contract. It was prepared in a hurry without legal and finance seeing it, it had a 2,000-pallet minimum volume commitment and term extension fees, but the budget was calculated only on pallets used.",
    "kok_neden_kelimeler": [
     "contract",
     "minimum",

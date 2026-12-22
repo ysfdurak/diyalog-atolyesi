@@ -54,7 +54,7 @@
      ]
     }
    ],
-   "kok_neden": "The training isn't completed because employees can't reach it: it's only online courses opened with a company account, announcements come by email, and pickers have neither email nor computer access.",
+   "kok_neden": "The training isn't completed because employees can't reach it. It's only online courses opened with a company account, announcements come by email, and pickers have neither email nor computer access.",
    "kok_neden_kelimeler": [
     "access",
     "email",
@@ -110,7 +110,7 @@
      ]
     }
    ],
-   "kok_neden": "The training isn't completed because no time was set aside: four hours of training has no place in the shift, it's expected to be finished on breaks or at home, it restarts if left halfway, and only teams whose supervisor makes time complete it.",
+   "kok_neden": "The training isn't completed because no time was set aside. Four hours of training has no place in the shift, it's expected to be finished on breaks or at home, it restarts if left halfway, and only teams whose supervisor makes time complete it.",
    "kok_neden_kelimeler": [
     "time",
     "shift",
@@ -167,7 +167,7 @@
      ]
     }
    ],
-   "kok_neden": "The training isn't completed because it isn't followed up: the announcement goes out once a year, there are no reminders, supervisors don't see a list of who is missing, and completion is only checked before the audit.",
+   "kok_neden": "The training isn't completed because it isn't followed up. The announcement goes out once a year, there are no reminders, supervisors don't see a list of who is missing, and completion is only checked before the audit.",
    "kok_neden_kelimeler": [
     "follow up",
     "reminder",

@@ -1,18 +1,18 @@
 {
   "id": "bilinen-risk",
-  "baslik": "Bilinen risk neden yine gerçekleşti?",
+  "baslik": "Risk listedeydi, yine de oldu",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 3,
   "alan": "Proje yönetimi",
   "sure_dk": 8,
-  "acilis": "Mal kabul rampalarının yenilenmesi projesinde, kampanya dönemine sarkma riski proje başında risk listesine yazılmıştı. Proje sarktı ve kampanya haftasında iki rampa kapalıyken mal kabul kilitlendi. Projenin risk kaydını tutan proje uzmanıyla konuşuyorsun.",
-  "rolun": "Projenin sponsorusun. Amacın kimin uyarmadığını bulmak değil, bilinen riskin neden önlenemediğini anlamak.",
+  "acilis": "Mal kabul rampalarının yenilenmesi projesinde, kampanya dönemine sarkma riski proje başında risk listesine yazılmıştı. Proje sarktı ve kampanya haftasında iki rampa kapalıyken mal kabul kilitlendi.",
+  "rolun": "Projenin sponsorusun. Risk kaydını Umut tutuyordu.",
   "karakter": {
     "ad": "Umut",
     "rol": "Proje uzmanı",
     "tavir": "Dürüst ve biraz suçluluk duyuyor; \"risk listede vardı\" diyor. Risk yönetiminin nasıl işlediğini soran birine açık konuşuyor.",
-    "ilk_soz": "Risk listede vardı, ilk günden. Bu beni daha çok rahatsız ediyor açıkçası."
+    "ilk_soz": "Listede vardı o risk. İlk günden yazmıştım."
   },
   "yaniltici_ipuclari": [
     "Kampanya tarihi son anda değişti.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "Risk bilindi ama yönetilmedi: listeye yazıldı ama sahibi, önlemi ve 'şu tarih geçerse dur' tetik noktası belirlenmedi, liste toplantılarda okunmadı ve sarkma iki rampa sökülmüşken fark edildi.",
+      "kok_neden": "Risk bilindi ama yönetilmedi. Listeye yazıldı ama sahibi, önlemi ve 'şu tarih geçerse dur' tetik noktası belirlenmedi, liste toplantılarda okunmadı ve sarkma iki rampa sökülmüşken fark edildi.",
       "kok_neden_kelimeler": [
         "sahip",
         "tetik",
@@ -131,7 +131,7 @@
           ]
         }
       ],
-      "kok_neden": "Risk bilerek alındı: sarkma iki ay önce fark edilip sponsora iletildi ama bütçenin yıl bitmeden harcanması gerektiği için iş ertelenmedi; kampanya sonrasına almak bütçenin bir sonraki yıla kayması demekti.",
+      "kok_neden": "Risk bilerek alındı. Sarkma iki ay önce fark edilip sponsora iletildi ama bütçenin yıl bitmeden harcanması gerektiği için iş ertelenmedi; kampanya sonrasına almak bütçenin bir sonraki yıla kayması demekti.",
       "kok_neden_kelimeler": [
         "bütçe",
         "bilerek",
@@ -187,7 +187,7 @@
           ]
         }
       ],
-      "kok_neden": "Risk kampanya tarihinin değiştiği bilinmediği için gerçekleşti: plan geçen yılın takvimine göre yapıldı, pazarlama kampanyayı iki hafta öne aldı ve proje ekibine haber vermedi; listedeki tarih hiç doğrulanmadı.",
+      "kok_neden": "Risk kampanya tarihinin değiştiği bilinmediği için gerçekleşti. Plan geçen yılın takvimine göre yapıldı, pazarlama kampanyayı iki hafta öne aldı ve proje ekibine haber vermedi; listedeki tarih hiç doğrulanmadı.",
       "kok_neden_kelimeler": [
         "kampanya",
         "tarih",

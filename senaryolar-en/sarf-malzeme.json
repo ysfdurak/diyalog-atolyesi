@@ -56,7 +56,7 @@
      ]
     }
    ],
-   "kok_neden": "The increase comes from the order mix, not waste: e-commerce orders moved to this warehouse, small single-item cases increased, and since material per case stayed the same, material per item quadrupled.",
+   "kok_neden": "The increase comes from the order mix, not waste. E-commerce orders moved to this warehouse, small single-item cases increased, and since material per case stayed the same, material per item quadrupled.",
    "kok_neden_kelimeler": [
     "e-commerce",
     "small",
@@ -110,7 +110,7 @@
      ]
     }
    ],
-   "kok_neden": "Cheap materials backfired: purchasing switched to cheaper stretch film and tape, and because the new materials are weaker, wraps per pallet and tape per case doubled.",
+   "kok_neden": "Cheap materials backfired. Purchasing switched to cheaper stretch film and tape, and because the new materials are weaker, wraps per pallet and tape per case doubled.",
    "kok_neden_kelimeler": [
     "cheap",
     "weak",
@@ -164,7 +164,7 @@
      ]
     }
    ],
-   "kok_neden": "The increase comes from uncontrolled issue: the consumables room was closed and materials put on an open shelf, no records are kept, a temporary change became permanent, and some material leaves the warehouse.",
+   "kok_neden": "The increase comes from uncontrolled issue. The consumables room was closed and materials put on an open shelf, no records are kept, a temporary change became permanent, and some material leaves the warehouse.",
    "kok_neden_kelimeler": [
     "open shelf",
     "record",

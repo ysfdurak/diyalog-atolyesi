@@ -1,18 +1,18 @@
 {
   "id": "kural-disi-alimlar",
-  "baslik": "Kural dışı satın almalar neden arttı?",
+  "baslik": "Kural dışı satın almalar arttı",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 2,
   "alan": "Tedarik ve satın alma",
   "sure_dk": 7,
-  "acilis": "Satın alma sistemini atlayıp şirket kartı ya da doğrudan faturayla yapılan alımlar bir yılda iki katına çıktı. Bu alımlar ortalama %18 daha pahalı ve denetimde bulgu oldu. Bu tür alımları en çok yapan bölümlerden birinin şefiyle konuşuyorsun.",
-  "rolun": "Satın alma müdürüsün. Amacın kural dışı alım yapanları cezalandırmak değil, neden sistemin dışına çıkıldığını anlamak.",
+  "acilis": "Satın alma sistemini atlayıp şirket kartı ya da doğrudan faturayla yapılan alımlar bir yılda iki katına çıktı. Bu alımlar ortalama %18 daha pahalı ve denetimde bulgu oldu.",
+  "rolun": "Satın alma müdürüsün. Denetçinin listesindeki fişlerin çoğu Semra'nın bölümünden.",
   "karakter": {
     "ad": "Semra",
     "rol": "Bakım ve tesis şefi",
     "tavir": "Pratik ve sabırsız; \"iş durmasın diye\" diyor. Yaşadıklarını soran birine açık konuşuyor.",
-    "ilk_soz": "Biliyorum kurala uymuyor. Ama iş durmasın diye başka çarem kalmıyor."
+    "ilk_soz": "Kurala uymuyor, biliyorum. İş dursa daha mı iyi?"
   },
   "yaniltici_ipuclari": [
     "Bölümler kurallara saygı duymuyor.",
@@ -74,7 +74,7 @@
           ]
         }
       ],
-      "kok_neden": "Kural dışı alımlar katalog eksikliğinden: teknik parçaların ve özel ölçülü malzemelerin çoğu katalogda yok, kataloğa ürün ekletmek üç hafta sürüyor ve acil ihtiyaçta şef en yakın dükkândan kartla alıyor.",
+      "kok_neden": "Kural dışı alımlar katalog eksikliğinden. Teknik parçaların ve özel ölçülü malzemelerin çoğu katalogda yok, kataloğa ürün ekletmek üç hafta sürüyor ve acil ihtiyaçta şef en yakın dükkândan kartla alıyor.",
       "kok_neden_kelimeler": [
         "katalog",
         "yok",
@@ -131,7 +131,7 @@
           ]
         }
       ],
-      "kok_neden": "Kural dışı alımlar sistemin yavaşlığından: düşük tutarlı ve acil bir parça bile beş onaydan geçip iki hafta sürüyor, iş durunca şef kartla almak zorunda kalıyor ve küçük acil alımlar için hızlı bir yol yok.",
+      "kok_neden": "Kural dışı alımlar sistemin yavaşlığından. Düşük tutarlı ve acil bir parça bile beş onaydan geçip iki hafta sürüyor, iş durunca şef kartla almak zorunda kalıyor ve küçük acil alımlar için hızlı bir yol yok.",
       "kok_neden_kelimeler": [
         "onay",
         "yavaş",
@@ -188,7 +188,7 @@
           ]
         }
       ],
-      "kok_neden": "Kural dışı alımlar anlaşmalı tedarikçinin teslim edememesinden: tek elden anlaşmalı tedarikçi siparişlerin üçte birini eksik ya da geç teslim ediyor ve ihtiyaç acil olunca bölümler sistemin dışına çıkıyor; tedarikçinin performansı takip edilmiyor.",
+      "kok_neden": "Kural dışı alımlar anlaşmalı tedarikçinin teslim edememesinden. Tek elden anlaşmalı tedarikçi siparişlerin üçte birini eksik ya da geç teslim ediyor ve ihtiyaç acil olunca bölümler sistemin dışına çıkıyor; tedarikçinin performansı takip edilmiyor.",
       "kok_neden_kelimeler": [
         "anlaşmalı tedarikçi",
         "teslim",

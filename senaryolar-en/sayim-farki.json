@@ -65,7 +65,7 @@
      ]
     }
    ],
-   "kok_neden": "The difference comes from a recording delay, not loss: since returns moved to a separate team, products put on the shelf are booked into the system days later, and morning counts catch the products in between as differences.",
+   "kok_neden": "The difference comes from a recording delay, not loss. Since returns moved to a separate team, products put on the shelf are booked into the system days later, and morning counts catch the products in between as differences.",
    "kok_neden_kelimeler": [
     "return",
     "delay",
@@ -126,7 +126,7 @@
      ]
     }
    ],
-   "kok_neden": "The difference comes from location errors, not loss: when the aisles were rearranged, products were moved without move transactions in the system, and pickers not recording exceptions made the difference grow every day.",
+   "kok_neden": "The difference comes from location errors, not loss. When the aisles were rearranged, products were moved without move transactions in the system, and pickers not recording exceptions made the difference grow every day.",
    "kok_neden_kelimeler": [
     "location",
     "moved",
@@ -186,7 +186,7 @@
      ]
     }
    ],
-   "kok_neden": "The difference comes from master data, not loss: the supplier reduced units per case, the item card wasn't updated, and since receiving books cases without opening them, using the card quantity, every incoming case inflates the stock.",
+   "kok_neden": "The difference comes from master data, not loss. The supplier reduced units per case, the item card wasn't updated, and since receiving books cases without opening them, using the card quantity, every incoming case inflates the stock.",
    "kok_neden_kelimeler": [
     "case",
     "quantity",

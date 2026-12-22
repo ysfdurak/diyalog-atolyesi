@@ -106,7 +106,7 @@
      ]
     }
    ],
-   "kok_neden": "Hasan doesn't offer ideas because the suggestion system isn't built for him: suggestions can only be entered through a computer form, he has no computer access in the warehouse and is uncomfortable writing, and there's no way to explain an idea verbally.",
+   "kok_neden": "Hasan doesn't offer ideas because the suggestion system isn't built for him. Suggestions can only be entered through a computer form, he has no computer access in the warehouse and is uncomfortable writing, and there's no way to explain an idea verbally.",
    "kok_neden_kelimeler": [
     "form",
     "computer",
@@ -159,7 +159,7 @@
      ]
     }
    ],
-   "kok_neden": "Hasan doesn't offer ideas because one of them was once entered under someone else's name and won an award: in the suggestion system the award goes to whoever enters the idea, and it isn't visible who it came from.",
+   "kok_neden": "Hasan doesn't offer ideas because one of them was once entered under someone else's name and won an award. In the suggestion system the award goes to whoever enters the idea, and it isn't visible who it came from.",
    "kok_neden_kelimeler": [
     "someone else's name",
     "award",

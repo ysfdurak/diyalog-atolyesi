@@ -55,7 +55,7 @@
      ]
     }
    ],
-   "kok_neden": "The objection came late because the affected department was never counted as a stakeholder: the project ran with only the warehouse and IT, customer service learned of it from the final approval invitation, and the new process delays refunds and increases their workload.",
+   "kok_neden": "The objection came late because the affected department was never counted as a stakeholder. The project ran with only the warehouse and IT, customer service learned of it from the final approval invitation, and the new process delays refunds and increases their workload.",
    "kok_neden_kelimeler": [
     "stakeholder",
     "customer service",
@@ -108,7 +108,7 @@
      ]
     }
    ],
-   "kok_neden": "The objection came at the final stage because customer service was informed but not involved: they only got a monthly email, didn't take part in design or interim approvals, and their team saw the new screens for the first time at the final stage.",
+   "kok_neden": "The objection came at the final stage because customer service was informed but not involved. They only got a monthly email, didn't take part in design or interim approvals, and their team saw the new screens for the first time at the final stage.",
    "kok_neden_kelimeler": [
     "inform",
     "involv",
@@ -161,7 +161,7 @@
      ]
     }
    ],
-   "kok_neden": "The objection comes from a change of stakeholder: customer service was in the project but their director changed, the project wasn't explained to the new director, and because the former director's decisions weren't written down, the new director doesn't accept them.",
+   "kok_neden": "The objection comes from a change of stakeholder. Customer service was in the project but their director changed, the project wasn't explained to the new director, and because the former director's decisions weren't written down, the new director doesn't accept them.",
    "kok_neden_kelimeler": [
     "director",
     "explained",

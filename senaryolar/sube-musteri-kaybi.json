@@ -7,13 +7,13 @@
   "alan": "İş geliştirme",
   "sektor": "Bankacılık",
   "sure_dk": 7,
-  "acilis": "Bir bankanın semt şubesinde son bir yılda bireysel müşterilerin %15'i hesabını kapattı ya da kullanmayı bıraktı; bölge ortalaması %6. Şube müdürüyle konuşuyorsun.",
-  "rolun": "Bölge müdürüsün. Amacın şubeyi sıkıştırmak değil, müşterilerin neden gittiğini anlamak.",
+  "acilis": "Bir bankanın semt şubesinde son bir yılda bireysel müşterilerin %15'i hesabını kapattı ya da kullanmayı bıraktı; bölge ortalaması %6.",
+  "rolun": "Bölge müdürüsün, bugün şubedesin. Nilüfer Hanım'la odasında çay içiyorsunuz.",
   "karakter": {
     "ad": "Nilüfer",
     "rol": "Şube müdürü",
     "tavir": "Deneyimli ve gururlu; \"faiz oranlarıyla rakiplere yetişemiyoruz\" diyor. Müşteri deneyimini soran birine açık.",
-    "ilk_soz": "Rakip bankalar daha iyi faiz veriyor, biz merkezin oranlarına bağlıyız."
+    "ilk_soz": "Rakip daha iyi faiz veriyor. Oran merkezden geliyor, benim elimde değil."
   },
   "yaniltici_ipuclari": [
     "Rakipler daha iyi faiz veriyor.",
@@ -75,7 +75,7 @@
           ]
         }
       ],
-      "kok_neden": "Müşteriler ilişki kopunca ayrılıyor: deneyimli temsilciler merkeze alındı, yerlerine sık değişen yeni çalışanlar geldi; yıllardır aynı kişiyle çalışan emekli müşteriler kendilerini yabancı hissedip gitti.",
+      "kok_neden": "Müşteriler ilişki kopunca ayrılıyor. Deneyimli temsilciler merkeze alındı, yerlerine sık değişen yeni çalışanlar geldi; yıllardır aynı kişiyle çalışan emekli müşteriler kendilerini yabancı hissedip gitti.",
       "kok_neden_kelimeler": [
         "temsilci",
         "ilişki",
@@ -132,7 +132,7 @@
           ]
         }
       ],
-      "kok_neden": "Müşteriler beklemekten ayrılıyor: gişe sayısı dijitale geçiş varsayılarak yarıya indirildi, ama müşteriler dijitalde yapılamayan işler için gelmeye devam ediyor ve bekleme süresi üç kattan fazla uzadı.",
+      "kok_neden": "Müşteriler beklemekten ayrılıyor. Gişe sayısı dijitale geçiş varsayılarak yarıya indirildi, ama müşteriler dijitalde yapılamayan işler için gelmeye devam ediyor ve bekleme süresi üç kattan fazla uzadı.",
       "kok_neden_kelimeler": [
         "bekleme",
         "gişe",
@@ -189,7 +189,7 @@
           ]
         }
       ],
-      "kok_neden": "Müşteriler habersiz ücret yüzünden ayrılıyor: düşük bakiyeli hesaplara aylık ücret getirildi ve yalnızca ekstrede küçük bir notla duyuruldu; müşteriler paranın 'habersiz kesildiğini' görünce hesabı kapatıyor.",
+      "kok_neden": "Müşteriler habersiz ücret yüzünden ayrılıyor. Düşük bakiyeli hesaplara aylık ücret getirildi ve yalnızca ekstrede küçük bir notla duyuruldu; müşteriler paranın 'habersiz kesildiğini' görünce hesabı kapatıyor.",
       "kok_neden_kelimeler": [
         "ücret",
         "habersiz",

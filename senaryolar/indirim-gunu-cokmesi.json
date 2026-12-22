@@ -1,19 +1,19 @@
 {
   "id": "indirim-gunu-cokmesi",
-  "baslik": "Büyük indirim günü site neden çöktü?",
+  "baslik": "Büyük indirim günü site çöktü",
   "yetkinlik": "soru-sorma",
   "mod": "soru",
   "zorluk": 3,
   "alan": "Proje yönetimi",
   "sektor": "E-ticaret",
   "sure_dk": 8,
-  "acilis": "Yılın en büyük indirim gününde site açılıştan sonraki ilk iki saat yarım yarım çalıştı; tahmini satış kaybı ciddi. Hazırlık projesini yürüten teknik proje yöneticisiyle konuşuyorsun.",
-  "rolun": "Kampanya projesinin sponsorusun. Amacın suçlu bulmak değil, hazırlığın neden yetmediğini anlamak.",
+  "acilis": "Yılın en büyük indirim gününde site açılıştan sonraki ilk iki saat yarım yarım çalıştı; tahmini satış kaybı ciddi.",
+  "rolun": "Kampanya projesinin sponsorusun. Mert Bey'le ertesi sabah buluştunuz.",
   "karakter": {
     "ad": "Mert Bey",
     "rol": "Teknik proje yöneticisi",
     "tavir": "Bitkin ve savunmada; \"yük testlerinden geçmiştik\" diyor. Hazırlık sürecini soran birine dürüst.",
-    "ilk_soz": "Yük testlerini yapmıştık, sunucular hazırdı. Yine de olmadı."
+    "ilk_soz": "Yük testini yaptık biz. Sunucular da ayaktaydı."
   },
   "yaniltici_ipuclari": [
     "Trafik beklenenin çok üstündeydi.",
@@ -75,7 +75,7 @@
           ]
         }
       ],
-      "kok_neden": "Site yanlış şey test edildiği için çöktü: yük testi sayfa gezinmeye göre yapıldı, ödeme ve stok düşümü test edilmedi; açılışta aynı ürünlere binlerce eş zamanlı ödeme stok servisini kilitledi ve sunucu eklemek işe yaramadı.",
+      "kok_neden": "Site yanlış şey test edildiği için çöktü. Yük testi sayfa gezinmeye göre yapıldı, ödeme ve stok düşümü test edilmedi; açılışta aynı ürünlere binlerce eş zamanlı ödeme stok servisini kilitledi ve sunucu eklemek işe yaramadı.",
       "kok_neden_kelimeler": [
         "test",
         "ödeme",
@@ -132,7 +132,7 @@
           ]
         }
       ],
-      "kok_neden": "Site son dakika değişikliği yüzünden çöktü: kampanya bir gün önce gece yarısı açılışa ve ilk saat ek indirime çevrildi, ani yığılma hiç test edilmedi ve son gün yazılan indirim kodu servisi test edilmeden yayına alındı.",
+      "kok_neden": "Site son dakika değişikliği yüzünden çöktü. Kampanya bir gün önce gece yarısı açılışa ve ilk saat ek indirime çevrildi, ani yığılma hiç test edilmedi ve son gün yazılan indirim kodu servisi test edilmeden yayına alındı.",
       "kok_neden_kelimeler": [
         "son dakika",
         "değişiklik",
@@ -189,7 +189,7 @@
           ]
         }
       ],
-      "kok_neden": "Site müdahale planı olmadığı için uzun süre çöktü: trafik test edilen sınırı az bir farkla aştı, bekleme odası gibi bir koruma hazır değildi ve kimin karar vereceği belli olmadığı için ekip 40 dakika ne yapacağını tartıştı.",
+      "kok_neden": "Site müdahale planı olmadığı için uzun süre çöktü. Trafik test edilen sınırı az bir farkla aştı, bekleme odası gibi bir koruma hazır değildi ve kimin karar vereceği belli olmadığı için ekip 40 dakika ne yapacağını tartıştı.",
       "kok_neden_kelimeler": [
         "müdahale",
         "karar",

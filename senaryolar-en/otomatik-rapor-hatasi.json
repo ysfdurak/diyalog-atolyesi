@@ -55,7 +55,7 @@
      ]
     }
    ],
-   "kok_neden": "The error went unnoticed because nobody was watching: the WMS team changed the shift codes without telling anyone, the report only checks whether it runs, and since the person who built it moved to another project, the report has no owner.",
+   "kok_neden": "The error went unnoticed because nobody was watching. The WMS team changed the shift codes without telling anyone, the report only checks whether it runs, and since the person who built it moved to another project, the report has no owner.",
    "kok_neden_kelimeler": [
     "told",
     "check",
@@ -109,7 +109,7 @@
      ]
     }
    ],
-   "kok_neden": "The error was noticed but never reached the right place: readers found the numbers strange but didn't report it because the report has no owner or contact details, and the report doesn't warn about sudden jumps.",
+   "kok_neden": "The error was noticed but never reached the right place. Readers found the numbers strange but didn't report it because the report has no owner or contact details, and the report doesn't warn about sudden jumps.",
    "kok_neden_kelimeler": [
     "report",
     "owner",
@@ -162,7 +162,7 @@
      ]
     }
    ],
-   "kok_neden": "The error went unnoticed because it was assumed correct for being automatic: readers didn't question numbers from the system, the manual comparison from set-up was dropped after a month, and the owner's check is done once a year.",
+   "kok_neden": "The error went unnoticed because it was assumed correct for being automatic. Readers didn't question numbers from the system, the manual comparison from set-up was dropped after a month, and the owner's check is done once a year.",
    "kok_neden_kelimeler": [
     "automatic",
     "accepted",
