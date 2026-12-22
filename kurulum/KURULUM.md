@@ -63,7 +63,7 @@ satırları yeter. `APP_URL` bu adresle aynı olmalı (çerezler buna göre `Sec
 | Soru | Cevap |
 |---|---|
 | Veri nerede? | `/data` Docker biriminde (oturum kayıtları (diyalog.db)). |
-| Yedek | Birimi yedekleyin: `docker run --rm -v diyalog_diyalog-data:/v -v $PWD:/y alpine tar czf /y/diyalog-yedek.tgz -C /v .` |
+| Yedek | Uygulamayı kısa süre durdurup alın: `docker compose stop && docker compose cp diyalog:/data ./diyalog-yedek && docker compose start`. Çalışan veritabanının dosyasını doğrudan kopyalamayın (`tar`, `cp`): kopya bozuk çıkabilir. |
 | Dışarıya ne gider? | Konuşma metinleri yanıt üretmek için **Anthropic API**'ye gider (kurumun anahtarıyla). Başka hiçbir yere. Yapay zekâsız deneme: `MODEL_MODE=mock`. |
 | Kap güvenliği | Kök dosya sistemi salt okunur, Linux yetkileri kapalı, yetki yükseltme yok, bellek ve süreç sınırlı (`compose.yml`). |
 | Güncelleme | `.env`'de `SURUM`'u yeni sürüme yazın → `docker compose pull && docker compose up -d` (internetsiz: yeni imaj arşivini `docker load`). Veri birimi korunur. |
