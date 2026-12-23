@@ -27,6 +27,14 @@ test('yanlış alarm yok: tarafsız soru yönlendirici sayılmaz', () => {
 test('suçlayan soru övülmez: yönlendirici ya da belirsiz', () => {
   assert.deepEqual(ikiDil(KUME.suclayan).filter(([d, m]) => hukum(m, d) === 'tarafsiz'), []);
 });
+test('kural kümesinde olmayan suçlayıcı sorular da övülmez: kişiye yönelen soruya "tarafsız" denmez', () => {
+  // 23 Aralık 2026 denetimi: bu sorular için "Biçimi iyi… suçlamayı çıkardın" yazılıyordu. Kalıp eklemek yerine övgü kaldırıldı.
+  const kotu = [['tr', 'Kim hata yaptı, isim ver.'], ['tr', 'Neden hâlâ düzeltmediniz bunu?'], ['tr', 'Bu kadar basit bir işi nasıl beceremediniz?'], ['tr', 'Bu gecikmeden kimi sorumlu tutalım?'],
+    ['tr', 'Bunu görmek için kaç kişi gerekiyordu sizce?'], ['en', 'Who made the mistake, give me a name.'], ['en', 'Why is this still not fixed?'], ['en', 'How did you manage to fail at something this simple?']];
+  assert.deepEqual(kotu.filter(([d, m]) => { const b = soruBicimi(m, d); return !b.yonlendirici && !b.belirsiz && !b.kisiye; }), []);
+  const iyi = [['tr', 'Arıza en çok hangi ürünlerde görülüyor?'], ['tr', 'Dün geceki vardiyayı baştan sona anlatır mısınız?'], ['en', 'Which products does the fault show up in most?'], ['en', 'Can you walk me through last night?']];
+  assert.deepEqual(iyi.filter(([d, m]) => soruBicimi(m, d).kisiye), []);
+});
 test('aynı soru iki dilde aynı hükmü alır (açık uçlu mu, yönlendirici mi)', () => {
   const oku = (m, d) => `${soruBicimi(m, d).acik ? 'açık' : 'kapalı'} ${hukum(m, d)}`;
   assert.deepEqual([...KUME.tarafsiz, ...KUME.suclayan].map((c) => [c.tr, oku(c.tr, 'tr'), c.en, oku(c.en, 'en')]).filter((x) => x[1] !== x[3]), []);

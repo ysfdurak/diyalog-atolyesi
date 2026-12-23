@@ -199,6 +199,8 @@ window.I18N_EN = {
  "İlk denemelerdeki skorlar:": "Scores on first attempts:",
  "İlk oturumundan sonra skorların ve boyut ortalamaların burada görünür. Kayıt yalnızca bu tarayıcıda durur.": "After your first session your scores and dimension averages appear here. The record stays only in this browser.",
  "İlk soru": "First question",
+ "İlk sorudaki yönlendirme kalıbı ikinci soruda yok. Soru yine kişiye yöneliyor; suçlayıp suçlamadığını bu kontrol ayırt edemez.": "The leading pattern from the first question is gone. The question still addresses the person; this check can't tell whether it blames them.",
+ "Açık uçlu. Kişiye yönelen bir sorunun suçlayıp suçlamadığını bu kontrol ayırt edemez; yüksek sesle oku: karşındaki kendini savunmak zorunda kalır mı? Kalırsa kişiyi değil olayı sor.": "Open. This check can't tell whether a question addressed to a person blames them; read it aloud: would they have to defend themselves? If so, ask about the event, not the person.",
  "İstek gövdesi geçerli JSON olmalı.": "The request body must be valid JSON.",
  "İstek işlenemedi.": "The request couldn't be processed.",
  "İstek kaynağı reddedildi.": "Request origin rejected.",
