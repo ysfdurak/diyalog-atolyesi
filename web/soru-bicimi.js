@@ -81,6 +81,15 @@ const EN_KISI = /\b(you|they|team|staff|workers?|employees?|operators?)\b/;
 const EN_DAVET = /why don't you (tell|show|walk|explain|describe|share|start)\b/;
 const EN_OLUMSUZ = /^(and |so |but )?(is|are|was|were|do|does|did|have|has|wo|ca|could|should|would)n't\b|how (could|can) you not\b/;
 
+// Soru karşıdaki kişiye mi yöneliyor? Kalıp listesi hiç tamamlanmaz (18 ve 19 Aralık'ta eklenen kalıplardan sonra 20 yeni kötü
+// sorunun 12'si yine "tarafsız" çıktı). Bu yüzden kişiye yönelen soruya hiç "Tarafsız" denmez, övülmez: tonuna yazan bakar.
+// Davet ("anlatır mısınız") kişiye yönelse de suçlama taşımaz; önce metinden çıkarılır.
+const TR_DAVETLER = /(?:anlat|açıkla|göster|paylaş|bahsed|örnek ver|tarif ed)\p{L}* m[ıi]s[ıi]n(?:[ıi]z)?/gu;
+const TR_KISIYE = /(?<!\p{L})(?:sen|siz|sence|sizce|seni|sizi|sana|size|senin|sizin|sende|sizde|kim(?:i|in|e|de|den|ler|leri|se)?|hâlâ|hala|isim ver|ekibin|ekipten|personel\p{L}*|operatör\p{L}*|eleman\p{L}*)(?!\p{L})|\p{L}(?:s[ıiuü]n(?:[ıiuü]z)?|[dt][ıiuü]n(?:[ıiuü]z)?|n[ıiuü]z)(?!\p{L})|m[ıi]s[ıi]n/u;
+const EN_DAVETLER = /(?:can|could|would|will) you (?:please )?(?:tell|show|walk|explain|describe|share|give)\b|why don't you (?:tell|show|walk|explain|describe|share)\b/g;
+const EN_KISIYE = /\b(?:you|your|yours|who|whom|whose|still|staff|employees?|operators?|workers?)\b/;
+const kisiyeMi = (k, en) => (en ? EN_KISIYE.test(k.replace(EN_DAVETLER, ' ')) : TR_KISIYE.test(k.replace(TR_DAVETLER, ' ')));
+
 const ingilizce = (dil) => dil === 'en';
 export const kucukHarf = (metin, dil) => String(metin ?? '').toLocaleLowerCase(ingilizce(dil) ? 'en' : 'tr').replace(/[’‘]/g, "'").trim();
 
@@ -92,8 +101,9 @@ function suclama(k, kural, neden) {
 }
 
 /**
- * @returns {{acik: boolean, yonlendirici: boolean, suclama: boolean, belirsiz: boolean, zaman: boolean, olcu: boolean, ornek: boolean, coklu: boolean}}
+ * @returns {{acik: boolean, yonlendirici: boolean, suclama: boolean, kisiye: boolean, belirsiz: boolean, zaman: boolean, olcu: boolean, ornek: boolean, coklu: boolean}}
  *   yonlendirici: kesin varsayım ya da suçlama; suclama: yönlendiriciliğin nedeni kişiyi suçlamak;
+ *   kisiye: soru karşıdaki kişiye yöneliyor; kural tonu ayırt edemez, "tarafsız" denmez ve övülmez
  *   belirsiz: yönlendirici sayılmaz ama övülmez de (kişiye yönelen "neden", olumsuz soru)
  */
 export function soruBicimi(metin, dil = 'tr') {
@@ -108,6 +118,7 @@ export function soruBicimi(metin, dil = 'tr') {
     acik,
     yonlendirici,
     suclama: suclayan,
+    kisiye: kisiyeMi(k, en),
     belirsiz: !yonlendirici && !(en && EN_DAVET.test(k)) && (kisiyeNeden || (en ? EN_OLUMSUZ : TR_OLUMSUZ).test(k) || (en ? EN_KUSUR.test(k) && /\b(you|your)\b/.test(k) : TR_KUSUR.test(k))),
     coklu: (k.match(/\?/g) || []).length > 1,
   };

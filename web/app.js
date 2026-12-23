@@ -662,7 +662,8 @@ function degisenDavranis(once, sonra) {
   }
   // Emin olunmayan soru ne övülür ne suçlanır.
   if (sonra.belirsiz) return __('Bu kontrol ikinci sorunun nasıl duyulacağını ayırt edemiyor; aşağıdaki nota bak.');
-  if (once.yonlendirici) return __('İkinci sorunda varsayımı ya da suçlamayı çıkardın; nedeni karşı tarafa bıraktın.');
+  if (once.yonlendirici) return sonra.kisiye ? __('İlk sorudaki yönlendirme kalıbı ikinci soruda yok. Soru yine kişiye yöneliyor; suçlayıp suçlamadığını bu kontrol ayırt edemez.')
+    : __('İkinci sorunda varsayımı ya da suçlamayı çıkardın; nedeni karşı tarafa bıraktın.');
   if (!once.acik && sonra.acik) return __('İkinci sorunda evet/hayır yerine anlatmaya davet ettin.');
   if (!once.zaman && sonra.zaman) return __('İkinci sorunda zaman aralığını belirttin; cevap belli bir döneme bağlanacak.');
   if (!once.olcu && sonra.olcu) return __('İkinci sorunda ölçülebilir bir ayrıntı istedin (kaç, ne kadar, ne sıklıkta).');
@@ -677,7 +678,7 @@ function yenidenDene(s) {
   const sonuc = el('div', { class: 'yeniden-sonuc', 'aria-live': 'polite' });
   const etiketler = (b) => [
     el('span', { class: 'etiket' + (b.acik ? ' vurgu' : '') }, b.acik ? __('Açık uçlu') : __('Kapalı')),
-    b.yonlendirici ? el('span', { class: 'etiket uyari' }, __('Yönlendirici')) : !b.belirsiz && el('span', { class: 'etiket' }, __('Tarafsız')),
+    b.yonlendirici ? el('span', { class: 'etiket uyari' }, __('Yönlendirici')) : !b.belirsiz && !b.kisiye && el('span', { class: 'etiket' }, __('Tarafsız')),
   ];
   const kontrol = () => {
     const metin = alan.value.trim();
@@ -689,7 +690,8 @@ function yenidenDene(s) {
     if (sonra.suclama) notlar.push(__('Soru suçlama taşıyor; karşındaki anlatmak yerine savunmaya geçer. Kişiyi değil olayı sor: ne oldu, ne zaman başladı?'));
     else if (sonra.yonlendirici) notlar.push(__('Soru bir varsayım taşıyor (ör. "değil mi", "motivasyon"). Nedeni sen söyleme, ona sor.'));
     if (sonra.belirsiz) notlar.push(__('Kişiye yönelen "neden" ya da olumsuz soru merak gibi de hesap sorma gibi de duyulabilir. Emin değilsen olayı sor: ne oldu, nasıl işliyor, ne engelliyor?'));
-    if (sonra.acik && !sonra.yonlendirici && !sonra.belirsiz) notlar.push(__('Biçimi iyi: açık uçlu ve bilinen yönlendirme kalıplarını taşımıyor. Gerçek oturumda bu soruyu, bir önceki cevabın ayrıntısına bağlayarak sor.'));
+    if (sonra.acik && !sonra.yonlendirici && !sonra.belirsiz && sonra.kisiye) notlar.push(__('Açık uçlu. Kişiye yönelen bir sorunun suçlayıp suçlamadığını bu kontrol ayırt edemez; yüksek sesle oku: karşındaki kendini savunmak zorunda kalır mı? Kalırsa kişiyi değil olayı sor.'));
+    if (sonra.acik && !sonra.yonlendirici && !sonra.belirsiz && !sonra.kisiye) notlar.push(__('Biçimi iyi: açık uçlu ve bilinen yönlendirme kalıplarını taşımıyor. Gerçek oturumda bu soruyu, bir önceki cevabın ayrıntısına bağlayarak sor.'));
     sonuc.append(
       el('div', { class: 'once-sonra iki' },
         el('div', {}, el('b', {}, __('İlk soru')), icerik('q', {}, s.soru || ''), el('div', { class: 'etiketler' }, ...etiketler(once))),
