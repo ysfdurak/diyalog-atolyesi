@@ -121,7 +121,7 @@ function goster(...icerik) {
   kok.querySelector('h1')?.focus?.();
 }
 
-const zorlukGoster = (z) => el('span', { class: 'zorluk', role: 'img', 'aria-label': `Zorluk ${z} / 3` }, __('Zorluk'), [1, 2, 3].map((i) => el('i', { class: i <= z ? 'dolu' : '' })));
+const zorlukGoster = (z) => el('span', { class: 'zorluk', role: 'img', 'aria-label': `${__('Zorluk')} ${z} / 3` }, __('Zorluk'), [1, 2, 3].map((i) => el('i', { class: i <= z ? 'dolu' : '' })));
 const hataKutusu = (mesaj) => el('p', { class: 'kutu hata', role: 'alert' }, mesaj);
 
 // --- Ana sayfa ---------------------------------------------------------------------
