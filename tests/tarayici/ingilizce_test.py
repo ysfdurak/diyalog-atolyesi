@@ -114,7 +114,7 @@ try:
         denetle(pg, 'örnek rapor')
         # Görüntü örnek rapordan: sahte model senaryo metnini çeviremez (gerçek modelde "cevir" alanı doldurur).
         if EKRAN: pg.screenshot(path=os.path.join(REPO, 'docs/ekranlar/rapor-en.png'), full_page=True)
-        icerik = re.sub('Diyalog Atölyesi|Serkan', '', pg.locator('main').inner_text())
+        icerik = re.sub('Diyalog Atölyesi', '', pg.locator('main').inner_text())
         ok('örnek rapor içeriği İngilizce', not TURKCE.search(icerik), TURKCE.findall(icerik)[:5] and [l for l in icerik.splitlines() if TURKCE.search(l)][:3])
 
         pg.goto(URL + '?lang=tr'); pg.wait_for_timeout(1200)
