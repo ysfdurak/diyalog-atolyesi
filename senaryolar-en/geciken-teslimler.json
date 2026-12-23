@@ -98,7 +98,7 @@
     },
     {
      "id": "elle-duzeltme",
-     "bilgi": "The data from the new system has duplicate and missing records; Mert fixes most of the data by hand for every report.",
+     "bilgi": "The data from the new system has duplicate and missing records; Matt fixes most of the data by hand for every report.",
      "acilma_kosulu": "If asked what takes most time when preparing a report or where he gets stuck",
      "ipucu_kelimeler": [
       "your time",
@@ -132,7 +132,7 @@
      ]
     }
    ],
-   "kok_neden": "The delay comes from the data, not Mert. Since the data warehouse was migrated, data arrives late and wrong, Mert fixes every report by hand, and he never took the problem of the data team not replying to his manager.",
+   "kok_neden": "The delay comes from the data, not Matt. Since the data warehouse was migrated, data arrives late and wrong, Matt fixes every report by hand, and he never took the problem of the data team not replying to his manager.",
    "kok_neden_kelimeler": [
     "data",
     "late",
@@ -158,7 +158,7 @@
     },
     {
      "id": "onay-turu",
-     "bilgi": "Mert finishes reports on time; most of the time goes on the formatting corrections the manager asks for every time and on waiting for approval; one round takes 2-3 days.",
+     "bilgi": "Matt finishes reports on time; most of the time goes on the formatting corrections the manager asks for every time and on waiting for approval; one round takes 2-3 days.",
      "acilma_kosulu": "If asked what takes most time when preparing a report or where he waits",
      "ipucu_kelimeler": [
       "your time",
@@ -170,7 +170,7 @@
     },
     {
      "id": "tarih-kaydi",
-     "bilgi": "The delivery date is recorded as the day approval comes through, so the approval wait looks like Mert's delay.",
+     "bilgi": "The delivery date is recorded as the day approval comes through, so the approval wait looks like Matt's delay.",
      "acilma_kosulu": "If asked how the delay is measured or what support he expects from his manager",
      "ipucu_kelimeler": [
       "how is it measured",
@@ -192,7 +192,7 @@
      ]
     }
    ],
-   "kok_neden": "The delay comes from the approval process, not Mert's work. Reports are finished on time, but the new manager's approval round takes days, and because the delivery date is the approval date, the waiting looks like Mert's delay.",
+   "kok_neden": "The delay comes from the approval process, not Matt's work. Reports are finished on time, but the new manager's approval round takes days, and because the delivery date is the approval date, the waiting looks like Matt's delay.",
    "kok_neden_kelimeler": [
     "approv",
     "manager",

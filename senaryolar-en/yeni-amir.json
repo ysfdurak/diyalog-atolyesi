@@ -48,14 +48,14 @@
     {
      "id": "b4",
      "bilgi": "She meets her manager once a week.",
-     "acilma_kosulu": "If asked who supports Sena",
+     "acilma_kosulu": "If asked who supports Hannah",
      "ipucu_kelimeler": [
       "supports you",
       "once a week"
      ]
     }
    ],
-   "kok_neden": "Sena isn't accepted because she made changes without listening. In her first week she changed the rules without getting to know the team, didn't explain why, and the team goes to the old supervisor to keep their own ways.",
+   "kok_neden": "Hannah isn't accepted because she made changes without listening. In her first week she changed the rules without getting to know the team, didn't explain why, and the team goes to the old supervisor to keep their own ways.",
    "kok_neden_kelimeler": [
     "without listening",
     "chang",
@@ -80,8 +80,8 @@
     },
     {
      "id": "b2",
-     "bilgi": "When a problem comes up, the old supervisor can give the team instructions directly; Sena's authority hasn't been defined in writing.",
-     "acilma_kosulu": "If asked who supports Sena",
+     "bilgi": "When a problem comes up, the old supervisor can give the team instructions directly; Hannah's authority hasn't been defined in writing.",
+     "acilma_kosulu": "If asked who supports Hannah",
      "ipucu_kelimeler": [
       "supports you",
       "authority",
@@ -107,7 +107,7 @@
      ]
     }
    ],
-   "kok_neden": "Sena isn't accepted because the role was never handed over. The old supervisor is in the same building and still gives the team instructions, there was no handover meeting, and since Sena's authority isn't defined in writing, the team takes decisions to the old supervisor.",
+   "kok_neden": "Hannah isn't accepted because the role was never handed over. The old supervisor is in the same building and still gives the team instructions, there was no handover meeting, and since Hannah's authority isn't defined in writing, the team takes decisions to the old supervisor.",
    "kok_neden_kelimeler": [
     "handover",
     "old supervisor",
@@ -142,8 +142,8 @@
     },
     {
      "id": "b3",
-     "bilgi": "Sena doesn't ask the team for help so as not to show she doesn't know the warehouse work; no mentor was assigned to guide her either.",
-     "acilma_kosulu": "If asked who supports Sena",
+     "bilgi": "Hannah doesn't ask the team for help so as not to show she doesn't know the warehouse work; no mentor was assigned to guide her either.",
+     "acilma_kosulu": "If asked who supports Hannah",
      "ipucu_kelimeler": [
       "supports you",
       "ask for help",
@@ -160,7 +160,7 @@
      ]
     }
    ],
-   "kok_neden": "Sena isn't accepted because she tries to look knowledgeable instead of asking. Not knowing the warehouse work, she made a route decision that had to be reversed, the team goes to the old supervisor on technical matters, and nobody was assigned to guide her.",
+   "kok_neden": "Hannah isn't accepted because she tries to look knowledgeable instead of asking. Not knowing the warehouse work, she made a route decision that had to be reversed, the team goes to the old supervisor on technical matters, and nobody was assigned to guide her.",
    "kok_neden_kelimeler": [
     "floor knowledge",
     "doesn't ask",

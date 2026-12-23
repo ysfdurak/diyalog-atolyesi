@@ -17,7 +17,7 @@
    "gizli_bilgiler": [
     {
      "id": "gece-vardiyasi",
-     "bilgi": "Shift leads rotate onto the night shift; Selin currently works fixed days.",
+     "bilgi": "Shift leads rotate onto the night shift; Amy currently works fixed days.",
      "acilma_kosulu": "If asked what the role would change in her daily life or working pattern",
      "ipucu_kelimeler": [
       "daily life",
@@ -59,7 +59,7 @@
      ]
     }
    ],
-   "kok_neden": "Selin isn't turning down the role but the shift pattern. Leads rotate onto nights, and she looks after her child herself in the evenings. With a fixed day shift she'd take the role.",
+   "kok_neden": "Amy isn't turning down the role but the shift pattern. Leads rotate onto nights, and she looks after her child herself in the evenings. With a fixed day shift she'd take the role.",
    "kok_neden_kelimeler": [
     "shift",
     "night",
@@ -116,7 +116,7 @@
      ]
     }
    ],
-   "kok_neden": "The promotion lowers Selin's income. The overtime and performance bonus she gets as a picker don't exist for leads, and the salary difference doesn't make up for it. The previous lead also wanted to go back for the same reason.",
+   "kok_neden": "The promotion lowers Amy's income. The overtime and performance bonus she gets as a picker don't exist for leads, and the salary difference doesn't make up for it. The previous lead also wanted to go back for the same reason.",
    "kok_neden_kelimeler": [
     "overtime",
     "bonus",
@@ -143,7 +143,7 @@
     },
     {
      "id": "dislandi",
-     "bilgi": "The previous lead was shut out by former friends and eventually left the job; Selin saw this up close.",
+     "bilgi": "The previous lead was shut out by former friends and eventually left the job; Amy saw this up close.",
      "acilma_kosulu": "If asked what she has seen in people who took the role before",
      "ipucu_kelimeler": [
       "before",
@@ -174,7 +174,7 @@
      ]
     }
    ],
-   "kok_neden": "Selin is wary of managing her friends and being left alone. She saw the previous lead shut out by former teammates, and new leads are given no training or support.",
+   "kok_neden": "Amy is wary of managing her friends and being left alone. She saw the previous lead shut out by former teammates, and new leads are given no training or support.",
    "kok_neden_kelimeler": [
     "friend",
     "shut out",

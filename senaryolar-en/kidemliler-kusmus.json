@@ -72,7 +72,7 @@
    "gizli_bilgiler": [
     {
      "id": "b1",
-     "bilgi": "Heavy and cold-room work always falls to Ayten's team, easy work to Rıdvan's; the allocation is done by a supervisor who is close to Rıdvan.",
+     "bilgi": "Heavy and cold-room work always falls to Dorothy's team, easy work to Vernon's; the allocation is done by a supervisor who is close to Vernon.",
      "acilma_kosulu": "If asked how tasks are split",
      "ipucu_kelimeler": [
       "split",
@@ -82,7 +82,7 @@
     },
     {
      "id": "b2",
-     "bilgi": "The distance started after the meeting where Rıdvan's team got the monthly award and Ayten's team was called \"slow\".",
+     "bilgi": "The distance started after the meeting where Vernon's team got the monthly award and Dorothy's team was called \"slow\".",
      "acilma_kosulu": "If asked when the distance started",
      "ipucu_kelimeler": [
       "when",
@@ -112,7 +112,7 @@
      ]
     }
    ],
-   "kok_neden": "The rift comes from unfair allocation. Heavy work always falls to Ayten's team, the award went to Rıdvan's team, which gets the easy work, and the two teams aren't assessed by the same measure; rotating the work would ease the coldness.",
+   "kok_neden": "The rift comes from unfair allocation. Heavy work always falls to Dorothy's team, the award went to Vernon's team, which gets the easy work, and the two teams aren't assessed by the same measure; rotating the work would ease the coldness.",
    "kok_neden_kelimeler": [
     "fair",
     "heavy work",
@@ -127,7 +127,7 @@
    "gizli_bilgiler": [
     {
      "id": "b1",
-     "bilgi": "The distance started six months ago when a big wrong shipment was put down to Ayten; Ayten thinks the mistake happened on Rıdvan's shift.",
+     "bilgi": "The distance started six months ago when a big wrong shipment was put down to Dorothy; Dorothy thinks the mistake happened on Vernon's shift.",
      "acilma_kosulu": "If asked when the distance started",
      "ipucu_kelimeler": [
       "when",
@@ -139,7 +139,7 @@
     },
     {
      "id": "b2",
-     "bilgi": "The incident was never discussed with the two of them together; Ayten wants it reviewed openly and her record corrected.",
+     "bilgi": "The incident was never discussed with the two of them together; Dorothy wants it reviewed openly and her record corrected.",
      "acilma_kosulu": "If asked what is needed for things to improve",
      "ipucu_kelimeler": [
       "get better",
@@ -149,7 +149,7 @@
     },
     {
      "id": "b3",
-     "bilgi": "At handover they don't give each other information; for fear of \"it'll be put on me again\", Ayten checks everything herself.",
+     "bilgi": "At handover they don't give each other information; for fear of \"it'll be put on me again\", Dorothy checks everything herself.",
      "acilma_kosulu": "If asked what gets lost at handover",
      "ipucu_kelimeler": [
       "handover",
@@ -167,7 +167,7 @@
      ]
     }
    ],
-   "kok_neden": "The rift comes from an incident nobody discussed. A big mistake six months ago was put down to Ayten, she thinks it happened on Rıdvan's shift, and because it was never reviewed together, they don't share information at handover.",
+   "kok_neden": "The rift comes from an incident nobody discussed. A big mistake six months ago was put down to Dorothy, she thinks it happened on Vernon's shift, and because it was never reviewed together, they don't share information at handover.",
    "kok_neden_kelimeler": [
     "incident",
     "not discussed",

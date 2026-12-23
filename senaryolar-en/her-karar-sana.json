@@ -17,7 +17,7 @@
    "gizli_bilgiler": [
     {
      "id": "geri-alindi",
-     "bilgi": "Two months ago Ozan changed the dock order himself; the manager reversed the decision in front of the team. Since then he doesn't decide without asking.",
+     "bilgi": "Two months ago Jordan changed the dock order himself; the manager reversed the decision in front of the team. Since then he doesn't decide without asking.",
      "acilma_kosulu": "If asked what happened when he made a decision on his own before",
      "ipucu_kelimeler": [
       "before",
@@ -27,7 +27,7 @@
     },
     {
      "id": "hemen-cevap",
-     "bilgi": "The manager gives the answer straight away on every call and never asks Ozan what he thinks; asking has become the fastest and safest way.",
+     "bilgi": "The manager gives the answer straight away on every call and never asks Jordan what he thinks; asking has become the fastest and safest way.",
      "acilma_kosulu": "If asked what went through his mind in the last decision he asked about",
      "ipucu_kelimeler": [
       "your mind",
@@ -57,7 +57,7 @@
      ]
     }
    ],
-   "kok_neden": "Decisions come to the manager because the manager taught it that way. Ozan's decision was reversed in front of the team, the manager answers every question straight away without asking what Ozan thinks, and the boundaries of decision-making were never discussed.",
+   "kok_neden": "Decisions come to the manager because the manager taught it that way. Jordan's decision was reversed in front of the team, the manager answers every question straight away without asking what Jordan thinks, and the boundaries of decision-making were never discussed.",
    "kok_neden_kelimeler": [
     "revers",
     "answer",
@@ -126,7 +126,7 @@
    "gizli_bilgiler": [
     {
      "id": "oncelik-listesi",
-     "bilgi": "The customer priority list that sets the dock order only goes to the manager's email; Ozan doesn't see this list.",
+     "bilgi": "The customer priority list that sets the dock order only goes to the manager's email; Jordan doesn't see this list.",
      "acilma_kosulu": "If asked how he knows which decisions he can make or what information he relies on",
      "ipucu_kelimeler": [
       "which decisions",
@@ -147,7 +147,7 @@
     },
     {
      "id": "erisim",
-     "bilgi": "Ozan has no access to the truck arrival and order reports in the system; an access request was opened two months ago and is still pending.",
+     "bilgi": "Jordan has no access to the truck arrival and order reports in the system; an access request was opened two months ago and is still pending.",
      "acilma_kosulu": "If asked what it would take for him to decide himself",
      "ipucu_kelimeler": [
       "what would it take",
@@ -167,7 +167,7 @@
      ]
     }
    ],
-   "kok_neden": "Decisions come to the manager because the information needed to decide sits with the manager. The customer priority list goes only to the manager, Ozan has no access to the reports, and he has to ask instead of guessing.",
+   "kok_neden": "Decisions come to the manager because the information needed to decide sits with the manager. The customer priority list goes only to the manager, Jordan has no access to the reports, and he has to ask instead of guessing.",
    "kok_neden_kelimeler": [
     "information",
     "access",

@@ -173,7 +173,7 @@ export function oturumServisi({ senaryolar, ingilizce = {}, ingilizceTam = new M
         const bilgi = (b) => ({ bilgi: cv?.bilgiler[b.id] || b.bilgi, onem: b.onem });
         o.rapor = {
           dil: o.dil,
-          senaryo: { id: o.senaryo.id, baslik: (o.dil === 'en' && ingilizce[o.senaryo.id]?.baslik) || o.senaryo.baslik, karakterAdi: o.senaryo.karakter.ad, varyant: o.senaryo.varyant, varyantNo: o.senaryo.varyantNo, varyantSayisi: o.senaryo.varyantSayisi },
+          senaryo: { id: o.senaryo.id, baslik: (o.dil === 'en' && ingilizce[o.senaryo.id]?.baslik) || o.senaryo.baslik, karakterAdi: (o.dil === 'en' && ingilizce[o.senaryo.id]?.karakter_ad) || o.senaryo.karakter.ad, varyant: o.senaryo.varyant, varyantNo: o.senaryo.varyantNo, varyantSayisi: o.senaryo.varyantSayisi },
           toplam: skor.toplam,
           boyutlar: skor.boyutlar,
           ozet: degerlendirme.ozet,

@@ -2,1162 +2,1328 @@
  "5s-puanlari": {
   "baslik": "High 5S scores, messy aisles",
   "acilis": "In the monthly 5S audits, warehouse sections score 92 on average. During a customer visit, however, the aisles were found messy and this went into the report.",
-  "rolun": "You run quality and improvement. Hülya did most of those audits, and she's sitting across from you.",
+  "rolun": "You run quality and improvement. Sarah did most of those audits, and she's sitting across from you.",
+  "karakter_ad": "Sarah",
   "karakter_rol": "5S auditor",
   "ilk_soz": "The areas were tidy the day I went. I scored what's on the list."
  },
  "a3-yuzeysel": {
   "baslik": "Why don't the A3s get to the root cause?",
   "acilis": "In 19 of the 24 A3s prepared in the last six months, the root cause is \"lack of training\" or \"carelessness\" and the countermeasure is \"give training\". The same problems keep coming back.",
-  "rolun": "You're the improvement manager and the A3s come to you for approval. You signed off on Serdar's too.",
+  "rolun": "You're the improvement manager and the A3s come to you for approval. You signed off on Neal's too.",
+  "karakter_ad": "Neal",
   "karakter_rol": "Team leader",
   "ilk_soz": "Is something missing in the A3? It was approved."
  },
  "ab-testi-kaybetti": {
   "baslik": "The new product page lost the test",
   "acilis": "The new product page the design team worked on for three months lost to the old page in an A/B test; conversion fell by 4%. The team doesn't believe the results.",
-  "rolun": "You're the e-commerce product manager, and the designers have been at your door saying the test was set up wrong. Engin set it up.",
+  "rolun": "You're the e-commerce product manager, and the designers have been at your door saying the test was set up wrong. Eric set it up.",
+  "karakter_ad": "Eric",
   "karakter_rol": "Data analyst (experimentation)",
   "ilk_soz": "The result is significant, I checked twice. The new page lost."
  },
  "acil-satinalma": {
   "baslik": "Urgent purchases have tripled",
   "acilis": "Purchases flagged \"urgent\" instead of planned orders have tripled in the last six months. Urgent purchases cost 25% more on average.",
-  "rolun": "You're the purchasing manager. Ferhat's name keeps turning up on the urgent requests, so you've gone down to the workshop.",
+  "rolun": "You're the purchasing manager. Joel's name keeps turning up on the urgent requests, so you've gone down to the workshop.",
+  "karakter_ad": "Joel",
   "karakter_rol": "Maintenance supervisor",
   "ilk_soz": "If the forklift's down, the warehouse stops. What am I supposed to do, not mark it urgent?"
  },
  "ajans-son-dakika": {
   "baslik": "With the agency, everything is last-minute",
   "acilis": "Five of the last six campaigns run with the advertising agency were delivered on the last day; two launches were postponed and the media spend was wasted.",
-  "rolun": "You're the marketing director. Tuğçe is the one who talks to the agency every day.",
+  "rolun": "You're the marketing director. Tracy is the one who talks to the agency every day.",
+  "karakter_ad": "Tracy",
   "karakter_rol": "Brand manager",
   "ilk_soz": "Last minute again, I know. I can't get out of the middle of it."
  },
  "analiz-talepleri": {
   "baslik": "Analysis requests take weeks",
   "acilis": "Analysis requests that operations managers open with the data team take three weeks on average. Managers have started making decisions without waiting for the analysis.",
-  "rolun": "You manage the data team. This is your weekly catch-up with Zeynep.",
+  "rolun": "You manage the data team. This is your weekly catch-up with Rachel.",
+  "karakter_ad": "Rachel",
   "karakter_rol": "Senior data analyst",
   "ilk_soz": "I've got twenty requests on my plate right now. Which one are you asking about?"
  },
  "anket-sonuclari": {
   "baslik": "Why do the employee survey results never lead to anything?",
   "acilis": "Participation from the warehouse in the engagement survey run for three years has fallen every year; this year it dropped to 22%. Employees say \"what changed after we wrote in the survey?\".",
-  "rolun": "You're the warehouse manager. Arzu has just sent this year's report, so you called her.",
+  "rolun": "You're the warehouse manager. Audrey has just sent this year's report, so you called her.",
+  "karakter_ad": "Audrey",
   "karakter_rol": "HR specialist",
   "ilk_soz": "Did the report reach you? We send it around this time every year."
  },
  "ayrilmayi-dusunen": {
   "baslik": "An employee you get on well with is thinking of leaving",
-  "acilis": "Selin, the most experienced picker on the team, told HR she is thinking of leaving. She added that she gets on well with you and that you are not the problem.",
-  "rolun": "You're the shift supervisor. You and Selin have finally sat down, just the two of you.",
+  "acilis": "Amy, the most experienced picker on the team, told HR she is thinking of leaving. She added that she gets on well with you and that you are not the problem.",
+  "rolun": "You're the shift supervisor. You and Amy have finally sat down, just the two of you.",
+  "karakter_ad": "Amy",
   "karakter_rol": "Senior picker",
   "ilk_soz": "I've got nothing against you, let me say that first. I'm thinking of going somewhere else, that's all."
  },
  "bilinen-risk": {
   "baslik": "The risk was on the list and it still happened",
   "acilis": "In the goods-receiving dock renovation project, the risk of slipping into the campaign period was written into the risk register at the start. The project slipped, and in campaign week receiving locked up with two docks closed.",
-  "rolun": "You sponsored the project. Umut kept the risk log.",
+  "rolun": "You sponsored the project. Hugh kept the risk log.",
+  "karakter_ad": "Hugh",
   "karakter_rol": "Project specialist",
   "ilk_soz": "That risk was on the list. I wrote it down on day one."
  },
  "bos-raflar": {
   "baslik": "Shelves are empty by the afternoon",
   "acilis": "In the store, shelves of best-selling products empty out in the afternoon; the products are in the stockroom but don't make it to the shelf. Lost sales and customer complaints are rising.",
-  "rolun": "You're the store manager. You've just walked past the empty shelf, and now you're in the back room with Gülsüm.",
+  "rolun": "You're the store manager. You've just walked past the empty shelf, and now you're in the back room with Gloria.",
+  "karakter_ad": "Gloria",
   "karakter_rol": "Store stock lead",
   "ilk_soz": "The stock's right here, look. Who's going to carry it out?"
  },
  "bt-talepleri": {
   "baslik": "IT requests are piling up",
   "acilis": "60 of the development requests operations opened with IT are waiting; some are over a year old. Teams say \"IT doesn't listen to us\".",
-  "rolun": "You're the business development manager who passes operations' requests to IT. Tuba is the one who puts them in order.",
+  "rolun": "You're the business development manager who passes operations' requests to IT. Tara is the one who puts them in order.",
+  "karakter_ad": "Tara",
   "karakter_rol": "IT business analyst",
   "ilk_soz": "I've got the list too. But a request doesn't stay the way it came in, I'll tell you that."
  },
  "butce-kirpiliyor": {
   "baslik": "Why is your budget request cut every year?",
   "acilis": "For three years, finance has cut the warehouse's maintenance and improvement budget request by 40%. The same happened this year and two critical jobs were postponed.",
-  "rolun": "You're the business development manager and you put the warehouse budget request together. Burak Bey is your contact in finance.",
+  "rolun": "You're the business development manager and you put the warehouse budget request together. Ben is your contact in finance.",
+  "karakter_ad": "Ben",
   "karakter_rol": "Finance business partner",
   "ilk_soz": "Don't think it was only yours. Everybody got cut."
  },
  "cagri-merkezi-tekrar": {
   "baslik": "The same customers keep calling the call centre",
   "acilis": "At the bank's call centre, 38% of callers call again about the same issue within seven days. Cost per call is rising and customer satisfaction is falling.",
-  "rolun": "You're responsible for customer experience. Berk has the quality figures open and is waiting for you.",
+  "rolun": "You're responsible for customer experience. Lucas has the quality figures open and is waiting for you.",
+  "karakter_ad": "Lucas",
   "karakter_rol": "Call centre quality lead",
   "ilk_soz": "Our average handling time is very good, actually."
  },
  "canli-destek": {
   "baslik": "Live chat can't hit its response time",
   "acilis": "The first-response target in live chat is 2 minutes; over the last three months the average rose to 11 minutes. Headcount is the same.",
-  "rolun": "You're the customer service manager. You and Gizem Hanım are at the screens and the queue keeps moving.",
+  "rolun": "You're the customer service manager. You and Vivian are at the screens and the queue keeps moving.",
+  "karakter_ad": "Vivian",
   "karakter_rol": "Live chat team leader",
   "ilk_soz": "You can see it. Before one closes, three more come in."
  },
  "canliya-gecis-kaosu": {
   "baslik": "Why did go-live day turn into chaos?",
   "acilis": "On the Monday the warehouse switched to the new WMS, it couldn't ship anything until noon; for two days half the orders were late.",
-  "rolun": "You sponsored the project. Melis planned the cutover, and she hasn't slept properly in two days.",
+  "rolun": "You sponsored the project. Melissa planned the cutover, and she hasn't slept properly in two days.",
+  "karakter_ad": "Melissa",
   "karakter_rol": "Project manager",
   "ilk_soz": "It passed the tests. Then Monday morning, something else happened on the floor."
  },
  "cevapsiz-teklif": {
   "baslik": "No reply to our proposal",
   "acilis": "Three weeks ago you sent a prospective customer a warehousing and distribution proposal. The first meeting went very well, but there has been silence since.",
-  "rolun": "You're the business development manager. You've been ringing Kerem Bey for three weeks, and this time he picked up.",
+  "rolun": "You're the business development manager. You've been ringing Tom for three weeks, and this time he picked up.",
+  "karakter_ad": "Tom",
   "karakter_rol": "Prospective customer's logistics manager",
   "ilk_soz": "Hello, yes. Sorry I didn't get back to you. We have your proposal, we're looking at it."
  },
  "cikis-gorusmeleri": {
   "baslik": "Why don't exit interviews reveal the real reason?",
   "acilis": "In 80% of the exit interview forms of the 40 employees who left in the last year, the reason for leaving is \"a better offer\". But some of them moved to lower-paid jobs.",
-  "rolun": "You're the warehouse manager. The forms are in front of you, and so is Cansu, who filled them in.",
+  "rolun": "You're the warehouse manager. The forms are in front of you, and so is Courtney, who filled them in.",
+  "karakter_ad": "Courtney",
   "karakter_rol": "HR specialist",
   "ilk_soz": "I write down what they tell me. There isn't a form missing."
  },
  "cok-proje-ayni-anda": {
   "baslik": "Seven projects at once, none of them finished",
   "acilis": "The improvement team's four people are working on seven projects at the same time; not a single project has closed in six months.",
-  "rolun": "You manage the team. Batuhan is on most of these projects.",
+  "rolun": "You manage the team. Isaac is on most of these projects.",
+  "karakter_ad": "Isaac",
   "karakter_rol": "Project specialist",
   "ilk_soz": "Which one do you mean? They're all urgent right now."
  },
  "cok-satan-bitiyor": {
   "baslik": "Why do best-sellers keep running out of stock?",
   "acilis": "A fifth of the 50 best-selling products are out of stock at least one day every week and orders ship incomplete. In the same period, total stock value went up.",
-  "rolun": "You're responsible for the supply chain. Bora approves the order suggestions every morning.",
+  "rolun": "You're responsible for the supply chain. Toby approves the order suggestions every morning.",
+  "karakter_ad": "Toby",
   "karakter_rol": "Inventory planning specialist",
   "ilk_soz": "The system suggests, I approve. If we run out, it must be suggesting too little."
  },
  "cross-dock-bekliyor": {
   "baslik": "Cross-dock products are sitting in the warehouse",
   "acilis": "Products that should be passed on to stores the same day (cross-dock) wait in the warehouse for two days on average; stores receive campaign products late.",
-  "rolun": "You're the warehouse operations manager. You've gone down to the transfer area and found Cengiz among the waiting pallets.",
+  "rolun": "You're the warehouse operations manager. You've gone down to the transfer area and found Kurt among the waiting pallets.",
+  "karakter_ad": "Kurt",
   "karakter_rol": "Cross-dock area lead",
   "ilk_soz": "These are from yesterday. Nobody's told me where they go, so how do I load them?"
  },
  "denetim-bulgulari": {
   "baslik": "Closed audit findings come back",
   "acilis": "In the last two internal audits the same findings came up again: the fire cabinet blocked, shelf labels missing, forklift check forms empty. All of them had been marked \"closed\" last time.",
-  "rolun": "You're the warehouse operations manager. Pınar keeps the close-out records.",
+  "rolun": "You're the warehouse operations manager. Holly keeps the close-out records.",
+  "karakter_ad": "Holly",
   "karakter_rol": "Quality specialist",
   "ilk_soz": "Check the records, they're all closed, and on time. I don't run the floor, of course."
  },
  "deneyimli-pazarlamaci": {
   "baslik": "No experienced candidate for the marketing team",
   "acilis": "The senior digital marketing specialist role has been open for five months; three interviewed candidates dropped out at the offer stage.",
-  "rolun": "You're the marketing manager and you opened the position. Çağla is doing the hiring.",
+  "rolun": "You're the marketing manager and you opened the position. Bella is doing the hiring.",
+  "karakter_ad": "Bella",
   "karakter_rol": "HR specialist (recruitment)",
   "ilk_soz": "We lost the third one too, did you hear? They've all got two or three offers."
  },
  "depo-birlestirme": {
   "baslik": "Pushback on the warehouse consolidation plan",
   "acilis": "You presented management with a plan to merge three separate warehouses into one new warehouse. The numbers look good, but two of the warehouse managers openly oppose it and the project has stalled.",
-  "rolun": "You're the business development manager and the plan is yours. You've gone to see Halil Bey in his office at the north warehouse.",
+  "rolun": "You're the business development manager and the plan is yours. You've gone to see Adam in his office at the north warehouse.",
+  "karakter_ad": "Adam",
   "karakter_rol": "North warehouse manager",
   "ilk_soz": "I'm against it, that's what they say, right? I'm not. Nobody came and asked, that's the issue."
  },
  "depo-verim-dususu": {
   "baslik": "Productivity has dropped on the night shift",
   "acilis": "In the last 3 weeks, night shift picking productivity fell by 18%. The day shift was not affected.",
-  "rolun": "You're the warehouse operations manager. You caught Serkan just before the shift started.",
+  "rolun": "You're the warehouse operations manager. You caught Liam just before the shift started.",
+  "karakter_ad": "Liam",
   "karakter_rol": "Night shift supervisor",
   "ilk_soz": "I hear we're talking about productivity. Go ahead. We're doing what we can, you know."
  },
  "disiplin-adalet": {
   "baslik": "Why are disciplinary processes seen as unfair?",
   "acilis": "In the last six months, 34 disciplinary reports were written in the warehouse; in the employee survey, \"rules are applied equally to everyone\" got the lowest score. Two employees went to a lawyer to challenge their reports.",
-  "rolun": "You're the warehouse manager. Every one of those reports has crossed Neslihan's desk.",
+  "rolun": "You're the warehouse manager. Every one of those reports has crossed Natalie's desk.",
+  "karakter_ad": "Natalie",
   "karakter_rol": "HR specialist",
   "ilk_soz": "Look at the procedure, every report follows it. The survey, that I can't work out either."
  },
  "dolandiricilik-uyarilari": {
   "baslik": "The fraud alert system misses real cases",
   "acilis": "The card fraud monitoring system produces 4,000 alerts a day; yet last quarter 40% of real fraud cases were noticed through customer complaints.",
-  "rolun": "You head risk analytics. You've sat down next to Ahu, and there are alerts queued up on her screen.",
+  "rolun": "You head risk analytics. You've sat down next to Iris, and there are alerts queued up on her screen.",
+  "karakter_ad": "Iris",
   "karakter_rol": "Fraud monitoring analyst",
   "ilk_soz": "See, this one's nothing. This one too. The real one is somewhere in the middle of these."
  },
  "dusuk-performans-uyarisi": {
   "baslik": "The system has flagged this employee for low performance",
-  "acilis": "The warehouse management system measures pickers' lines per hour. For three weeks Murat has been 25% below the team average and the system has produced an automatic \"low performance\" warning. HR wants a meeting to have the warning signed.",
-  "rolun": "You're the shift supervisor. You wanted to talk before HR did, so you called Murat into the break room.",
+  "acilis": "The warehouse management system measures pickers' lines per hour. For three weeks Ryan has been 25% below the team average and the system has produced an automatic \"low performance\" warning. HR wants a meeting to have the warning signed.",
+  "rolun": "You're the shift supervisor. You wanted to talk before HR did, so you called Ryan into the break room.",
+  "karakter_ad": "Ryan",
   "karakter_rol": "Picker",
   "ilk_soz": "I saw the warning. If that's what the system says, what can I say."
  },
  "egitim-sahaya": {
   "baslik": "Why isn't the training showing up on the floor?",
   "acilis": "Two months ago the team was trained on a new picking instruction; everyone signed, and the test average was high. On the floor most people still work the old way.",
-  "rolun": "You manage the team and you planned the training. Fatma sat in the front row that day.",
+  "rolun": "You manage the team and you planned the training. Helen sat in the front row that day.",
+  "karakter_ad": "Helen",
   "karakter_rol": "Senior picker",
   "ilk_soz": "The training was good, thank you. Out on the floor it's a bit different, of course."
  },
  "elle-rapor": {
   "baslik": "The monthly report is still done by hand",
   "acilis": "The monthly operations report is still prepared by hand and takes two days every month. The automation project started a year ago has been replanned twice and still isn't finished.",
-  "rolun": "You sponsor the reporting project. It's the start of the month and Merve is deep in the report again.",
+  "rolun": "You sponsor the reporting project. It's the start of the month and Leah is deep in the report again.",
+  "karakter_ad": "Leah",
   "karakter_rol": "Data analyst",
   "ilk_soz": "Nobody wants it automated more than me. But it isn't that simple, this report."
  },
  "en-ucuz-teklif": {
   "baslik": "The cheapest bid turned out the most expensive",
   "acilis": "In the forklift rental tender, the company with the lowest monthly price was chosen. At the end of the year, total cost came out 22% above the second-best bid.",
-  "rolun": "You're the purchasing manager. Doruk ran the tender and you signed it.",
+  "rolun": "You're the purchasing manager. Grant ran the tender and you signed it.",
+  "karakter_ad": "Grant",
   "karakter_rol": "Purchasing specialist",
   "ilk_soz": "It met the spec and it was the cheapest by a mile. How were we to know what would come up later?"
  },
  "erken-ayrilanlar": {
   "baslik": "Why do new starters leave in their first month?",
   "acilis": "Of the 12 warehouse workers who started in the last three months, 7 left before completing their first month. Pay is the same as other warehouses in the area.",
-  "rolun": "You're the warehouse operations manager. Hakan is the one who meets new starters on day one.",
+  "rolun": "You're the warehouse operations manager. Ethan is the one who meets new starters on day one.",
+  "karakter_ad": "Ethan",
   "karakter_rol": "Shift supervisor",
   "ilk_soz": "You'll be asking about the ones who left. They work two days and they're gone, these days."
  },
  "fayda-olculemiyor": {
   "baslik": "The project is delivered, nobody can measure the benefit",
   "acilis": "Management is asking what was gained from the in-warehouse transport optimisation project completed a year ago. The project team says \"productivity went up\" but nobody can give a number.",
-  "rolun": "The improvement portfolio is yours. Management wants a number, so you're asking Kerem Bey.",
+  "rolun": "The improvement portfolio is yours. Management wants a number, so you're asking Tom.",
+  "karakter_ad": "Tom",
   "karakter_rol": "Project manager",
   "ilk_soz": "Ask on the floor, everyone's happy. A number, though, that's a bit complicated."
  },
  "fazla-mesai-butcesi": {
   "baslik": "The overtime budget is exceeded every month",
   "acilis": "Overtime in the warehouse has exceeded the budget every month for the last six months; last month the overrun was 60%. Finance asks for an explanation every month.",
-  "rolun": "You're the business development manager and you track the budget. Cihan does the staffing plan.",
+  "rolun": "You're the business development manager and you track the budget. Cameron does the staffing plan.",
+  "karakter_ad": "Cameron",
   "karakter_rol": "Operations planning specialist",
   "ilk_soz": "We went over, yes. But the work comes in. Should I send it back?"
  },
  "fazla-mesai-gonullu": {
   "baslik": "Fewer people volunteer for overtime",
   "acilis": "Forty people used to sign up for the overtime list; in the last three months the number fell to 12 and on busy days the work doesn't get done.",
-  "rolun": "You're the warehouse manager. You were looking at the list on the board when Ercan came over.",
+  "rolun": "You're the warehouse manager. You were looking at the list on the board when Warren came over.",
+  "karakter_ad": "Warren",
   "karakter_rol": "Shift supervisor",
   "ilk_soz": "There are twelve names on there, and those were hard enough to get. Nobody wants to stay any more."
  },
  "fikir-destek-bulmuyor": {
   "baslik": "Why doesn't your improvement proposal get support from management?",
   "acilis": "You prepared a proposal to merge two stations in the warehouse, saving 16 labour hours a day. You presented it twice at the management meeting; both times you heard \"nice idea, let's talk later\".",
-  "rolun": "You're the business development manager and the proposal is yours. Esin was in the room both times.",
+  "rolun": "You're the business development manager and the proposal is yours. Eve was in the room both times.",
+  "karakter_ad": "Eve",
   "karakter_rol": "Operations director's assistant",
   "ilk_soz": "They did like it. The agenda was packed that day, you know how it is."
  },
  "forklift-arizalari": {
   "baslik": "Forklift breakdowns are up",
   "acilis": "Forklift breakdowns have doubled in the last six months; on some days a quarter of the fleet is down. The fleet was renewed two years ago.",
-  "rolun": "You're the warehouse operations manager. You're in the workshop, and Bülent is under a forklift again.",
+  "rolun": "You're the warehouse operations manager. You're in the workshop, and Martin is under a forklift again.",
+  "karakter_ad": "Martin",
   "karakter_rol": "Maintenance technician",
   "ilk_soz": "The machines are practically new. You should see how they drive them."
  },
  "fuar-standi": {
   "baslik": "The trade fair stand brought no customers",
   "acilis": "This year the company attended the biggest industry fair with a stand twice as large; from four days of visitors, only two sales came in the three months after the fair.",
-  "rolun": "You're the marketing manager. Görkem organised the fair from start to finish.",
+  "rolun": "You're the marketing manager. Felix organised the fair from start to finish.",
+  "karakter_ad": "Felix",
   "karakter_rol": "Events specialist",
   "ilk_soz": "It was the best stand there, everyone said so. It was busy, too."
  },
  "gece-hatalari": {
   "baslik": "Why is the error rate twice as high on the night shift?",
   "acilis": "The picking error rate on the night shift is twice that of the day shift. Team experience is similar on both shifts.",
-  "rolun": "You're responsible for quality and improvement. It's eleven at night and Kenan's shift has just started.",
+  "rolun": "You're responsible for quality and improvement. It's eleven at night and Raymond's shift has just started.",
+  "karakter_ad": "Raymond",
   "karakter_rol": "Night shift supervisor",
   "ilk_soz": "We don't get many visitors at this hour. Is it about the errors?"
  },
  "geciken-teslimler": {
-  "baslik": "Mert's reports are late",
-  "acilis": "Mert, an analyst on your team, delivered 4 reports late in the last month. He used to be one of the most reliable people.",
-  "rolun": "You're Mert's manager. You asked for the meeting, and he has a fair idea why.",
+  "baslik": "Matt's reports are late",
+  "acilis": "Matt, an analyst on your team, delivered 4 reports late in the last month. He used to be one of the most reliable people.",
+  "rolun": "You're Matt's manager. You asked for the meeting, and he has a fair idea why.",
+  "karakter_ad": "Matt",
   "karakter_rol": "Analyst on your team",
   "ilk_soz": "It's the reports, isn't it? I'm sorry, I'll get on top of it."
  },
  "gise-calisanlari": {
   "baslik": "Branch tellers leave in their first year",
   "acilis": "Half of the teller and customer service staff who start at branches leave in their first year; training costs repeat for every leaver.",
-  "rolun": "You're the regional manager. Cüneyt has brought you the leaver figures.",
+  "rolun": "You're the regional manager. Curtis has brought you the leaver figures.",
+  "karakter_ad": "Curtis",
   "karakter_rol": "Regional HR lead",
   "ilk_soz": "Young people have no patience. First bit of trouble and they're off."
  },
  "giyim-iadeleri": {
   "baslik": "Clothing returns are at 40%",
   "acilis": "In online clothing sales the return rate rose from 25% to 40% in a year; return shipping and handling costs are wiping out the profit.",
-  "rolun": "You're the e-commerce operations manager. Selim collects the return reasons.",
+  "rolun": "You're the e-commerce operations manager. Simon collects the return reasons.",
+  "karakter_ad": "Simon",
   "karakter_rol": "Customer experience analyst",
   "ilk_soz": "They try it on and send it back. It's become a habit."
  },
  "gorsel-panolar": {
   "baslik": "Nobody updates the visual management boards",
   "acilis": "A year ago, visual management boards were set up in every team's area: daily target, problems, actions. On observation, the information on most boards is three to four weeks old.",
-  "rolun": "You're responsible for quality and improvement. Duygu's board still shows last month's date, and you're standing next to it with her.",
+  "rolun": "You're responsible for quality and improvement. Beth's board still shows last month's date, and you're standing next to it with her.",
+  "karakter_ad": "Beth",
   "karakter_rol": "Team leader",
   "ilk_soz": "I know, it's old. I just never get round to it."
  },
  "gosterge-yaniltiyor": {
   "baslik": "The KPI improved, the work got worse",
   "acilis": "The warehouse productivity KPI improved by 15% in six months; over the same period customer complaints and returns increased.",
-  "rolun": "You're responsible for operations performance. Kaan designed the indicator.",
+  "rolun": "You're responsible for operations performance. Owen designed the indicator.",
+  "karakter_ad": "Owen",
   "karakter_rol": "Performance analyst",
   "ilk_soz": "We broke the record this month, did you see? The complaints are a separate matter."
  },
  "hasarli-gelen": {
   "baslik": "Incoming products are damaged",
   "acilis": "The damage rate found at goods receiving for one supplier's products rose from 1% to 6% in the last three months. The supplier says the problem is in transport.",
-  "rolun": "You're the purchasing manager in charge of supplier quality. You're at the dock with Murat.",
+  "rolun": "You're the purchasing manager in charge of supplier quality. You're at the dock with Ryan.",
+  "karakter_ad": "Ryan",
   "karakter_rol": "Goods receiving quality inspector",
   "ilk_soz": "I take the photos, I log it. Whose fault it is, that's not for me to say."
  },
  "hata-onleme-devre-disi": {
   "baslik": "Someone unplugged the error-proofing device",
   "acilis": "A barcode check that stops the belt when the wrong product goes into a carton was installed at the packing stations. Three months later, at half of the stations the device's cable had been pulled out and errors were rising again.",
-  "rolun": "You're responsible for quality and improvement. You and Sarp are looking at the unplugged cable.",
+  "rolun": "You're responsible for quality and improvement. You and Blake are looking at the unplugged cable.",
+  "karakter_ad": "Blake",
   "karakter_rol": "Packing shift supervisor",
   "ilk_soz": "We took it out, yes. You can't work with that thing at that speed."
  },
  "hatalar-saklaniyor": {
   "baslik": "Why does the team hide mistakes?",
   "acilis": "A wrong product sent to a store came to light two weeks later through a customer complaint. The picker who made the mistake had noticed it but told no one. Similar incidents have increased in recent months.",
-  "rolun": "You're the warehouse manager. Hakkı supervises that picker.",
+  "rolun": "You're the warehouse manager. Howard supervises that picker.",
+  "karakter_ad": "Howard",
   "karakter_rol": "Shift supervisor",
   "ilk_soz": "Whoever does it owns it. Hiding it just makes it worse."
  },
  "hep-disaridan": {
   "baslik": "Why are supervisor roles always filled from outside?",
   "acilis": "In six of the seven shift supervisor roles opened in the last two years, an outsider was hired. Experienced employees who applied internally are hurt; two have left.",
-  "rolun": "You're the warehouse manager. Nevin Hanım signs off on the selections too.",
+  "rolun": "You're the warehouse manager. Nancy signs off on the selections too.",
+  "karakter_ad": "Nancy",
   "karakter_rol": "Regional HR manager",
   "ilk_soz": "Inside or outside, we don't look at that. Whoever's best gets it."
  },
  "her-karar-sana": {
   "baslik": "Every decision comes to you",
   "acilis": "Your shift leads call you even for small decisions: which dock first, who goes on break, who gets the broken forklift. While you were on leave, a shift waited two hours.",
-  "rolun": "You manage the team. You're back from leave, and Ozan is the first person you're talking to.",
+  "rolun": "You manage the team. You're back from leave, and Jordan is the first person you're talking to.",
+  "karakter_ad": "Jordan",
   "karakter_rol": "Shift lead",
   "ilk_soz": "I even rang you on your holiday, sorry about that. I'll watch it from now on."
  },
  "iadeler-bekliyor": {
   "baslik": "Returns go unprocessed for weeks",
   "acilis": "Customer returns arriving at the warehouse are processed in 18 days on average; during that time the products can't be sold and customer refunds are delayed. The returns area is overflowing.",
-  "rolun": "You're the warehouse operations manager. You're in the returns area with Sevgi, and there's no room left to walk.",
+  "rolun": "You're the warehouse operations manager. You're in the returns area with Emma, and there's no room left to walk.",
+  "karakter_ad": "Emma",
   "karakter_rol": "Returns department lead",
   "ilk_soz": "We cleared this bit yesterday. Look, full again."
  },
  "indirim-gunu-cokmesi": {
   "baslik": "The site crashed on the big sale day",
   "acilis": "On the biggest sale day of the year, the site half-worked for the first two hours after opening; the estimated lost sales are serious.",
-  "rolun": "You sponsored the campaign project. You and Mert Bey met the morning after.",
+  "rolun": "You sponsored the campaign project. You and Matt met the morning after.",
+  "karakter_ad": "Matt",
   "karakter_rol": "Technical project manager",
   "ilk_soz": "We did the load test. The servers were up, too."
  },
  "iptal-edilen-siparisler": {
   "baslik": "Products are sold, then cancelled",
   "acilis": "7% of orders that showed as in stock on the site and were sold get cancelled because the product can't be found in the warehouse. Half of the cancelled customers never shop again.",
-  "rolun": "You're the e-commerce supply chain manager. Yeliz looks after the stock integration.",
+  "rolun": "You're the e-commerce supply chain manager. Nina looks after the stock integration.",
+  "karakter_ad": "Nina",
   "karakter_rol": "E-commerce operations specialist",
   "ilk_soz": "What the site says and what's on the shelf never quite match. We know that."
  },
  "is-kazasi-raporlari": {
   "baslik": "Accident reports always say the same thing",
   "acilis": "In 13 of the 14 workplace accident reports from the last year, the root cause is \"employee carelessness\" and the action taken is \"warning and training for the employee\". The same types of accidents keep happening.",
-  "rolun": "You're responsible for quality and improvement. You read all fourteen reports in one go, then called Taner.",
+  "rolun": "You're responsible for quality and improvement. You read all fourteen reports in one go, then called Wade.",
+  "karakter_ad": "Wade",
   "karakter_rol": "Occupational safety specialist",
   "ilk_soz": "Is something missing from the reports? They all meet the regulations. And most of it really is carelessness."
  },
  "ise-alim-suresi": {
   "baslik": "Why does hiring warehouse staff take two months?",
   "acilis": "Warehouse roles take 60 days on average to fill; in the meantime the gaps are covered with overtime. Other warehouses in the area hire in two weeks.",
-  "rolun": "You're the warehouse operations manager and you open the positions. Damla does the hiring.",
+  "rolun": "You're the warehouse operations manager and you open the positions. Amber does the hiring.",
+  "karakter_ad": "Amber",
   "karakter_rol": "Recruitment specialist",
   "ilk_soz": "There's nobody out there, you know that yourself. We are looking."
  },
  "istenen-cikmadi": {
   "baslik": "The delivered system isn't what was asked for",
   "acilis": "The new shipment planning screen developed over six months was delivered; the planning team went back to their old Excel, saying \"this isn't what we asked for\".",
-  "rolun": "You sponsored the project. Ilgın gathered the requirements, and she has the signed document in her hand.",
+  "rolun": "You sponsored the project. Autumn gathered the requirements, and she has the signed document in her hand.",
+  "karakter_ad": "Autumn",
   "karakter_rol": "Business analyst",
   "ilk_soz": "This is what they signed. This is what we delivered."
  },
  "iyilestirme-kalici-degil": {
   "baslik": "The gains from the improvement are gone",
   "acilis": "Last year's 5S and layout work in the picking area raised productivity by 12% in the first month. Six months later the measurements were back to the old level.",
-  "rolun": "You run the improvement programme. Deniz led that work.",
+  "rolun": "You run the improvement programme. Emily led that work.",
+  "karakter_ad": "Emily",
   "karakter_rol": "Continuous improvement specialist",
   "ilk_soz": "When we handed it over everything was in place, there are photos. I didn't look after that."
  },
  "kadin-calisanlar": {
   "baslik": "Why don't women employees stay in the warehouse?",
   "acilis": "The rate at which women employees leave within the first six months is twice that of men. There is a target to increase the number of women employees, but those hired leave quickly.",
-  "rolun": "You're the warehouse manager. Esma has been here three years, she's a team leader, and she worked with most of the women who left.",
+  "rolun": "You're the warehouse manager. Edith has been here three years, she's a team leader, and she worked with most of the women who left.",
+  "karakter_ad": "Edith",
   "karakter_rol": "Team leader",
   "ilk_soz": "If I say it, they'll call it complaining. But I knew most of the ones who went."
  },
  "kaizen-haftasi": {
   "baslik": "The kaizen week's results lasted a month",
   "acilis": "In a one-week kaizen event in the goods receiving area, receiving time fell by 35% and the event was announced as a success story. A month later the times were back to where they were.",
-  "rolun": "You're responsible for quality and improvement. Ömer ran that week.",
+  "rolun": "You're responsible for quality and improvement. Shane ran that week.",
+  "karakter_ad": "Shane",
   "karakter_rol": "Kaizen facilitator",
   "ilk_soz": "Everybody saw the result that week. What happened afterwards, I'd like to know too."
  },
  "kampanya-uygulamasi": {
   "baslik": "Head office's campaign goes wrong in the stores",
   "acilis": "The last three campaigns sent from head office were found to be applied wrongly in half of the stores during the first two days: incomplete shelf layout, wrong price, campaign product still in the stockroom.",
-  "rolun": "You run campaign projects at head office. Zerrin deals with the stores.",
+  "rolun": "You run campaign projects at head office. Joyce deals with the stores.",
+  "karakter_ad": "Joyce",
   "karakter_rol": "Regional visual merchandising lead",
   "ilk_soz": "Don't be hard on the stores, they're trying. We get the information at the last minute too."
  },
  "kararlar-erteleniyor": {
   "baslik": "The project's decisions keep getting postponed",
   "acilis": "In the warehouse layout project, the steering committee postponed the rack type decision in its last three meetings. The project team has been waiting two months for this decision and the supplier's quote has expired.",
-  "rolun": "You're the project manager. Tülay writes the committee's minutes.",
+  "rolun": "You're the project manager. Rosa writes the committee's minutes.",
+  "karakter_ad": "Rosa",
   "karakter_rol": "Project coordinator",
   "ilk_soz": "It's not that they don't care, believe me. Every meeting, a different question comes up."
  },
  "kargo-paketleme-maliyeti": {
   "baslik": "Packing cost per order is up",
   "acilis": "In the e-commerce warehouse, packing cost per order rose by 45% in a year; order volume rose by only 10%.",
-  "rolun": "You're the e-commerce operations manager. Rasim runs packing.",
+  "rolun": "You're the e-commerce operations manager. Ralph runs packing.",
+  "karakter_ad": "Ralph",
   "karakter_rol": "Packing shift supervisor",
   "ilk_soz": "Boxes doubled in price. What else would it be?"
  },
  "kart-teslimati": {
   "baslik": "Why do bank cards reach customers late?",
   "acilis": "New or renewed cards take 14 days on average to reach the customer; the target is 5 days. Call centre calls about cards that haven't arrived and cancelled applications are increasing.",
-  "rolun": "You're responsible for card operations. Efe deals with the printer and the courier.",
+  "rolun": "You're responsible for card operations. Elliot deals with the printer and the courier.",
+  "karakter_ad": "Elliot",
   "karakter_rol": "Card operations specialist",
   "ilk_soz": "I don't think it's the printing. It gets stuck with the courier."
  },
  "kasa-kuyrugu": {
   "baslik": "Checkout queues have got longer",
   "acilis": "In a home and living store, the average weekend wait in the checkout queue rose from 4 minutes to 13 minutes; customers leave their baskets and walk out. The number of tills is the same.",
-  "rolun": "You're the store manager. It's Saturday afternoon, and you're behind the tills with Şenol.",
+  "rolun": "You're the store manager. It's Saturday afternoon, and you're behind the tills with Stanley.",
+  "karakter_ad": "Stanley",
   "karakter_rol": "Checkout supervisor",
   "ilk_soz": "You can see how it is. Everyone turns up at the same time."
  },
  "kidemliler-kusmus": {
   "baslik": "Two senior employees aren't speaking",
-  "acilis": "The team's two most experienced employees, Rıdvan and Ayten, haven't spoken to each other for months. The team has split in two, and information gets lost at handovers.",
-  "rolun": "You manage both of them. You decided to talk to Ayten first.",
+  "acilis": "The team's two most experienced employees, Vernon and Dorothy, haven't spoken to each other for months. The team has split in two, and information gets lost at handovers.",
+  "rolun": "You manage both of them. You decided to talk to Dorothy first.",
+  "karakter_ad": "Dorothy",
   "karakter_rol": "Senior warehouse employee",
-  "ilk_soz": "I've no quarrel with anyone. Ask Rıdvan, he'll say the same."
+  "ilk_soz": "I've no quarrel with anyone. Ask Vernon, he'll say the same."
  },
  "kisisel-epostalar": {
   "baslik": "Why are personalised emails opened less?",
   "acilis": "Campaign emails switched to being personalised from customer data; the open rate fell from 22% to 13% and clicks from 3% to 1%.",
-  "rolun": "You're the marketing manager. Utku built the set-up.",
+  "rolun": "You're the marketing manager. Scott built the set-up.",
+  "karakter_ad": "Scott",
   "karakter_rol": "CRM analyst",
   "ilk_soz": "The algorithm does what we asked. They don't open them, and I'm surprised too."
  },
  "kobi-kredi-suresi": {
   "baslik": "SME loan applications take three weeks",
   "acilis": "Small business loan applications take 21 days on average to be decided; competing banks respond in a week. A third of applications are closed because the customer gives up.",
-  "rolun": "You're the operations manager in commercial banking. Kadir is on the credit side.",
+  "rolun": "You're the operations manager in commercial banking. Frank is on the credit side.",
+  "karakter_ad": "Frank",
   "karakter_rol": "Credit allocation team leader",
   "ilk_soz": "Fine, let's rush, and let bad loans go up. Then you'll be asking us about that."
  },
  "konsinye-stok": {
   "baslik": "Consignment stock is out of control",
   "acilis": "A supplier's products are held in the warehouse as consignment stock (paid for as they are sold). At the year-end reconciliation there was a difference of 1.2 million TL between the supplier's records and ours.",
-  "rolun": "You're responsible for the supply chain. Nazım keeps track of the consignment stock.",
+  "rolun": "You're responsible for the supply chain. Norman keeps track of the consignment stock.",
+  "karakter_ad": "Norman",
   "karakter_rol": "Stock control specialist",
   "ilk_soz": "It sits separately in the system. At least it's supposed to."
  },
  "kural-disi-alimlar": {
   "baslik": "Off-policy purchases are up",
   "acilis": "Purchases that bypass the purchasing system, made with a company card or a direct invoice, doubled in a year. These purchases are 18% more expensive on average and were flagged in an audit.",
-  "rolun": "You're the purchasing manager. Most of the receipts on the auditor's list come from Semra's department.",
+  "rolun": "You're the purchasing manager. Most of the receipts on the auditor's list come from Denise's department.",
+  "karakter_ad": "Denise",
   "karakter_rol": "Maintenance and facilities lead",
   "ilk_soz": "It's against the rules, I know. Would it be better if the work stopped?"
  },
  "kurumsal-musteri-gidiyor": {
   "baslik": "Why is a corporate customer moving its business to another bank?",
   "acilis": "A corporate customer of ten years moved 70% of its cash management and trade finance transactions to another bank in the last six months. Credit limits and prices did not change.",
-  "rolun": "You're the regional manager in corporate banking. Tülin has looked after this client for ten years.",
+  "rolun": "You're the regional manager in corporate banking. Teresa has looked after this client for ten years.",
+  "karakter_ad": "Teresa",
   "karakter_rol": "Corporate relationship manager",
   "ilk_soz": "Our price is good, we kept the limits. Why they left, I don't really know."
  },
  "lansman-ses-getirmedi": {
   "baslik": "The new brand launch made no impact",
   "acilis": "A new sub-brand aimed at a young audience was launched with a big budget; after six months awareness was stuck at 4% and sales were far below target.",
-  "rolun": "You're the marketing director. The launch was Bora Bey's.",
+  "rolun": "You're the marketing director. The launch was Toby's.",
+  "karakter_ad": "Toby",
   "karakter_rol": "Brand manager",
   "ilk_soz": "The idea was good, so was the design. Everyone we showed it to liked it."
  },
  "magaza-donusum": {
   "baslik": "Same footfall, fewer sales",
   "acilis": "The number of visitors entering the store is the same as last year, but the share of visitors who buy something fell from 32% to 24%.",
-  "rolun": "You're the regional sales manager and you're in this store today. You and Hüseyin are standing by the entrance.",
+  "rolun": "You're the regional sales manager and you're in this store today. You and Philip are standing by the entrance.",
+  "karakter_ad": "Philip",
   "karakter_rol": "Store sales team leader",
   "ilk_soz": "Look, that one's checking prices on his phone. He'll buy it online."
  },
  "magaza-firesi": {
   "baslik": "Store shrinkage is up",
   "acilis": "At the store's annual stock count the shrinkage (loss) rate rose from 1.2% to 2.9%. More security cameras were installed but shrinkage didn't fall.",
-  "rolun": "You're the store manager. The count came out yesterday and you called Necati in.",
+  "rolun": "You're the store manager. The count came out yesterday and you called Gerald in.",
+  "karakter_ad": "Gerald",
   "karakter_rol": "Loss prevention officer",
   "ilk_soz": "Theft is up everywhere. Cameras only get you so far."
  },
  "mal-kabul": {
   "baslik": "Why can't goods receiving keep up?",
   "acilis": "In busy weeks a queue forms at goods receiving; trucks wait at the dock for hours and incoming products reach the shelves a day late. According to the capacity calculation the team should be enough.",
-  "rolun": "You're the warehouse operations manager. Three trucks are waiting at the dock and Kemal is on the radio.",
+  "rolun": "You're the warehouse operations manager. Three trucks are waiting at the dock and Steve is on the radio.",
+  "karakter_ad": "Steve",
   "karakter_rol": "Goods receiving supervisor",
   "ilk_soz": "Give me two people and this queue is gone. That's all I've got to say."
  },
  "maliyet-paylasimi": {
   "baslik": "Departments object to the warehouse cost allocation",
   "acilis": "This year, for the first time, warehouse costs were allocated to the departments that use it. Three departments disputed their bills; one reduced its use of the warehouse and started buying the service externally.",
-  "rolun": "You're the business development manager and the model went out under your name. Ozan Bey did the sums.",
+  "rolun": "You're the business development manager and the model went out under your name. Jordan did the sums.",
+  "karakter_ad": "Jordan",
   "karakter_rol": "Cost analyst",
   "ilk_soz": "Every penny has its place in the model. Of course they object, they're not used to it."
  },
  "mentorluk-sondu": {
   "baslik": "The mentoring programme fizzled out",
   "acilis": "A year ago a mentoring programme was started for new starters; 15 experienced employees became mentors. Six months later most of the pairings had effectively ended.",
-  "rolun": "You're the warehouse manager and you started the programme. Recep was one of the first volunteers.",
+  "rolun": "You're the warehouse manager and you started the programme. Dylan was one of the first volunteers.",
+  "karakter_ad": "Dylan",
   "karakter_rol": "Senior warehouse employee, former mentor",
   "ilk_soz": "I was keen, I won't lie. After a point it just didn't work."
  },
  "metrekare-raporu": {
   "baslik": "Is the store ranking misleading?",
   "acilis": "Stores are ranked by sales per square metre; a debate has begun about closing the bottom three. The managers of these stores say the report is unfair.",
-  "rolun": "You're responsible for retail performance. İlkay puts the ranking together.",
+  "rolun": "You're responsible for retail performance. Leslie puts the ranking together.",
+  "karakter_ad": "Leslie",
   "karakter_rol": "Retail analyst",
   "ilk_soz": "Everyone in the trade looks at this. The numbers are there."
  },
  "mobil-uygulama-gecis": {
   "baslik": "Why aren't customers moving to the new mobile app?",
   "acilis": "The bank's new mobile app went live six months ago; when the old app was shut down, the number of active digital customers fell by 20% and branch visits increased.",
-  "rolun": "You sponsor digital banking. Oğuz ran the migration.",
+  "rolun": "You sponsor digital banking. Harry ran the migration.",
+  "karakter_ad": "Harry",
   "karakter_rol": "Digital migration project manager",
   "ilk_soz": "The app won an award, you know. They'll get used to it, I think."
  },
  "musteri-denetimi": {
   "baslik": "We scored badly in the customer audit",
   "acilis": "In the largest customer's annual supplier audit the warehouse scored 61 out of 100; last year it was 84. The same areas had scored highly in internal audits.",
-  "rolun": "You're the operations director. Selçuk walked the auditor around.",
+  "rolun": "You're the operations director. Gordon walked the auditor around.",
+  "karakter_ad": "Gordon",
   "karakter_rol": "Quality manager",
   "ilk_soz": "The auditor changed this year, and he was very strict. I thought the score was unfair."
  },
  "musteri-sozlesme": {
   "baslik": "Why won't the customer renew the contract?",
   "acilis": "A logistics customer of 4 years announced it will not renew its contract and said \"we got a better offer from a competitor\".",
-  "rolun": "You're the business development manager. Elif Hanım agreed to meet, but she only has half an hour.",
+  "rolun": "You're the business development manager. Grace agreed to meet, but she only has half an hour.",
+  "karakter_ad": "Grace",
   "karakter_rol": "Purchasing manager at the customer company",
   "ilk_soz": "Go ahead. I should say up front, our decision is more or less made."
  },
  "musteri-tanima-eksikleri": {
   "baslik": "Know-your-customer gaps are back in the audit",
   "acilis": "The internal audit found missing know-your-customer (KYC) documents for 22% of accounts opened in branches; the same finding came up last year and was closed as \"training given\".",
-  "rolun": "Compliance and quality are yours. Yasemin goes through the branches' documents.",
+  "rolun": "Compliance and quality are yours. Jasmine goes through the branches' documents.",
+  "karakter_ad": "Jasmine",
   "karakter_rol": "Compliance specialist",
   "ilk_soz": "We gave the training last year, they know the rule. They skip it."
  },
  "musteriye-yaklasmiyor": {
   "baslik": "Sales advisers don't approach customers",
   "acilis": "In mystery shopper assessments, the rate at which sales advisers approach customers on their own initiative is 20%. Advisers chat among themselves or tidy shelves.",
-  "rolun": "You're the store manager. The store is quiet, and you and Ayla are chatting on the shop floor.",
+  "rolun": "You're the store manager. The store is quiet, and you and Alice are chatting on the shop floor.",
+  "karakter_ad": "Alice",
   "karakter_rol": "Senior sales adviser",
   "ilk_soz": "Customers don't want it. You walk over and they run."
  },
  "nakliye-sozlesmesi": {
   "baslik": "New haulage contract, same performance",
   "acilis": "Six months ago a new contract with penalties and a 97% on-time delivery target was signed with the haulage company. On-time delivery fell from 88% to 86%; not a single penalty has been applied.",
-  "rolun": "You're the business development manager and you drew up the contract. Deniz Hanım follows how it's applied.",
+  "rolun": "You're the business development manager and you drew up the contract. Emily follows how it's applied.",
+  "karakter_ad": "Emily",
   "karakter_rol": "Logistics planning specialist",
   "ilk_soz": "It's a well-written contract, no complaint there. Applying it is a bit different."
  },
  "olculemeyen-butce": {
   "baslik": "The marketing budget goes where nobody can measure it",
   "acilis": "60% of the marketing budget goes to events, sponsorships and print advertising whose sales impact can't be measured. Finance questions this every budget period.",
-  "rolun": "You're the marketing director. Ebru Hanım prepares the budget file.",
+  "rolun": "You're the marketing director. Olivia prepares the budget file.",
+  "karakter_ad": "Olivia",
   "karakter_rol": "Marketing planning specialist",
   "ilk_soz": "I started from last year's split again. It isn't easy to change."
  },
  "olu-stok": {
   "baslik": "Dead stock is building up",
   "acilis": "Products that haven't moved for a year take up 18% of the warehouse space, and it grows every month. Goods receiving has started running out of room.",
-  "rolun": "You're responsible for the warehouse and inventory. Gizem's name is on the orders for those products.",
+  "rolun": "You're responsible for the warehouse and inventory. Vivian's name is on the orders for those products.",
+  "karakter_ad": "Vivian",
   "karakter_rol": "Category purchasing specialist",
   "ilk_soz": "Sales asked, we bought. If they couldn't sell it, what can I do?"
  },
  "oneriler-bekliyor": {
   "baslik": "Approved suggestions go nowhere",
   "acilis": "180 approved suggestions in the suggestion system are waiting to be implemented; some are more than a year old. Employees have started saying \"there's no point in making suggestions\".",
-  "rolun": "You're the operations director. Alper runs the system.",
+  "rolun": "You're the operations director. Neil runs the system.",
+  "karakter_ad": "Neil",
   "karakter_rol": "Continuous improvement coordinator",
   "ilk_soz": "The reviews are done, I'm not behind. After approval it's not with me."
  },
  "orneklem-kontrol": {
   "baslik": "Quality sampling doesn't catch the errors",
   "acilis": "Pre-shipment quality control samples 50 orders every day and finds an error rate of 0.5%. Over the same period the error rate calculated from customer complaints is 3%.",
-  "rolun": "You're responsible for quality and improvement. Yavuz has just finished the day's fifty orders.",
+  "rolun": "You're responsible for quality and improvement. Simeon has just finished the day's fifty orders.",
+  "karakter_ad": "Simeon",
   "karakter_rol": "Quality control officer",
   "ilk_soz": "Fifty orders, nothing today either. The sample size is right, don't worry."
  },
  "otomasyon-kazanci": {
   "baslik": "Why didn't the automation investment deliver the expected gains?",
   "acilis": "The investment decision for the automatic sorter line commissioned a year ago forecast 30% annual labour savings. The actual savings are 8%.",
-  "rolun": "You're the business development manager, and you're the one who wrote thirty per cent. Hakan Bey runs the line.",
+  "rolun": "You're the business development manager, and you're the one who wrote thirty per cent. Ethan runs the line.",
+  "karakter_ad": "Ethan",
   "karakter_rol": "Operations manager",
   "ilk_soz": "The line works, come and see. The sums were a bit optimistic, I'll say that much."
  },
  "otomatik-rapor-hatasi": {
   "baslik": "The automated report was wrong for three months",
   "acilis": "It turned out that the productivity report automatically sent to management every morning had been calculating wrongly for three months; a data source had changed. During that time two staffing decisions were made with the wrong figures.",
-  "rolun": "Data and reporting is yours. Koray built the report.",
+  "rolun": "Data and reporting is yours. Henry built the report.",
+  "karakter_ad": "Henry",
   "karakter_rol": "Data engineer",
   "ilk_soz": "It ran every morning and never threw an error once. That's the bad part."
  },
  "paketleme-darbogaz": {
   "baslik": "Packing has become a bottleneck",
   "acilis": "Picking targets are being met, but hundreds of orders pile up in front of the packing stations every day. Two people were added to the packing team and the queue didn't shrink.",
-  "rolun": "You're the warehouse operations manager. You sent the two extra people; now you're with Melek and the queue is still there.",
+  "rolun": "You're the warehouse operations manager. You sent the two extra people; now you're with Angela and the queue is still there.",
+  "karakter_ad": "Angela",
   "karakter_rol": "Packing shift supervisor",
   "ilk_soz": "They came, thank you. Where do I put them? There's no table."
  },
  "palet-kaybi": {
   "baslik": "Pallets go missing",
   "acilis": "The warehouse fails to return about 3,000 of the pallets it takes from the rental pallet pool each year and pays a fee for every lost pallet.",
-  "rolun": "You're responsible for warehouse costs. Nurcan keeps the pallet book.",
+  "rolun": "You're responsible for warehouse costs. Ruby keeps the pallet book.",
+  "karakter_ad": "Ruby",
   "karakter_rol": "Shipping clerk",
   "ilk_soz": "I write down what I can. Nobody goes after them, though."
  },
  "pano-kullanilmiyor": {
   "baslik": "Why does nobody open the dashboard that was built?",
   "acilis": "Three months ago an operations dashboard was built in Power BI for the warehouse managers. According to usage logs, only two people opened it in the last month.",
-  "rolun": "You're the reporting lead and you had the dashboard built. You're in Rıza Bey's office at the south warehouse.",
+  "rolun": "You're the reporting lead and you had the dashboard built. You're in Russell's office at the south warehouse.",
+  "karakter_ad": "Russell",
   "karakter_rol": "South warehouse manager",
   "ilk_soz": "I'll look at it, it's on my mind. There's just never a moment in the day."
  },
  "pazar-yeri-saticilar": {
   "baslik": "Sellers are leaving the marketplace",
   "acilis": "Of the 300 sellers who joined the company's marketplace in the last six months, 120 stopped selling within the first three months. The seller acquisition budget grows every month.",
-  "rolun": "You're the marketplace business development manager. Tunç handles the sellers.",
+  "rolun": "You're the marketplace business development manager. Duncan handles the sellers.",
+  "karakter_ad": "Duncan",
   "karakter_rol": "Category manager (marketplace)",
   "ilk_soz": "I can find sellers, that's easy. We can't keep them."
  },
  "pazarlama-satis": {
   "baslik": "Marketing and sales blame each other",
   "acilis": "The marketing team says \"sales doesn't follow up the leads we give them\", and the sales team says \"the leads are useless\". Of the 1,200 leads marketing generated last quarter, only 30 turned into sales.",
-  "rolun": "You're the commercial director and both teams report to you. Today you're hearing the sales side, from Hakan.",
+  "rolun": "You're the commercial director and both teams report to you. Today you're hearing the sales side, from Ethan.",
+  "karakter_ad": "Ethan Turner",
   "karakter_rol": "Sales team leader",
   "ilk_soz": "They send us rubbish lists. I ring, and the person doesn't even remember us."
  },
  "pazartesi-devamsizlik": {
   "baslik": "Shifts start short every Monday",
   "acilis": "Absenteeism in the warehouse is 14% on Mondays and 4% on other days. On Monday mornings shifts start short-staffed.",
-  "rolun": "You're the warehouse manager. Aslı writes up the absences.",
+  "rolun": "You're the warehouse manager. Ashley writes up the absences.",
+  "karakter_ad": "Ashley",
   "karakter_rol": "HR business partner",
   "ilk_soz": "We write it up. Next Monday, same again."
  },
  "performans-degerlendirme": {
   "baslik": "Everyone gets the same performance rating",
   "acilis": "In the annual performance review, 90% of warehouse employees were rated \"meets expectations\" or above. The same year productivity fell, and two good employees left saying \"nobody sees the difference we make\".",
-  "rolun": "You're the warehouse manager. Tuncay's ratings look like everyone else's, all high.",
+  "rolun": "You're the warehouse manager. Clifford's ratings look like everyone else's, all high.",
+  "karakter_ad": "Clifford",
   "karakter_rol": "Shift supervisor",
   "ilk_soz": "I don't have anyone who works badly. Who should I mark down?"
  },
  "personel-destegi": {
   "baslik": "Lending staff to another department always ends badly",
   "acilis": "In busy periods you lend staff from your team to other departments. In recent months the employees who are lent have been complaining, and the other department says \"the people who come are no use\".",
-  "rolun": "You manage the team. Support has been asked for again this week, and you've taken Emre aside.",
+  "rolun": "You manage the team. Support has been asked for again this week, and you've taken Luke aside.",
+  "karakter_ad": "Luke",
   "karakter_rol": "Warehouse employee",
   "ilk_soz": "Support again? Couldn't someone else go this time?"
  },
  "pilot-yayilmiyor": {
   "baslik": "Why isn't the successful pilot spreading to the other warehouses?",
   "acilis": "A voice picking system piloted in one warehouse halved picking errors. Management wanted it rolled out to the other four warehouses; six months have passed and it hasn't started in any of them.",
-  "rolun": "You're the business development manager in charge of the roll-out. Aylin's warehouse ran the pilot.",
+  "rolun": "You're the business development manager in charge of the roll-out. Evelyn's warehouse ran the pilot.",
+  "karakter_ad": "Evelyn",
   "karakter_rol": "Manager of the pilot warehouse",
   "ilk_soz": "It works here, we've got the numbers. Why the others won't take it, you'd have to ask them."
  },
  "proje-butcesi": {
   "baslik": "The project went over budget",
   "acilis": "The new racking installation project went 35% over budget. The project close-out meeting is tomorrow and finance wants a detailed explanation.",
-  "rolun": "You sponsored the project. You and Nazlı have sat down one last time before tomorrow's meeting.",
+  "rolun": "You sponsored the project. You and Megan have sat down one last time before tomorrow's meeting.",
+  "karakter_ad": "Megan",
   "karakter_rol": "Project manager",
   "ilk_soz": "The figures are ready. Things came up we didn't expect, that's the short version."
  },
  "proje-gecikmesi": {
   "baslik": "The project is being postponed for the third time",
   "acilis": "The project to move the warehouse to new handheld terminals and software has been postponed twice; now a third postponement is being discussed.",
-  "rolun": "You're the operations manager and the project's sponsor. Ece is running it.",
+  "rolun": "You're the operations manager and the project's sponsor. Ella is running it.",
+  "karakter_ad": "Ella",
   "karakter_rol": "Project specialist",
   "ilk_soz": "You're going to ask for a date. I can't promise one this time either."
  },
  "proje-toplantilari-bos": {
   "baslik": "The project team doesn't come to meetings",
   "acilis": "Over the last three weeks, an average of four people from the 12-person team came to the weekly meetings of the new labelling system project. Work is slipping.",
-  "rolun": "You're the project manager. There were four of you again today; afterwards you found Alp in the warehouse.",
+  "rolun": "You're the project manager. There were four of you again today; afterwards you found Alec in the warehouse.",
+  "karakter_ad": "Alec",
   "karakter_rol": "Warehouse representative on the project team",
   "ilk_soz": "I meant to come. I can't get away from here at that hour."
  },
  "proje-yoneticisi-yetkisiz": {
   "baslik": "The project manager can't get anyone to do the work",
-  "acilis": "Nil, the project manager of the warehouse process project, can't get work delivered on time by the people on the team; half the tasks are late. Team members prioritise their own managers' work.",
-  "rolun": "You sponsor the project. You've shut the door, and Nil has put the list of late tasks on the table.",
+  "acilis": "Nell, the project manager of the warehouse process project, can't get work delivered on time by the people on the team; half the tasks are late. Team members prioritise their own managers' work.",
+  "rolun": "You sponsor the project. You've shut the door, and Nell has put the list of late tasks on the table.",
+  "karakter_ad": "Nell",
   "karakter_rol": "Project manager",
   "ilk_soz": "I give them tasks, I give them dates. They don't have to listen to me."
  },
  "rakamlar-tutmuyor": {
   "baslik": "Why do two reports give different figures for the same KPI?",
   "acilis": "At the management meeting, the operations report showed 96% of orders shipped on time, while the customer service report showed 81%. The meeting was spent arguing over numbers.",
-  "rolun": "You're the reporting lead. Burcu worked out the 96 per cent.",
+  "rolun": "You're the reporting lead. Tina worked out the 96 per cent.",
+  "karakter_ad": "Tina",
   "karakter_rol": "Operations data analyst",
   "ilk_soz": "Ours comes straight from the WMS. Where they get theirs, I don't know."
  },
  "ramak-kala": {
   "baslik": "Near misses are up",
   "acilis": "In the last three months, near-miss reports between forklifts and pedestrians have tripled. There have been no injuries yet.",
-  "rolun": "You're the warehouse operations manager. You and Gökhan are standing where the aisles cross.",
+  "rolun": "You're the warehouse operations manager. You and Graham are standing where the aisles cross.",
+  "karakter_ad": "Graham",
   "karakter_rol": "Occupational safety specialist",
   "ilk_soz": "It happened again here yesterday. We warn them, we train them, it makes no difference."
  },
  "rampa-bekleme": {
   "baslik": "Trucks wait at the dock",
   "acilis": "Shipping trucks wait at the dock for 2.5 hours on average to be loaded. The haulage company has started invoicing waiting fees.",
-  "rolun": "You're the warehouse operations manager. The carrier's invoice came in, so you rang Volkan.",
+  "rolun": "You're the warehouse operations manager. The carrier's invoice came in, so you rang Marcus.",
+  "karakter_ad": "Marcus",
   "karakter_rol": "Shipping shift supervisor",
   "ilk_soz": "They turn up early, then bill us for waiting. Lovely."
  },
  "rapor-karar-uretmiyor": {
   "baslik": "The weekly report never leads to a decision",
   "acilis": "Every Monday a 25-page operations report goes to management. Preparing it takes a day; looking at the meeting minutes, not a single decision in the last three months was based on the report.",
-  "rolun": "You're the reporting lead. Sinan presents the report every Monday.",
+  "rolun": "You're the reporting lead. Spencer presents the report every Monday.",
+  "karakter_ad": "Spencer",
   "karakter_rol": "Operations manager",
   "ilk_soz": "The report goes out on time every week. The rest is up to management."
  },
  "rapor-surumleri": {
   "baslik": "Ten versions of the same report",
   "acilis": "At least ten versions of the monthly stock report, each with different figures for the same month, are circulating by email. Meetings argue over which figure is correct.",
-  "rolun": "Data and reporting is yours. The first file leaves Taylan's desk every month.",
+  "rolun": "Data and reporting is yours. The first file leaves Miles's desk every month.",
+  "karakter_ad": "Miles",
   "karakter_rol": "Stock analyst",
   "ilk_soz": "I send it once a month. After that, who changes which bit, I've no idea."
  },
  "sadakat-programi": {
   "baslik": "Why didn't the loyalty programme attract members?",
   "acilis": "The customer loyalty programme launched six months ago targeted 200,000 members in the first year; it now has 18,000 members, of whom 4,000 are active.",
-  "rolun": "You're the marketing director and the programme's sponsor. Sinem Hanım has brought the numbers.",
+  "rolun": "You're the marketing director and the programme's sponsor. Sylvia has brought the numbers.",
+  "karakter_ad": "Sylvia",
   "karakter_rol": "Project manager (loyalty programme)",
   "ilk_soz": "The system runs like clockwork. There's just no interest."
  },
  "saha-ekranlari": {
   "baslik": "Nobody looks at the screens on the floor",
   "acilis": "Six months ago four large screens were put up in the warehouse, showing teams' live productivity and targets. Observation showed that employees almost never look at them.",
-  "rolun": "Data and reporting is yours, and you had the screens put up. Şule works in the aisle right under one.",
+  "rolun": "Data and reporting is yours, and you had the screens put up. Polly works in the aisle right under one.",
+  "karakter_ad": "Polly",
   "karakter_rol": "Senior picker",
   "ilk_soz": "It's a nice screen. I haven't got time to look up."
  },
  "sarf-malzeme": {
   "baslik": "Spending on consumables is up",
   "acilis": "Spending on stretch film, packing tape and labels in the warehouse rose by 40% in the last six months, while shipping volume rose by only 8%.",
-  "rolun": "You're responsible for warehouse costs. Ümit has the key to the supplies cupboard.",
+  "rolun": "You're responsible for warehouse costs. Stuart has the key to the supplies cupboard.",
+  "karakter_ad": "Stuart",
   "karakter_rol": "Consumables officer",
   "ilk_soz": "I give it to whoever asks and write it in the book. How much they actually use, I can't tell you."
  },
  "satinalma-onay-suresi": {
   "baslik": "Purchase requests wait weeks for approval",
   "acilis": "Purchase requests raised by the warehouse take 18 days on average to be approved, even small ones. Warehouse teams either buy the materials they need out of their own pocket or put the work on hold.",
-  "rolun": "You're the purchasing manager. Sezer follows the requests that are waiting.",
+  "rolun": "You're the purchasing manager. Dennis follows the requests that are waiting.",
+  "karakter_ad": "Dennis",
   "karakter_rol": "Purchasing coordinator",
   "ilk_soz": "Nothing's waiting with me. It's all in approval."
  },
  "sayim-farki": {
   "baslik": "Stock count differences are growing",
   "acilis": "In the cycle counts of the last two months, stock differences have doubled. Meetings have started discussing the possibility of loss and theft.",
-  "rolun": "You're the warehouse operations manager. Gül has the count list in her hand and she doesn't look happy.",
+  "rolun": "You're the warehouse operations manager. Rose has the count list in her hand and she doesn't look happy.",
+  "karakter_ad": "Rose",
   "karakter_rol": "Inventory control officer",
   "ilk_soz": "I can see the differences too. But let me say it now, my team doesn't take anything."
  },
  "sepet-terk": {
   "baslik": "More baskets are abandoned",
   "acilis": "On a home and living e-commerce site, the share of shoppers who add items to the basket but don't complete payment rose from 68% to 81% in three months. Traffic and product count are the same.",
-  "rolun": "You're responsible for e-commerce growth. The payment pages are Ceren's.",
+  "rolun": "You're responsible for e-commerce growth. The payment pages are Sophie's.",
+  "karakter_ad": "Sophie",
   "karakter_rol": "Product manager (checkout flow)",
   "ilk_soz": "Our prices match the competition. I suppose they change their minds."
  },
  "sezonluk-iscilere": {
   "baslik": "Why don't seasonal workers come back each year?",
   "acilis": "Every year 60 seasonal workers are hired for the peak season. Only five of last year's workers came back this year; every season, hiring and training start from scratch.",
-  "rolun": "You're the warehouse manager. The ads for the new season are about to go out, and you've sat down with Bahar.",
+  "rolun": "You're the warehouse manager. The ads for the new season are about to go out, and you've sat down with April.",
+  "karakter_ad": "April",
   "karakter_rol": "HR specialist",
   "ilk_soz": "That's seasonal work, they come once and never again. We start from scratch every time."
  },
  "sikayet-tekrar": {
   "baslik": "Why does the same customer complaint keep recurring?",
   "acilis": "A large store chain has raised the same complaint for the third time in four months: cartons arrive at the store mixed up, and shelving takes longer. Each time the corrective action was closed.",
-  "rolun": "You're responsible for quality and improvement. Esra closed all three of those forms.",
+  "rolun": "You're responsible for quality and improvement. Rosie closed all three of those forms.",
+  "karakter_ad": "Rosie",
   "karakter_rol": "Customer quality officer",
   "ilk_soz": "We took action every time, there's a form for it. They're still not happy."
  },
  "sistem-kullanilmiyor": {
   "baslik": "Nobody uses the new system",
   "acilis": "Three months ago a new task management app was introduced in the warehouse and the project was closed as \"completed on time\". Today most shift supervisors still assign work with paper lists.",
-  "rolun": "You sponsored the project. Barış wrote the closing report.",
+  "rolun": "You sponsored the project. Brian wrote the closing report.",
+  "karakter_ad": "Brian",
   "karakter_rol": "Project manager",
   "ilk_soz": "The system works, the test report's there. If they don't use it, that's their choice."
  },
  "soguk-zincir": {
   "baslik": "Cold chain breaches are up",
   "acilis": "For cold chain products, shipments where the temperature loggers raised an alert rose from 2% to 9% in the last three months. A customer rejected a shipment.",
-  "rolun": "You're the warehouse operations manager. You're at the cold room door with Hilal.",
+  "rolun": "You're the warehouse operations manager. You're at the cold room door with Hope.",
+  "karakter_ad": "Hope",
   "karakter_rol": "Cold room supervisor",
   "ilk_soz": "Here are the room records, spotless. It won't be us."
  },
  "son-asamada-itiraz": {
   "baslik": "An objection at the very last stage",
   "acilis": "After eight months of work, the new returns process project was about to go live. At the final approval meeting the customer service director objected to the project and the go-live stopped.",
-  "rolun": "You sponsor the project. Cenk has just come out of the meeting.",
+  "rolun": "You sponsor the project. Craig has just come out of the meeting.",
+  "karakter_ad": "Craig",
   "karakter_rol": "Project manager",
   "ilk_soz": "Eight months. And they block it at the last minute."
  },
  "son-dakika-siparisleri": {
   "baslik": "Late orders miss the cut-off",
   "acilis": "Customers are told that orders placed by 16:00 will ship the same day. 25% of these orders slip to the next day and complaints come in.",
-  "rolun": "You're the warehouse operations manager. It's 16:20 and Tamer is running around.",
+  "rolun": "You're the warehouse operations manager. It's 16:20 and Todd is running around.",
+  "karakter_ad": "Todd",
   "karakter_rol": "Shipping coordinator",
   "ilk_soz": "After four it's always like this. We just don't make it."
  },
  "sosyal-medya-krizi": {
   "baslik": "One complaint became a crisis in two days",
   "acilis": "A customer's complaint about a faulty product reached millions of people on social media within two days and made the mainstream news. The first post had 50 likes before it turned into a crisis.",
-  "rolun": "You're the corporate communications manager. It's Monday noon and you're in a room with Irmak.",
+  "rolun": "You're the corporate communications manager. It's Monday noon and you're in a room with Brooke.",
+  "karakter_ad": "Brooke",
   "karakter_rol": "Social media team leader",
   "ilk_soz": "It was the weekend, there was no team. We opened it on Monday and it had taken off."
  },
  "standart-is": {
   "baslik": "Why aren't the standard work instructions followed?",
   "acilis": "A year ago standard work instructions were written and posted for the packing stations. On observation, at half the stations the work is done differently from the instructions, and packing times vary twofold from station to station.",
-  "rolun": "You're the improvement manager in charge of standard work. You and Emine are standing in front of the stations.",
+  "rolun": "You're the improvement manager in charge of standard work. You and Joan are standing in front of the stations.",
+  "karakter_ad": "Joan",
   "karakter_rol": "Packing team leader",
   "ilk_soz": "The instruction's up, it's right there. That's how it is on paper, sure."
  },
  "standart-sureler": {
   "baslik": "The standard times don't match reality",
   "acilis": "The staffing plan is based on standard times from a time study done two years ago. The plan deviates from actuals by 25% every day, and supervisors don't use it because \"it's never right anyway\".",
-  "rolun": "Data and reporting is yours. Fikret did the time study.",
+  "rolun": "Data and reporting is yours. Leonard did the time study.",
+  "karakter_ad": "Leonard",
   "karakter_rol": "Industrial engineer",
   "ilk_soz": "I took hundreds of observations out there. The measurement was right."
  },
  "sube-musteri-kaybi": {
   "baslik": "Why are customers leaving the branch?",
   "acilis": "At a bank's neighbourhood branch, 15% of retail customers closed their accounts or stopped using them in the last year; the regional average is 6%.",
-  "rolun": "You're the regional manager, visiting the branch today. You're having tea with Nilüfer Hanım in her office.",
+  "rolun": "You're the regional manager, visiting the branch today. You're having tea with Lydia in her office.",
+  "karakter_ad": "Lydia",
   "karakter_rol": "Branch manager",
   "ilk_soz": "The others give better interest. The rate comes from head office, it's out of my hands."
  },
  "sube-satis-baskisi": {
   "baslik": "Branch sales targets bring complaints",
   "acilis": "The branch is meeting its insurance and investment product sales targets, but over the same period complaints of \"I was sold a product I didn't want\" tripled and investigations were opened into two employees.",
-  "rolun": "You're the branch manager. Sevda leads the sales team.",
+  "rolun": "You're the branch manager. Sandra leads the sales team.",
+  "karakter_ad": "Sandra",
   "karakter_rol": "Branch sales team leader",
   "ilk_soz": "I don't set the target, it comes from above. The kids are trying to hit it."
  },
  "surec-dokumanlari": {
   "baslik": "Nobody reads the process documents",
   "acilis": "The quality system has 140 documents for warehouse processes. When a problem comes up, new employees and supervisors ask each other instead of checking the documents.",
-  "rolun": "You're responsible for quality and improvement. Hande wrote most of the documents.",
+  "rolun": "You're responsible for quality and improvement. Heather wrote most of the documents.",
+  "karakter_ad": "Heather",
   "karakter_rol": "Quality specialist",
   "ilk_soz": "It's all written down, sitting in the system. Nobody opens it."
  },
  "tahmin-tutmuyor": {
   "baslik": "Why is the demand forecast off?",
   "acilis": "The weekly staffing plan is based on the sales forecast. In the last three months the gap between the forecast and actual orders averaged 30%; some days the team is idle, some days it can't keep up.",
-  "rolun": "Operations planning is yours. İlker sends the forecast every week.",
+  "rolun": "Operations planning is yours. Ian sends the forecast every week.",
+  "karakter_ad": "Ian",
   "karakter_rol": "Demand planning analyst",
   "ilk_soz": "The model did well on past data. The market's all over the place lately."
  },
  "tartim-farklari": {
   "baslik": "Weighing differences turned into complaints",
   "acilis": "For products sold by the kilogram, customers complained of short weight 30 times in the last two months. In the warehouse check-weighing they were all recorded as \"passed\".",
-  "rolun": "You're responsible for quality and improvement. You're at the weighing station with Burçin.",
+  "rolun": "You're responsible for quality and improvement. You're at the weighing station with Bonnie.",
+  "karakter_ad": "Bonnie",
   "karakter_rol": "Quality control technician",
   "ilk_soz": "The scale's calibrated, here's the sticker. They all passed here."
  },
  "tasaron-depo": {
   "baslik": "The outsourced warehouse cost more than expected",
   "acilis": "A logistics company's warehouse was rented for seasonal overflow. The monthly per-pallet rate in the quote was reasonable, but after three months the total invoice came in 40% over budget.",
-  "rolun": "You're the business development manager, and renting that warehouse was your call. The invoices go to Gökçe.",
+  "rolun": "You're the business development manager, and renting that warehouse was your call. The invoices go to Lily.",
+  "karakter_ad": "Lily",
   "karakter_rol": "Logistics specialist",
   "ilk_soz": "I went through it line by line, nothing outside the contract. The total surprised me too."
  },
  "tedarik-sureleri": {
   "baslik": "Supply lead times have got longer",
   "acilis": "The time for goods to arrive at the warehouse after an order is placed rose from 9 days to 16 days on average in a year. Stock levels had to be increased.",
-  "rolun": "You're responsible for the supply chain. Orhan plans the orders.",
+  "rolun": "You're responsible for the supply chain. Roger plans the orders.",
+  "karakter_ad": "Roger",
   "karakter_rol": "Supply planning specialist",
   "ilk_soz": "It's got longer for everyone. Whether that's all of it, that's another question."
  },
  "tedarikci-gecikiyor": {
   "baslik": "The main supplier's deliveries are late",
   "acilis": "A third of the deliveries from the largest packaging materials supplier were late in the last two months. Several times the warehouse nearly ran out of cartons.",
-  "rolun": "You're responsible for the supply chain. Seda has dealt with this supplier for years.",
+  "rolun": "You're responsible for the supply chain. Fiona has dealt with this supplier for years.",
+  "karakter_ad": "Fiona",
   "karakter_rol": "Purchasing specialist",
   "ilk_soz": "Years, and they never slipped once. Something's happened lately."
  },
  "tedarikci-gecisi": {
   "baslik": "The switch to a new supplier caused problems",
   "acilis": "The pallet and stretch film supplier was changed to cut costs by 12%. In the two months after the switch, the number of pallets toppling during loading rose and two customers complained.",
-  "rolun": "You're the purchasing manager. Ebru handled the switch.",
+  "rolun": "You're the purchasing manager. Olivia handled the switch.",
+  "karakter_ad": "Olivia",
   "karakter_rol": "Purchasing specialist",
   "ilk_soz": "The new product matches the spec exactly. And we made the saving."
  },
  "tedarikciye-iade": {
   "baslik": "Returns to suppliers wait for months",
   "acilis": "Faulty and surplus products that should be sent back to suppliers wait in the warehouse for four months on average; the returns area has passed 120 pallets and the value of these products still hasn't been recovered.",
-  "rolun": "You're responsible for the supply chain. Feyza writes to the suppliers about returns.",
+  "rolun": "You're responsible for the supply chain. Faith writes to the suppliers about returns.",
+  "karakter_ad": "Faith",
   "karakter_rol": "Purchasing specialist",
   "ilk_soz": "We write, nobody answers. And the pallets just sit there."
  },
  "tek-tedarikci": {
   "baslik": "A single supplier, and nobody noticed",
   "acilis": "A fire broke out at the factory of the sole supplier of labels and roll materials; the warehouse couldn't print labels for three days and shipping stopped.",
-  "rolun": "You're responsible for the supply chain. That category is Gonca's.",
+  "rolun": "You're responsible for the supply chain. That category is Zoe's.",
+  "karakter_ad": "Zoe",
   "karakter_rol": "Category purchasing specialist",
   "ilk_soz": "Ten years and not one day late. Who thinks of a fire?"
  },
  "teklif-reddi": {
   "baslik": "Why do candidates turn down offers at the last minute?",
   "acilis": "In the last three months, four of the five candidates offered the shift supervisor role turned the offer down. The pay is at the market average.",
-  "rolun": "You're the warehouse manager and you do the hiring. Onur, who turned the offer down, has picked up the phone.",
+  "rolun": "You're the warehouse manager and you do the hiring. Kevin, who turned the offer down, has picked up the phone.",
+  "karakter_ad": "Kevin",
   "karakter_rol": "Candidate who declined, experienced shift supervisor",
   "ilk_soz": "Thanks for calling. I chose another place, sorry about that."
  },
  "tekrar-eden-cagrilar": {
   "baslik": "The same support calls keep coming back",
   "acilis": "Half of the calls to the warehouse support line are the same problems as last month. Calls like \"the terminal freezes\" and \"labels won't print\" are reopened every week.",
-  "rolun": "You're responsible for operations processes. Nihat has been on the support desk longest, and you're sitting next to him.",
+  "rolun": "You're responsible for operations processes. Mark has been on the support desk longest, and you're sitting next to him.",
+  "karakter_ad": "Mark",
   "karakter_rol": "Senior support technician",
   "ilk_soz": "We close them, look at the numbers. Next week the same person rings again."
  },
  "terfi-reddi": {
-  "baslik": "Selin turned down the promotion",
-  "acilis": "You offered shift responsibility to Selin, the best picker on your team. Without a moment's thought she said \"thanks, I don't want it\". There is no other strong candidate for the role.",
-  "rolun": "You're Selin's manager. The next day you asked her for a coffee.",
+  "baslik": "Amy turned down the promotion",
+  "acilis": "You offered shift responsibility to Amy, the best picker on your team. Without a moment's thought she said \"thanks, I don't want it\". There is no other strong candidate for the role.",
+  "rolun": "You're Amy's manager. The next day you asked her for a coffee.",
+  "karakter_ad": "Amy",
   "karakter_rol": "Senior picker",
   "ilk_soz": "Thank you for the offer, really. But my mind's made up."
  },
  "terminal-kayitlari": {
   "baslik": "The terminal records don't match reality",
   "acilis": "Analysis shows that in 30% of picking hours, more than one item was scanned in the same second; productivity and time reports have become unreliable.",
-  "rolun": "Data and reporting is yours. Erhan supervises the picking team.",
+  "rolun": "Data and reporting is yours. Derek supervises the picking team.",
+  "karakter_ad": "Derek",
   "karakter_rol": "Picking shift supervisor",
   "ilk_soz": "Is the right product going out? It is. Does it matter that much how they scan it?"
  },
  "teslimat-sikayetleri": {
   "baslik": "Delivery complaints are up",
   "acilis": "Half of customer complaints are now about delivery: \"shown as delivered without reaching the door\", \"the parcel came late\". Complaints doubled in a year.",
-  "rolun": "You're the e-commerce operations manager. Ayşen talks to the couriers.",
+  "rolun": "You're the e-commerce operations manager. Sheila talks to the couriers.",
+  "karakter_ad": "Sheila",
   "karakter_rol": "Logistics specialist (courier relations)",
   "ilk_soz": "They're all the same, these companies. Switch and you'll get the same again."
  },
  "testler-son-haftaya": {
   "baslik": "User tests are always left to the last week",
   "acilis": "In the last three system projects, user acceptance tests were squeezed into the final week before go-live; each time the go-live was either postponed or done with bugs.",
-  "rolun": "The project portfolio is yours. Nehir organises the tests.",
+  "rolun": "The project portfolio is yours. Marina organises the tests.",
+  "karakter_ad": "Marina",
   "karakter_rol": "Business analyst",
   "ilk_soz": "I put testing in the plan. The environment's ready on the last day, and so are the users."
  },
  "tikla-al-aksiyor": {
   "baslik": "Click-and-collect goes wrong in store",
   "acilis": "In the order-online, collect-in-store service, 35% of customers find their products not ready or wait more than 20 minutes. The service's rating is far below the store's rating.",
-  "rolun": "You're the omnichannel operations manager. You're at the pick-up point and Mehtap is on her own.",
+  "rolun": "You're the omnichannel operations manager. You're at the pick-up point and Diane is on her own.",
+  "karakter_ad": "Diane",
   "karakter_rol": "Store collection point lead",
   "ilk_soz": "The orders come in, but who's going to get them ready? There's only me."
  },
  "tiklanan-kampanya": {
   "baslik": "Lots of clicks, few sales",
   "acilis": "The digital campaign for the new product range got 400,000 clicks in two weeks; only 12% of the targeted sales were achieved.",
-  "rolun": "You're the marketing manager. The campaign is Defne's.",
+  "rolun": "You're the marketing manager. The campaign is Daphne's.",
+  "karakter_ad": "Daphne",
   "karakter_rol": "Performance marketing specialist",
   "ilk_soz": "We doubled the click target. I think there's something on the sales side."
  },
  "toplantida-sessizlik": {
   "baslik": "Why does nobody speak in team meetings?",
   "acilis": "In weekly team meetings you ask for problems or ideas, and no answer comes. After the meeting, the same people discuss problems among themselves in the corridor.",
-  "rolun": "You manage the team. Today's meeting was quiet as well, and you stopped Gamze afterwards.",
+  "rolun": "You manage the team. Today's meeting was quiet as well, and you stopped Abby afterwards.",
+  "karakter_ad": "Abby",
   "karakter_rol": "Senior warehouse employee",
   "ilk_soz": "The meeting? It was fine. Everyone had work to do, that's probably why."
  },
  "toplayici-yuruyus": {
   "baslik": "Pickers walk 14 km a shift",
   "acilis": "Pickers walk 14 km per shift on average; 60% of picking time is spent walking. A year ago the share was 40%.",
-  "rolun": "You're the warehouse operations manager. Erdem planned the layout.",
+  "rolun": "You're the warehouse operations manager. Edward planned the layout.",
+  "karakter_ad": "Edward",
   "karakter_rol": "Warehouse layout and planning specialist",
   "ilk_soz": "We did the layout from an analysis, a year ago now. There's logic to it."
  },
  "urun-olculeri": {
   "baslik": "The product dimensions in the system are wrong",
   "acilis": "The new carton selection system suggests a suitable carton for each order based on product dimensions. The packing team ignores half the suggestions; products don't fit the suggested carton or the carton is far too big.",
-  "rolun": "Data and reporting is yours and you're running the box project. Tolga looks after the product records.",
+  "rolun": "Data and reporting is yours and you're running the box project. Victor looks after the product records.",
+  "karakter_ad": "Victor",
   "karakter_rol": "Master data specialist",
   "ilk_soz": "Every measurement's filled in, no blanks. Checking whether they're right isn't our job."
  },
  "urun-puanlari": {
   "baslik": "Product ratings have dropped",
   "acilis": "The average customer rating of own-brand products fell from 4.5 to 3.7 in six months, and sales are declining too.",
-  "rolun": "You're responsible for product quality. Aras reads the reviews.",
+  "rolun": "You're responsible for product quality. Theo reads the reviews.",
+  "karakter_ad": "Theo",
   "karakter_rol": "Product quality specialist",
   "ilk_soz": "Could be a competitor having these written. That's what it looks like to me."
  },
  "usta-fikir": {
   "baslik": "Why doesn't the experienced foreman share ideas?",
-  "acilis": "Almost no suggestions come into the suggestion system from the warehouse. Hasan, a forklift foreman of 22 years, is said to know the work better than anyone, but he never speaks in meetings.",
-  "rolun": "You manage the team. It's tea break, and you've sat down next to Hasan Usta.",
+  "acilis": "Almost no suggestions come into the suggestion system from the warehouse. Peter, a forklift foreman of 22 years, is said to know the work better than anyone, but he never speaks in meetings.",
+  "rolun": "You manage the team. It's tea break, and you've sat down next to Peter Usta.",
+  "karakter_ad": "Peter",
   "karakter_rol": "Senior forklift foreman",
   "ilk_soz": "The tea's good. If you're going to ask for suggestions, I'm not a suggestions man."
  },
  "uzak-ekip": {
   "baslik": "The remote warehouse team feels cut off",
   "acilis": "The 12-person team at the small out-of-town cross-dock warehouse reports to you. In recent surveys this team's engagement score is 30 points lower than the main warehouse; two people have left.",
-  "rolun": "You're the warehouse manager and the remote site reports to you as well. Sinem is on screen.",
+  "rolun": "You're the warehouse manager and the remote site reports to you as well. Sylvia is on screen.",
+  "karakter_ad": "Sylvia",
   "karakter_rol": "Remote warehouse team leader",
   "ilk_soz": "I'm glad you called. We thought you'd forgotten us."
  },
  "vardiya-direnci": {
   "baslik": "The team is resisting the new shift pattern",
   "acilis": "To raise productivity, the warehouse will move from three 8-hour shifts to two 12-hour shifts. Since the announcement a petition has been circulating in the team and three people have resigned.",
-  "rolun": "You're the warehouse manager and the decision was yours. Yılmaz has come to your office on the team's behalf.",
+  "rolun": "You're the warehouse manager and the decision was yours. Wesley has come to your office on the team's behalf.",
+  "karakter_ad": "Wesley",
   "karakter_rol": "Team representative",
   "ilk_soz": "The team doesn't want this. I'm only speaking for them."
  },
  "vardiya-gerginlik": {
   "baslik": "Tension between the two shifts",
   "acilis": "Tension between the morning and evening shifts is growing: arguments break out at handover, and both teams accuse each other of \"leaving work half done\".",
-  "rolun": "You manage both shifts. You're hearing from Cem, who runs the evenings.",
+  "rolun": "You manage both shifts. You're hearing from Jake, who runs the evenings.",
+  "karakter_ad": "Jake",
   "karakter_rol": "Evening shift supervisor",
   "ilk_soz": "The morning lot have complained again, I expect. We've got things to say too."
  },
  "veri-paylasim-onayi": {
   "baslik": "Data sharing requests wait weeks for approval",
   "acilis": "Departments' requests for access to other departments' data for analysis wait four weeks on average for approval. Some teams now share data informally as Excel files by email.",
-  "rolun": "Data and reporting is yours. İpek goes through the requests one by one.",
+  "rolun": "Data and reporting is yours. Paige goes through the requests one by one.",
+  "karakter_ad": "Paige",
   "karakter_rol": "Data governance specialist",
   "ilk_soz": "Some of them have personal data in. If I just approve it, we'll have a headache later."
  },
  "veriye-ulasamiyor": {
   "baslik": "Why can't supervisors get to the data they need?",
   "acilis": "Shift supervisors ask the data team for a report every day to see their team's daily performance; the data team handles nearly 30 small requests a day. A reporting system that supervisors could use themselves already exists.",
-  "rolun": "You're the reporting lead. One of today's thirty requests was Yasin's, so you went down to see him.",
+  "rolun": "You're the reporting lead. One of today's thirty requests was Jason's, so you went down to see him.",
+  "karakter_ad": "Jason",
   "karakter_rol": "Shift supervisor",
   "ilk_soz": "We're giving you a lot of trouble, I know. I don't understand these systems."
  },
  "vsm-uygulanmadi": {
   "baslik": "The value stream map stayed on the wall",
   "acilis": "Six months ago a detailed value stream map (VSM) was drawn up for the order-to-shipment flow; 22 improvement opportunities were identified. So far only two have been implemented.",
-  "rolun": "You're responsible for quality and improvement. Leyla drew the map, and it's still up on the wall.",
+  "rolun": "You're responsible for quality and improvement. Laura drew the map, and it's still up on the wall.",
+  "karakter_ad": "Laura",
   "karakter_rol": "Lean specialist",
   "ilk_soz": "Everyone liked that map. Then nothing came of it."
  },
  "yanlis-sevkiyat": {
   "baslik": "Wrong products are going to stores",
   "acilis": "In the last month, \"wrong product received\" complaints from stores have tripled. Order volume and the team are the same.",
-  "rolun": "You're the warehouse operations manager. Derya runs dispatch.",
+  "rolun": "You're the warehouse operations manager. Dana runs dispatch.",
+  "karakter_ad": "Dana",
   "karakter_rol": "Shipping supervisor",
   "ilk_soz": "I saw the complaints. But the team hit its speed target for the first time this month, look at that too."
  },
  "yapay-zeka-pilotu": {
   "baslik": "Why wasn't the AI forecasting tool used?",
   "acilis": "An AI forecasting tool for staff planning was piloted for three months. Technically the tool performed well, but the planners hardly used it in their decisions and the pilot wasn't extended.",
-  "rolun": "Data and reporting is yours and you started the pilot. Pelin was one of the people meant to use it for three months.",
+  "rolun": "Data and reporting is yours and you started the pilot. Pamela was one of the people meant to use it for three months.",
+  "karakter_ad": "Pamela",
   "karakter_rol": "Staff planner",
   "ilk_soz": "It was interesting, and the numbers weren't bad. I still did the plan in my own spreadsheet."
  },
  "yatirim-onerisi": {
   "baslik": "Your investment proposal wasn't approved",
   "acilis": "The investment proposal you prepared for an automatic carton-sealing line in the warehouse failed to get approval from the investment committee for the second time. The decision letter says only \"not a priority right now\".",
-  "rolun": "You're the business development manager and the proposal is yours. Levent Bey sits on the finance side of the committee.",
+  "rolun": "You're the business development manager and the proposal is yours. Paul sits on the finance side of the committee.",
+  "karakter_ad": "Paul",
   "karakter_rol": "Finance business partner",
   "ilk_soz": "You've got the decision letter. What can I add to it?"
  },
  "yaz-izinleri": {
   "baslik": "Summer holidays are a crisis every year",
   "acilis": "Every summer in July and August many people in the warehouse are on leave at the same time; shipments are delayed and those left behind do overtime.",
-  "rolun": "You're the warehouse manager. Gülay signs the leave forms.",
+  "rolun": "You're the warehouse manager. Nora signs the leave forms.",
+  "karakter_ad": "Nora",
   "karakter_rol": "Shift supervisor",
   "ilk_soz": "They've all got kids, school closes and they want time off. Who do I say no to?"
  },
  "yazilim-ekibi-ayrilik": {
   "baslik": "Why are people leaving the software team one after another?",
   "acilis": "Five people have left the e-commerce company's 14-person software team in the last six months; new hires also leave before completing their first year.",
-  "rolun": "You're the HR partner for the technology team. You heard in the corridor that Kaya is leaving.",
+  "rolun": "You're the HR partner for the technology team. You heard in the corridor that Keith is leaving.",
+  "karakter_ad": "Keith",
   "karakter_rol": "Senior software developer",
   "ilk_soz": "I've got an offer, I'm thinking about it. I've no problem with this place."
  },
  "yeni-amir": {
   "baslik": "The team won't accept the new supervisor",
-  "acilis": "Sena, a shift supervisor hired from outside three months ago, has lost two people from her team; the team doesn't follow her instructions and everyone keeps consulting the previous supervisor.",
-  "rolun": "You're Sena's manager. She brought it up herself in this week's meeting.",
+  "acilis": "Hannah, a shift supervisor hired from outside three months ago, has lost two people from her team; the team doesn't follow her instructions and everyone keeps consulting the previous supervisor.",
+  "rolun": "You're Hannah's manager. She brought it up herself in this week's meeting.",
+  "karakter_ad": "Hannah",
   "karakter_rol": "New shift supervisor",
   "ilk_soz": "I think they're testing me. Whatever I say, they go and ask their old supervisor."
  },
  "yeni-hizmet": {
   "baslik": "The new service package isn't selling",
   "acilis": "Six months ago you started offering existing customers a value-added service package (labelling, kitting, returns management). The target was 10 customers; only 1 customer took it.",
-  "rolun": "You're the business development manager and you designed the package. Burak is one of the longest-serving people in sales.",
+  "rolun": "You're the business development manager and you designed the package. Ben is one of the longest-serving people in sales.",
+  "karakter_ad": "Ben",
   "karakter_rol": "Senior account representative",
   "ilk_soz": "It's a good package. It's a bit different in front of a customer."
  },
  "yeni-magaza-acilisi": {
   "baslik": "The new store opened below target",
   "acilis": "A store opened in a new shopping mall reached only 55% of its sales target in the first three months. The opening project was completed on time and on budget.",
-  "rolun": "You sponsor the store openings. Rüzgar ran this one.",
+  "rolun": "You sponsor the store openings. Robin ran this one.",
+  "karakter_ad": "Robin",
   "karakter_rol": "Store opening project manager",
   "ilk_soz": "We opened on the day and didn't go over budget. So the project's done."
  },
  "yeni-musteri-devreye": {
   "baslik": "Onboarding the new customer is delayed",
   "acilis": "A new e-commerce customer's operation was to move into the warehouse; the start date has been postponed twice and the customer has started talking about leaving the contract.",
-  "rolun": "You're the business development manager and you brought this customer in. Arda is handling the onboarding.",
+  "rolun": "You're the business development manager and you brought this customer in. Aaron is handling the onboarding.",
+  "karakter_ad": "Aaron",
   "karakter_rol": "Operations specialist",
   "ilk_soz": "Every week they ask for something new. I can't give a date like that."
  },
  "yeni-sisteme-kaygi": {
-  "baslik": "The new system is coming and Hasan is worried",
-  "acilis": "A voice picking system arrives at the warehouse in two weeks. Hasan, the most senior person on the team, missed both training sessions, and people say he said at break \"this will finish us\".",
-  "rolun": "You're the process manager leading the change. You can also ask Hasan what he'd like to choose for himself; not everything is settled yet.",
+  "baslik": "The new system is coming and Peter is worried",
+  "acilis": "A voice picking system arrives at the warehouse in two weeks. Peter, the most senior person on the team, missed both training sessions, and people say he said at break \"this will finish us\".",
+  "rolun": "You're the process manager leading the change. You can also ask Peter what he'd like to choose for himself; not everything is settled yet.",
+  "karakter_ad": "Peter",
   "karakter_rol": "Senior picker",
   "ilk_soz": "I couldn't make the training, there was work. Whatever you say."
  },
  "yerel-tedarikci": {
   "baslik": "The switch to a local supplier stalled halfway",
   "acilis": "To cut transport cost and time, a decision was made to move half of packaging materials to a local supplier. Six months later the local supplier's share was stuck at 10% and the switch had effectively stopped.",
-  "rolun": "You're the purchasing manager. Lale took on the switch.",
+  "rolun": "You're the purchasing manager. Violet took on the switch.",
+  "karakter_ad": "Violet",
   "karakter_rol": "Purchasing specialist",
   "ilk_soz": "I believed in it. Every step of the way somebody said let's go back to the old one."
  },
  "yesil-rapor": {
   "baslik": "The status report is always green, so why wasn't the project delivered?",
   "acilis": "The weekly status report for the warehouse management system migration project has been green for six months. Two weeks before go-live the test team reported 140 open defects and the go-live was postponed.",
-  "rolun": "You're on the steering committee. You're with Okan from the business side, after the meeting.",
+  "rolun": "You're on the steering committee. You're with Rob from the business side, after the meeting.",
+  "karakter_ad": "Rob",
   "karakter_rol": "Business-side team leader",
   "ilk_soz": "It was green, yes. There wasn't anyone who didn't know better."
  },
  "yildiz-dusus": {
   "baslik": "Your best employee's performance has dropped",
-  "acilis": "Kübra, the team's highest-performing picker for two years, has seen her productivity fall by 25% in the last three months and has been late to work twice. She had never had any problems before.",
-  "rolun": "You're Kübra's manager. HR hasn't asked anything yet, and you wanted to talk first.",
+  "acilis": "Tessa, the team's highest-performing picker for two years, has seen her productivity fall by 25% in the last three months and has been late to work twice. She had never had any problems before.",
+  "rolun": "You're Tessa's manager. HR hasn't asked anything yet, and you wanted to talk first.",
+  "karakter_ad": "Tessa",
   "karakter_rol": "Senior picker",
   "ilk_soz": "It's nothing, I'll sort it out. I've been busy."
  },
  "yogun-saatte-kimse-yok": {
   "baslik": "Not enough staff at peak hours",
   "acilis": "Half of the store's customers come between 18:00 and 21:00 and on weekend afternoons, but the number of staff at these times is below the daily average.",
-  "rolun": "You look after HR and operations for the region. Selda, the assistant store manager, makes the shift plan.",
+  "rolun": "You look after HR and operations for the region. Sally, the assistant store manager, makes the shift plan.",
+  "karakter_ad": "Sally",
   "karakter_rol": "Assistant store manager",
   "ilk_soz": "I do the plan, but that's the headcount and those are the rules. My hands are tied."
  },
  "zam-memnuniyet": {
   "baslik": "Why didn't the pay rise bring satisfaction?",
   "acilis": "Warehouse employees got a 35% pay rise, above inflation. In a survey a month after the rise, pay satisfaction fell and two senior employees resigned.",
-  "rolun": "You're the warehouse manager. Özgür has just left the survey results on your desk.",
+  "rolun": "You're the warehouse manager. Reuben has just left the survey results on your desk.",
+  "karakter_ad": "Reuben",
   "karakter_rol": "HR business partner",
   "ilk_soz": "We gave thirty-five per cent, above the market. I don't get the reaction either."
  },
  "zorunlu-egitimler": {
   "baslik": "Mandatory training isn't getting done",
   "acilis": "The completion rate for warehouse employees' mandatory training (occupational safety, fire, forklift rules) this period is 41%. It was flagged in an audit.",
-  "rolun": "You're the warehouse manager. Mine keeps the training calendar.",
+  "rolun": "You're the warehouse manager. Molly keeps the training calendar.",
+  "karakter_ad": "Molly",
   "karakter_rol": "Training specialist",
   "ilk_soz": "It's all in the system, I emailed everyone. Nobody clicks."
  }

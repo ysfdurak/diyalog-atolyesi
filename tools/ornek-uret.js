@@ -26,7 +26,7 @@ const TAHMIN = 'Yeni adresleme düzeni gece ekibine eğitim verilmeden devreye g
 // alanından gelir (gerçek İngilizce oturumda olduğu gibi).
 const ADIMLAR_EN = [
   { soru: 'Has the team been working half-heartedly lately?', cevap: "There's some tiredness, of course; night work isn't easy.",
-    not: 'The question assumes from the start that the cause is "unwillingness", and Serkan fell back on a ready-made answer.', daha_iyi: 'How have things been going on the night shift in recent weeks?' },
+    not: 'The question assumes from the start that the cause is "unwillingness", and Liam fell back on a ready-made answer.', daha_iyi: 'How have things been going on the night shift in recent weeks?' },
   { soru: 'What changed in the warehouse just before productivity dropped?', cevap: "About three weeks ago we moved to a new location addressing scheme. The day team got training, but our turn never came.",
     not: 'An open question about timing; it brought out the first critical fact.', daha_iyi: '' },
   { soru: 'Without training, where do pickers struggle most with the new scheme?', cevap: 'They often get a "location not found" error. Time goes on searching for the product.',

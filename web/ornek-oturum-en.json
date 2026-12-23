@@ -3,7 +3,7 @@
   "senaryo": {
     "id": "depo-verim-dususu",
     "baslik": "Productivity has dropped on the night shift",
-    "karakterAdi": "Serkan",
+    "karakterAdi": "Liam",
     "varyant": "v1",
     "varyantNo": 1,
     "varyantSayisi": 3
@@ -88,7 +88,7 @@
       "no": 1,
       "tur": "kapali",
       "yonlendirici": true,
-      "not": "The question assumes from the start that the cause is \"unwillingness\", and Serkan fell back on a ready-made answer.",
+      "not": "The question assumes from the start that the cause is \"unwillingness\", and Liam fell back on a ready-made answer.",
       "dahaIyi": "How have things been going on the night shift in recent weeks?",
       "soru": "Has the team been working half-heartedly lately?",
       "cevap": "There's some tiredness, of course; night work isn't easy."

@@ -74,7 +74,7 @@
    "gizli_bilgiler": [
     {
      "id": "anahtar-kullanici",
-     "bilgi": "The only key user who knows the warehouse processes is shift supervisor Hakan; because he can't be taken off operations, he can only give the project a few hours a week.",
+     "bilgi": "The only key user who knows the warehouse processes is shift supervisor Ethan; because he can't be taken off operations, he can only give the project a few hours a week.",
      "acilma_kosulu": "If asked who is on the project or how they split their time",
      "ipucu_kelimeler": [
       "who",
@@ -85,7 +85,7 @@
     },
     {
      "id": "cevapsiz-sorular",
-     "bilgi": "More than 40 process questions are waiting for Hakan's answer; development is stalled because of unanswered questions.",
+     "bilgi": "More than 40 process questions are waiting for Ethan's answer; development is stalled because of unanswered questions.",
      "acilma_kosulu": "If asked what is holding up the work most or where things are stuck",
      "ipucu_kelimeler": [
       "holding up",
@@ -96,7 +96,7 @@
     },
     {
      "id": "planda-yok",
-     "bilgi": "No time was set aside for Hakan in the project plan; his operations targets weren't lowered for this time either.",
+     "bilgi": "No time was set aside for Ethan in the project plan; his operations targets weren't lowered for this time either.",
      "acilma_kosulu": "If asked what has changed since the planned date or how the plan was made",
      "ipucu_kelimeler": [
       "chang",
@@ -107,8 +107,8 @@
     },
     {
      "id": "izinde-durdu",
-     "bilgi": "When Hakan went on leave for two weeks, the project stopped completely.",
-     "acilma_kosulu": "If asked what happens when Hakan isn't there",
+     "bilgi": "When Ethan went on leave for two weeks, the project stopped completely.",
+     "acilma_kosulu": "If asked what happens when Ethan isn't there",
      "ipucu_kelimeler": [
       "leave",
       "away",
