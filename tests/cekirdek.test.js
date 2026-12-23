@@ -361,8 +361,11 @@ test('ingilizce: her senaryonun İngilizce özeti eksiksiz; fazlalık yok', () =
     const e = ingilizce[id];
     assert.ok(e, `senaryolar-en/ozet.json içinde "${id}" yok`);
     for (const alan of EN_ALANLARI) assert.ok(typeof e[alan] === 'string' && e[alan].trim(), `${id}.${alan} boş`);
-    // Türkçe kalmış alan yakalansın: İngilizce metinde Türkçeye özgü harf olmaz (kişi adları hariç tutulur).
+    // Türkçe kalmış alan yakalansın: İngilizce metinde Türkçeye özgü harf olmaz (kişi adları da İngilizcedir).
     const ad = senaryolar.get(id).karakter.ad;
+    // Karakterin Türkçe adı İngilizcede kalmasın: oyuncu metinde bir ad, sohbette başka ad görmesin.
+    const tam = readFileSync(join(kok, 'senaryolar-en', `${id}.json`), 'utf8');
+    assert.doesNotMatch(JSON.stringify(e) + (ad === 'Mine' ? '' : tam), new RegExp(`(?<![\\p{L}])${ad.split(' ')[0]}(?![\\p{L}])`, 'u'), `${id}: Türkçe karakter adı`);
     for (const alan of EN_ALANLARI) assert.ok(!/[ğışĞŞİ]/.test(e[alan].replaceAll(ad, '').replace(/\b[A-ZÇĞİÖŞÜ][a-zçğıöşü]+\b/g, '')), `${id}.${alan} Türkçe görünüyor`);
   }
   for (const id of Object.keys(ingilizce)) assert.ok(senaryolar.has(id), `fazla kayıt: ${id}`);
@@ -375,7 +378,8 @@ test('ingilizce: liste ve oturum İngilizce alanları döner, gizli bilgi sızma
   assert.deepEqual(tr, herkeseAcik(depoTemel));
   assert.equal(en.baslik, ingilizce['depo-verim-dususu'].baslik);
   assert.equal(en.karakter.ilkSoz, ingilizce['depo-verim-dususu'].ilk_soz);
-  assert.equal(en.karakter.ad, tr.karakter.ad);
+  assert.equal(en.karakter.ad, ingilizce[en.id].karakter_ad);
+  assert.notEqual(en.karakter.ad, tr.karakter.ad);
   assert.ok(!JSON.stringify(en).includes('gizli_bilgiler'));
 
   const b = servis.baslat({ senaryoId: 'depo-verim-dususu', dil: 'en' });

@@ -99,7 +99,7 @@
     },
     {
      "id": "yetki-gitti",
-     "bilgi": "Logistics decisions now sit with the group's central procurement team; Kerem no longer has approval authority.",
+     "bilgi": "Logistics decisions now sit with the group's central procurement team; Tom no longer has approval authority.",
      "acilma_kosulu": "If asked how the decision moves forward or who is involved in the process",
      "ipucu_kelimeler": [
       "decision",
@@ -146,7 +146,7 @@
    "gizli_bilgiler": [
     {
      "id": "calisanlar",
-     "bilgi": "40 people work in the company's own warehouse; outsourcing means an uncertain future for them, and this is what weighs on Kerem most.",
+     "bilgi": "40 people work in the company's own warehouse; outsourcing means an uncertain future for them, and this is what weighs on Tom most.",
      "acilma_kosulu": "If asked what is challenging him most these days",
      "ipucu_kelimeler": [
       "challeng",
@@ -181,8 +181,8 @@
     },
     {
      "id": "kendisi-destekliyor",
-     "bilgi": "Kerem personally supports outsourcing.",
-     "acilma_kosulu": "If asked for Kerem's personal opinion",
+     "bilgi": "Tom personally supports outsourcing.",
+     "acilma_kosulu": "If asked for Tom's personal opinion",
      "ipucu_kelimeler": [
       "personal",
       "in your view",

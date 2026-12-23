@@ -68,11 +68,11 @@
   },
   {
    "id": "v2",
-   "not": "Knowledge sits with one person: only Nihat knows the fix",
+   "not": "Knowledge sits with one person: only Mark knows the fix",
    "gizli_bilgiler": [
     {
      "id": "yazilmiyor",
-     "bilgi": "Only Nihat knows the permanent fix for label printer and terminal problems; fixes aren't written down anywhere.",
+     "bilgi": "Only Mark knows the permanent fix for label printer and terminal problems; fixes aren't written down anywhere.",
      "acilma_kosulu": "If asked where fixes are written or how they're shared",
      "ipucu_kelimeler": [
       "written",
@@ -82,7 +82,7 @@
     },
     {
      "id": "gece",
-     "bilgi": "Most repeat calls are opened on the night shift, when Nihat doesn't work; the other technicians get round the problem temporarily.",
+     "bilgi": "Most repeat calls are opened on the night shift, when Mark doesn't work; the other technicians get round the problem temporarily.",
      "acilma_kosulu": "If asked at what times and from whom calls come",
      "ipucu_kelimeler": [
       "what times",
@@ -111,12 +111,12 @@
      ]
     }
    ],
-   "kok_neden": "The knowledge of the fix sits with one person. Only Nihat knows the permanent fix and it isn't written anywhere; when he's not there, others apply temporary fixes, and since calls go into the \"other\" category, the repetition isn't visible.",
+   "kok_neden": "The knowledge of the fix sits with one person. Only Mark knows the permanent fix and it isn't written anywhere; when he's not there, others apply temporary fixes, and since calls go into the \"other\" category, the repetition isn't visible.",
    "kok_neden_kelimeler": [
     "one person",
     "not written",
     "knowledge",
-    "nihat",
+    "lucas",
     "categor"
    ]
   },

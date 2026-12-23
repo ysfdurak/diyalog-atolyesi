@@ -122,11 +122,11 @@ export function senaryolariYukle(klasor) {
 export const VARSAYILAN_SEKTOR = 'Depo ve lojistik';
 
 /**
- * İngilizce özet dosyası (senaryolar-en/ozet.json): {id: {baslik, acilis, rolun, karakter_rol, ilk_soz}}.
+ * İngilizce özet dosyası (senaryolar-en/ozet.json): {id: {baslik, acilis, rolun, karakter_ad, karakter_rol, ilk_soz}}.
  * Senaryo dosyalarına dokunulmaz; İngilizce oturumda bu alanlar Türkçenin yerine geçer. Eksik dosya ya da eksik
  * senaryo hata değildir (Türkçe gösterilir); tamlığı tests/cekirdek.test.js denetler.
  */
-export const EN_ALANLARI = ['baslik', 'acilis', 'rolun', 'karakter_rol', 'ilk_soz'];
+export const EN_ALANLARI = ['baslik', 'acilis', 'rolun', 'karakter_ad', 'karakter_rol', 'ilk_soz'];
 export function ingilizceOzetYukle(dosya) {
   try {
     return JSON.parse(readFileSync(dosya, 'utf8'));
@@ -199,7 +199,7 @@ export function ingilizceSenaryolariYukle(klasor, senaryolar, ozet = {}) {
       ...tr,
       icerik_dili: 'en',
       baslik: o.baslik || tr.baslik, acilis: o.acilis || tr.acilis, rolun: o.rolun || tr.rolun,
-      karakter: { ...tr.karakter, rol: o.karakter_rol || tr.karakter.rol, ilk_soz: o.ilk_soz || tr.karakter.ilk_soz, tavir: en.tavir },
+      karakter: { ...tr.karakter, ad: o.karakter_ad || tr.karakter.ad, rol: o.karakter_rol || tr.karakter.rol, ilk_soz: o.ilk_soz || tr.karakter.ilk_soz, tavir: en.tavir },
       yaniltici_ipuclari: en.yaniltici_ipuclari, ideal_sorular: en.ideal_sorular, varyantlar,
       ...(tr.mevzuat_notu !== undefined && { mevzuat_notu: en.mevzuat_notu }),
     };
@@ -226,7 +226,7 @@ export function herkeseAcik(s, en) {
     rolun: e('rolun', s.rolun),
     soruHakki: s.soru_hakki,
     varyantlar: s.varyantlar.map((v) => v.id), // yalnızca kimlikler (v1, v2…); içerik rapora kadar gizli
-    karakter: { ad: s.karakter.ad, rol: e('karakter_rol', s.karakter.rol), ilkSoz: e('ilk_soz', s.karakter.ilk_soz) },
+    karakter: { ad: e('karakter_ad', s.karakter.ad), rol: e('karakter_rol', s.karakter.rol), ilkSoz: e('ilk_soz', s.karakter.ilk_soz) },
   };
 }
 

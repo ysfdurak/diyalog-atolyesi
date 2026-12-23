@@ -52,7 +52,7 @@ Nasıl çalışır:
 - **Eksik çeviri denetimi:** `python3 tools/i18n/i18n_kontrol.py`. CI de çalıştırır.
   - Yalnız site sahibine giden bildirimler ve MCP iletileri bilerek Türkçe kalır (`__()` ile sarılmaz).
 - **Senaryolar:** 166 senaryonun tamamı İngilizcede birebir var.
-  - Başlık, açılış, rol, karakter rolü ve ilk söz `senaryolar-en/ozet.json` dosyasında.
+  - Başlık, açılış, rol, karakterin İngilizce adı, karakter rolü ve ilk söz `senaryolar-en/ozet.json` dosyasında.
   - Karakter tavrı, yanıltıcı ipuçları, ideal sorular ve her varyantın gizli bilgileri, açılma koşulları, ipucu kelimeleri ve kök nedeni `senaryolar-en/<id>.json` dosyasında.
   - İngilizce dosya yalnız metin taşır; kimlikler, önem, zorluk ve soru hakkı Türkçe dosyadan gelir. Açılışta ikisi birleşir ve aynı doğrulamadan geçer; kimliği ya da sayısı tutmayan dosyayla sunucu başlamaz.
   - Yeni senaryo eklenince iki İngilizce dosya da yazılır; yazılmazsa `npm test` kırmızıya düşer (eksik dosya, sayı farkı, Türkçe kalmış metin).

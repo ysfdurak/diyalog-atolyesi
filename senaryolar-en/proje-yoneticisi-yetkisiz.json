@@ -2,7 +2,7 @@
  "tavir": "Capable but worn out; says \"nobody has to listen to me\". Speaks openly when she feels supported.",
  "yaniltici_ipuclari": [
   "The team is undisciplined.",
-  "Nil isn't tough enough."
+  "Nell isn't tough enough."
  ],
  "ideal_sorular": [
   "How was the team members' time arranged at the start of the project?",
@@ -38,7 +38,7 @@
     },
     {
      "id": "b3",
-     "bilgi": "When a task is late, Nil can only send reminders; she has no authority or channel to talk to the team member's manager.",
+     "bilgi": "When a task is late, Nell can only send reminders; she has no authority or channel to talk to the team member's manager.",
      "acilma_kosulu": "If asked what can be done when a task is late",
      "ipucu_kelimeler": [
       "task is late",
@@ -56,7 +56,7 @@
      ]
     }
    ],
-   "kok_neden": "Nil can't get work done because project time was never secured from the managers. Team members' time wasn't discussed with their line managers, only their own managers evaluate them, and Nil has no tool other than reminders.",
+   "kok_neden": "Nell can't get work done because project time was never secured from the managers. Team members' time wasn't discussed with their line managers, only their own managers evaluate them, and Nell has no tool other than reminders.",
    "kok_neden_kelimeler": [
     "manager",
     "time",
@@ -71,7 +71,7 @@
    "gizli_bilgiler": [
     {
      "id": "b1",
-     "bilgi": "Nil asked the sponsor for support twice; both times she was told \"you handle it\", and the sponsor never spoke to the team.",
+     "bilgi": "Nell asked the sponsor for support twice; both times she was told \"you handle it\", and the sponsor never spoke to the team.",
      "acilma_kosulu": "If asked about asking the sponsor for support",
      "ipucu_kelimeler": [
       "last ask",
@@ -81,7 +81,7 @@
     },
     {
      "id": "b2",
-     "bilgi": "At the start of the project the teams' time was arranged, but the sponsor didn't attend the kick-off meeting; the team only heard about the project's importance from Nil.",
+     "bilgi": "At the start of the project the teams' time was arranged, but the sponsor didn't attend the kick-off meeting; the team only heard about the project's importance from Nell.",
      "acilma_kosulu": "If asked how team time was arranged",
      "ipucu_kelimeler": [
       "time arranged",
@@ -92,7 +92,7 @@
     },
     {
      "id": "b3",
-     "bilgi": "When a task is late, Nil can pass it on to the sponsor, but the sponsor doesn't react to delays; the team knows this leads nowhere.",
+     "bilgi": "When a task is late, Nell can pass it on to the sponsor, but the sponsor doesn't react to delays; the team knows this leads nowhere.",
      "acilma_kosulu": "If asked what can be done when a task is late",
      "ipucu_kelimeler": [
       "task is late",
@@ -110,7 +110,7 @@
      ]
     }
    ],
-   "kok_neden": "Nil can't get work done because the sponsor is invisible. The sponsor didn't attend the kick-off, said \"you handle it\" when asked for support, and since he doesn't react to delays, the team thinks the project's priority isn't real.",
+   "kok_neden": "Nell can't get work done because the sponsor is invisible. The sponsor didn't attend the kick-off, said \"you handle it\" when asked for support, and since he doesn't react to delays, the team thinks the project's priority isn't real.",
    "kok_neden_kelimeler": [
     "sponsor",
     "invisible",
@@ -164,7 +164,7 @@
      ]
     }
    ],
-   "kok_neden": "Nil can't get work done because the tasks are unclear. They're handed out verbally with only a title and a date, what's wanted and what \"done\" means aren't defined, and the team delays each task according to its own interpretation.",
+   "kok_neden": "Nell can't get work done because the tasks are unclear. They're handed out verbally with only a title and a date, what's wanted and what \"done\" means aren't defined, and the team delays each task according to its own interpretation.",
    "kok_neden_kelimeler": [
     "unclear",
     "definition",
