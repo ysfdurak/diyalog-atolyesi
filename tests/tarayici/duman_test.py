@@ -20,7 +20,12 @@ try:
         b = p.chromium.launch(**({'executable_path': CHROME} if CHROME else {}))
         pg = b.new_page(locale='tr-TR'); hatalar = []; pg.on('pageerror', lambda e: hatalar.append(str(e)))
         pg.goto(URL); pg.wait_for_timeout(1500)
-        pg.get_by_role('button', name='Başla').first.click(); pg.wait_for_timeout(1500)
+        # Sabit senaryo: ilk "Başla" günün senaryosudur ve her gün değişir. 23 Aralık 2026'da ekip yönetimi senaryosu gelince
+        # aşağıdaki "yaklaşım notu yok" beklentisi kodda değişiklik olmadan kırmızıya döndü.
+        kart = pg.locator('article.kart', has_text='Gişe çalışanları ilk yılda ayrılıyor')
+        while not kart.is_visible() and pg.locator('#daha-fazla').is_visible():
+            pg.locator('#daha-fazla').click(); pg.wait_for_timeout(300)
+        kart.get_by_role('button', name='Başla').click(); pg.wait_for_timeout(1500)
         ok('soru alanı açıldı', pg.locator('#soru').count() == 1)
         ok('veri notu ve gizlilik bağlantısı var', pg.locator('#veri-notu a[href="/gizlilik.html"]').count() == 1)
         # Metin uzunluğu değil mesaj sayısı: kısa cevaplı senaryoda veri notu kalkınca metin kısalabiliyor.
