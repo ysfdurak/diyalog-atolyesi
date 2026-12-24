@@ -123,7 +123,7 @@ const yanit = await model.karakter({ … });          // para burada harcanır
 
 - **Konuşma metni neden sekmede saklanmıyor?** Uygulama "konuşma kaydedilmez" diyor. Kimlik yeter; metin zaten sunucunun belleğinde.
 - **Değerlendirme sürerken yenilenirse:** Sunucu raporu 5 dakika tutar, düğme "Raporu aç" olur.
-- **Soru sorulmamışsa:** Kutu çıkmaz ve çıkışta onay sorulmaz, çünkü kaybedilecek hak yoktur.
+- **Soru sorulmamışsa:** Kutu çıkmaz ve çıkışta onay sorulmaz, çünkü kaybedilecek hak yoktur. Yalnız gönderilmemiş yazı varsa "çıkarsan silinir" diye sorulur.
 
 ## 6. Sunucu ve yayın
 

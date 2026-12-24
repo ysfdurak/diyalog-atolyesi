@@ -241,5 +241,6 @@ window.I18N_EN = {
  "Yarım kalan bir konuşman var.": "You have an unfinished conversation.",
  "Raporu aç": "Open the report",
  "Yarım kalan konuşmana dön": "Return to your unfinished conversation",
- "Bırak": "Discard"
+ "Bırak": "Discard",
+ "Yazdığın soruyu göndermedin; çıkarsan silinir. Çıkılsın mı?": "You haven’t sent the question you typed; it will be lost if you leave. Leave anyway?"
 };

@@ -41,8 +41,12 @@ const icerik = (etiket, ozellikler, ...cocuklar) => el(etiket, { ...ozellikler, 
 const durum = { sunucu: null, oturum: null, rapor: null, ornek: null };
 
 /** Açık oturumdan çıkış onayı: dil düğmesi, "← Senaryolar", marka bağlantısı ve tarayıcının Geri tuşu aynı soruyu sorar.
- *  Hak ilk soruda düşer; hiç soru sorulmadıysa kaybedilecek bir şey yoktur, sorulmaz. */
-const cikabilir = () => !durum.oturum?.hakDustu || confirm(__('Oturumdan çıkarsan bu oturum hakkın geri gelmez. Çıkılsın mı?'));
+ *  Hak ilk soruda düşer; soru sorulmadıysa yalnız gönderilmemiş yazı varsa sorulur. */
+const gonderilmemisYazi = () => !!durum.oturum && [...kok.querySelectorAll('#soru, #tahmin')].some((a) => a.value.trim());
+const cikabilir = () => {
+  if (durum.oturum?.hakDustu) return confirm(__('Oturumdan çıkarsan bu oturum hakkın geri gelmez. Çıkılsın mı?'));
+  return !gonderilmemisYazi() || confirm(__('Yazdığın soruyu göndermedin; çıkarsan silinir. Çıkılsın mı?'));
+};
 // --- Yarım kalan konuşma ----------------------------------------------------------
 // Telefonda başka uygulamaya geçince tarayıcı sekmeyi yeniden yükleyebilir; konuşma sunucuda 45 dakika durur (DIY-04).
 // Sekmede yalnız oturum kimliği tutulur, konuşma metni sunucudan geri alınır. sessionStorage sekmeyle birlikte silinir.
@@ -791,9 +795,9 @@ window.addEventListener('popstate', () => {
   else if (location.hash === '#ornek') ornekGoster(false);
   else anaSayfa();
 });
-// Soru sorulmuş oturum varken sekme kapanırsa tarayıcı onay sorar (oturum hakkı geri gelmez).
+// Soru sorulmuş oturum ya da gönderilmemiş yazı varken sekme kapanırsa tarayıcı onay sorar.
 window.addEventListener('beforeunload', (e) => {
-  if (durum.oturum?.hakDustu) e.preventDefault();
+  if (durum.oturum?.hakDustu || gonderilmemisYazi()) e.preventDefault();
 });
 
 if (location.hash === '#ornek') anaSayfa().then(() => ornekGoster()); else anaSayfa();

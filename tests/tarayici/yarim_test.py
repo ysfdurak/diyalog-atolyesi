@@ -30,6 +30,8 @@ try:
         pg.goto(URL); pg.wait_for_selector('.kahraman'); tam = hak()
         basla(); pg.get_by_role('link', name='← Senaryolar').click(); pg.wait_for_selector('.kahraman')
         ok('soru sormadan çıkınca hak tam, onay sorulmadı', hak() == tam and not sorulan)
+        basla(); pg.fill('#soru', 'Yarım soru'); pg.get_by_role('link', name='← Senaryolar').click(); pg.wait_for_selector('.kahraman')
+        ok('gönderilmemiş yazı varken çıkışta sorulur, hak tam', sorulan == ['confirm'] and hak() == tam)
         basla(); pg.reload(); pg.wait_for_selector('.kahraman'); pg.wait_for_timeout(300)
         ok('soru sorulmamış konuşma için devam kutusu çıkmaz', pg.locator('#yarim-konusma').count() == 0)
         basla(); sor('Bu sorunu ilk ne zaman fark ettin?'); sor('O gün başka ne değişti?')
