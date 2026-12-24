@@ -257,6 +257,7 @@ Aynı kök nedeni ikinci kez bulmak beceri değil hatırlamadır; sayılırsa sk
 
 | Tarih | Değişiklik |
 |---|---|
+| 2026-12-24 | 0.1.11 · Arayüz dosyaları (HTML, betik, stil) sunucudan sıkıştırılmış gider (100 → 32 KB) ve değişmediyse yeniden inmez (ETag, 304); kurumun ters vekilinde sıkıştırma kapalı olsa da telefonda ilk açılış uzamaz. API yanıtları bilerek sıkıştırılmaz (`server/statik.js`, `tests/statik.test.js`). |
 | 2026-12-24 | 0.1.11 · DIY-03: kişi başına hak imzalı çerezle, bağlantı tavanı 15. DIY-05: "Raporu indir", "Gelişimimi indir"; kaydedilemeyen skor ana ekranda da söylenir ve indirilen dosyada bulunur. DIY-07: ilk kartlarda her sektör |
 | 2026-12-24 | 0.1.10 · Denetim DIY-02: hak ilk soruda düşer, IPv6 /64 bloğuyla sayılır, yer dolunca boş oturum kapanır. DIY-04: sayfa yenilenince "Yarım kalan konuşmana dön". DIY-06: README'de eski test sayısı ve "Arayüz Türkçedir" düzeltildi; bu rehberin eski sayıları (122 senaryo, 71 test) güncellendi. |
 | 2026-12-22 | Sunucudaki tarih, metin katlama ve MCP özeti ortak çatıdan gelir; davranış aynı. |

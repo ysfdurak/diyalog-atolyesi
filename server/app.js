@@ -12,6 +12,7 @@ import { ModelHatasi } from '../src/cekirdek/model.js';
 import { createMcpHandler } from './mcp.js';
 import { tahminiUsd } from '../src/cekirdek/fiyat.js';
 import { anahtarBul, sunulanAnahtar } from './ortak-mcp.js';
+import { statikSunucu } from './statik.js';
 import { trGunu } from './ortak-zaman.js';
 
 const TURLER = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.json': 'application/json; charset=utf-8', '.svg': 'image/svg+xml' };
@@ -44,6 +45,7 @@ export function createApp({ config, store, model: hamModel, bildirim = { gonder:
   const mcpAnahtarlari = config.mcpAnahtarlari.map((a) => ({ ozet: ozet(a) }));
 
   // Arayüz dosyaları açılışta belleğe alınır; yalnızca web/ klasöründeki dosyalar sunulur.
+  const statikGonder = statikSunucu();
   const dosyalar = new Map();
   for (const ad of readdirSync(config.webDir)) {
     if (!TURLER[extname(ad)]) continue;
@@ -302,7 +304,7 @@ export function createApp({ config, store, model: hamModel, bildirim = { gonder:
       // HTML her seferinde doğrulanır; parmak izi tutan istek bir yıl, izsiz istek 5 dakika önbellekte kalır.
       res.setHeader('Cache-Control', dosya.tur.startsWith('text/html') ? 'no-cache'
         : surum && surum === dosya.iz ? 'public, max-age=31536000, immutable' : 'public, max-age=300');
-      return res.end(req.method === 'HEAD' ? undefined : dosya.icerik);
+      return statikGonder(req, res, path === '/' ? '/index.html' : path, dosya.icerik);
     } catch (err) {
       if (res.headersSent) return res.end();
       if (err instanceof KuralHatasi) {
