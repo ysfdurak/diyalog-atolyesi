@@ -112,6 +112,8 @@ if (dilDugmesi) {
 // localStorage bazı bağlamlarda (gizli sekme, kısıtlı tarayıcı) hata verebilir; o durumda gelişim yalnızca bu oturumda tutulur.
 let bellek = { gecmis: [] };
 function gecmisiOku() {
+  // Son yazma başarısızsa depodaki kopya eskidir; bellekteki (kaydedilemeyen skoru da içeren) geçmiş ezilmesin.
+  if (durum.kayitHatasi) return bellek.gecmis;
   try {
     const v = JSON.parse(localStorage.getItem(DEPO) || 'null');
     // Bozuk satır (elle değişmiş, yarım yazılmış kayıt) açılışı durdurmasın: okunurken elenir.
@@ -139,6 +141,44 @@ function gecmiseEkle(rapor) {
     localStorage.setItem(DEPO, JSON.stringify(bellek));
     durum.kayitHatasi = false;
   } catch { durum.kayitHatasi = true; /* rapor ekranı söyler (24 Aralık 2026): skor uyarısız kayboluyordu */ }
+}
+
+// --- İndirme (DIY-05): gelişim ve rapor yalnız bu tarayıcıda durur; site verisi silinince gider. ---
+function indir(ad, metin, tur) {
+  const adres = URL.createObjectURL(new Blob([metin], { type: tur }));
+  const a = el('a', { href: adres, download: ad });
+  document.body.append(a);
+  a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(adres), 10_000);
+}
+const gunAdi = (t = Date.now()) => new Date(t).toLocaleDateString('en-CA'); // YYYY-AA-GG
+/** Gelişim tablosu. Türkçe Excel noktalı virgül bekler; baştaki BOM Türkçe harfleri korur. */
+function gelisimCsv(gecmis, senaryolar) {
+  const ayrac = DIL === 'en' ? ',' : ';';
+  const hucre = (v) => { const s = String(v ?? ''); return /[",;\n]/.test(s) ? '"' + s.replaceAll('"', '""') + '"' : s; };
+  const satirlar = [[__('Tarih'), __('Senaryo'), __('Alan'), __('Skor'), ...Object.values(BOYUT_ADLARI), __('İlk deneme')]];
+  for (const g of gecmis) {
+    const sn = senaryolar.find((s) => s.id === g.senaryoId);
+    satirlar.push([Number.isFinite(g.t) ? gunAdi(g.t) : '', sn?.baslik || g.senaryoId, window.__d(sn?.alan || ''), g.toplam,
+      ...Object.keys(BOYUT_ADLARI).map((k) => g.boyutlar?.[k] ?? ''), g.ilk ? __('Evet') : __('Hayır')]);
+  }
+  return '\ufeff' + satirlar.map((s) => s.map(hucre).join(ayrac)).join('\r\n') + '\r\n';
+}
+/** Raporun düz metin hâli: ekrandaki sırayla. */
+function raporMetni(r) {
+  const s = [];
+  const bolum = (ad, ...satirlar) => s.push('', ad.toLocaleUpperCase(DIL), ...satirlar);
+  s.push(r.senaryo.baslik, `${gunAdi()} · ${__('Skor')}: ${r.toplam} / 100`);
+  if (r.ozet) s.push('', r.ozet);
+  bolum(__('Beş boyutta puanın'), ...r.boyutlar.map((b) => `- ${window.__d(b.ad)}: ${b.puan} / 5${b.yorum ? ' · ' + window.__d(b.yorum) : ''}`));
+  bolum(__('Kök neden'), `${__('Senin tahminin')}: ${r.tahmin || __('Tahmin yazmadın.')}`, `${__('Senaryonun kök nedeni')}: ${r.kokNeden}`);
+  if (r.acilanlar.length) bolum(__('Ortaya çıkardığın bilgiler'), ...r.acilanlar.map((b) => '- ' + b.bilgi));
+  if (r.kacirilanlar.length) bolum(__('Kaçırdıkların'), ...r.kacirilanlar.map((b) => '- ' + b.bilgi));
+  bolum(__('Soru soru'), ...r.sorular.flatMap((q) => [`${q.no}. ${q.soru}`, `   ${r.senaryo.karakterAdi}: ${q.cevap}`,
+    ...(q.not ? ['   ' + q.not] : []), ...(q.dahaIyi ? [`   ${__('Şöyle sorabilirdin:')} ${q.dahaIyi}`] : [])]));
+  bolum(__('İşe yarayan soru kalıpları'), ...r.idealSorular.map((q) => '- ' + q));
+  return s.join('\r\n') + '\r\n';
 }
 
 // --- Sunucu ------------------------------------------------------------------------
@@ -277,11 +317,28 @@ function filtreler(senaryolar, durumu) {
     el('p', { id: 'filtre-bos', class: 'kucuk soluk', hidden: true }, __('Bu seçimlere uyan senaryo yok.')));
 }
 
+/** Kart sırası: önce günün senaryosu, sonra her öteki sektörden bir kart, ardından kalanlar (DIY-07). Senaryoların dörtte üçü
+ *  depo olduğu için ilk 12 kartın hepsi depodan geliyor, başka işte çalışan kişi uygulamayı kendine ait sanmıyordu.
+ *  Sektörü temsil eden kart hiç oynanmamışların en kolayıdır; hepsi oynandıysa en kolayı. */
+function vitrinSirasi(senaryolar, gunun, durumu) {
+  const kalan = senaryolar.filter((x) => x.id !== gunun.id);
+  const puan = (x) => (durumu(x) === 'yeni' ? 0 : 10) + x.zorluk;
+  const one = [];
+  for (const sektor of new Set(kalan.map((x) => x.sektor))) {
+    if (sektor && sektor !== gunun.sektor) one.push(kalan.filter((x) => x.sektor === sektor).reduce((a, b) => (puan(b) < puan(a) ? b : a)));
+  }
+  return [gunun, ...one, ...kalan.filter((x) => !one.includes(x))];
+}
+
 async function anaSayfa() {
   durum.oturum = null;
   if (location.hash) history.replaceState(null, '', location.pathname);
   try {
-    durum.sunucu = await istek(DIL === 'en' ? '/api/durum?dil=en' : '/api/durum');
+    const adres = DIL === 'en' ? '/api/durum?dil=en' : '/api/durum';
+    durum.sunucu = await istek(adres);
+    // İlk istekte çerez henüz yoktu: hak, aynı bağlantıdaki çerezsizlerin ortak sayacından okundu. Çerez şimdi geldi, bir kez daha sor.
+    if (!durum.cerezSoruldu && !durum.sunucu.kalanOturum) durum.sunucu = await istek(adres);
+    durum.cerezSoruldu = true;
   } catch (err) {
     return goster(el('h1', { tabindex: '-1' }, __('Diyalog Atölyesi')), hataKutusu(err.message), el('p', { class: 'uyari' }, el('button', { class: 'dugme', onclick: anaSayfa }, __('Tekrar dene'))));
   }
@@ -296,6 +353,8 @@ async function anaSayfa() {
     ? ''
     : !s.siteAcik
     ? __('Bugün için site genelindeki oturum hakkı doldu. Yarın tekrar açılır; bu arada örnek oturumu inceleyebilirsin.')
+    : s.agMesaji
+    ? s.agMesaji
     : s.kalanOturum > 0
       ? __('Bugün {0} oturum hakkından {1} tanesi duruyor.', [s.gunlukHak, s.kalanOturum])
       : __('Bugünkü {0} oturum hakkını kullandın. Yarın devam edebilirsin.', [s.gunlukHak]);
@@ -340,7 +399,7 @@ async function anaSayfa() {
       el('h2', { id: 'b-senaryolar' }, __('Senaryolar')),
       s.senaryolar.some((x) => x.varyantlar.length > 1) && el('p', { class: 'soluk kucuk' }, kokNedenMetni(s.senaryolar)),
       filtreler(s.senaryolar, oynamaDurumu),
-      el('div', { class: 'kartlar senaryo-kartlari' }, [gunun, ...s.senaryolar.filter((x) => x.id !== gunun.id)].map(kart)),
+      el('div', { class: 'kartlar senaryo-kartlari' }, vitrinSirasi(s.senaryolar, gunun, oynamaDurumu).map(kart)),
       el('button', { id: 'daha-fazla', type: 'button', class: 'dugme daha-fazla', onclick: () => { gosterilecek += SAYFA; sayfala(); } }, __('Daha fazla senaryo göster'))),
 
     el('section', { class: 'bolum', 'aria-labelledby': 'b-nasil' },
@@ -423,7 +482,10 @@ function gelisimBolumu(gecmis, senaryolar) {
         el('div', { class: 'boyut-ust' }, adi, el('small', {}, `${ondalik(o)} / 5`)),
         el('div', { class: 'cubuk' }, cubuk));
     })),
-    el('p', { class: 'kucuk uyari' }, el('strong', {}, (__('Bir sonraki oturumda:') + ' ')), __('{0} boyutuna odaklan ({1} oturumun ortalaması {2}).', [BOYUT_ADLARI[zayif], sayilan.length, ondalik(ortalama(zayif))])));
+    el('p', { class: 'kucuk uyari' }, el('strong', {}, (__('Bir sonraki oturumda:') + ' ')), __('{0} boyutuna odaklan ({1} oturumun ortalaması {2}).', [BOYUT_ADLARI[zayif], sayilan.length, ondalik(ortalama(zayif))])),
+    durum.kayitHatasi && el('p', { class: 'kutu bilgi uyari', role: 'alert' }, __('Son skorun tarayıcıya kaydedilemedi (depo dolu ya da kapalı). Sayfayı kapatmadan gelişimini indir.')),
+    el('div', { class: 'dugmeler' }, el('button', { class: 'dugme', id: 'gelisim-indir', type: 'button', onclick: () => indir((DIL === 'en' ? 'dialogue-progress-' : 'diyalog-gelisim-') + gunAdi() + '.csv', gelisimCsv(gecmis, senaryolar), 'text/csv;charset=utf-8') }, __('Gelişimimi indir (Excel)'))),
+    el('p', { class: 'kucuk soluk' }, __('Kayıt yalnızca bu tarayıcıda durur; site verilerini silersen gelişimin de silinir.')));
 }
 
 // --- Oturum ------------------------------------------------------------------------
@@ -619,7 +681,7 @@ function raporEkrani(rapor, { ornek = false } = {}) {
   goster(
     el('a', { class: 'geri', href: '#', onclick: (e) => { e.preventDefault(); anaSayfa(); } }, __('← Senaryolar')),
     ornek && el('p', { class: 'kutu bilgi' }, __('Bu, önceden hazırlanmış örnek bir oturumun raporudur; gerçek bir kullanıcıya ait değildir ve yapay zekâ çağrısı yapmaz.')),
-    !ornek && durum.kayitHatasi && el('p', { class: 'kutu bilgi uyari', role: 'alert' }, __('Bu oturumun skoru tarayıcıya kaydedilemedi (depo dolu ya da kapalı): gelişim grafiğine girmeyecek. Raporu saklamak istiyorsan sayfayı kapatmadan kopyala ya da yazdır.')),
+    !ornek && durum.kayitHatasi && el('p', { class: 'kutu bilgi uyari', role: 'alert' }, __('Bu oturumun skoru tarayıcıya kaydedilemedi (depo dolu ya da kapalı): gelişim grafiğine girmeyecek. Raporu saklamak istiyorsan sayfayı kapatmadan aşağıdaki düğmeyle indir.')),
     el('p', { class: 'ustbaslik' + (ornek ? ' ornek-serit' : '') }, ornek ? __('Örnek rapor') : __('Oturum raporu')),
     icerik('h1', { tabindex: '-1' }, rapor.senaryo.baslik),
     el('div', { class: 'skor' }, skorHalkasi(rapor.toplam),
@@ -676,7 +738,8 @@ function raporEkrani(rapor, { ornek = false } = {}) {
 
     el('div', { class: 'dugmeler bolum' },
       el('button', { class: 'dugme ana', onclick: anaSayfa }, ornek ? __('Kendin dene') : __('Başka bir senaryo')),
-      !ornek && el('button', { class: 'dugme', onclick: (e) => { e.currentTarget.disabled = true; anaSayfa().then(() => oturumBaslat(rapor.senaryo.id)); } }, kalanVaryant > 0 ? __('Başka bir kök nedenle tekrar oyna') : __('Aynı senaryoyu tekrar oyna'))),
+      !ornek && el('button', { class: 'dugme', onclick: (e) => { e.currentTarget.disabled = true; anaSayfa().then(() => oturumBaslat(rapor.senaryo.id)); } }, kalanVaryant > 0 ? __('Başka bir kök nedenle tekrar oyna') : __('Aynı senaryoyu tekrar oyna')),
+      !ornek && el('button', { class: 'dugme', id: 'rapor-indir', type: 'button', onclick: () => indir((DIL === 'en' ? 'dialogue-report-' : 'diyalog-rapor-') + gunAdi() + '.txt', raporMetni(rapor), 'text/plain;charset=utf-8') }, __('Raporu indir'))),
   );
 }
 

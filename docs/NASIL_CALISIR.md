@@ -102,8 +102,10 @@ Modelin puanladığı iki boyut (derinleşme, sonuç) model adına ve değerlend
 
 Tek ek maliyet yapay zekâ API'sidir. Sunucu ve alan adı zaten var.
 
-- **Ziyaretçi başına günde 3 oturum**, site genelinde **günde 30 oturum** (`.env` ile değişir).
-- Limit oturum açılırken düşer. En kötü durumda günde 30 × 6 = 180 model çağrısı yapılır.
+- **Kişi başına günde 3 oturum**, aynı internet bağlantısından **15**, site genelinde **30** (`.env` ile değişir).
+- **Kişi nasıl ayırt ediliyor? (DIY-03, 24 Aralık 2026)** Tarayıcıya rastgele kimlik taşıyan imzalı bir çerez verilir. Önceden yalnız IP sayılıyordu: aynı ofisteki dördüncü kişi kapıda kalıyordu. İmza, kendi kimliğini uydurmayı; bağlantı tavanı, çerezi silip yeni hak almayı sınırlar. Çerez tutmayan istemciler aynı bağlantıda tek kişi sayılır.
+- **Ekip eğitimi:** `AG_GUNLUK_OTURUM` ve `SITE_GUNLUK_OTURUM` katılımcı × 3 yapılır.
+- En kötü durumda günde 30 × 6 = 180 model çağrısı yapılır.
 - Soru 300, tahmin 500 karakterle sınırlı; karakter cevabı ve rapor için çıktı üst sınırı var.
 - **Örnek oturum** model çağırmaz; işverenlerin çoğu yalnızca ona bakar.
 - **Aynı anda açık oturum sınırı (varsayılan 500, `AZAMI_ACIK_OTURUM`)** ayrı bir şeydir: günlük hak *kaç* oturum açılacağını, bu sınır *aynı anda* kaçının bellekte duracağını belirler. Dolunca önce hiç soru sorulmamış en eski oturum kapanır; hepsinde soru sorulmuşsa yeni oturum "Şu an çok fazla açık oturum var" (503) alır. Değerlendirmesi biten oturum sınıra sayılmaz, raporu 5 dk daha istenebilir, sonra silinir.
@@ -142,7 +144,7 @@ Dosyalar: `server/app.js` (kapat / izle / krediKontrol), `server/bildirim.js`, `
 
 - Konuşma metni, sorular ve tahmin **hiçbir yere kaydedilmez**. Oturum bellekte durur, 45 dakika işlem olmazsa silinir.
 - Kaydedilen tek şey anonim özettir: senaryo, soru sayısı, skor, süre.
-- Ziyaretçi limiti için IP adresinin **tuzlu özeti** tutulur, IP'nin kendisi tutulmaz; özetler 2 gün sonra silinir. IPv6'da adres değil /64 bloğu özetlenir: bir ev bağlantısı o blokta sınırsız adres üretebilir.
+- Günlük hak, tarayıcıdaki imzalı ve rastgele kimlikli çerezle sayılır (`server/ziyaretci-cerezi.js`, 2 gün). Bağlantı tavanı için IP adresinin **tuzlu özeti** tutulur, IP'nin kendisi tutulmaz; özetler 2 gün sonra silinir. IPv6'da adres değil /64 bloğu özetlenir: bir ev bağlantısı o blokta sınırsız adres üretebilir.
 - Gelişim grafiği ziyaretçinin kendi tarayıcısında durur.
 - Sorular, cevap üretmek için Anthropic API'sine gönderilir.
 - Bu bilgi kullanıcıya ilk soru alanının altında da yazılır (`soruFormu`, `#veri-notu`): sorular ve sondaki tahmin Anthropic'in yapay zekâ servisine (Claude) gider, gerçek kişi, müşteri ya da şirket bilgisi yazılmamalı. Deneme modunda (`MODEL_MODE=mock`) sorunun sunucudan çıkmadığı yazılır. Not yalnız ilk soruda görünür; alan `aria-describedby` ile ona bağlıdır.
@@ -191,4 +193,4 @@ Raporda zayıf bir sorunun altındaki "Bu soruyu yeniden dene" kutusu, yeni soru
 
 ## Ziyaretçi kimliği ve sahte başlıklar (Kasım 2026)
 
-Günlük 3 oturum sınırı ziyaretçinin IP özetine bağlıdır. Önceden `CF-Connecting-IP` ve `X-Forwarded-For` başlıklarının ilk değeri doğrudan okunuyordu; alan adı Cloudflare'den geçmiyorsa bu başlıkları herkes yazabilir, her istekte farklı bir IP uydurup ziyaretçi sınırını aşabilir ve site tavanını (günde 30 oturum) tek başına tüketebilirdi. `server/gercek-ip.js` artık `X-Forwarded-For`'u yalnız istek özel ağdaki Caddy'den geliyorsa okur ve son elemanını alır (Caddy güvenmediği istemcinin başlığını atar); `CF-Connecting-IP`'yi yalnız bağlantı Cloudflare'in yayımladığı adres aralıklarından geliyorsa kullanır. Test: `tests/gercek-ip.test.js`.
+Bağlantı başına oturum tavanı ziyaretçinin IP özetine bağlıdır (kişi başına 3 hak çerezle sayılır). Önceden `CF-Connecting-IP` ve `X-Forwarded-For` başlıklarının ilk değeri doğrudan okunuyordu; alan adı Cloudflare'den geçmiyorsa bu başlıkları herkes yazabilir, her istekte farklı bir IP uydurup ziyaretçi sınırını aşabilir ve site tavanını (günde 30 oturum) tek başına tüketebilirdi. `server/gercek-ip.js` artık `X-Forwarded-For`'u yalnız istek özel ağdaki Caddy'den geliyorsa okur ve son elemanını alır (Caddy güvenmediği istemcinin başlığını atar); `CF-Connecting-IP`'yi yalnız bağlantı Cloudflare'in yayımladığı adres aralıklarından geliyorsa kullanır. Test: `tests/gercek-ip.test.js`.

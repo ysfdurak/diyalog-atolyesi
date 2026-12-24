@@ -184,6 +184,70 @@ test('DIY-04: sayfa yenilenince konuşma kimliğiyle geri gelir', async () => {
   assert.equal((await post('/api/oturum/devam', { oturumId: 'yok' })).durum, 404);
 });
 
+/** Çerez tutan ziyaretçi: tarayıcı gibi önce durumu ister. */
+const tarayici = async (taban, ip) => {
+  const h = { 'x-forwarded-for': ip };
+  const y = await fetch(taban + '/api/durum', { headers: h });
+  const satir = y.headers.get('set-cookie');
+  assert.match(satir, /^diyalog_ziyaretci=[\w-]{22}\.[\w-]{22}; .*HttpOnly; SameSite=Lax/);
+  return { ...h, cookie: satir.split(';')[0] };
+};
+
+test('DIY-03: aynı ofisteki her kişinin kendi hakkı var; bağlantı tavanı çerez silmeyi durdurur', async () => {
+  const { taban, post } = await baslat({ AG_GUNLUK_OTURUM: '7', SITE_GUNLUK_OTURUM: '20' });
+  const ofis = '85.100.7.7';
+  const durum = async (h) => { const y = await fetch(taban + '/api/durum', { headers: h }); return { ...(await y.json()), yeniCerez: y.headers.get('set-cookie') }; };
+  const [a, b, c] = [await tarayici(taban, ofis), await tarayici(taban, ofis), await tarayici(taban, ofis)];
+  for (let i = 0; i < 3; i++) assert.equal((await acVeSor(post, a)).durum, 200);
+  const dolu = await acVeSor(post, a);
+  assert.equal(dolu.durum, 429);
+  assert.match(dolu.veri.hata, /3 oturum hakkını kullandın/);
+  // Dördüncü oturum başka kişiden: eskiden kapıda kalıyordu
+  assert.equal((await durum(b)).kalanOturum, 3);
+  assert.equal((await durum(b)).yeniCerez, null, 'geçerli çerez yenilenmez');
+  for (let i = 0; i < 3; i++) assert.equal((await acVeSor(post, b)).durum, 200);
+  // Tavan 7: c yalnız bir kez açar; ekran "hakkını kullandın" demez, nedenini söyler
+  assert.equal((await durum(c)).kalanOturum, 1);
+  assert.equal((await acVeSor(post, c)).durum, 200);
+  const d = await tarayici(taban, ofis); // çerezini silip yeni kimlik alan kişi
+  const son = await acVeSor(post, d);
+  assert.equal(son.durum, 429);
+  assert.match(son.veri.hata, /internet bağlantısından/);
+  const ekran = await durum(d);
+  assert.deepEqual([ekran.kalanOturum, ekran.siteAcik], [0, true]);
+  assert.match(ekran.agMesaji, /7 oturum doldu/);
+  assert.equal((await acVeSor(post, await tarayici(taban, '85.100.8.8'))).durum, 200, 'başka bağlantı etkilenmez');
+});
+
+test('DIY-03: uydurma ya da bozuk çerez yeni hak vermez', async () => {
+  const { taban, post } = await baslat();
+  const h = await tarayici(taban, '85.100.9.9');
+  const [ad, deger] = h.cookie.split('=');
+  const [id, imza] = deger.split('.');
+  const sahte = [`${'A'.repeat(22)}.${imza}`, `${id}.${'B'.repeat(22)}`, id, 'x', ''].map((v) => ({ ...h, cookie: `${ad}=${v}` }));
+  // Çerezsiz istemciler aynı bağlantıda tek ziyaretçidir: beş uydurma çerez birlikte üç hak alır
+  const y = [];
+  for (const s of sahte) y.push((await acVeSor(post, s)).durum);
+  assert.deepEqual(y, [200, 200, 200, 429, 429]);
+  assert.equal((await acVeSor(post, h)).durum, 200, 'gerçek ziyaretçi etkilenmez');
+});
+
+test('DIY-03: çerez https kurulumda Secure; hız sınırı kişi başına, bağlantı toplamı sınırlı', async () => {
+  const { cerezYaz, cerezOku } = await import('../server/ziyaretci-cerezi.js');
+  assert.match(cerezYaz('t', { guvenli: true }), /; Secure$/);
+  assert.equal(cerezOku({ headers: { cookie: cerezYaz('baska-tuz', { guvenli: false }) } }, 't'), null);
+  const { taban } = await baslat({ DAKIKALIK_ISTEK: '10' });
+  const iste = async (h) => (await fetch(taban + '/api/durum', { headers: h })).status;
+  const a = await tarayici(taban, '85.100.5.5'), b = await tarayici(taban, '85.100.5.5');
+  let red = 0;
+  for (let i = 0; i < 12; i++) if (await iste(a) === 429) red++;
+  assert.equal(red, 2);
+  assert.equal(await iste(b), 200, 'hızlı isteyen, yanındakini durdurmaz');
+  let toplam = 0;
+  for (let k = 0; k < 6; k++) { const c = { ...b, cookie: cerezYaz('x', { guvenli: false }) }; for (let i = 0; i < 10; i++) if (await iste(c) === 200) toplam++; }
+  assert.ok(toplam <= 50, 'bağlantının dakikalık toplamı sınırlı');
+});
+
 test('limit: ziyaretçi günde 3 oturum açar; site tavanı ayrı ziyaretçileri de durdurur', async () => {
   const { post } = await baslat();
   for (let i = 0; i < 3; i++) assert.equal((await acVeSor(post)).durum, 200);

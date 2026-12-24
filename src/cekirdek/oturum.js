@@ -53,7 +53,7 @@ const temizle = (v, uzunluk) => (typeof v === 'string' ? v.replace(/\s+/g, ' ').
  * @param {Map<string, object>} [o.ingilizceTam]   tam İngilizce senaryolar (ingilizceSenaryolariYukle); varsa İngilizce
  *   oturum bunu oynar ve değerlendirici çeviri yapmaz. Yoksa Türkçe içerik + "cevir" yoluna düşer.
  * @param {{karakter: Function, degerlendir: Function}} o.model
- * @param {(kanal: string, ziyaretci: string, dus: boolean) => {izin: boolean, mesaj?: string}} o.limit   oturum hakkı var mı; dus ise hak düşer
+ * @param {(kanal: string, ziyaretci: any, dus: boolean) => {izin: boolean, mesaj?: string}} o.limit   oturum hakkı var mı; dus ise hak düşer
  * @param {(ozet: object) => void} [o.kaydet]   biten oturumun anonim özeti
  * @param {() => number} [o.simdi]
  * @param {(adaylar: string[]) => string} [o.varyantSec]   testlerde ve örnek üretiminde sabit seçim için
