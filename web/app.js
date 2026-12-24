@@ -41,8 +41,56 @@ const icerik = (etiket, ozellikler, ...cocuklar) => el(etiket, { ...ozellikler, 
 const durum = { sunucu: null, oturum: null, rapor: null, ornek: null };
 
 /** Açık oturumdan çıkış onayı: dil düğmesi, "← Senaryolar", marka bağlantısı ve tarayıcının Geri tuşu aynı soruyu sorar.
- *  Hak oturum başlarken düşer, bu yüzden henüz soru sorulmamışken de sorulur. */
-const cikabilir = () => !durum.oturum || confirm(__('Oturumdan çıkarsan bu oturum hakkın geri gelmez. Çıkılsın mı?'));
+ *  Hak ilk soruda düşer; soru sorulmadıysa yalnız gönderilmemiş yazı varsa sorulur. */
+const gonderilmemisYazi = () => !!durum.oturum && [...kok.querySelectorAll('#soru, #tahmin')].some((a) => a.value.trim());
+const cikabilir = () => {
+  if (durum.oturum?.hakDustu) return confirm(__('Oturumdan çıkarsan bu oturum hakkın geri gelmez. Çıkılsın mı?'));
+  return !gonderilmemisYazi() || confirm(__('Yazdığın soruyu göndermedin; çıkarsan silinir. Çıkılsın mı?'));
+};
+// --- Yarım kalan konuşma ----------------------------------------------------------
+// Telefonda başka uygulamaya geçince tarayıcı sekmeyi yeniden yükleyebilir; konuşma sunucuda 45 dakika durur (DIY-04).
+// Sekmede yalnız oturum kimliği tutulur, konuşma metni sunucudan geri alınır. sessionStorage sekmeyle birlikte silinir.
+const YARIM = 'diyalog.oturum';
+function yarimYaz(id) {
+  try { if (id) sessionStorage.setItem(YARIM, id); else sessionStorage.removeItem(YARIM); } catch { /* depo kapalıysa devam düğmesi çıkmaz */ }
+}
+/** Kullanıcı konuşmayı bırakınca ya da konuşma bitince. */
+function oturumuBirak() {
+  durum.oturum = null;
+  yarimYaz(null);
+}
+/** Sekmedeki yarım konuşma; yoksa ya da sunucuda silindiyse null. */
+async function yarimBul() {
+  let id = null;
+  try { id = sessionStorage.getItem(YARIM); } catch { /* depo kapalı */ }
+  if (!id) return null;
+  try {
+    const y = await istek('/api/oturum/devam', { oturumId: id });
+    if (y.hakDustu) return { id, ...y };
+    yarimYaz(null); // soru sorulmamış: kaybedilen bir şey yok
+  } catch (err) {
+    if (err.kod === 'oturum-yok') yarimYaz(null);
+  }
+  return null;
+}
+function yarimaDon(y) {
+  if (y.rapor) {
+    gecmiseEkle(y.rapor);
+    yarimYaz(null);
+    durum.rapor = y.rapor;
+    history.pushState(null, '', '#rapor');
+    return raporEkrani(y.rapor);
+  }
+  durum.oturum = { id: y.id, senaryo: y.senaryo, kalan: y.kalanSoru, mesajlar: y.mesajlar, asama: 'soru', hakDustu: true };
+  history.pushState(null, '', '#oturum');
+  oturumEkrani();
+}
+const yarimKutusu = (y) => el('section', { class: 'kutu bilgi', id: 'yarim-konusma', 'aria-label': __('Yarım kalan konuşma') },
+  el('p', {}, el('strong', {}, y.rapor ? __('Raporun hazır.') : __('Yarım kalan bir konuşman var.')), ' ', icerik('span', {}, y.senaryo.baslik)),
+  el('div', { class: 'dugmeler' },
+    el('button', { class: 'dugme ana', type: 'button', onclick: () => yarimaDon(y) }, y.rapor ? __('Raporu aç') : __('Yarım kalan konuşmana dön')),
+    !y.rapor && el('button', { class: 'dugme', type: 'button', onclick: (e) => { oturumuBirak(); e.currentTarget.closest('section').remove(); } }, __('Bırak'))));
+
 /** Bir ondalıklı sayı: Türkçede virgül, İngilizcede nokta */
 const ondalik = (n) => (DIL === 'en' ? n.toFixed(1) : n.toFixed(1).replace('.', ','));
 const GIZLILIK = DIL === 'en' ? '/gizlilik.html#en' : '/gizlilik.html';
@@ -55,7 +103,7 @@ if (dilDugmesi) {
   dilDugmesi.lang = DIL === 'en' ? 'tr' : 'en';
   dilDugmesi.addEventListener('click', () => {
     if (!cikabilir()) return;
-    durum.oturum = null;
+    oturumuBirak();
     window.dilDegistir?.(DIL === 'en' ? 'tr' : 'en');
   });
 }
@@ -238,6 +286,7 @@ async function anaSayfa() {
     return goster(el('h1', { tabindex: '-1' }, __('Diyalog Atölyesi')), hataKutusu(err.message), el('p', { class: 'uyari' }, el('button', { class: 'dugme', onclick: anaSayfa }, __('Tekrar dene'))));
   }
   const s = durum.sunucu;
+  const yarim = await yarimBul();
   // Altbilgi de kipe uyar: üstte "yapay zekâ kapalı" yazarken altta "yapay zekâ ile üretilir" demesin.
   if (!s.yapayZeka) document.getElementById('alt-not').textContent = __('Konuşmaların sunucuda saklanmaz; yalnızca anonim özet (senaryo, soru sayısı, skor) tutulur. Gelişimin bu tarayıcıda durur. Deneme modunda karakterler ve değerlendirme basit kurallarla çalışır; yapay zekâ kullanılmaz.');
   const gecmis = gecmisiOku();
@@ -283,6 +332,7 @@ async function anaSayfa() {
       el('div', { class: 'dugmeler' },
         el('button', { class: 'dugme ana', disabled: !oynanabilir, onclick: (e) => oturumBaslat(gunun.id, e.currentTarget) }, __('Günün senaryosunu oyna')),
         el('button', { class: 'dugme', onclick: () => ornekGoster() }, __('Örnek oturumu izle'))),
+      yarim && yarimKutusu(yarim),
       s.kapaliMesaji ? el('p', { class: 'kutu bilgi uyari', role: 'status' }, s.kapaliMesaji) : el('p', { class: 'hak' }, hakMetni),
       !s.yapayZeka && el('p', { class: 'kutu bilgi uyari' }, __('Deneme modu: yapay zekâ kapalı, karakter basit kurallarla cevap veriyor.'))),
 
@@ -384,7 +434,8 @@ async function oturumBaslat(senaryoId, dugme) {
   if (dugme) dugme.disabled = true;
   try {
     const y = await istek('/api/oturum', { senaryoId, oynananVaryantlar: oynananVaryantlar(senaryoId), dil: DIL });
-    durum.oturum = { id: y.oturumId, senaryo: y.senaryo, kalan: y.kalanSoru, mesajlar: [], asama: 'soru' };
+    durum.oturum = { id: y.oturumId, senaryo: y.senaryo, kalan: y.kalanSoru, mesajlar: [], asama: 'soru', hakDustu: false };
+    yarimYaz(y.oturumId);
     history.pushState(null, '', '#oturum');
     olc('islem:senaryo_basladi');
     oturumEkrani();
@@ -443,8 +494,8 @@ function oturumEkrani() {
         await gonder(alan.value.trim());
       } catch (err) {
         hata.replaceChildren(hataKutusu(err.message));
-        if (err.kod === 'oturum-yok' && durum.oturum === o) durum.oturum = null; // sunucuda kalmadı: çıkarken hak sorusu sorulmaz
-        if (err.kod === 'oturum-yok' || err.kod === 'kapali') hata.append(el('p', { class: 'uyari' }, el('button', { class: 'dugme', type: 'button', onclick: anaSayfa }, __('Ana sayfaya dön'))));
+        if (err.kod === 'oturum-yok' && durum.oturum === o) oturumuBirak(); // sunucuda kalmadı: çıkarken hak sorusu sorulmaz
+        if (['oturum-yok', 'kapali', 'limit'].includes(err.kod)) hata.append(el('p', { class: 'uyari' }, el('button', { class: 'dugme', type: 'button', onclick: anaSayfa }, __('Ana sayfaya dön'))));
       } finally {
         dugme.disabled = false;
       }
@@ -466,6 +517,7 @@ function oturumEkrani() {
         const benim = mesajEkle('ben', metin);
         const yaziyor = mesajEkle('karakter', __('yazıyor…'), ' yaziyor');
         try {
+          o.hakDustu = true; // hak ilk soruda düşer; cevap beklenirken çıkılırsa da sorulur
           const y = await istek('/api/oturum/soru', { oturumId: o.id, soru: metin });
           yaziyor.remove();
           mesajEkle('karakter', y.cevap);
@@ -479,6 +531,7 @@ function oturumEkrani() {
         } catch (err) {
           yaziyor.remove();
           benim.remove();
+          if (err.kod === 'limit') o.hakDustu = false;
           throw err;
         }
       },
@@ -508,7 +561,7 @@ function oturumEkrani() {
           // Beklerken oturumdan çıkıldıysa puan kayda geçer ama rapor, açık olan ekranın (belki yeni bir oturumun) yerine geçmez.
           if (durum.oturum !== o) return;
           durum.rapor = rapor;
-          durum.oturum = null;
+          oturumuBirak();
           history.replaceState(null, '', '#rapor');
           raporEkrani(rapor);
         } finally {
@@ -522,7 +575,7 @@ function oturumEkrani() {
   }
 
   goster(
-    el('a', { class: 'geri', href: '#', onclick: (e) => { e.preventDefault(); if (cikabilir()) anaSayfa(); } }, __('← Senaryolar')),
+    el('a', { class: 'geri', href: '#', onclick: (e) => { e.preventDefault(); if (cikabilir()) { oturumuBirak(); anaSayfa(); } } }, __('← Senaryolar')),
     icerik('h1', { tabindex: '-1' }, sn.baslik),
     el('dl', { class: 'brifing' },
       el('dt', {}, __('Durum')), icerik('dd', {}, sn.acilis),
@@ -721,7 +774,9 @@ async function ornekGoster(gecmiseYaz = true) {
 // --- Geçişler ----------------------------------------------------------------------
 document.querySelector('[data-git="ana"]').addEventListener('click', (e) => {
   e.preventDefault();
-  if (cikabilir()) anaSayfa();
+  if (!cikabilir()) return;
+  oturumuBirak();
+  anaSayfa();
 });
 // "İçeriğe geç" adresi değiştirmez: değiştirseydi popstate açık oturumu bırakıp ana sayfayı açardı.
 document.querySelector('.atla')?.addEventListener('click', (e) => {
@@ -733,15 +788,16 @@ window.addEventListener('popstate', () => {
     if (location.hash === '#oturum') return; // ekran yerinde duruyor (aşağıdaki ileri dönüş); yazılan metin kaybolmasın
     // Geri tuşu: "Hayır" denirse ileri gidilir, oturum ve yazılmakta olan soru olduğu gibi kalır.
     if (!cikabilir()) return history.forward();
+    oturumuBirak();
   }
   durum.oturum = null;
   if (location.hash === '#rapor' && durum.rapor) raporEkrani(durum.rapor);
   else if (location.hash === '#ornek') ornekGoster(false);
   else anaSayfa();
 });
-// Yarım oturum varken sekme kapanırsa tarayıcı onay sorar (oturum hakkı geri gelmez).
+// Soru sorulmuş oturum ya da gönderilmemiş yazı varken sekme kapanırsa tarayıcı onay sorar.
 window.addEventListener('beforeunload', (e) => {
-  if (durum.oturum) e.preventDefault();
+  if (durum.oturum?.hakDustu || gonderilmemisYazi()) e.preventDefault();
 });
 
 if (location.hash === '#ornek') anaSayfa().then(() => ornekGoster()); else anaSayfa();

@@ -343,12 +343,16 @@ test('oturum: biten oturum açık sınırına sayılmaz, raporu 5 dk yeniden al�
   assert.throws(() => servis.soruSor({ oturumId, soru: 'Ne?' }), /süresi doldu/);
 });
 
-test('oturum: açık oturum sınırı ayarlanabilir; dolunca 503 yoğun, biten oturum yer açar', async () => {
+test('oturum: açık oturum sınırı ayarlanabilir; dolunca önce boş oturum kapanır, hepsi doluysa 503 yoğun', async () => {
   const servis = oturumServisi({ varyantSec: ilkVaryant, senaryolar, model: sahteModel(), limit: serbest, azamiAcik: 2 });
   const a = servis.baslat({ senaryoId: 'depo-verim-dususu' });
-  servis.baslat({ senaryoId: 'depo-verim-dususu' });
-  assert.throws(() => servis.baslat({ senaryoId: 'depo-verim-dususu' }), (e) => e.durum === 503 && e.kod === 'yogun');
+  const bos = servis.baslat({ senaryoId: 'depo-verim-dususu' });
   await servis.soruSor({ oturumId: a.oturumId, soru: 'Ne değişti?' });
+  // Yer yok ama biri hiç soru sorulmamış: o kapanır, soru soran (a) kalır.
+  const c = servis.baslat({ senaryoId: 'depo-verim-dususu' });
+  assert.throws(() => servis.soruSor({ oturumId: bos.oturumId, soru: 'Ne?' }), /Oturum bulunamadı/);
+  await servis.soruSor({ oturumId: c.oturumId, soru: 'Ne değişti?' });
+  assert.throws(() => servis.baslat({ senaryoId: 'depo-verim-dususu' }), (e) => e.durum === 503 && e.kod === 'yogun');
   await servis.degerlendir({ oturumId: a.oturumId, tahmin: 'Vardiya' });
   assert.ok(servis.baslat({ senaryoId: 'depo-verim-dususu' }).oturumId, 'biten oturumun yeri açıldı');
 });

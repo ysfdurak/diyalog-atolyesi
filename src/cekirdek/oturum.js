@@ -53,7 +53,7 @@ const temizle = (v, uzunluk) => (typeof v === 'string' ? v.replace(/\s+/g, ' ').
  * @param {Map<string, object>} [o.ingilizceTam]   tam İngilizce senaryolar (ingilizceSenaryolariYukle); varsa İngilizce
  *   oturum bunu oynar ve değerlendirici çeviri yapmaz. Yoksa Türkçe içerik + "cevir" yoluna düşer.
  * @param {{karakter: Function, degerlendir: Function}} o.model
- * @param {(kanal: string, ziyaretci: string) => {izin: boolean, mesaj?: string}} o.limit   oturum hakkı varsa düşer
+ * @param {(kanal: string, ziyaretci: string, dus: boolean) => {izin: boolean, mesaj?: string}} o.limit   oturum hakkı var mı; dus ise hak düşer
  * @param {(ozet: object) => void} [o.kaydet]   biten oturumun anonim özeti
  * @param {() => number} [o.simdi]
  * @param {(adaylar: string[]) => string} [o.varyantSec]   testlerde ve örnek üretiminde sabit seçim için
@@ -104,7 +104,7 @@ export function oturumServisi({ senaryolar, ingilizce = {}, ingilizceTam = new M
     senaryoListesi: (dil) => [...senaryolar.values()].map((s) => acik(s, dilSec(dil))),
 
     /**
-     * Yeni oturum. Kullanım limiti burada düşer: bir oturum en fazla (soru hakkı + 1) model çağrısı yapar.
+     * Yeni oturum. Kullanım limitine burada yalnız bakılır, hak ilk soruda düşer (soruSor): bir oturum en fazla (soru hakkı + 1) model çağrısı yapar.
      * Varyant: `oynananlar` (tarayıcının bildirdiği, bu kişinin daha önce oynadığı varyant kimlikleri) dışındakilerden
      * rastgele seçilir; hepsi oynandıysa tümü arasından. Hangi varyantın seçildiği rapora kadar söylenmez.
      */
@@ -112,10 +112,16 @@ export function oturumServisi({ senaryolar, ingilizce = {}, ingilizceTam = new M
       const senaryo = senaryolar.get(String(senaryoId || ''));
       if (!senaryo) throw new KuralHatasi(__('Böyle bir senaryo yok.'), { durum: 404, kod: 'senaryo-yok' });
       supur();
+      // Yer yoksa önce hiç soru sorulmamış en eski oturum kapanır: hak ilk soruda düştüğü için boş oturum açmak bedavadır,
+      // boş oturumlar soru soran kişilere yer bırakmazlık edemez.
+      if (acikSayisi() >= azamiAcik) {
+        const bos = [...oturumlar.values()].find((o) => !o.hakDustu && !o.mesgul);
+        if (bos) oturumlar.delete(bos.id);
+      }
       if (acikSayisi() >= azamiAcik) {
         throw new KuralHatasi(__('Şu an çok fazla açık oturum var. Birkaç dakika sonra tekrar dene.'), { durum: 503, kod: 'yogun' });
       }
-      const hak = limit(kanal, ziyaretci);
+      const hak = limit(kanal, ziyaretci, false);
       if (!hak.izin) throw new KuralHatasi(hak.mesaj, { durum: 429, kod: 'limit' });
       const tumu = senaryo.varyantlar.map((v) => v.id);
       const oynanan = new Set(Array.isArray(oynananlar) ? oynananlar.slice(0, 50).map(String) : []);
@@ -125,11 +131,23 @@ export function oturumServisi({ senaryolar, ingilizce = {}, ingilizceTam = new M
       const kaynak = (d === 'en' && ingilizceTam.get(senaryo.id)) || senaryo;
       const o = {
         id: randomBytes(18).toString('base64url'),
-        senaryo: varyantCozumle(kaynak, secilen), kanal, dil: d, gecmis: [], acilanlar: [], durum: 'soru', rapor: null, mesgul: false,
+        senaryo: varyantCozumle(kaynak, secilen), kanal, ziyaretci, hakDustu: false, dil: d, gecmis: [], acilanlar: [], durum: 'soru', rapor: null, mesgul: false,
         baslangic: simdi(), sonIslem: simdi(),
       };
       oturumlar.set(o.id, o);
       return { oturumId: o.id, senaryo: acik(senaryo, o.dil), kalanSoru: senaryo.soru_hakki };
+    },
+
+    /** Sayfa yenilenince (telefon sekmeyi yeniden yükleyince) konuşmayı geri verir. Oturum kimliğini bilen tarayıcı ister;
+     *  gizli bilgi dönmez. Oturum bitmişse rapor döner: değerlendirme sürerken yenilenen sayfa raporu kaybetmez. */
+    devam({ oturumId }) {
+      const o = bul(oturumId);
+      return {
+        senaryo: acik(senaryolar.get(o.senaryo.id), o.dil), dil: o.dil, hakDustu: o.hakDustu,
+        kalanSoru: o.senaryo.soru_hakki - o.gecmis.length,
+        mesajlar: o.gecmis.flatMap((t) => [{ kim: 'ben', metin: t.soru }, { kim: 'karakter', metin: t.cevap }]),
+        rapor: o.rapor,
+      };
     },
 
     /** Karaktere bir soru sorar. Cevap ve kalan soru hakkı döner; hangi bilgilerin açıldığı oyun sırasında söylenmez. */
@@ -142,6 +160,13 @@ export function oturumServisi({ senaryolar, ingilizce = {}, ingilizceTam = new M
         if (metin.length > SORU_UZUNLUGU) throw new KuralHatasi(__('Soru en fazla {0} karakter olabilir.', [SORU_UZUNLUGU]));
         if (o.gecmis.length >= o.senaryo.soru_hakki) throw new KuralHatasi(__('Soru hakkın bitti. Kök neden tahminini yaz.'), { kod: 'hak-bitti' });
 
+        // Hak model çağrısından önce ve oturum başına bir kez düşer: önceden açılmış çok oturumla sınır aşılamaz.
+        // Model hata verirse aynı oturumda yeniden sormak yeni hak istemez.
+        if (!o.hakDustu) {
+          const hak = limit(o.kanal, o.ziyaretci, true);
+          if (!hak.izin) throw new KuralHatasi(hak.mesaj, { durum: 429, kod: 'limit' });
+          o.hakDustu = true;
+        }
         const yanit = await model.karakter({ senaryo: o.senaryo, gecmis: o.gecmis, soru: metin, acilanlar: o.acilanlar, dil: o.dil });
         const cevap = temizle(yanit?.cevap, 800) || '…';
         // Model yalnızca senaryoda tanımlı kimlikleri açabilir; tanımadığı kimlik yok sayılır.

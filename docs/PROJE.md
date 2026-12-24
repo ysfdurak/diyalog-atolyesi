@@ -14,7 +14,7 @@ Ayrıntı belgeleri: [Nasıl çalışır](NASIL_CALISIR.md) · [Senaryo yazma](S
 | **Kimin için** | Yöneticiliğe hazırlanan ya da ekip yöneten kişiler (portföy projesi, ticari amaç yok) |
 | **Canlı** | https://diyalog.ysfdurak.com (VPS, Docker, ortak Caddy) |
 | **Depo** | https://github.com/ysfdurak/diyalog-atolyesi (herkese açık, PolyForm Shield lisansı) |
-| **Durum** | Yayında. Soru modu: 122 senaryo × 3 kök neden = 366 oturum (bir yıllık içerik), 8 alan; ana sayfada alan filtresi. Zor konuşma modu henüz yok. |
+| **Durum** | Yayında. Soru modu: 166 senaryo × 3 kök neden = 498 oturum, 8 alan, 5 sektör; Türkçe ve İngilizce. Zor konuşma modu henüz yok. |
 | **Yapay zekâ** | Anthropic API (Haiku 5.5): karakter cevapları ve değerlendirme |
 | **Maliyet** | Oturum başına yarım sentin altı (tahmin); günlük limitler ve kredi bildirimiyle sınırlı |
 
@@ -26,6 +26,7 @@ Ayrıntı belgeleri: [Nasıl çalışır](NASIL_CALISIR.md) · [Senaryo yazma](S
 
 | Karar | Neden | Bedeli / bilerek dışarıda kalan |
 |---|---|---|
+| Hak ilk soruda düşer (DIY-02, 24 Aralık 2026) | Soru sormayan ziyaretçi ya da betik kimsenin hakkını yakmasın | Boş oturum açmak bedava; yer dolunca en eski boş oturum kapatılır |
 | Karakter gizli bilgiyi yalnız doğru soruya açar | Beceriyi geliştiren şey bu zorluk | Karakterin ayarı (ne kadar kolay açtığı) gerçek modelle denenmeli |
 | Her oturum aynı rubrikle puanlanır; puanın çoğu kodla hesaplanır | Oturumlar karşılaştırılabilsin, "yapay zekâ keyfine göre puanlıyor" denmesin | Model soruları yine de yanlış etiketleyebilir |
 | Varyant sistemi: aynı durum, farklı kök neden | Rapor cevabı gösterdiği için tek kök nedenli senaryo bir kez oynanınca "yanıyordu" | Her varyant ayrı içerik emeği |
@@ -54,12 +55,12 @@ flowchart LR
 
 **Bir oturumun yolu:**
 1. Tarayıcı senaryoyu ve bu senaryoda daha önce oynadığı varyant kimliklerini gönderir.
-2. Sunucu günlük limiti düşer, oynanmamış bir varyantı rastgele seçer, oturumu **bellekte** açar.
-3. Her soru: karakter çağrısı → cevap + "bu cevapta açılan bilgi kimlikleri".
+2. Sunucu günlük limite bakar (hak henüz düşmez), oynanmamış bir varyantı rastgele seçer, oturumu **bellekte** açar.
+3. İlk soruda hak düşer. Her soru: karakter çağrısı → cevap + "bu cevapta açılan bilgi kimlikleri".
 4. Tahmin: değerlendirici çağrısı → soru etiketleri + iki boyutun puanı → kod skoru hesaplar → rapor.
 5. Sunucuya yalnız anonim özet yazılır (senaryo, varyant, soru sayısı, skor, süre). Gelişim kaydı tarayıcıda.
 
-**İkili yapı:** Kurallar tek yerde (oturum servisi). Web ve MCP yalnız bu üç komutu çağırır: `baslat`, `soruSor`, `degerlendir`. Bir kural değişirse iki kapı da aynı anda değişir.
+**İkili yapı:** Kurallar tek yerde (oturum servisi). Web ve MCP aynı komutları çağırır: `baslat`, `soruSor`, `degerlendir`. Web'de bir de `devam` var: sayfa yenilenince konuşmayı geri verir. Bir kural değişirse iki kapı da aynı anda değişir.
 
 ## 4. Teknoloji seçimleri
 
@@ -84,13 +85,45 @@ flowchart LR
 | `src/cekirdek/puanlama.js` | Beş boyut, ağırlıklar, 100'lük skor | Modelden bozuk çıktı gelirse güvenli varsayılanlara çeker. |
 | `src/cekirdek/uzman.js` | Model puanlarını uzman puanlarıyla karşılaştırır (kappa) | `degerlendirme/` klasöründeki taslak setle çalışır. |
 | `server/app.js` | HTTP, limitler, kredi durumu, güvenlik başlıkları | Kredi bitince kapanma ve 30 dakikada bir yeniden deneme burada. |
-| `server/gercek-ip.js` | Ziyaretçinin gerçek IP'si | Başlığa yalnız güvenilen vekilden (Caddy, Cloudflare) gelirse güvenir; Cloudflare adres listesi elle güncellenir. |
+| `server/gercek-ip.js` | Ziyaretçinin gerçek IP'si | Başlığa yalnız güvenilen vekilden (Caddy, Cloudflare) gelirse güvenir; Cloudflare adres listesi elle güncellenir. `sinirAnahtari` IPv6'yı /64 bloğuna indirger. |
 | `server/mcp.js` | Aynı komutları MCP araçları olarak sunar | Kural içermez; anahtarsız açılmaz. |
 | `server/store.js` | SQLite: sayaçlar, anonim özet, kullanım | Eski veritabanına yeni sütunu kendisi ekler. |
 | `web/soru-bicimi.js` | Sorunun biçimi: açık uçlu mu, varsayım ya da suçlama taşıyor mu (TR ve EN yan yana) | Tek kaynak: rapordaki "Bu soruyu yeniden dene" ve sahte model birlikte kullanır. Testi aynı sorunun iki dilini karşılaştırır. |
 | `web/app.js` | Üç ekran: ana sayfa, oturum, rapor | Metinler `textContent` ile yazılır (`innerHTML` yok). "Bu soruyu yeniden dene" de burada. |
 
 **Bir varyantın yolu (örnek):** `depo-verim-dususu.json` içinde `varyantlar[2]` → `varyantCozumle` onu açılış ve karakterle birleştirir → oturum bu birleşik nesneyle çalışır → istem ve puanlama farkı bilmez. Yani varyant sistemi çekirdeğin geri kalanını değiştirmedi; bu, iyi bir tasarım sınırı örneği.
+
+### 5.1 Ders: günlük hak ne zaman düşmeli?
+
+**Neden var:** Her oturum yapay zekâ parası harcar. Günde ziyaretçi başına 3, site genelinde 30 oturum sınırı bunu durdurur.
+
+**Yanlış:** hakkı oturum açılırken düşürmek. Denetimde yerelde 10 adresle 30 oturum açıldı, tek soru sorulmadı ve 0,06 saniyede bütün sitenin günlük hakkı bitti. Para gitmedi ama site o gün herkese kapandı. Bir de aynı evin 10 IPv6 adresi 10 ayrı kişi sayıldı.
+
+**Doğru:** hakkı ilk soruda, model çağrısından hemen önce düşürmek.
+
+```js
+if (!o.hakDustu) {                                  // bu oturum için daha önce düşmediyse
+  const hak = limit(o.kanal, o.ziyaretci, true);    // true: sayaçtan düş
+  if (!hak.izin) throw new KuralHatasi(hak.mesaj, { durum: 429, kod: 'limit' });
+  o.hakDustu = true;                                // aynı oturumda bir daha istenmez
+}
+const yanit = await model.karakter({ … });          // para burada harcanır
+```
+
+- **Neden cevaptan sonra değil?** On oturumu önceden açıp aynı anda soran kişi, sayaç daha düşmeden on çağrı yaptırırdı. Önce düşmek bunu kapatır.
+- **Yan etkisi ve çözümü:** Boş oturum açmak artık bedava. 500'lük yer dolunca en eski boş oturum kapatılır; soru soran kimse yerini kaybetmez.
+- **IPv6:** İnternet sağlayıcı bir eve tek adres değil, `/64` denen koca bir blok verir. Sayaç bu yüzden bloğu sayar (`sinirAnahtari`).
+- **Depodaki karşılığı:** Rampa randevusu alıp gelmeyen tır, rampayı bütün gün dolu göstermemeli. Rampa, tır yanaşınca dolar.
+
+### 5.2 Ders: sayfa yenilenince konuşma neden kayboluyordu?
+
+**Neden var:** Telefonda başka uygulamaya geçince tarayıcı sekmeyi bellekten atabilir ve dönünce sayfayı baştan yükler. Konuşma yalnız sayfanın belleğindeydi, hak da gitmiş oluyordu. Oysa sunucu oturumu 45 dakika tutuyordu.
+
+**İçeride ne oluyor:** Sekme yalnız oturumun rastgele kimliğini saklar (`sessionStorage`). Açılışta `/api/oturum/devam` sorulur; sunucu mesajları ve kalan soruyu döner, ana sayfada "Yarım kalan konuşmana dön" çıkar.
+
+- **Konuşma metni neden sekmede saklanmıyor?** Uygulama "konuşma kaydedilmez" diyor. Kimlik yeter; metin zaten sunucunun belleğinde.
+- **Değerlendirme sürerken yenilenirse:** Sunucu raporu 5 dakika tutar, düğme "Raporu aç" olur.
+- **Soru sorulmamışsa:** Kutu çıkmaz ve çıkışta onay sorulmaz, çünkü kaybedilecek hak yoktur. Yalnız gönderilmemiş yazı varsa "çıkarsan silinir" diye sorulur.
 
 ## 6. Sunucu ve yayın
 
@@ -104,7 +137,8 @@ Ortak altyapı (VPS, Docker, ortak Caddy, Cloudflare) site deposunda anlatılır
 
 ## 7. Testler
 
-- **Otomatik:** `npm test` (71 test, yapay zekâ çağrısı yok) ve tarayıcı testleri (duman, İngilizce, telefon: 360 px + %125 yazı, 390, 414 px'te yatay taşma yok ve dokunma alanı ≥ 32 px). Hepsi her pull request'te GitHub Actions'ta çalışır.
+- **Otomatik:** `npm test` (yapay zekâ çağrısı yok; 24 Aralık 2026'da 82 test geçti) ve tarayıcı testleri (duman, İngilizce, yarım kalan konuşma, telefon: 360 px + %125 yazı, 390, 414 px'te yatay taşma yok ve dokunma alanı ≥ 32 px). Hepsi her pull request'te GitHub Actions'ta çalışır.
+- **Hak ve devam testleri:** `tests/sunucu.test.js` içinde DIY-02 (boş oturum hak yemez, aynı /64 tek ziyaretçi, aynı anda gelen ilk sorular sınırı aşamaz) ve DIY-04; tarayıcıda `tests/tarayici/yarim_test.py`.
 - **Her varyant testi:** Her senaryonun her kök nedeninde, sahte modelle ideal sorular en az iki kritik bilgiyi açmalı ve suçlayıcı ilk soru "yönlendirici" sayılmalı. Yeni senaryo eklerken en çok bu test yakalar.
 - **Uzman karşılaştırması:** `degerlendirme/son-karsilastirma.md`. Set **taslak** (etiketleri Claude hazırladı) ve yalnız ilk altı senaryodan.
 
@@ -123,11 +157,11 @@ Ortak altyapı (VPS, Docker, ortak Caddy, Cloudflare) site deposunda anlatılır
 ## 8. Bilinen sınırlar ve sonraki adımlar
 
 - **Gerçek model ayarı yapılmadı.** Senaryolar ve varyantlar yalnız sahte modelle doğrulandı. Önce bu.
-- **İçerik hedefi tamam:** 122 senaryo × 3 kök neden = 366 oturum. Hiçbiri gerçek modelle oynanmadı; gerçekçilik incelemesi kullanıcıda. Ana sayfada sektör, alan ve oynama durumu (hiç oynamadıklarım, yeni kök nedeni kalanlar, bitirdiklerim) filtreleri birlikte çalışıyor. İlk partilerdeki konular kullanıcının kendi işinde yaşadığı sorunlardan seçildi.
+- **İçerik hedefi tamam:** 166 senaryo × 3 kök neden = 498 oturum. Hiçbirinin gerçek modelle oynandığına dair kayıt yok; gerçekçilik incelemesi kullanıcıda. Ana sayfada sektör, alan ve oynama durumu (hiç oynamadıklarım, yeni kök nedeni kalanlar, bitirdiklerim) filtreleri birlikte çalışıyor. İlk partilerdeki konular kullanıcının kendi işinde yaşadığı sorunlardan seçildi.
 - **Uzman seti taslak** ve yeni senaryoları kapsamıyor; bir eğitmen ya da İK uzmanı onaylamalı.
 - Metin tabanlı; ses tonu ve beden dili yok. Hesap yok; gelişim başka cihaza taşınmaz.
-- Sunucu yeniden başlarsa yarım oturumlar kaybolur.
-- Aynı anda en çok 500 açık oturum (`AZAMI_ACIK_OTURUM`); canlı demoda günlük 30 oturum hakkı yüzünden bu sınıra hiç gelinmez. Kurum kurulumunda yükseltilirse bellek de yükseltilmeli (SUNUCU_KURULUMU.md → Kapasite).
+- Sunucu yeniden başlarsa yarım oturumlar kaybolur. Sayfa yenilenirse kaybolmaz; sekme kapatılırsa kaybolur.
+- Aynı anda en çok 500 açık oturum (`AZAMI_ACIK_OTURUM`); canlı demoda günlük 30 oturum hakkı yüzünden soru sorulan oturumlar bu sınıra gelmez, boş oturumlar da yer dolunca kapatılır. Kurum kurulumunda yükseltilirse bellek de yükseltilmeli (SUNUCU_KURULUMU.md → Kapasite).
 - Sonraki büyük adım: zor konuşma modu (geri bildirim, görev devri, çatışma, davranışsal liderlik), o da varyantlı. Ardından vaka sayfası ve Aday Atölyesi köprüsü.
 
 ## 8c. İngilizce sürüm: anahtar tabanlı çeviri (Aralık 2026)
@@ -179,10 +213,13 @@ Sunucu başlamaz; doğrulama "varyantlar kullanılırken gizli bilgiler her vary
 Kod. Model soruları etiketler (açık/kapalı, yönlendirici) ve iki boyutu puanlar; açık uçluluk, varsayımsızlık ve bilgi keşfi oranlardan, toplam ağırlıklarla kodda hesaplanır.</details>
 
 <details><summary>Kredi biterse ziyaretçi ne görür, sen ne alırsın?</summary>
-Ziyaretçi "canlı oturumlar geçici olarak kapalı" mesajını görür, hakkı düşmez, örnek oturum açık kalır. Sana acil ntfy bildirimi gelir. Kredi yüklenince 30 dakika içinde kendiliğinden açılır.</details>
+Ziyaretçi "canlı oturumlar geçici olarak kapalı" mesajını görür, yeni oturum hak düşmeden reddedilir, örnek oturum açık kalır. Sana acil ntfy bildirimi gelir. Kredi yüklenince 30 dakika içinde kendiliğinden açılır.</details>
 
 <details><summary>Sahte model gerçek modelden neyle ayrılır?</summary>
 Sahte model `ipucu_kelimeler` listesine bakar; gerçek model `acilma_kosulu` cümlesini yorumlar. Bu yüzden sahte modelle geçen bir senaryo gerçek modelde farklı davranabilir.</details>
+
+<details><summary>Hak neden oturum açılırken değil, ilk soruda düşüyor?</summary>
+Para ilk soruda harcanır. Açılışta düşseydi soru sormayan bir betik bütün sitenin günlük hakkını bitirebilirdi.</details>
 
 <details><summary>Gelişim grafiği neden yalnız ilk denemeyi sayar?</summary>
 Aynı kök nedeni ikinci kez bulmak beceri değil hatırlamadır; sayılırsa skor şişer.</details>
@@ -201,10 +238,24 @@ Aynı kök nedeni ikinci kez bulmak beceri değil hatırlamadır; sayılırsa sk
 4. Tasarım kararı (1 dk): varyant sistemi ve puanın kodla hesaplanması.
 5. Sınırlar (30 sn): gerçek model ayarı ve uzman onayı bekleyen değerlendirme.
 
+## 11b. Kavram sözlüğü
+
+| Terim | Açıklama |
+|---|---|
+| **Oturum** | Bir senaryonun baştan sona oynanışı: en çok 5 soru ve bir tahmin |
+| **Varyant** | Aynı durumun farklı kök nedeni; tekrar oynayınca cevap değişir |
+| **Rubrik** | Puanın neye göre verildiğini yazan ölçüt listesi |
+| **Sahte model** | Yapay zekâ yerine geçen kurallı program; testler ücretsiz ve hep aynı sonuçla koşar |
+| **MCP** | Claude gibi bir asistanın uygulamayı araç olarak kullanmasını sağlayan kapı |
+| **/64 bloğu** | Bir ev bağlantısına verilen IPv6 adres kümesi |
+| **sessionStorage** | Tarayıcının sekmeye ait geçici dolabı; sekme kapanınca silinir |
+| **429** | "Hakkın ya da hızın doldu" anlamındaki sunucu yanıtı |
+
 ## 12. Değişiklik günlüğü
 
 | Tarih | Değişiklik |
 |---|---|
+| 2026-12-24 | 0.1.10 · Denetim DIY-02: hak ilk soruda düşer, IPv6 /64 bloğuyla sayılır, yer dolunca boş oturum kapanır. DIY-04: sayfa yenilenince "Yarım kalan konuşmana dön". DIY-06: README'de eski test sayısı ve "Arayüz Türkçedir" düzeltildi; bu rehberin eski sayıları (122 senaryo, 71 test) güncellendi. |
 | 2026-12-22 | Sunucudaki tarih, metin katlama ve MCP özeti ortak çatıdan gelir; davranış aynı. |
 | 2026-12-21 | Ölçüm: işlemler panelde görünmüyordu (ekran süresi var, "Henüz işlem yok"). `web/app.js` → `olc()` yalnız resmî demoda, oturumda bir kez: `islem:senaryo_basladi`, `islem:soru_sordu`, `islem:tamamladi`, `islem:ornek`; senaryo, soru ve cevap metni gitmez. Panelde ekran adları da hiç eşleşmiyordu: otomatik ekran adı yol + hash ile `ana_oturum`, `ana_rapor`, `ana_ornek` yazar, kayıtta `oturum`, `rapor`, `ornek` duruyordu (ysfdurak.com → `sunucu/olcum/projeler.json` düzeltildi, huni eklendi). Ders: ekran adını kayda yazmadan önce gerçekten gelen adı bir kez yakala. Deneme: sahte modelle tam oturum, yakalanan ölçüm paketi. |
 | 2026-12-19 | 0.1.6 · Kullanıcı kararları (puanlama): tekrar eden soru (harf/noktalama farkı yok sayılır) açık uçlu sayılmaz, raporda "Bu soruyu zaten sormuştun (N. soru)" notu; 3 sorudan az soran oturumda açık uçlu ve varsayımsız en çok 3/5, yorumda "Az soru sordun". Kod kuralı değerlendirme sürümüne eklendi (GH-035; yeni özet `1860200fb54c`, sahte değerlendiriciyle uzman karşılaştırması yeniden koşuldu: toplam ort. fark 8,00 → 7,25). Örnek oturum yeniden üretildi (skor 76, değişmedi). Test: `tests/puanlama-kararlar.test.js` (eski kodda 3/3 kırmızı). |

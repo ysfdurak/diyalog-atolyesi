@@ -5,7 +5,7 @@ Bu belge projeyi anlatabilmen için yazıldı. Kod okumadan da takip edilebilir;
 ## Bir oturumun yolu
 
 ```
-1. Ziyaretçi senaryo seçer        → sunucu limiti kontrol eder, oturum açar
+1. Ziyaretçi senaryo seçer        → sunucu limite bakar, oturum açar (hak ilk soruda düşer)
 2. Soru sorar (en fazla 5)        → karakter çağrısı: cevap + hangi gizli bilgilerin açıldığı
 3. Kök neden tahminini yazar      → değerlendirici çağrısı: soru etiketleri + iki boyutun puanı
 4. Sunucu skoru hesaplar          → rapor ekrana gelir, anonim özet kaydedilir
@@ -106,7 +106,8 @@ Tek ek maliyet yapay zekâ API'sidir. Sunucu ve alan adı zaten var.
 - Limit oturum açılırken düşer. En kötü durumda günde 30 × 6 = 180 model çağrısı yapılır.
 - Soru 300, tahmin 500 karakterle sınırlı; karakter cevabı ve rapor için çıktı üst sınırı var.
 - **Örnek oturum** model çağırmaz; işverenlerin çoğu yalnızca ona bakar.
-- **Aynı anda açık oturum sınırı (varsayılan 500, `AZAMI_ACIK_OTURUM`)** ayrı bir şeydir: günlük hak *kaç* oturum açılacağını, bu sınır *aynı anda* kaçının bellekte duracağını belirler. Dolunca yeni oturum "Şu an çok fazla açık oturum var" (503) alır. Değerlendirmesi biten oturum sınıra sayılmaz, raporu 5 dk daha istenebilir, sonra silinir.
+- **Aynı anda açık oturum sınırı (varsayılan 500, `AZAMI_ACIK_OTURUM`)** ayrı bir şeydir: günlük hak *kaç* oturum açılacağını, bu sınır *aynı anda* kaçının bellekte duracağını belirler. Dolunca önce hiç soru sorulmamış en eski oturum kapanır; hepsinde soru sorulmuşsa yeni oturum "Şu an çok fazla açık oturum var" (503) alır. Değerlendirmesi biten oturum sınıra sayılmaz, raporu 5 dk daha istenebilir, sonra silinir.
+- **Hak ilk soruda düşer (24 Aralık 2026).** Önceden oturum açılırken düşüyordu: hiç soru sormayan bir betik bütün sitenin günlük hakkını saniyeler içinde bitirebiliyordu. Model çağrısından hemen önce ve oturum başına bir kez düşer.
 - **Asıl güvence Anthropic Console'daki aylık harcama limitidir.** Kodda hata olsa bile fatura o sınırı geçmez.
 
 Gerçek kullanımı görmek için sunucuda:
@@ -141,7 +142,7 @@ Dosyalar: `server/app.js` (kapat / izle / krediKontrol), `server/bildirim.js`, `
 
 - Konuşma metni, sorular ve tahmin **hiçbir yere kaydedilmez**. Oturum bellekte durur, 45 dakika işlem olmazsa silinir.
 - Kaydedilen tek şey anonim özettir: senaryo, soru sayısı, skor, süre.
-- Ziyaretçi limiti için IP adresinin **tuzlu özeti** tutulur, IP'nin kendisi tutulmaz; özetler 2 gün sonra silinir.
+- Ziyaretçi limiti için IP adresinin **tuzlu özeti** tutulur, IP'nin kendisi tutulmaz; özetler 2 gün sonra silinir. IPv6'da adres değil /64 bloğu özetlenir: bir ev bağlantısı o blokta sınırsız adres üretebilir.
 - Gelişim grafiği ziyaretçinin kendi tarayıcısında durur.
 - Sorular, cevap üretmek için Anthropic API'sine gönderilir.
 - Bu bilgi kullanıcıya ilk soru alanının altında da yazılır (`soruFormu`, `#veri-notu`): sorular ve sondaki tahmin Anthropic'in yapay zekâ servisine (Claude) gider, gerçek kişi, müşteri ya da şirket bilgisi yazılmamalı. Deneme modunda (`MODEL_MODE=mock`) sorunun sunucudan çıkmadığı yazılır. Not yalnız ilk soruda görünür; alan `aria-describedby` ile ona bağlıdır.

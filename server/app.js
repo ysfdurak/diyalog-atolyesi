@@ -4,7 +4,7 @@ import { dilleCalistir } from './i18n.js';
 import { createHash, timingSafeEqual } from 'node:crypto';
 import { readFileSync, readdirSync } from 'node:fs';
 import { dirname, extname, join } from 'node:path';
-import { gercekIp } from './gercek-ip.js';
+import { gercekIp, sinirAnahtari } from './gercek-ip.js';
 import { gununSenaryosu, ingilizceOzetYukle, ingilizceSenaryolariYukle, senaryolariYukle } from '../src/cekirdek/senaryolar.js';
 import { KuralHatasi, oturumServisi, SORU_UZUNLUGU, TAHMIN_UZUNLUGU } from '../src/cekirdek/oturum.js';
 import { ModelHatasi } from '../src/cekirdek/model.js';
@@ -110,7 +110,8 @@ export function createApp({ config, store, model: hamModel, bildirim = { gonder:
     }
   }
 
-  /** Kullanım limiti: oturum başlatılırken çağrılır. Web'de ziyaretçi ve site sayaçları, MCP'de ayrı bir sayaç düşer. */
+  /** Kullanım limiti. Oturum açılırken yalnız bakılır (dus = false), hak ilk soruda düşer (dus = true): soru sormadan
+   *  oturum açan kişi ya da betik günlük site hakkını tüketemez (DIY-02). Web'de ziyaretçi ve site sayaçları, MCP'de ayrı bir sayaç düşer. */
   // Yük testi isteği (X-Yuk-Testi başlığı YUK_TESTI_ANAHTARI ile tutarsa): ziyaretçi ve site sayacına girmez, hız sınırı yok.
   const YUK = 'yuk-testi'; // gerçek ziyaretçi kimliği 22 karakterlik özet; bu değerle çakışmaz
   const yukOzet = config.yukTestiAnahtari ? ozet(config.yukTestiAnahtari) : null;
@@ -119,18 +120,18 @@ export function createApp({ config, store, model: hamModel, bildirim = { gonder:
     return !!yukOzet && typeof v === 'string' && v.length > 0 && timingSafeEqual(ozet(v), yukOzet);
   };
 
-  function limit(kanal, ziyaretci) {
+  function limit(kanal, ziyaretci, dus = true) {
     if (ziyaretci === YUK) return { izin: true };
     const neden = kapaliNedeni();
     if (neden) return { izin: false, mesaj: KAPALI_MESAJI[neden] }; // hak düşmeden reddedilir
     const gun = istanbulGunu(simdi());
     if (kanal === 'mcp') {
-      return store.hakDus(gun, [{ anahtar: 'mcp', sinir: config.mcpGunluk, mesaj: 'Bugünkü MCP oturum hakkı doldu. Yarın tekrar dene.' }]);
+      return store.hakDus(gun, [{ anahtar: 'mcp', sinir: config.mcpGunluk, mesaj: 'Bugünkü MCP oturum hakkı doldu. Yarın tekrar dene.' }], dus);
     }
     const sonuc = store.hakDus(gun, [
       { anahtar: 'z:' + ziyaretci, sinir: config.ziyaretciGunluk, mesaj: __('Bugünkü {0} oturum hakkını kullandın. Yarın yeni senaryolarla devam edebilirsin.', [config.ziyaretciGunluk]) },
       { anahtar: 'site', sinir: config.siteGunluk, mesaj: __('Bugün için site genelindeki oturum hakkı doldu. Yarın tekrar dene; bu arada örnek oturumu inceleyebilirsin.') },
-    ]);
+    ], dus);
     if (sonuc.anahtar === 'site') bildirim.gonder('site-tavani', `Bugünkü site tavanı (${config.siteGunluk} oturum) doldu; yeni ziyaretçiler yarına kadar oturum açamıyor. Sık oluyorsa .env içinde SITE_GUNLUK_OTURUM değerini yükselt.`);
     return sonuc;
   }
@@ -144,9 +145,9 @@ export function createApp({ config, store, model: hamModel, bildirim = { gonder:
   });
   const mcp = config.mcpEnabled ? createMcpHandler({ servis, log }) : null;
 
-  /** Ziyaretçi kimliği: IP adresinin tuzlu özeti. IP'nin kendisi saklanmaz. Başlıklara yalnız güvenilen vekilden gelirse bakılır (gercek-ip.js). */
+  /** Ziyaretçi kimliği: IP adresinin (IPv6'da /64 bloğunun) tuzlu özeti. IP'nin kendisi saklanmaz. Başlıklara yalnız güvenilen vekilden gelirse bakılır (gercek-ip.js). */
   function ziyaretci(req) {
-    const ip = gercekIp(req);
+    const ip = sinirAnahtari(gercekIp(req));
     return ozet(tuz + ip).toString('base64url').slice(0, 22);
   }
 
@@ -242,6 +243,7 @@ export function createApp({ config, store, model: hamModel, bildirim = { gonder:
     if (origin && origin !== new URL(config.appUrl).origin) return json(res, 403, { hata: __('İstek kaynağı reddedildi.') });
     const govde = await readJson(req);
     if (path === '/api/oturum') return json(res, 200, servis.baslat({ senaryoId: govde.senaryoId, kanal: 'web', ziyaretci: kim, oynananlar: govde.oynananVaryantlar, dil: govde.dil }));
+    if (path === '/api/oturum/devam') return json(res, 200, servis.devam({ oturumId: govde.oturumId }));
     if (path === '/api/oturum/soru') return json(res, 200, await servis.soruSor({ oturumId: govde.oturumId, soru: govde.soru }));
     if (path === '/api/oturum/degerlendir') return json(res, 200, await servis.degerlendir({ oturumId: govde.oturumId, tahmin: govde.tahmin }));
     return json(res, 404, { hata: __('Bulunamadı.') });

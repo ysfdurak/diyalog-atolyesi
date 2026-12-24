@@ -159,6 +159,8 @@ textarea:focus-visible { outline-offset: 0; border-radius: 10px; }
 .kutu { border-radius: 10px; padding: 0.75rem 0.9rem; font-size: 0.95rem; }
 .kutu.hata { background: var(--hata-zemin); color: var(--hata); }
 .kutu.bilgi { background: var(--uyari-zemin); color: var(--uyari); }
+#yarim-konusma { margin: 1rem 0; }
+#yarim-konusma > p { margin: 0 0 0.6rem; }
 .uyari { margin-top: 1rem; }
 .etiket.uyari { margin-top: 0; } /* etiket bir uyarı paragrafı değildir: 1rem boşluk satırdaki öteki etiketten aşağı itiyordu */
 

@@ -60,7 +60,7 @@ export function openStore(dosya) {
      * @param {string} gun
      * @param {{anahtar: string, sinir: number, mesaj: string}[]} sayaclar
      */
-    hakDus(gun, sayaclar) {
+    hakDus(gun, sayaclar, dus = true) {
       db.exec('BEGIN IMMEDIATE');
       try {
         const dolu = sayaclar.find((s) => sayi(gun, s.anahtar) >= s.sinir);
@@ -68,7 +68,7 @@ export function openStore(dosya) {
           db.exec('ROLLBACK');
           return { izin: false, mesaj: dolu.mesaj, anahtar: dolu.anahtar };
         }
-        for (const s of sayaclar) artir.run(gun, s.anahtar);
+        if (dus) for (const s of sayaclar) artir.run(gun, s.anahtar);
         db.exec('COMMIT');
         return { izin: true };
       } catch (err) {
