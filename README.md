@@ -2,7 +2,7 @@
 
 Yöneticiler için **doğru soru sorma pratiği**. Bir senaryo seçersin; karşındaki karakter bildiğini ancak doğru soruya anlatır. 5 soru hakkın var. Sonunda kök nedeni tahmin edersin ve soruların tek tek değerlendirilir.
 
-Ticari olmayan bir portföy projesidir. Arayüz Türkçedir.
+Ticari olmayan bir portföy projesidir. Arayüz Türkçe ve İngilizcedir.
 
 | Oturum | Rapor |
 |---|---|
@@ -35,7 +35,7 @@ Node.js 22.13 ya da üstü gerekir.
 ```bash
 npm install
 npm run start:dev      # yapay zekâsız deneme modu: http://localhost:8080
-npm test               # 71 test
+npm test               # birim ve sunucu testleri (sahte model, ücretsiz)
 ```
 
 Gerçek modelle çalıştırmak için `.env.example` dosyasını `.env` olarak kopyala ve `ANTHROPIC_API_KEY` değerini yaz.

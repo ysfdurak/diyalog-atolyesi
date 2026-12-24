@@ -235,5 +235,11 @@ window.I18N_EN = {
  "Varsayım ya da suçlama ikinci soruda da duruyor; önce onu çıkar.": "The assumption or blame is still there in the second question; remove it first.",
  "Bu kontrol ikinci sorunun nasıl duyulacağını ayırt edemiyor; aşağıdaki nota bak.": "This check cannot tell how the second question will sound; see the note below.",
  "Kişiye yönelen \"neden\" ya da olumsuz soru merak gibi de hesap sorma gibi de duyulabilir. Emin değilsen olayı sor: ne oldu, nasıl işliyor, ne engelliyor?": "A \"why\" aimed at a person, or a negative question, can sound like curiosity or like blame. If in doubt, ask about the event: what happened, how does it work, what gets in the way?",
- "Son {0} deneme çizilir; ortalamalar {1} denemenin hepsinden.": "The last {0} attempts are drawn; the averages use all {1} attempts."
+ "Son {0} deneme çizilir; ortalamalar {1} denemenin hepsinden.": "The last {0} attempts are drawn; the averages use all {1} attempts.",
+ "Yarım kalan konuşma": "Unfinished conversation",
+ "Raporun hazır.": "Your report is ready.",
+ "Yarım kalan bir konuşman var.": "You have an unfinished conversation.",
+ "Raporu aç": "Open the report",
+ "Yarım kalan konuşmana dön": "Return to your unfinished conversation",
+ "Bırak": "Discard"
 };

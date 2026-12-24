@@ -134,9 +134,59 @@ test('web: hatalar anlaşılır mesajla ve doğru durum koduyla döner', async (
   assert.equal((await fetch(taban + '/api/oturum')).status, 405);
 });
 
+// Hak ilk soruda düşer (DIY-02): oturum açıp bir soru soran ziyaretçi.
+const acVeSor = async (post, basliklar = {}, senaryoId = 'geciken-teslimler') => {
+  const o = await post('/api/oturum', { senaryoId }, basliklar);
+  return o.durum === 200 ? post('/api/oturum/soru', { oturumId: o.veri.oturumId, soru: 'Ne değişti?' }, basliklar) : o;
+};
+
+test('DIY-02: soru sorulmadan açılan oturum hak yemez; aynı /64 IPv6 bloğu tek ziyaretçidir', async () => {
+  const { taban, post } = await baslat({ SITE_GUNLUK_OTURUM: '5' });
+  const ev = (i) => ({ 'x-forwarded-for': `2a02:1:2:3::${i.toString(16)}` });
+  for (let i = 1; i <= 10; i++) assert.equal((await post('/api/oturum', { senaryoId: 'geciken-teslimler' }, ev(i))).durum, 200);
+  const durum = async (h) => (await fetch(taban + '/api/durum', { headers: h })).json();
+  assert.equal((await durum(ev(1))).kalanOturum, 3, 'soru sorulmadı: hak tam');
+  assert.equal((await durum({ 'x-forwarded-for': '85.100.1.1' })).siteAcik, true, 'site başkasına kapanmaz');
+  // Aynı evin farklı adresleri aynı üç hakkı paylaşır.
+  for (let i = 1; i <= 3; i++) assert.equal((await acVeSor(post, ev(i))).durum, 200);
+  assert.equal((await acVeSor(post, ev(4))).durum, 429);
+  assert.equal((await acVeSor(post, { 'x-forwarded-for': '2a02:1:2:4::1' })).durum, 200, 'başka blok başka ziyaretçidir');
+});
+
+test('DIY-02: önceden açılmış oturumlarla sınır aşılamaz, aynı oturumda hak bir kez düşer', async () => {
+  const { taban, post } = await baslat();
+  const acik = [];
+  for (let i = 0; i < 5; i++) acik.push((await post('/api/oturum', { senaryoId: 'geciken-teslimler' })).veri.oturumId);
+  const sor = (oturumId, soru) => post('/api/oturum/soru', { oturumId, soru });
+  // Aynı anda gelen ilk sorular da sınırı aşamaz: hak model çağrısından önce düşer.
+  const y = await Promise.all(acik.map((id) => sor(id, 'Ne değişti?')));
+  assert.deepEqual(y.map((x) => x.durum).sort(), [200, 200, 200, 429, 429]);
+  assert.match(y.find((x) => x.durum === 429).veri.hata, /3 oturum hakkını kullandın/);
+  const acilan = acik[y.findIndex((x) => x.durum === 200)];
+  assert.equal((await sor(acilan, 'Ne zaman başladı?')).durum, 200, 'ikinci soru yeni hak istemez');
+  assert.equal((await (await fetch(taban + '/api/durum')).json()).kalanOturum, 0);
+});
+
+test('DIY-04: sayfa yenilenince konuşma kimliğiyle geri gelir', async () => {
+  const { post } = await baslat();
+  const { oturumId } = (await post('/api/oturum', { senaryoId: 'depo-verim-dususu' })).veri;
+  const bos = await post('/api/oturum/devam', { oturumId });
+  assert.deepEqual([bos.durum, bos.veri.hakDustu, bos.veri.mesajlar], [200, false, []]);
+  const s = await post('/api/oturum/soru', { oturumId, soru: 'Verim düşmeden önce süreçte ne değişti?' });
+  const d = (await post('/api/oturum/devam', { oturumId })).veri;
+  assert.equal(d.hakDustu, true);
+  assert.equal(d.kalanSoru, 4);
+  assert.deepEqual(d.mesajlar, [{ kim: 'ben', metin: 'Verim düşmeden önce süreçte ne değişti?' }, { kim: 'karakter', metin: s.veri.cevap }]);
+  assert.equal(d.senaryo.id, 'depo-verim-dususu');
+  assert.ok(!/gizli|kok_neden|ideal/.test(JSON.stringify(d)), 'gizli bilgi dönmez');
+  const rapor = (await post('/api/oturum/degerlendir', { oturumId, tahmin: 'Adresleme değişti.' })).veri;
+  assert.deepEqual((await post('/api/oturum/devam', { oturumId })).veri.rapor, rapor, 'değerlendirme sırasında yenilenen sayfa raporu alır');
+  assert.equal((await post('/api/oturum/devam', { oturumId: 'yok' })).durum, 404);
+});
+
 test('limit: ziyaretçi günde 3 oturum açar; site tavanı ayrı ziyaretçileri de durdurur', async () => {
   const { post } = await baslat();
-  for (let i = 0; i < 3; i++) assert.equal((await post('/api/oturum', { senaryoId: 'geciken-teslimler' })).durum, 200);
+  for (let i = 0; i < 3; i++) assert.equal((await acVeSor(post)).durum, 200);
   const dort = await post('/api/oturum', { senaryoId: 'geciken-teslimler' });
   assert.equal(dort.durum, 429);
   assert.match(dort.veri.hata, /3 oturum hakkını kullandın/);
@@ -144,8 +194,8 @@ test('limit: ziyaretçi günde 3 oturum açar; site tavanı ayrı ziyaretçileri
   assert.equal((await post('/api/oturum', { senaryoId: 'geciken-teslimler' }, { 'x-forwarded-for': '203.0.113.9' })).durum, 200);
 
   const site = await baslat({ SITE_GUNLUK_OTURUM: '2' });
-  assert.equal((await site.post('/api/oturum', { senaryoId: 'geciken-teslimler' }, { 'x-forwarded-for': '198.51.100.1' })).durum, 200);
-  assert.equal((await site.post('/api/oturum', { senaryoId: 'geciken-teslimler' }, { 'x-forwarded-for': '198.51.100.2' })).durum, 200);
+  assert.equal((await acVeSor(site.post, { 'x-forwarded-for': '198.51.100.1' })).durum, 200);
+  assert.equal((await acVeSor(site.post, { 'x-forwarded-for': '198.51.100.2' })).durum, 200);
   const dolu = await site.post('/api/oturum', { senaryoId: 'geciken-teslimler' }, { 'x-forwarded-for': '198.51.100.3' });
   assert.equal(dolu.durum, 429);
   assert.match(dolu.veri.hata, /site genelindeki/);
@@ -290,7 +340,7 @@ test('kredi azalırsa ve site tavanı dolarsa sahibe bildirilir', async () => {
   assert.equal(gonderilen[0][0], 'kredi-azaldi');
   assert.match(gonderilen[0][1], /kalan kredi 0\.80 \$/);
 
-  assert.equal((await post('/api/oturum', { senaryoId: 'geciken-teslimler' })).durum, 200);
+  assert.equal((await acVeSor(post)).durum, 200);
   assert.equal((await post('/api/oturum', { senaryoId: 'geciken-teslimler' }, { 'x-forwarded-for': '198.51.100.9' })).durum, 429);
   assert.equal(gonderilen[1][0], 'site-tavani');
 });
@@ -359,6 +409,6 @@ test('yük testi anahtarı: başlık tutarsa sınırlara girmez, yalnız sahte m
   for (let i = 0; i < 5; i++) assert.equal((await post('/api/oturum', { senaryoId }, { 'x-yuk-testi': yuk })).durum, 200);
   assert.equal(store.sayi(istanbulGunu(new Date()), 'site'), 0);
   // Yanlış anahtar ya da anahtarsız: normal ziyaretçi, ikincisi reddedilir
-  assert.equal((await post('/api/oturum', { senaryoId }, { 'x-yuk-testi': 'z'.repeat(40) })).durum, 200);
+  assert.equal((await acVeSor(post, { 'x-yuk-testi': 'z'.repeat(40) }, senaryoId)).durum, 200);
   assert.notEqual((await post('/api/oturum', { senaryoId })).durum, 200);
 });
