@@ -12,6 +12,10 @@ import { KuralHatasi, SORU_UZUNLUGU, TAHMIN_UZUNLUGU } from '../src/cekirdek/otu
 import { ModelHatasi } from '../src/cekirdek/model.js';
 import { katla } from './ortak-metin.js';
 
+// Katı girdi: tanınmayan alan sessizce atılmaz, geçerli alanlarla birlikte söylenir. Yanlış yazılan ayar yok sayılınca
+// araç başka bir işi yapıp başarılı görünüyordu (MCP turu, 24 Aralık 2026; ilk kez Teşvik'te görüldü, TSV-01).
+const kati = (sekil) => z.strictObject(sekil, { error: (i) => (i.code === 'unrecognized_keys' ? `Tanınmayan alan / unknown field: ${i.keys.join(', ')}. Geçerli alanlar / valid fields: ${Object.keys(sekil).join(', ') || '-'}` : undefined) });
+
 const OKUMA = { readOnlyHint: true, destructiveHint: false, openWorldHint: false };
 const YAZMA = { readOnlyHint: false, destructiveHint: false, openWorldHint: false };
 const oturum = z.string().describe('oturum_baslat sonucundaki "oturumId".');
@@ -107,7 +111,7 @@ export function createMcpHandler({ servis, log = () => {} }) {
   function buildServer() {
     const server = new McpServer({ name: 'diyalog-atolyesi', version: '0.1.9' }, { instructions: TALIMAT });
     for (const [name, title, description, inputSchema, annotations, calistir] of ARACLAR) {
-      server.registerTool(name, { title, description, inputSchema: z.object(inputSchema), annotations }, async (args) => {
+      server.registerTool(name, { title, description, inputSchema: kati(inputSchema), annotations }, async (args) => {
         try {
           const sonuc = await calistir(args);
           return { content: [{ type: 'text', text: JSON.stringify(sonuc, null, 2) }] };

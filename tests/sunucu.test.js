@@ -182,6 +182,8 @@ test('mcp: anahtar zorunlu; araçlar listelenir ve oturum uçtan uca çalışır
     const y = await istemci.callTool({ name, arguments: args });
     return { hata: y.isError === true, metin: y.content[0].text };
   };
+  // Tanınmayan alan her araçta reddedilir ve söylenir (MCP turu, 24 Aralık 2026)
+  for (const { name } of (await istemci.listTools()).tools) { const y = await istemci.callTool({ name, arguments: { boyle_bir_alan_yok: 1 } }); assert.ok(y.isError && /boyle_bir_alan_yok/.test(y.content[0].text), name); }
   const liste = await cagir('senaryo_listele', {});
   assert.ok(!liste.metin.includes('kok_neden') && !liste.metin.includes('gizli_bilgiler'));
   // MCP turu 4c: varsayılan liste bağlamı doldurmaz (sayfalı kısa özet), süzgeç ve dil çalışır.

@@ -89,7 +89,8 @@ function gecmiseEkle(rapor) {
   bellek.gecmis = gecmis.slice(-200);
   try {
     localStorage.setItem(DEPO, JSON.stringify(bellek));
-  } catch { /* yok say */ }
+    durum.kayitHatasi = false;
+  } catch { durum.kayitHatasi = true; /* rapor ekranı söyler (24 Aralık 2026): skor uyarısız kayboluyordu */ }
 }
 
 // --- Sunucu ------------------------------------------------------------------------
@@ -565,6 +566,7 @@ function raporEkrani(rapor, { ornek = false } = {}) {
   goster(
     el('a', { class: 'geri', href: '#', onclick: (e) => { e.preventDefault(); anaSayfa(); } }, __('← Senaryolar')),
     ornek && el('p', { class: 'kutu bilgi' }, __('Bu, önceden hazırlanmış örnek bir oturumun raporudur; gerçek bir kullanıcıya ait değildir ve yapay zekâ çağrısı yapmaz.')),
+    !ornek && durum.kayitHatasi && el('p', { class: 'kutu bilgi uyari', role: 'alert' }, __('Bu oturumun skoru tarayıcıya kaydedilemedi (depo dolu ya da kapalı): gelişim grafiğine girmeyecek. Raporu saklamak istiyorsan sayfayı kapatmadan kopyala ya da yazdır.')),
     el('p', { class: 'ustbaslik' + (ornek ? ' ornek-serit' : '') }, ornek ? __('Örnek rapor') : __('Oturum raporu')),
     icerik('h1', { tabindex: '-1' }, rapor.senaryo.baslik),
     el('div', { class: 'skor' }, skorHalkasi(rapor.toplam),

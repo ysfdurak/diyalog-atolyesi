@@ -197,6 +197,7 @@ window.I18N_EN = {
  "İkinci sorunda zaman aralığını belirttin; cevap belli bir döneme bağlanacak.": "In your second question you set a time frame; the answer will be tied to a specific period.",
  "İkinci sorunda ölçülebilir bir ayrıntı istedin (kaç, ne kadar, ne sıklıkta).": "In your second question you asked for a measurable detail (how many, how much, how often).",
  "İlk denemelerdeki skorlar:": "Scores on first attempts:",
+ "Bu oturumun skoru tarayıcıya kaydedilemedi (depo dolu ya da kapalı): gelişim grafiğine girmeyecek. Raporu saklamak istiyorsan sayfayı kapatmadan kopyala ya da yazdır.": "This session's score could not be saved in the browser (storage is full or turned off), so it will not appear in your progress chart. To keep the report, copy or print it before you close the page.",
  "İlk oturumundan sonra skorların ve boyut ortalamaların burada görünür. Kayıt yalnızca bu tarayıcıda durur.": "After your first session your scores and dimension averages appear here. The record stays only in this browser.",
  "İlk soru": "First question",
  "İlk sorudaki yönlendirme kalıbı ikinci soruda yok. Soru yine kişiye yöneliyor; suçlayıp suçlamadığını bu kontrol ayırt edemez.": "The leading pattern from the first question is gone. The question still addresses the person; this check can't tell whether it blames them.",
