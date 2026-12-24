@@ -24,6 +24,10 @@ export const SORU_UZUNLUGU = 300;
 export const TAHMIN_UZUNLUGU = 500;
 const OTURUM_OMRU_MS = 45 * 60_000;
 const BITEN_OMRU_MS = 5 * 60_000; // biten oturumun raporu bu süre yeniden istenebilir
+// Sınır doluyken boş (soru sorulmamış) oturum ancak bu kadar süre işlem görmediyse yer açmak için kapanır. Önceden
+// en eski boş oturum hemen kapanıyordu: senaryoyu okuyan kişinin oturumu, ilk sorusunu yazarken başkası açınca
+// siliniyor, sorusu "Oturum bulunamadı" (404) alıyordu (gece yük testi, 24 Aralık 2026).
+const BOS_BEKLEME_MS = 3 * 60_000;
 const AZAMI_ACIK_OTURUM = 500; // varsayılan; sunucu AZAMI_ACIK_OTURUM ayarıyla değiştirir
 
 /** Değerlendiricinin "cevir" alanını güvenli hale getirir: yalnız senaryodaki kimlikler, sınırlı uzunluk. */
@@ -112,10 +116,16 @@ export function oturumServisi({ senaryolar, ingilizce = {}, ingilizceTam = new M
       const senaryo = senaryolar.get(String(senaryoId || ''));
       if (!senaryo) throw new KuralHatasi(__('Böyle bir senaryo yok.'), { durum: 404, kod: 'senaryo-yok' });
       supur();
-      // Yer yoksa önce hiç soru sorulmamış en eski oturum kapanır: hak ilk soruda düştüğü için boş oturum açmak bedavadır,
-      // boş oturumlar soru soran kişilere yer bırakmazlık edemez.
+      // Yer yoksa önce hiç soru sorulmamış ve BOS_BEKLEME_MS'dir işlem görmeyen en uzun bekleyen oturum kapanır: hak ilk
+      // soruda düştüğü için boş oturum açmak bedavadır, terk edilmiş boş oturumlar soru soran kişilere yer bırakmazlık
+      // edemez; ama senaryoyu henüz okuyan kişinin oturumu elinden alınmaz.
       if (acikSayisi() >= azamiAcik) {
-        const bos = [...oturumlar.values()].find((o) => !o.hakDustu && !o.mesgul);
+        const esik = simdi() - BOS_BEKLEME_MS;
+        let bos = null;
+        for (const o of oturumlar.values()) {
+          if (o.durum === 'bitti' || o.hakDustu || o.mesgul || o.sonIslem > esik) continue;
+          if (!bos || o.sonIslem < bos.sonIslem) bos = o;
+        }
         if (bos) oturumlar.delete(bos.id);
       }
       if (acikSayisi() >= azamiAcik) {
