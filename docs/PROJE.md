@@ -27,7 +27,7 @@ Ayrıntı belgeleri: [Nasıl çalışır](NASIL_CALISIR.md) · [Senaryo yazma](S
 | Karar | Neden | Bedeli / bilerek dışarıda kalan |
 |---|---|---|
 | Günlük hak kişi başına, imzalı çerezle; bağlantı başına ayrı tavan (DIY-03, 24 Aralık 2026) | Aynı ofisteki dördüncü kişi kapıda kalmasın | Çerezini silen kişi yeni hak alabilir; bağlantı tavanı (15) bunu sınırlar |
-| Hak ilk soruda düşer (DIY-02, 24 Aralık 2026) | Soru sormayan ziyaretçi ya da betik kimsenin hakkını yakmasın | Boş oturum açmak bedava; yer dolunca en eski boş oturum kapatılır |
+| Hak ilk soruda düşer (DIY-02, 24 Aralık 2026) | Soru sormayan ziyaretçi ya da betik kimsenin hakkını yakmasın | Boş oturum açmak bedava; yer dolunca 3 dakikadır işlem görmeyen boş oturum kapatılır |
 | Karakter gizli bilgiyi yalnız doğru soruya açar | Beceriyi geliştiren şey bu zorluk | Karakterin ayarı (ne kadar kolay açtığı) gerçek modelle denenmeli |
 | Her oturum aynı rubrikle puanlanır; puanın çoğu kodla hesaplanır | Oturumlar karşılaştırılabilsin, "yapay zekâ keyfine göre puanlıyor" denmesin | Model soruları yine de yanlış etiketleyebilir |
 | Varyant sistemi: aynı durum, farklı kök neden | Rapor cevabı gösterdiği için tek kök nedenli senaryo bir kez oynanınca "yanıyordu" | Her varyant ayrı içerik emeği |
@@ -112,7 +112,7 @@ const yanit = await model.karakter({ … });          // para burada harcanır
 ```
 
 - **Neden cevaptan sonra değil?** On oturumu önceden açıp aynı anda soran kişi, sayaç daha düşmeden on çağrı yaptırırdı. Önce düşmek bunu kapatır.
-- **Yan etkisi ve çözümü:** Boş oturum açmak artık bedava. 500'lük yer dolunca en eski boş oturum kapatılır; soru soran kimse yerini kaybetmez.
+- **Yan etkisi ve çözümü:** Boş oturum açmak artık bedava. 500'lük yer dolunca 3 dakikadır işlem görmeyen boş oturumlardan en uzun bekleyeni kapatılır; soru soran da senaryoyu henüz okuyan da yerini kaybetmez. İlk sürümde en eski boş oturum hemen kapanıyordu: okuyan kişinin ilk sorusu "Oturum bulunamadı" alıyordu (yük testi, 24 Aralık 2026). Bedeli: biri bir anda 500 boş oturum açarsa yeni gelenler en çok 3 dakika "çok fazla açık oturum" görür.
 - **IPv6:** İnternet sağlayıcı bir eve tek adres değil, `/64` denen koca bir blok verir. Sayaç bu yüzden bloğu sayar (`sinirAnahtari`).
 - **Depodaki karşılığı:** Rampa randevusu alıp gelmeyen tır, rampayı bütün gün dolu göstermemeli. Rampa, tır yanaşınca dolar.
 
@@ -163,7 +163,7 @@ Ortak altyapı (VPS, Docker, ortak Caddy, Cloudflare) site deposunda anlatılır
 - **Uzman seti taslak** ve yeni senaryoları kapsamıyor; bir eğitmen ya da İK uzmanı onaylamalı.
 - Metin tabanlı; ses tonu ve beden dili yok. Hesap yok; gelişim başka cihaza taşınmaz, yalnız tablo (CSV) ve rapor metni olarak indirilir.
 - Sunucu yeniden başlarsa yarım oturumlar kaybolur. Sayfa yenilenirse kaybolmaz; sekme kapatılırsa kaybolur.
-- Aynı anda en çok 500 açık oturum (`AZAMI_ACIK_OTURUM`); canlı demoda günlük 30 oturum hakkı yüzünden soru sorulan oturumlar bu sınıra gelmez, boş oturumlar da yer dolunca kapatılır. Kurum kurulumunda yükseltilirse bellek de yükseltilmeli (SUNUCU_KURULUMU.md → Kapasite).
+- Aynı anda en çok 500 açık oturum (`AZAMI_ACIK_OTURUM`); canlı demoda günlük 30 oturum hakkı yüzünden soru sorulan oturumlar bu sınıra gelmez, 3 dakikadır işlem görmeyen boş oturumlar da yer dolunca kapatılır. Kurum kurulumunda yükseltilirse bellek de yükseltilmeli (SUNUCU_KURULUMU.md → Kapasite).
 - Sonraki büyük adım: zor konuşma modu (geri bildirim, görev devri, çatışma, davranışsal liderlik), o da varyantlı. Ardından vaka sayfası ve Aday Atölyesi köprüsü.
 
 ## 8c. İngilizce sürüm: anahtar tabanlı çeviri (Aralık 2026)
@@ -257,6 +257,7 @@ Aynı kök nedeni ikinci kez bulmak beceri değil hatırlamadır; sayılırsa sk
 
 | Tarih | Değişiklik |
 |---|---|
+| 2026-12-24 | Yük testi: yer dolunca boş oturum hemen değil, 3 dakikadır işlem görmüyorsa kapanır. Önceden senaryoyu okuyan kişinin oturumu başkası açınca siliniyor, ilk sorusu 404 "Oturum bulunamadı" alıyordu (gece yük testinde 278–599 istek). `tests/cekirdek.test.js` "açık oturum sınırı" (eski kodda kırmızı). |
 | 2026-12-24 | 0.1.11 · Arayüz dosyaları (HTML, betik, stil) sunucudan sıkıştırılmış gider (100 → 32 KB) ve değişmediyse yeniden inmez (ETag, 304); kurumun ters vekilinde sıkıştırma kapalı olsa da telefonda ilk açılış uzamaz. API yanıtları bilerek sıkıştırılmaz (`server/statik.js`, `tests/statik.test.js`). |
 | 2026-12-24 | 0.1.11 · DIY-03: kişi başına hak imzalı çerezle, bağlantı tavanı 15. DIY-05: "Raporu indir", "Gelişimimi indir"; kaydedilemeyen skor ana ekranda da söylenir ve indirilen dosyada bulunur. DIY-07: ilk kartlarda her sektör |
 | 2026-12-24 | 0.1.10 · Denetim DIY-02: hak ilk soruda düşer, IPv6 /64 bloğuyla sayılır, yer dolunca boş oturum kapanır. DIY-04: sayfa yenilenince "Yarım kalan konuşmana dön". DIY-06: README'de eski test sayısı ve "Arayüz Türkçedir" düzeltildi; bu rehberin eski sayıları (122 senaryo, 71 test) güncellendi. |
