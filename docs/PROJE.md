@@ -26,6 +26,7 @@ Ayrıntı belgeleri: [Nasıl çalışır](NASIL_CALISIR.md) · [Senaryo yazma](S
 
 | Karar | Neden | Bedeli / bilerek dışarıda kalan |
 |---|---|---|
+| Günlük hak kişi başına, imzalı çerezle; bağlantı başına ayrı tavan (DIY-03, 24 Aralık 2026) | Aynı ofisteki dördüncü kişi kapıda kalmasın | Çerezini silen kişi yeni hak alabilir; bağlantı tavanı (15) bunu sınırlar |
 | Hak ilk soruda düşer (DIY-02, 24 Aralık 2026) | Soru sormayan ziyaretçi ya da betik kimsenin hakkını yakmasın | Boş oturum açmak bedava; yer dolunca en eski boş oturum kapatılır |
 | Karakter gizli bilgiyi yalnız doğru soruya açar | Beceriyi geliştiren şey bu zorluk | Karakterin ayarı (ne kadar kolay açtığı) gerçek modelle denenmeli |
 | Her oturum aynı rubrikle puanlanır; puanın çoğu kodla hesaplanır | Oturumlar karşılaştırılabilsin, "yapay zekâ keyfine göre puanlıyor" denmesin | Model soruları yine de yanlış etiketleyebilir |
@@ -138,6 +139,7 @@ Ortak altyapı (VPS, Docker, ortak Caddy, Cloudflare) site deposunda anlatılır
 ## 7. Testler
 
 - **Otomatik:** `npm test` (yapay zekâ çağrısı yok; 24 Aralık 2026'da 82 test geçti) ve tarayıcı testleri (duman, İngilizce, yarım kalan konuşma, telefon: 360 px + %125 yazı, 390, 414 px'te yatay taşma yok ve dokunma alanı ≥ 32 px). Hepsi her pull request'te GitHub Actions'ta çalışır.
+- **Kişi hakkı:** `tests/sunucu.test.js` içinde DIY-03 (aynı bağlantıda ayrı haklar, bağlantı tavanı, uydurma çerez). **İndirme ve sektör kartları:** `tests/tarayici/indir_test.py`.
 - **Hak ve devam testleri:** `tests/sunucu.test.js` içinde DIY-02 (boş oturum hak yemez, aynı /64 tek ziyaretçi, aynı anda gelen ilk sorular sınırı aşamaz) ve DIY-04; tarayıcıda `tests/tarayici/yarim_test.py`.
 - **Her varyant testi:** Her senaryonun her kök nedeninde, sahte modelle ideal sorular en az iki kritik bilgiyi açmalı ve suçlayıcı ilk soru "yönlendirici" sayılmalı. Yeni senaryo eklerken en çok bu test yakalar.
 - **Uzman karşılaştırması:** `degerlendirme/son-karsilastirma.md`. Set **taslak** (etiketleri Claude hazırladı) ve yalnız ilk altı senaryodan.
@@ -159,7 +161,7 @@ Ortak altyapı (VPS, Docker, ortak Caddy, Cloudflare) site deposunda anlatılır
 - **Gerçek model ayarı yapılmadı.** Senaryolar ve varyantlar yalnız sahte modelle doğrulandı. Önce bu.
 - **İçerik hedefi tamam:** 166 senaryo × 3 kök neden = 498 oturum. Hiçbirinin gerçek modelle oynandığına dair kayıt yok; gerçekçilik incelemesi kullanıcıda. Ana sayfada sektör, alan ve oynama durumu (hiç oynamadıklarım, yeni kök nedeni kalanlar, bitirdiklerim) filtreleri birlikte çalışıyor. İlk partilerdeki konular kullanıcının kendi işinde yaşadığı sorunlardan seçildi.
 - **Uzman seti taslak** ve yeni senaryoları kapsamıyor; bir eğitmen ya da İK uzmanı onaylamalı.
-- Metin tabanlı; ses tonu ve beden dili yok. Hesap yok; gelişim başka cihaza taşınmaz.
+- Metin tabanlı; ses tonu ve beden dili yok. Hesap yok; gelişim başka cihaza taşınmaz, yalnız tablo (CSV) ve rapor metni olarak indirilir.
 - Sunucu yeniden başlarsa yarım oturumlar kaybolur. Sayfa yenilenirse kaybolmaz; sekme kapatılırsa kaybolur.
 - Aynı anda en çok 500 açık oturum (`AZAMI_ACIK_OTURUM`); canlı demoda günlük 30 oturum hakkı yüzünden soru sorulan oturumlar bu sınıra gelmez, boş oturumlar da yer dolunca kapatılır. Kurum kurulumunda yükseltilirse bellek de yükseltilmeli (SUNUCU_KURULUMU.md → Kapasite).
 - Sonraki büyük adım: zor konuşma modu (geri bildirim, görev devri, çatışma, davranışsal liderlik), o da varyantlı. Ardından vaka sayfası ve Aday Atölyesi köprüsü.
@@ -255,6 +257,8 @@ Aynı kök nedeni ikinci kez bulmak beceri değil hatırlamadır; sayılırsa sk
 
 | Tarih | Değişiklik |
 |---|---|
+| 2026-12-24 | 0.1.11 · Arayüz dosyaları (HTML, betik, stil) sunucudan sıkıştırılmış gider (100 → 32 KB) ve değişmediyse yeniden inmez (ETag, 304); kurumun ters vekilinde sıkıştırma kapalı olsa da telefonda ilk açılış uzamaz. API yanıtları bilerek sıkıştırılmaz (`server/statik.js`, `tests/statik.test.js`). |
+| 2026-12-24 | 0.1.11 · DIY-03: kişi başına hak imzalı çerezle, bağlantı tavanı 15. DIY-05: "Raporu indir", "Gelişimimi indir"; kaydedilemeyen skor ana ekranda da söylenir ve indirilen dosyada bulunur. DIY-07: ilk kartlarda her sektör |
 | 2026-12-24 | 0.1.10 · Denetim DIY-02: hak ilk soruda düşer, IPv6 /64 bloğuyla sayılır, yer dolunca boş oturum kapanır. DIY-04: sayfa yenilenince "Yarım kalan konuşmana dön". DIY-06: README'de eski test sayısı ve "Arayüz Türkçedir" düzeltildi; bu rehberin eski sayıları (122 senaryo, 71 test) güncellendi. |
 | 2026-12-22 | Sunucudaki tarih, metin katlama ve MCP özeti ortak çatıdan gelir; davranış aynı. |
 | 2026-12-21 | Ölçüm: işlemler panelde görünmüyordu (ekran süresi var, "Henüz işlem yok"). `web/app.js` → `olc()` yalnız resmî demoda, oturumda bir kez: `islem:senaryo_basladi`, `islem:soru_sordu`, `islem:tamamladi`, `islem:ornek`; senaryo, soru ve cevap metni gitmez. Panelde ekran adları da hiç eşleşmiyordu: otomatik ekran adı yol + hash ile `ana_oturum`, `ana_rapor`, `ana_ornek` yazar, kayıtta `oturum`, `rapor`, `ornek` duruyordu (ysfdurak.com → `sunucu/olcum/projeler.json` düzeltildi, huni eklendi). Ders: ekran adını kayda yazmadan önce gerçekten gelen adı bir kez yakala. Deneme: sahte modelle tam oturum, yakalanan ölçüm paketi. |

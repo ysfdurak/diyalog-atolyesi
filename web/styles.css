@@ -250,3 +250,4 @@ h1[tabindex]:focus { outline: none; }
 .yaklasim-ust { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem 0.6rem; }
 .yaklasim-listesi blockquote { margin: 0.35rem 0 0; padding-left: 0.75rem; border-left: 3px solid var(--vurgu); overflow-wrap: anywhere; }
 .yaklasim-listesi p { margin: 0.35rem 0 0; }
+#gelisim-indir{margin-top:12px}

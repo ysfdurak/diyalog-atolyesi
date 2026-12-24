@@ -60,6 +60,9 @@ export function loadConfig(env = process.env) {
     degerlendiriciModeli: env.DEGERLENDIRICI_MODELI || 'claude-haiku-5-5',
     // Kullanım limitleri: maliyetin üst sınırını bunlar belirler (docs/NASIL_CALISIR.md → Maliyet)
     ziyaretciGunluk: sayi(env.ZIYARETCI_GUNLUK_OTURUM, 3, 1, 10000),
+    // Aynı internet bağlantısından (IP) açılabilecek toplam oturum. Ziyaretçi çerezle sayılır; bu tavan çerezini silen kişinin
+    // günlük site hakkını tek başına bitirmesini önler. Kişi sınırından küçük olamaz (DIY-03).
+    agGunluk: Math.max(sayi(env.ZIYARETCI_GUNLUK_OTURUM, 3, 1, 10000), sayi(env.AG_GUNLUK_OTURUM, 15, 1, 10000)),
     // Ziyaretçi başına dakikadaki API isteği (ekran ve hoyrat testleri yükseltir)
     dakikalikIstek: sayi(env.DAKIKALIK_ISTEK, 40, 1, 1_000_000),
     siteGunluk: sayi(env.SITE_GUNLUK_OTURUM, 30, 1, 10000),

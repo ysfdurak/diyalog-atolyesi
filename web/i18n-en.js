@@ -197,7 +197,6 @@ window.I18N_EN = {
  "İkinci sorunda zaman aralığını belirttin; cevap belli bir döneme bağlanacak.": "In your second question you set a time frame; the answer will be tied to a specific period.",
  "İkinci sorunda ölçülebilir bir ayrıntı istedin (kaç, ne kadar, ne sıklıkta).": "In your second question you asked for a measurable detail (how many, how much, how often).",
  "İlk denemelerdeki skorlar:": "Scores on first attempts:",
- "Bu oturumun skoru tarayıcıya kaydedilemedi (depo dolu ya da kapalı): gelişim grafiğine girmeyecek. Raporu saklamak istiyorsan sayfayı kapatmadan kopyala ya da yazdır.": "This session's score could not be saved in the browser (storage is full or turned off), so it will not appear in your progress chart. To keep the report, copy or print it before you close the page.",
  "İlk oturumundan sonra skorların ve boyut ortalamaların burada görünür. Kayıt yalnızca bu tarayıcıda durur.": "After your first session your scores and dimension averages appear here. The record stays only in this browser.",
  "İlk soru": "First question",
  "İlk sorudaki yönlendirme kalıbı ikinci soruda yok. Soru yine kişiye yöneliyor; suçlayıp suçlamadığını bu kontrol ayırt edemez.": "The leading pattern from the first question is gone. The question still addresses the person; this check can't tell whether it blames them.",
@@ -242,5 +241,18 @@ window.I18N_EN = {
  "Raporu aç": "Open the report",
  "Yarım kalan konuşmana dön": "Return to your unfinished conversation",
  "Bırak": "Discard",
- "Yazdığın soruyu göndermedin; çıkarsan silinir. Çıkılsın mı?": "You haven’t sent the question you typed; it will be lost if you leave. Leave anyway?"
+ "Yazdığın soruyu göndermedin; çıkarsan silinir. Çıkılsın mı?": "You haven’t sent the question you typed; it will be lost if you leave. Leave anyway?",
+ "Bu internet bağlantısından bugün açılabilecek {0} oturum doldu; aynı bağlantıyı kullanan herkes bu hakkı paylaşır. Yarın tekrar dene ya da başka bir bağlantı kullan.": "The {0} sessions available today from this internet connection are used up; everyone on the same connection shares this limit. Try again tomorrow or use another connection.",
+ "Bu oturumun skoru tarayıcıya kaydedilemedi (depo dolu ya da kapalı): gelişim grafiğine girmeyecek. Raporu saklamak istiyorsan sayfayı kapatmadan aşağıdaki düğmeyle indir.": "The score of this session could not be saved in the browser (storage full or disabled): it will not appear in your progress chart. To keep the report, download it with the button below before closing the page.",
+ "Raporu indir": "Download the report",
+ "Gelişimimi indir (Excel)": "Download my progress (Excel)",
+ "Tarih": "Date",
+ "Senaryo": "Scenario",
+ "Alan": "Area",
+ "Skor": "Score",
+ "İlk deneme": "First attempt",
+ "Evet": "Yes",
+ "Hayır": "No",
+ "Son skorun tarayıcıya kaydedilemedi (depo dolu ya da kapalı). Sayfayı kapatmadan gelişimini indir.": "Your last score could not be saved in the browser (storage full or disabled). Download your progress before closing the page.",
+ "Kayıt yalnızca bu tarayıcıda durur; site verilerini silersen gelişimin de silinir.": "Your record stays only in this browser; clearing the site data deletes your progress too."
 };

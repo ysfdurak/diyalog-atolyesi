@@ -5,12 +5,14 @@ import { createHash, timingSafeEqual } from 'node:crypto';
 import { readFileSync, readdirSync } from 'node:fs';
 import { dirname, extname, join } from 'node:path';
 import { gercekIp, sinirAnahtari } from './gercek-ip.js';
+import { cerezOku, cerezYaz } from './ziyaretci-cerezi.js';
 import { gununSenaryosu, ingilizceOzetYukle, ingilizceSenaryolariYukle, senaryolariYukle } from '../src/cekirdek/senaryolar.js';
 import { KuralHatasi, oturumServisi, SORU_UZUNLUGU, TAHMIN_UZUNLUGU } from '../src/cekirdek/oturum.js';
 import { ModelHatasi } from '../src/cekirdek/model.js';
 import { createMcpHandler } from './mcp.js';
 import { tahminiUsd } from '../src/cekirdek/fiyat.js';
 import { anahtarBul, sunulanAnahtar } from './ortak-mcp.js';
+import { statikSunucu } from './statik.js';
 import { trGunu } from './ortak-zaman.js';
 
 const TURLER = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.json': 'application/json; charset=utf-8', '.svg': 'image/svg+xml' };
@@ -43,6 +45,7 @@ export function createApp({ config, store, model: hamModel, bildirim = { gonder:
   const mcpAnahtarlari = config.mcpAnahtarlari.map((a) => ({ ozet: ozet(a) }));
 
   // Arayüz dosyaları açılışta belleğe alınır; yalnızca web/ klasöründeki dosyalar sunulur.
+  const statikGonder = statikSunucu();
   const dosyalar = new Map();
   for (const ad of readdirSync(config.webDir)) {
     if (!TURLER[extname(ad)]) continue;
@@ -120,8 +123,10 @@ export function createApp({ config, store, model: hamModel, bildirim = { gonder:
     return !!yukOzet && typeof v === 'string' && v.length > 0 && timingSafeEqual(ozet(v), yukOzet);
   };
 
+  const AG_DOLU = () => __('Bu internet bağlantısından bugün açılabilecek {0} oturum doldu; aynı bağlantıyı kullanan herkes bu hakkı paylaşır. Yarın tekrar dene ya da başka bir bağlantı kullan.', [config.agGunluk]);
+
   function limit(kanal, ziyaretci, dus = true) {
-    if (ziyaretci === YUK) return { izin: true };
+    if (ziyaretci?.kim === YUK) return { izin: true };
     const neden = kapaliNedeni();
     if (neden) return { izin: false, mesaj: KAPALI_MESAJI[neden] }; // hak düşmeden reddedilir
     const gun = istanbulGunu(simdi());
@@ -129,7 +134,8 @@ export function createApp({ config, store, model: hamModel, bildirim = { gonder:
       return store.hakDus(gun, [{ anahtar: 'mcp', sinir: config.mcpGunluk, mesaj: 'Bugünkü MCP oturum hakkı doldu. Yarın tekrar dene.' }], dus);
     }
     const sonuc = store.hakDus(gun, [
-      { anahtar: 'z:' + ziyaretci, sinir: config.ziyaretciGunluk, mesaj: __('Bugünkü {0} oturum hakkını kullandın. Yarın yeni senaryolarla devam edebilirsin.', [config.ziyaretciGunluk]) },
+      { anahtar: 'z:' + ziyaretci.kim, sinir: config.ziyaretciGunluk, mesaj: __('Bugünkü {0} oturum hakkını kullandın. Yarın yeni senaryolarla devam edebilirsin.', [config.ziyaretciGunluk]) },
+      { anahtar: 'z:ag:' + ziyaretci.ag, sinir: config.agGunluk, mesaj: AG_DOLU() },
       { anahtar: 'site', sinir: config.siteGunluk, mesaj: __('Bugün için site genelindeki oturum hakkı doldu. Yarın tekrar dene; bu arada örnek oturumu inceleyebilirsin.') },
     ], dus);
     if (sonuc.anahtar === 'site') bildirim.gonder('site-tavani', `Bugünkü site tavanı (${config.siteGunluk} oturum) doldu; yeni ziyaretçiler yarına kadar oturum açamıyor. Sık oluyorsa .env içinde SITE_GUNLUK_OTURUM değerini yükselt.`);
@@ -145,22 +151,27 @@ export function createApp({ config, store, model: hamModel, bildirim = { gonder:
   });
   const mcp = config.mcpEnabled ? createMcpHandler({ servis, log }) : null;
 
-  /** Ziyaretçi kimliği: IP adresinin (IPv6'da /64 bloğunun) tuzlu özeti. IP'nin kendisi saklanmaz. Başlıklara yalnız güvenilen vekilden gelirse bakılır (gercek-ip.js). */
+  /** Ziyaretçi: { kim, ag }. kim imzalı çerezdeki rastgele kimlik; ag IP adresinin (IPv6'da /64 bloğunun) tuzlu özeti, IP'nin
+   *  kendisi saklanmaz (başlıklara yalnız güvenilen vekilden gelirse bakılır, gercek-ip.js). Çerez tutmayan istemcide kim = ag:
+   *  aynı bağlantıdaki çerezsizler tek ziyaretçi sayılır, çerezi reddetmek sınırı aşmaz. */
   function ziyaretci(req) {
-    const ip = sinirAnahtari(gercekIp(req));
-    return ozet(tuz + ip).toString('base64url').slice(0, 22);
+    const ag = ozet(tuz + sinirAnahtari(gercekIp(req))).toString('base64url').slice(0, 22);
+    const cerez = cerezOku(req, tuz);
+    return { kim: cerez || ag, ag, cerezli: !!cerez };
   }
 
   // Basit hız sınırı: ziyaretçi başına dakikada DAKIKALIK_ISTEK (varsayılan 40) API isteği (bellekte; limit sayaçlarından bağımsız).
+  // Aynı bağlantının toplamı bunun beş katıdır: bir ekip birlikte oynayabilir, çerez üreten betik sınırsız istek gönderemez.
+  const AG_KATI = 5;
   const istekler = new Map();
-  function hizSiniri(kim) {
+  function hizSiniri(kim, sinir) {
     const an = simdi();
     const k = istekler.get(kim);
     if (!k || an - k.baslangic > 60_000) {
       istekler.set(kim, { baslangic: an, sayi: 1 });
       return true;
     }
-    return ++k.sayi <= config.dakikalikIstek;
+    return ++k.sayi <= sinir;
   }
 
   function basliklar(res) {
@@ -219,11 +230,15 @@ export function createApp({ config, store, model: hamModel, bildirim = { gonder:
 
   function durum(kim, dil) {
     const gun = istanbulGunu(simdi());
+    const kisi = config.ziyaretciGunluk - store.sayi(gun, 'z:' + kim.kim);
+    const ag = config.agGunluk - store.sayi(gun, 'z:ag:' + kim.ag);
     return {
       senaryolar: servis.senaryoListesi(dil),
       gununSenaryosu: gununSenaryosu(senaryolar, gun).id,
       gunlukHak: config.ziyaretciGunluk,
-      kalanOturum: Math.max(0, config.ziyaretciGunluk - store.sayi(gun, 'z:' + kim)),
+      kalanOturum: Math.max(0, Math.min(kisi, ag)),
+      // Kişinin hakkı dururken bağlantının tavanı dolduysa ekran "hakkını kullandın" demesin.
+      agMesaji: ag <= 0 && kisi > 0 ? AG_DOLU() : null,
       siteAcik: store.sayi(gun, 'site') < config.siteGunluk,
       kapaliMesaji: kapaliNedeni() ? KAPALI_MESAJI[kapaliNedeni()] : null,
       yapayZeka: model.ad !== 'sahte',
@@ -233,8 +248,9 @@ export function createApp({ config, store, model: hamModel, bildirim = { gonder:
 
   async function api(req, res, path) {
     const yuk = yukTestiMi(req);
-    const kim = yuk ? YUK : ziyaretci(req);
-    if (!yuk && !hizSiniri(kim)) return json(res, 429, { hata: __('Çok hızlı istek gönderiyorsun. Bir dakika sonra tekrar dene.') });
+    const kim = yuk ? { kim: YUK, ag: YUK } : ziyaretci(req);
+    if (!yuk && !(hizSiniri('ag:' + kim.ag, config.dakikalikIstek * AG_KATI) && hizSiniri(kim.kim, config.dakikalikIstek))) return json(res, 429, { hata: __('Çok hızlı istek gönderiyorsun. Bir dakika sonra tekrar dene.') });
+    if (!yuk && !kim.cerezli && path === '/api/durum') res.setHeader('Set-Cookie', cerezYaz(tuz, { guvenli: config.appUrl.startsWith('https:') }));
     // Arayüz dili: "?dil=en" (durum) ya da gövdede "dil" (oturum). Başka her değer Türkçe sayılır.
     if (path === '/api/durum' && req.method === 'GET') return json(res, 200, durum(kim, new URL(req.url, 'http://x').searchParams.get('dil')));
     if (req.method !== 'POST') return json(res, 405, { hata: __('Yöntem desteklenmiyor.') });
@@ -288,7 +304,7 @@ export function createApp({ config, store, model: hamModel, bildirim = { gonder:
       // HTML her seferinde doğrulanır; parmak izi tutan istek bir yıl, izsiz istek 5 dakika önbellekte kalır.
       res.setHeader('Cache-Control', dosya.tur.startsWith('text/html') ? 'no-cache'
         : surum && surum === dosya.iz ? 'public, max-age=31536000, immutable' : 'public, max-age=300');
-      return res.end(req.method === 'HEAD' ? undefined : dosya.icerik);
+      return statikGonder(req, res, path === '/' ? '/index.html' : path, dosya.icerik);
     } catch (err) {
       if (res.headersSent) return res.end();
       if (err instanceof KuralHatasi) {

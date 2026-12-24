@@ -15,7 +15,7 @@ Karakterin cevapları ve değerlendirme Claude ile üretiliyor. Karakter gizli b
 Ziyaretçi başına günde 3, site genelinde günde 30 oturum; kredi bitince canlı oturum kapanır ve örnek oturuma yönlendirilir. Anthropic konsolunda da harcama tavanı olmalı.
 
 **5. Kişisel veri?**
-Sorular Anthropic'e (ABD) gidiyor. İlk soruda bu yazıyor, ayrı bir gizlilik sayfası var. Konuşma sunucuda yalnız bellekte, 45 dakika sonra siliniyor; IP'nin kendisi değil tuzlu özeti tutuluyor.
+Sorular Anthropic'e (ABD) gidiyor. İlk soruda bu yazıyor, ayrı bir gizlilik sayfası var. Konuşma sunucuda yalnız bellekte, 45 dakika sonra siliniyor; günlük hak rastgele kimlikli bir çerezle sayılıyor, IP'nin kendisi değil tuzlu özeti tutuluyor.
 
 **6. Sınırlar sahte IP ile aşılabilir mi?**
 Artık hayır. Önceden ziyaretçinin yazabildiği bir başlık okunuyordu; şimdi IP yalnız sunucunun önündeki vekilden ya da Cloudflare adreslerinden gelirse okunuyor.

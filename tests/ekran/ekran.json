@@ -98,7 +98,7 @@
        "bekle": 900
       }
      ],
-     "js": "async () => { const B=async(f,ne)=>{for(let i=0;i<120;i++){const v=f();if(v)return v;await new Promise(r=>setTimeout(r,50))}throw new Error('gelmedi: '+ne)};const $$=(q)=>[...document.querySelectorAll(q)];const dug=(re)=>$$('button').find(x=>re.test(x.innerText)&&!x.disabled);return (/3 different root causes, 2 played/.test(document.querySelector('main').innerText)) ? 1 : 0; }"
+     "js": "async () => { const B=async(f,ne)=>{for(let i=0;i<120;i++){const v=f();if(v)return v;await new Promise(r=>setTimeout(r,50))}throw new Error('gelmedi: '+ne)};const $$=(q)=>[...document.querySelectorAll(q)];const dug=(re)=>$$('button').find(x=>re.test(x.innerText)&&!x.disabled);return (/3 different root causes, 2 played/.test(document.querySelector('main').textContent)) ? 1 : 0; }"
     },
     {
      "ad": "beklenen",

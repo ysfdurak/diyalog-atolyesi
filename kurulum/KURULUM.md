@@ -43,6 +43,7 @@ curl -s http://127.0.0.1:8080/healthz
 | `ANTHROPIC_API_KEY` | Kurumun kendi Anthropic API anahtarı (konuşmalar için zorunlu) |
 | `KREDI_USD` | Aylık harcama sınırı (dolar); aşılınca yeni oturum açılmaz |
 | `SITE_GUNLUK_OTURUM` | Günlük toplam oturum sınırı |
+| `AG_GUNLUK_OTURUM` | Aynı ağdan günlük toplam. Kurumda herkes tek adresten görünür; site sınırıyla aynı yapın |
 
 **Hesap yok:** kurum içi adreste açılır; kullanımı ters vekilde (iç ağ, Windows kimlik doğrulaması) sınırlayın.
 

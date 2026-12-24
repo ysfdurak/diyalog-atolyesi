@@ -40,15 +40,15 @@
     <ul>
       <li><strong>Konuşma metni:</strong> Yalnızca sunucunun belleğinde durur, diske ya da veritabanına yazılmaz. 45 dakika işlem olmazsa ya da sunucu yeniden başlarsa silinir.</li>
       <li><strong>Anonim özet:</strong> Senaryo, soru sayısı, puan ve süre. Kim olduğun bilgisi yoktur; istatistik için tutulur.</li>
-      <li><strong>Kullanım sınırı:</strong> Günlük oturum sınırı için IP adresinin (IPv6'da bağlantı bloğunun) kendisi değil, gizli bir değerle karıştırılmış özeti (geri çevrilemez) kullanılır. Bu sayaçlar 2 gün sonra silinir.</li>
+      <li><strong>Kullanım sınırı:</strong> Günlük oturum hakkın tarayıcındaki bir çerezle sayılır; içinde yalnız rastgele bir kimlik ve sunucunun imzası vardır. Aynı bağlantının toplamı için IP adresinin (IPv6'da bağlantı bloğunun) kendisi değil, gizli bir değerle karıştırılmış özeti (geri çevrilemez) kullanılır. Çerez ve sayaçlar 2 gün sonra silinir.</li>
       <li><strong>Hata kayıtları:</strong> Sunucu hatalarında yalnız hatanın teknik açıklaması yazılır; soruların yazılmaz.</li>
     </ul>
 
     <h2>Kullanım ölçümü ve geri bildirim</h2>
-    <p>Uygulamayı geliştirmek için hangi ekranların açıldığı ve ne kadar kalındığı, ortak ölçüm servisiyle (olcum.ysfdurak.com, sunucu Almanya'da) anonim olarak sayılır. Konuşma içeriği, adın, IP adresin gönderilmez; çerez yoktur. Tarayıcında yalnızca rastgele bir kimlik durur, sunucu onu bir kez daha karıştırarak saklar; kayıtlar 180 gün sonra silinir. Tarayıcında "Do Not Track" ya da "Global Privacy Control" açıksa hiçbir ölçüm gönderilmez; adresin sonuna <code>?olcum=kapat</code> ekleyerek de kapatabilirsin. Üst menüdeki "Geri bildirim ver" düğmesiyle gönderdiğin not anonimdir; e-postan yalnızca dönüş istersen saklanır.</p>
+    <p>Uygulamayı geliştirmek için hangi ekranların açıldığı ve ne kadar kalındığı, ortak ölçüm servisiyle (olcum.ysfdurak.com, sunucu Almanya'da) anonim olarak sayılır. Konuşma içeriği, adın, IP adresin gönderilmez; ölçüm çerez kullanmaz. Tarayıcında yalnızca rastgele bir kimlik durur, sunucu onu bir kez daha karıştırarak saklar; kayıtlar 180 gün sonra silinir. Tarayıcında "Do Not Track" ya da "Global Privacy Control" açıksa hiçbir ölçüm gönderilmez; adresin sonuna <code>?olcum=kapat</code> ekleyerek de kapatabilirsin. Üst menüdeki "Geri bildirim ver" düğmesiyle gönderdiğin not anonimdir; e-postan yalnızca dönüş istersen saklanır.</p>
 
     <h2>Tarayıcında ne kalıyor?</h2>
-    <p>Gelişimin (hangi senaryoyu kaç puanla bitirdiğin) yalnızca bu tarayıcıda, yerel depolamada tutulur. Konuşma sürerken sekmede yalnız konuşmanın rastgele kimliği durur (sayfa yenilenirse kaldığın yere dönmek için); sekme kapanınca silinir. Çerez kullanılmaz. Silmek için tarayıcının site verilerini temizlemen yeterli.</p>
+    <p>Gelişimin (hangi senaryoyu kaç puanla bitirdiğin) yalnızca bu tarayıcıda, yerel depolamada tutulur. Konuşma sürerken sekmede yalnız konuşmanın rastgele kimliği durur (sayfa yenilenirse kaldığın yere dönmek için); sekme kapanınca silinir. Tek çerez, günlük oturum hakkını sayan <code>diyalog_ziyaretci</code>'dir: rastgele bir kimlik taşır, seni tanıtmaz, reklam ya da izleme için kullanılmaz ve 2 gün sonra silinir. Silmek için tarayıcının site verilerini temizlemen yeterli.</p>
 
     <h2>Neyi yazmamalısın?</h2>
     <p>Gerçek kişi adı, müşteri, şirket, maaş, sağlık ya da iletişim bilgisi. Senaryolar kurgusaldır; pratik için gerçek bilgiye gerek yoktur.</p>
@@ -57,7 +57,7 @@
     <p>KVKK 11. madde kapsamındaki haklarını (bilgi isteme, düzeltme, silme vb.) yukarıdaki iletişim yoluyla kullanabilirsin. Sunucu seni tanıyan bir bilgi tutmadığı için genellikle silinecek bir kayıt da yoktur; Anthropic'e gönderilen içerik yukarıdaki süre içinde silinir.</p>
 
     <h2>Değişiklikler</h2>
-    <p>Son güncelleme: 20 Kasım 2026. Uygulamanın veri akışı değişirse bu sayfa güncellenir.</p>
+    <p>Son güncelleme: 24 Aralık 2026. Uygulamanın veri akışı değişirse bu sayfa güncellenir.</p>
 
     <hr>
     <section id="en" lang="en">
@@ -65,10 +65,10 @@
       <p><strong>In short:</strong> Your questions and final guess are sent to Anthropic's AI service (Claude, United States) to produce the character's replies and the feedback. The conversation is not saved on this server. Do not type real people's, customers' or companies' information.</p>
       <ul>
         <li><strong>Sent to Anthropic:</strong> your questions, your final root-cause guess, the character's earlier replies and the scenario text. Under Anthropic's published policy, API content is not used for model training and is deleted automatically within 30 days, with exceptions such as abuse review (<a href="https://privacy.claude.com/en/articles/7996866-is-my-data-used-for-model-training">Anthropic privacy center</a>).</li>
-        <li><strong>On this server:</strong> the conversation lives only in memory and is deleted after 45 minutes of inactivity or a restart. An anonymous summary (scenario, number of questions, score, duration) is kept for statistics. Daily limits use a salted, irreversible hash of your IP address; these counters are deleted after 2 days.</li>
-        <li><strong>In your browser:</strong> your progress is kept in local storage. While a conversation is open, the tab also keeps its random ID so you can return after a page reload; it is deleted when the tab closes. No cookies are used.</li>
-        <li><strong>Usage measurement:</strong> screen views and time spent are counted anonymously by our measurement service (olcum.ysfdurak.com, server in Germany). No conversation content, name or IP address is sent and no cookies are used; a random ID in your browser is hashed again on the server. Records are deleted after 180 days. Nothing is sent if "Do Not Track" or "Global Privacy Control" is on, or after adding <code>?olcum=kapat</code> to the address. Feedback notes are anonymous; your e-mail is stored only if you ask for a reply.</li>
-        <li><strong>Controller:</strong> Yusuf Durak (non-commercial portfolio project). Contact details: <a href="https://ysfdurak.com/">ysfdurak.com</a>. Last updated: 19 November 2026.</li>
+        <li><strong>On this server:</strong> the conversation lives only in memory and is deleted after 45 minutes of inactivity or a restart. An anonymous summary (scenario, number of questions, score, duration) is kept for statistics. Your daily limit is counted with a cookie that holds only a random ID and the server's signature; the total per connection uses a salted, irreversible hash of your IP address. The cookie and the counters are deleted after 2 days.</li>
+        <li><strong>In your browser:</strong> your progress is kept in local storage. While a conversation is open, the tab also keeps its random ID so you can return after a page reload; it is deleted when the tab closes. The only cookie is <code>diyalog_ziyaretci</code>, which counts your daily sessions: a random ID, no advertising or tracking, removed after 2 days.</li>
+        <li><strong>Usage measurement:</strong> screen views and time spent are counted anonymously by our measurement service (olcum.ysfdurak.com, server in Germany). No conversation content, name or IP address is sent and the measurement uses no cookies; a random ID in your browser is hashed again on the server. Records are deleted after 180 days. Nothing is sent if "Do Not Track" or "Global Privacy Control" is on, or after adding <code>?olcum=kapat</code> to the address. Feedback notes are anonymous; your e-mail is stored only if you ask for a reply.</li>
+        <li><strong>Controller:</strong> Yusuf Durak (non-commercial portfolio project). Contact details: <a href="https://ysfdurak.com/">ysfdurak.com</a>. Last updated: 24 December 2026.</li>
       </ul>
     </section>
   </main>

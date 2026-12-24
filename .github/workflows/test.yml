@@ -38,6 +38,8 @@ jobs:
         run: python3 tests/tarayici/telefon_test.py "$(which google-chrome)"
       - name: Yarım kalan konuşma (sayfa yenilenince geri gelir, hak ilk soruda düşer)
         run: python3 tests/tarayici/yarim_test.py "$(which google-chrome)"
+      - name: İndirme, kayıt uyarısı ve sektör kartları (TR ve EN, telefon)
+        run: python3 tests/tarayici/indir_test.py "$(which google-chrome)"
       # Ekran testleri (ysfdurak.com/sablonlar/ekran-testleri): her denetim oturum açar, bu yüzden ayrı sunucu ve geniş sınır.
       - name: Ekran testleri (aynı sayı her ekranda aynı mı, TR/EN, boş soru, taslak, düzen, rastgele kullanım)
         run: |

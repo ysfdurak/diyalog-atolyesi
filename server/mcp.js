@@ -109,7 +109,7 @@ export function createMcpHandler({ servis, log = () => {} }) {
 
   /** Her istek için yeni sunucu: istekler arasında MCP durumu tutulmaz (stateless). Oturum, çekirdekte oturumId ile yaşar. */
   function buildServer() {
-    const server = new McpServer({ name: 'diyalog-atolyesi', version: '0.1.10' }, { instructions: TALIMAT });
+    const server = new McpServer({ name: 'diyalog-atolyesi', version: '0.1.11' }, { instructions: TALIMAT });
     for (const [name, title, description, inputSchema, annotations, calistir] of ARACLAR) {
       server.registerTool(name, { title, description, inputSchema: kati(inputSchema), annotations }, async (args) => {
         try {
