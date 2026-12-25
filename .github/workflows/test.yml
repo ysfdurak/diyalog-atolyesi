@@ -47,6 +47,7 @@ jobs:
           MODEL_MODE=mock DATA_DIR=./tmp/ekran PORT=8082 APP_URL=http://localhost:8082/ DAKIKALIK_ISTEK=1000000 SITE_GUNLUK_OTURUM=10000 ZIYARETCI_GUNLUK_OTURUM=10000 npm start > ekran.log 2>&1 &
           for i in $(seq 1 60); do curl -fs -o /dev/null http://localhost:8082/ && break; sleep 1; done
           python3 tests/ekran/ekran_testleri.py --adres http://localhost:8082/ --ayar tests/ekran/ekran.json
+          python3 tests/ekran/zaman_matrisi.py --adres http://localhost:8082/ --ayar tests/ekran/ekran.json   # zaman matrisi: 38 an (ay/yıl sonu, gece yarısı, vardiya, boş dönem), aynı sunucu
       - name: Hata olursa sunucu kaydı
         if: failure()
         run: tail -n 40 ekran.log || true
