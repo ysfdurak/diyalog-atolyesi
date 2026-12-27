@@ -13,13 +13,13 @@ import { createMcpHandler } from './mcp.js';
 import { tahminiUsd } from '../src/cekirdek/fiyat.js';
 import { anahtarBul, sunulanAnahtar } from './ortak-mcp.js';
 import { statikSunucu } from './statik.js';
-import { trGunu } from './ortak-zaman.js';
+import { kurulumGunu } from './saat-dilimi.js';
 
 const TURLER = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.json': 'application/json; charset=utf-8', '.svg': 'image/svg+xml' };
 const GOVDE_SINIRI = 8 * 1024;
 
 /** Türkiye saatine göre gün (YYYY-AA-GG): limitler gece yarısı İstanbul saatiyle sıfırlanır. */
-export const istanbulGunu = trGunu;
+export const istanbulGunu = kurulumGunu;   // kurumun günü (DIYALOG_SAAT_DILIMI; boşsa Türkiye)
 
 /**
  * @param {object} o

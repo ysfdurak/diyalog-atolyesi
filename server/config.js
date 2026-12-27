@@ -1,4 +1,5 @@
 // Ayarlar: hepsi ortam değişkeninden okunur (.env.example). Hatalar toplu döner; sunucu eksik ayarla başlamaz.
+import { saatDilimiKur } from './saat-dilimi.js';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -13,6 +14,7 @@ export function loadConfig(env = process.env) {
     errors.push('ANTHROPIC_API_KEY boş. Anahtarı .env dosyasına yaz ya da yapay zekâsız deneme için MODEL_MODE=mock kullan.');
   }
 
+  if (!saatDilimiKur(env.DIYALOG_SAAT_DILIMI)) errors.push(`DIYALOG_SAAT_DILIMI tanınmadı: ${env.DIYALOG_SAAT_DILIMI}. Kıta/Şehir biçiminde yazın, ör. Europe/London.`);
   let appUrl = String(env.APP_URL || 'http://localhost:8080/').trim();
   if (!appUrl.endsWith('/')) appUrl += '/';
   try {
