@@ -140,6 +140,31 @@ const acVeSor = async (post, basliklar = {}, senaryoId = 'geciken-teslimler') =>
   return o.durum === 200 ? post('/api/oturum/soru', { oturumId: o.veri.oturumId, soru: 'Ne değişti?' }, basliklar) : o;
 };
 
+// Gece ajanı yük altında 2 MB gövdede 413 yerine EPIPE aldı (27 Aralık 2026): 413 erken gidip bağlantı kapanınca
+// gövdeyi hâlâ yazan istemci yanıtı göremiyordu. Eşzamanlı yavaş istemcilerle her biri 413'ü almalı.
+test('web: büyük gövdeyi yazan eşzamanlı istemcilerin hepsi 413 alır (EPIPE yok)', async () => {
+  const { taban } = await baslat({ DAKIKALIK_ISTEK: '100000' });
+  // İstemciler ayrı süreçte: aynı olay döngüsünde yazınca sunucu yazmayı bekler ve yarış görünmez.
+  const istemci = `
+    import { request } from 'node:http';
+    const govde = JSON.stringify({ x: 'a'.repeat(2_000_000) });
+    const bir = () => new Promise((coz) => {
+      const r = request(process.argv[1] + '/api/oturum/degerlendir', { method: 'POST',
+        headers: { 'content-type': 'application/json', 'content-length': Buffer.byteLength(govde) } },
+      (y) => { y.resume(); y.on('end', () => coz('HTTP ' + y.statusCode)); });
+      r.on('error', (e) => coz(e.code));
+      let i = 0;
+      const yaz = () => { if (i >= govde.length) return r.end(); r.write(govde.slice(i, i += 65536)) ? setImmediate(yaz) : r.once('drain', yaz); };
+      yaz();
+    });
+    console.log(JSON.stringify(await Promise.all(Array.from({ length: 40 }, bir))));`;
+  const { execFile } = await import('node:child_process');
+  const cikti = await new Promise((coz, red) => execFile(process.execPath, ['--input-type=module', '-e', istemci, taban],
+    { timeout: 60000 }, (e, out) => (e ? red(e) : coz(out))));
+  const sonuc = JSON.parse(cikti);
+  assert.deepEqual([...new Set(sonuc)], ['HTTP 413'], sonuc.join(', '));
+});
+
 test('DIY-02: soru sorulmadan açılan oturum hak yemez; aynı /64 IPv6 bloğu tek ziyaretçidir', async () => {
   const { taban, post } = await baslat({ SITE_GUNLUK_OTURUM: '5' });
   const ev = (i) => ({ 'x-forwarded-for': `2a02:1:2:3::${i.toString(16)}` });

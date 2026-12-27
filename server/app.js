@@ -17,6 +17,8 @@ import { trGunu } from './ortak-zaman.js';
 
 const TURLER = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.json': 'application/json; charset=utf-8', '.svg': 'image/svg+xml' };
 const GOVDE_SINIRI = 8 * 1024;
+// Sınırı aşan gövde bu boya kadar atılarak okunur, sonra 413 döner; daha büyüğünde bağlantı kesilir (bant ve soket koruması).
+const ATMA_SINIRI = 4 * 1024 * 1024;
 
 /** Türkiye saatine göre gün (YYYY-AA-GG): limitler gece yarısı İstanbul saatiyle sıfırlanır. */
 export const istanbulGunu = trGunu;
@@ -192,10 +194,14 @@ export function createApp({ config, store, model: hamModel, bildirim = { gonder:
   function readJson(req) {
     return new Promise((resolve, reject) => {
       const buyuk = () => new KuralHatasi(__('İstek çok büyük.'), { durum: 413 });
-      // Beyan edilen boyut sınırı aşıyorsa gövde hiç okunmaz: yanıt 413 olur, bağlantı yanıttan sonra kapanır.
-      if (Number(req.headers['content-length']) > GOVDE_SINIRI) {
+      // Beyan edilen boyut sınırı aşıyorsa gövde saklanmadan atılır (resume) ve 413 hemen döner. Bağlantı bu yanıtla
+      // KAPATILMAZ: istemci gövdeyi yazmayı sürdürürken soket kapanırsa 413'ü göremeden EPIPE alır (27 Aralık 2026, gece
+      // ajanı yük altında; yerelde 40 eşzamanlı yavaş istemcinin 14-34'ü). Node kalan gövdeyi okuyup bağlantıyı yeniden kullanır.
+      // Yalnız ATMA_SINIRI'ndan büyük beyanda bağlantı yanıttan sonra kesilir.
+      const beyan = Number(req.headers['content-length']);
+      if (beyan > GOVDE_SINIRI) {
         req.resume();
-        return reject(buyuk());
+        return reject(new KuralHatasi(__('İstek çok büyük.'), { durum: 413, kod: beyan > ATMA_SINIRI ? 'buyuk_kes' : 'kural' }));
       }
       let boyut = 0;
       let asti = false;
@@ -204,7 +210,7 @@ export function createApp({ config, store, model: hamModel, bildirim = { gonder:
         boyut += p.length;
         if (asti) {
           // Boyutunu beyan etmeden çok büyük gövde gönderen bağlantı kesilir (bellek ve bant koruması).
-          if (boyut > GOVDE_SINIRI * 64) req.destroy();
+          if (boyut > ATMA_SINIRI) req.destroy();
           return;
         }
         if (boyut > GOVDE_SINIRI) {
@@ -308,7 +314,7 @@ export function createApp({ config, store, model: hamModel, bildirim = { gonder:
     } catch (err) {
       if (res.headersSent) return res.end();
       if (err instanceof KuralHatasi) {
-        if (err.durum === 413) res.setHeader('Connection', 'close');
+        if (err.kod === 'buyuk_kes') { res.setHeader('Connection', 'close'); return json(res, 413, { hata: err.message, kod: 'kural' }); }
         return json(res, err.durum, { hata: err.message, kod: err.kod });
       }
       if (err instanceof ModelHatasi && KAPALI_MESAJI[err.kod]) return json(res, 503, { hata: err.message, kod: 'kapali' });
