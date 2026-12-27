@@ -40,6 +40,7 @@ curl -s http://127.0.0.1:8080/healthz
 | Ayar | Ne yazılır |
 |---|---|
 | `APP_URL` | HTTPS adres |
+| `DIYALOG_SAAT_DILIMI` | Kurumun saat dilimi, ör. `Europe/London` (boşsa Türkiye): günlük sınırlar o saatin gece yarısında yenilenir / Time zone of the organisation |
 | `ANTHROPIC_API_KEY` | Kurumun kendi Anthropic API anahtarı (konuşmalar için zorunlu) |
 | `KREDI_USD` | Aylık harcama sınırı (dolar); aşılınca yeni oturum açılmaz |
 | `SITE_GUNLUK_OTURUM` | Günlük toplam oturum sınırı |
