@@ -25,7 +25,7 @@ jobs:
         with:
           python-version: '3.12'
       - name: Kur
-        run: npm ci && pip install playwright==1.* && python3 -m playwright install --with-deps chromium
+        run: npm ci && pip install playwright==1.* && python3 -m playwright install chromium
       - name: Hoyrat kullanıcı (sahte model, yapay zekâ çağrısı yok)
         run: |
           MODEL_MODE=mock DATA_DIR=./tmp/hoyrat PORT=8082 APP_URL=http://localhost:8082/ DAKIKALIK_ISTEK=1000000 SITE_GUNLUK_OTURUM=10000 ZIYARETCI_GUNLUK_OTURUM=10000 npm start > hoyrat.log 2>&1 &
