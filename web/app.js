@@ -156,7 +156,8 @@ const gunAdi = (t = Date.now()) => new Date(t).toLocaleDateString('en-CA'); // Y
 /** Gelişim tablosu. Türkçe Excel noktalı virgül bekler; baştaki BOM Türkçe harfleri korur. */
 function gelisimCsv(gecmis, senaryolar) {
   const ayrac = DIL === 'en' ? ',' : ';';
-  const hucre = (v) => { const s = String(v ?? ''); return /[",;\n]/.test(s) ? '"' + s.replaceAll('"', '""') + '"' : s; };
+  // = + - @ ile başlayan metin Excel'de formül olarak çalışmasın: önüne kesme işareti (gelişim kaydı tarayıcı deposundan gelir)
+  const hucre = (v) => { const h = String(v ?? ''), s = typeof v === 'string' && /^[=+\-@\t\r]/.test(h) ? "'" + h : h; return /[",;\n]/.test(s) ? '"' + s.replaceAll('"', '""') + '"' : s; };
   const satirlar = [[__('Tarih'), __('Senaryo'), __('Alan'), __('Skor'), ...Object.values(BOYUT_ADLARI), __('İlk deneme')]];
   for (const g of gecmis) {
     const sn = senaryolar.find((s) => s.id === g.senaryoId);

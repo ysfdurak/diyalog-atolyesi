@@ -59,3 +59,11 @@ test('Arayüz dosyaları sıkıştırılmış gider, değişmediyse yeniden inme
   assert.equal(api.b['content-encoding'], undefined, 'API yanıtı sıkıştırılmaz (BREACH)');
   assert.equal(api.b.etag, undefined);
 });
+
+test('gelişim CSV\'si formül çalıştırmaz: = + - @ ile başlayan metnin önüne kesme işareti gelir, sayı değişmez (29 Aralık 2026)', async () => {
+  const { readFileSync } = await import('node:fs');
+  const kaynak = readFileSync(new URL('../web/app.js', import.meta.url), 'utf8').match(/function gelisimCsv[\s\S]*?\n}/)[0];
+  const gelisimCsv = new Function('DIL', '__', 'BOYUT_ADLARI', 'gunAdi', 'window', `return (${kaynak})`)('tr', (x) => x, { netlik: 'Netlik' }, () => '2026-12-29', { __d: (x) => x });
+  const satir = gelisimCsv([{ senaryoId: '=HYPERLINK("http://x")', toplam: -5, t: 1, boyutlar: { netlik: '@A1' } }], []).split('\r\n')[1];
+  assert.equal(satir, `2026-12-29;"'=HYPERLINK(""http://x"")";;-5;'@A1;Hayır`);
+});
