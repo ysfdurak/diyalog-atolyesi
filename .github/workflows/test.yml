@@ -48,6 +48,24 @@ jobs:
           for i in $(seq 1 60); do curl -fs -o /dev/null http://localhost:8082/ && break; sleep 1; done
           python3 tests/ekran/ekran_testleri.py --adres http://localhost:8082/ --ayar tests/ekran/ekran.json
           python3 tests/ekran/zaman_matrisi.py --adres http://localhost:8082/ --ayar tests/ekran/ekran.json   # zaman matrisi: 38 an (ay/yıl sonu, gece yarısı, vardiya, boş dönem), aynı sunucu
+      # Yük senaryosu duman testi, demo ve kurum kipinde (1 Ocak 2027, ysfdurak.com#887 karar 8). Senaryo (tests/yuk/senaryo.py)
+      # yalnız gece yük testinde koşuyordu, kurum ayarlarıyla hiç: kurum kipi PR'da yalnız sürümde ağsız açılışla denendi.
+      # Diyalog'da hesap ve rol yok; kurumun farkı ayarlarda (test anahtarı yok, bağlantı/site/dakika sınırları kitten) ve
+      # çalışanların ters vekilin arkasından tek ofis adresiyle gelmesinde. Kurum koşusunda her tarayıcı bağlamı ayrı kişidir
+      # (8+8 kişi, 24 oturum, hepsi 10.20.30.40'tan): oturumlar kitteki sınırlara (AG/SITE_GUNLUK_OTURUM 30) sığmalı.
+      # Canlı demonun bağlantı sınırıyla (15) aynı koşu kırmızı düşer (1 Ocak 2027 yerel deneme).
+      - name: Yük senaryosu duman testi (demo ve kurum kipi)
+        run: |
+          A=duman-testi-anahtari-0123456789abcdef
+          MODEL_MODE=mock DATA_DIR=./tmp/senaryo PORT=8085 APP_URL=http://localhost:8085/ YUK_TESTI_ANAHTARI=$A npm start > senaryo.log 2>&1 &
+          for i in $(seq 1 60); do curl -fs -o /dev/null http://localhost:8085/healthz && break; sleep 1; done
+          python3 tests/yuk/senaryo_duman.py --adres http://localhost:8085/ --senaryo tests/yuk/senaryo.py --anahtar "$A"
+          # Kurum: kurulum kitinin kendi ayar dosyası (kurulum/.env.ornek); yalnız adres, port, veri klasörü ve model değişir
+          # (API anahtarı yok: sahte model). Test anahtarı verilmez. Kurum değişkeni demo koşusundan SONRA verilir.
+          export YUK_KURUM_IP=10.20.30.40
+          (set -a; . kurulum/.env.ornek; set +a; MODEL_MODE=mock DATA_DIR=./tmp/kurum PORT=8086 APP_URL=http://localhost:8086/ exec npm start) > kurum.log 2>&1 &
+          for i in $(seq 1 60); do curl -fs -o /dev/null http://localhost:8086/healthz && break; sleep 1; done
+          python3 tests/yuk/senaryo_duman.py --adres http://localhost:8086/ --senaryo tests/yuk/senaryo.py
       - name: Hata olursa sunucu kaydı
         if: failure()
-        run: tail -n 40 ekran.log || true
+        run: tail -n 40 ekran.log senaryo.log kurum.log || true
