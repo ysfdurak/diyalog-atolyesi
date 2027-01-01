@@ -266,7 +266,7 @@ export function createApp({ config, store, model: hamModel, bildirim = { gonder:
     const govde = await readJson(req);
     if (path === '/api/oturum') return json(res, 200, servis.baslat({ senaryoId: govde.senaryoId, kanal: 'web', ziyaretci: kim, oynananlar: govde.oynananVaryantlar, dil: govde.dil }));
     if (path === '/api/oturum/devam') return json(res, 200, servis.devam({ oturumId: govde.oturumId }));
-    if (path === '/api/oturum/soru') return json(res, 200, await servis.soruSor({ oturumId: govde.oturumId, soru: govde.soru }));
+    if (path === '/api/oturum/soru') return json(res, 200, await servis.soruSor({ oturumId: govde.oturumId, soru: govde.soru, istekNo: govde.istekNo }));
     if (path === '/api/oturum/degerlendir') return json(res, 200, await servis.degerlendir({ oturumId: govde.oturumId, tahmin: govde.tahmin }));
     return json(res, 404, { hata: __('Bulunamadı.') });
   }
