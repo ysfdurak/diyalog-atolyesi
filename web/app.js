@@ -581,7 +581,10 @@ function oturumEkrani() {
         const yaziyor = mesajEkle('karakter', __('yazıyor…'), ' yaziyor');
         try {
           o.hakDustu = true; // hak ilk soruda düşer; cevap beklenirken çıkılırsa da sorulur
-          const y = await istek('/api/oturum/soru', { oturumId: o.id, soru: metin });
+          // Yanıtı gelmeyen soru aynen yeniden gönderilirse aynı numarayı taşır: sunucu işlediyse ikinci kez saymaz.
+          if (o.giden?.metin !== metin) o.giden = { metin, no: Date.now().toString(36) + Math.random().toString(36).slice(2) };
+          const y = await istek('/api/oturum/soru', { oturumId: o.id, soru: metin, istekNo: o.giden.no });
+          o.giden = null;
           yaziyor.remove();
           mesajEkle('karakter', y.cevap);
           olc('islem:soru_sordu');

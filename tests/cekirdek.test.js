@@ -182,6 +182,28 @@ test('oturum: aynı oturumda eşzamanlı ikinci istek reddedilir', async () => {
   assert.equal((await ilk).kalanSoru, 4);
 });
 
+test('oturum: aynı numaralı soru yeniden gelince hak bir kez düşer, ilk cevap döner; hata sonrası yeniden denenir', async () => {
+  let cagri = 0, hata = false;
+  const model = { karakter: async () => { cagri++; await new Promise((r) => setTimeout(r, 5)); if (hata) throw new Error('model'); return { cevap: 'Cevap ' + cagri, acilan: [] }; }, degerlendir: async () => ({}) };
+  const s = oturumServisi({ senaryolar, model, limit: serbest, varyantSec: ilkVaryant });
+  const { oturumId, kalanSoru } = s.baslat({ senaryoId: depoTemel.id });
+  const sor = (soru, istekNo) => s.soruSor({ oturumId, soru, istekNo });
+  const ilk = await sor('Ne değişti?', 'a1');
+  assert.deepEqual(await sor('Ne değişti?', 'a1'), ilk);
+  const [x, y] = await Promise.all([sor('Kim fark etti?', 'a2'), sor('Kim fark etti?', 'a2')]); // ilki sürerken gelen yineleme
+  assert.deepEqual(x, y);
+  assert.equal(cagri, 2);
+  assert.equal(x.kalanSoru, kalanSoru - 2);
+  hata = true;
+  await assert.rejects(sor('Ne zaman?', 'a3'));
+  hata = false;
+  assert.equal((await sor('Ne zaman?', 'a3')).kalanSoru, kalanSoru - 3);
+  // Bilerek yinelenen soru yeni numara taşır; numara göndermeyen eski sayfada her istek ayrı sorudur.
+  assert.equal((await sor('Ne zaman?', 'a4')).kalanSoru, kalanSoru - 4);
+  assert.equal((await sor('Ne zaman?')).kalanSoru, kalanSoru - 5);
+  assert.equal(s.devam({ oturumId }).mesajlar.length, 10);
+});
+
 test('istem: karakter istemi gizli bilgileri ve kuralları içerir', () => {
   const istem = karakterIstemi(depo, ['adresleme']);
   assert.ok(istem.includes('kimlik: el-terminali'));

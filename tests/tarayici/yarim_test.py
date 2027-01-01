@@ -8,7 +8,7 @@ REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 CHROME = sys.argv[1] if len(sys.argv) > 1 else None
 s = socket.socket(); s.bind(('127.0.0.1', 0)); PORT = s.getsockname()[1]; s.close()
 URL = f'http://127.0.0.1:{PORT}/'
-env = dict(os.environ, PORT=str(PORT), HOST='127.0.0.1', MODEL_MODE='mock', APP_URL=URL, DATA_DIR=tempfile.mkdtemp())
+env = dict(os.environ, PORT=str(PORT), HOST='127.0.0.1', MODEL_MODE='mock', APP_URL=URL, DATA_DIR=tempfile.mkdtemp(), ZIYARETCI_GUNLUK_OTURUM='8')
 sunucu = subprocess.Popen(['node', 'server/index.js'], cwd=REPO, env=env, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
 sonuc = []
 def ok(ad, kosul): sonuc.append(bool(kosul)); print(('✓' if kosul else '✗'), ad)
@@ -58,6 +58,18 @@ try:
         pg.get_by_role('button', name='Bırak').click(); pg.reload(); pg.wait_for_selector('.kahraman'); pg.wait_for_timeout(300)
         ok('bırakılan konuşma yeniden sorulmaz', pg.locator('#yarim-konusma').count() == 0)
         ok('üç konuşmada üç hak düştü', hak() == tam - 3)
+        # Sunucu soruyu işledi, yanıt yolda kayboldu: aynı soru yeniden gönderilince ikinci hak düşmez.
+        basla(); sor('Bu sorun ilk ne zaman ortaya çıktı?'); dusen = []
+        def dusur(r):
+            if dusen: return r.fallback()
+            dusen.append(1); r.fetch(); r.abort()
+        pg.route('**/api/oturum/soru', dusur)
+        pg.fill('#soru', 'O gün neler değişti?'); pg.locator('button[type=submit]').first.click(); pg.wait_for_selector('.kutu.hata')
+        ok('yanıt kaybolunca yazı kutuda, sayaç yerinde', pg.input_value('#soru') == 'O gün neler değişti?' and 'Soru 2 / 5' in pg.locator('.sayac').inner_text())
+        sor('O gün neler değişti?')
+        ok('yeniden gönderilen soru bir kez sayıldı', 'Soru 3 / 5' in pg.locator('.sayac').inner_text() and pg.locator('.mesaj.ben').count() == 2)
+        sor('O gün neler değişti?')
+        ok('bilerek yinelenen soru yeni sorudur', 'Soru 4 / 5' in pg.locator('.sayac').inner_text())
         ok('sayfa hatası yok', not hatalar)
         if hatalar: print(hatalar[:3])
         b.close()

@@ -120,7 +120,7 @@ const yanit = await model.karakter({ … });          // para burada harcanır
 
 **Neden var:** Telefonda başka uygulamaya geçince tarayıcı sekmeyi bellekten atabilir ve dönünce sayfayı baştan yükler. Konuşma yalnız sayfanın belleğindeydi, hak da gitmiş oluyordu. Oysa sunucu oturumu 45 dakika tutuyordu.
 
-**İçeride ne oluyor:** Sekme yalnız oturumun rastgele kimliğini saklar (`sessionStorage`). Açılışta `/api/oturum/devam` sorulur; sunucu mesajları ve kalan soruyu döner, ana sayfada "Yarım kalan konuşmana dön" çıkar.
+**İçeride ne oluyor:** Sekme yalnız oturumun rastgele kimliğini saklar (`sessionStorage`). Açılışta `/api/oturum/devam` sorulur; sunucu mesajları ve kalan soruyu döner, ana sayfada "Yarım kalan konuşmana dön" çıkar. Yanıt yolda kaybolursa (telefonda bağlantı kopması) yazılan soru kutuda kalır; yeniden gönderilince aynı `istekNo`yu taşır, sunucu ilk cevabı döner ve hak ikinci kez düşmez.
 
 - **Konuşma metni neden sekmede saklanmıyor?** Uygulama "konuşma kaydedilmez" diyor. Kimlik yeter; metin zaten sunucunun belleğinde.
 - **Değerlendirme sürerken yenilenirse:** Sunucu raporu 5 dakika tutar, düğme "Raporu aç" olur.

@@ -141,7 +141,7 @@ export function oturumServisi({ senaryolar, ingilizce = {}, ingilizceTam = new M
       const kaynak = (d === 'en' && ingilizceTam.get(senaryo.id)) || senaryo;
       const o = {
         id: randomBytes(18).toString('base64url'),
-        senaryo: varyantCozumle(kaynak, secilen), kanal, ziyaretci, hakDustu: false, dil: d, gecmis: [], acilanlar: [], durum: 'soru', rapor: null, mesgul: false,
+        senaryo: varyantCozumle(kaynak, secilen), kanal, ziyaretci, hakDustu: false, dil: d, gecmis: [], yanitlar: new Map(), acilanlar: [], durum: 'soru', rapor: null, mesgul: false,
         baslangic: simdi(), sonIslem: simdi(),
       };
       oturumlar.set(o.id, o);
@@ -160,10 +160,15 @@ export function oturumServisi({ senaryolar, ingilizce = {}, ingilizceTam = new M
       };
     },
 
-    /** Karaktere bir soru sorar. Cevap ve kalan soru hakkı döner; hangi bilgilerin açıldığı oyun sırasında söylenmez. */
-    soruSor({ oturumId, soru }) {
+    /** Karaktere bir soru sorar. Cevap ve kalan soru hakkı döner; hangi bilgilerin açıldığı oyun sırasında söylenmez.
+     *  `istekNo` tarayıcının soruya verdiği kimliktir: yanıt yolda kaybolup aynı soru yeniden gönderilirse hak düşmez, ilk
+     *  cevap döner (ilki hâlâ işleniyorsa onun sonucu beklenir). Kimlik göndermeyen istemci (eski sayfa, MCP) etkilenmez. */
+    soruSor({ oturumId, soru, istekNo }) {
       const o = bul(oturumId);
-      return kilitle(o, async () => {
+      const no = typeof istekNo === 'string' && istekNo.length <= 64 ? istekNo : '';
+      const onceki = no && o.yanitlar.get(no);
+      if (onceki) return onceki;
+      const yanit = kilitle(o, async () => {
         if (o.durum !== 'soru') throw new KuralHatasi(__('Bu oturumda soru aşaması bitti.'), { kod: 'asama' });
         const metin = temizle(soru, SORU_UZUNLUGU);
         if (!metin) throw new KuralHatasi(__('Soru boş olamaz.'));
@@ -188,6 +193,11 @@ export function oturumServisi({ senaryolar, ingilizce = {}, ingilizceTam = new M
         const kalanSoru = o.senaryo.soru_hakki - o.gecmis.length;
         return { cevap, kalanSoru, soruNo: o.gecmis.length };
       });
+      if (no) {
+        o.yanitlar.set(no, yanit);
+        yanit.catch(() => o.yanitlar.delete(no)); // hata verdiyse hak düşmedi: aynı soru yeniden denenebilir
+      }
+      return yanit;
     },
 
     /** Oturumu bitirir: kök neden tahminini alır, değerlendirir ve raporu döner. Aynı oturum için rapor bir kez üretilir. */
