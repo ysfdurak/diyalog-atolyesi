@@ -8,7 +8,7 @@ REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 CHROME = sys.argv[1] if len(sys.argv) > 1 else None
 s = socket.socket(); s.bind(('127.0.0.1', 0)); PORT = s.getsockname()[1]; s.close()
 URL = f'http://127.0.0.1:{PORT}/'
-env = dict(os.environ, PORT=str(PORT), HOST='127.0.0.1', MODEL_MODE='mock', APP_URL=URL, DATA_DIR=tempfile.mkdtemp(), ZIYARETCI_GUNLUK_OTURUM='8')
+env = dict(os.environ, PORT=str(PORT), HOST='127.0.0.1', MODEL_MODE='mock', APP_URL=URL, DATA_DIR=tempfile.mkdtemp(), ZIYARETCI_GUNLUK_OTURUM='8', DAKIKALIK_ISTEK='400')
 sunucu = subprocess.Popen(['node', 'server/index.js'], cwd=REPO, env=env, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
 sonuc = []
 def ok(ad, kosul): sonuc.append(bool(kosul)); print(('✓' if kosul else '✗'), ad)
@@ -18,7 +18,7 @@ try:
         except OSError: time.sleep(0.2)
     with sync_playwright() as p:
         b = p.chromium.launch(**({'executable_path': CHROME} if CHROME else {}))
-        pg = b.new_page(locale='tr-TR', viewport={'width': 390, 'height': 844}); hatalar = []; sorulan = []
+        pg = b.new_context(locale='tr-TR', viewport={'width': 390, 'height': 844}).new_page(); hatalar = []; sorulan = []
         pg.on('pageerror', lambda e: hatalar.append(str(e)))
         pg.on('dialog', lambda d: (sorulan.append(d.type), d.accept()))
         hak = lambda: pg.evaluate("fetch('/api/durum').then((r) => r.json()).then((d) => d.kalanOturum)")
@@ -70,6 +70,25 @@ try:
         ok('yeniden gönderilen soru bir kez sayıldı', 'Soru 3 / 5' in pg.locator('.sayac').inner_text() and pg.locator('.mesaj.ben').count() == 2)
         sor('O gün neler değişti?')
         ok('bilerek yinelenen soru yeni sorudur', 'Soru 4 / 5' in pg.locator('.sayac').inner_text())
+        # Çoğaltılan sekme: aynı konuşma gelişime bir kez yazılır; ikinci tahminin sayılmadığı söylenir.
+        kayit = lambda s: s.evaluate("(JSON.parse(localStorage.getItem('diyalog.v1')) || {gecmis: []}).gecmis")
+        def bitir(s, tahmin):
+            s.get_by_role('button', name='Sorularım bitti').click(); s.fill('#tahmin', tahmin); s.locator('button[type=submit]').first.click(); s.wait_for_selector('.skor-halka')
+        kimlik = pg.evaluate("sessionStorage.getItem('diyalog.oturum')"); once = len(kayit(pg))
+        ikiz = pg.context.new_page(); ikiz.on('pageerror', lambda e: hatalar.append(str(e))); ikiz.goto(URL); ikiz.evaluate("k => sessionStorage.setItem('diyalog.oturum', k)", kimlik); ikiz.reload()
+        ikiz.get_by_role('button', name='Yarım kalan konuşmana dön').click(); ikiz.wait_for_selector('#soru')
+        bitir(pg, 'Plan  değişti.'); ok('kendi tahmininde uyarı yok', pg.get_by_text('burada yazdığın tahmin sayılmadı').count() == 0)
+        bitir(ikiz, 'Bambaşka bir tahmin'); ok('ikinci sekme tahminin sayılmadığını söyler', ikiz.get_by_text('burada yazdığın tahmin sayılmadı').is_visible())
+        ok('aynı konuşma gelişime bir kez yazıldı', len(kayit(pg)) == once + 1); ikiz.close()
+        # 300 farklı ilk deneme + 250 tekrar: ilk denemelerin hepsi kalır, tekrarların son 200'ü kalır.
+        pg.evaluate("() => localStorage.setItem('diyalog.v1', JSON.stringify({gecmis: [...Array(300)].map((_, i) => ({t: i, senaryoId: 's' + i, varyant: 'v1', toplam: 50, boyutlar: {}, ilk: true})).concat([...Array(250)].map((_, i) => ({t: 1000 + i, senaryoId: 's0', varyant: 'v1', toplam: 60, boyutlar: {}, ilk: false})))}))")
+        pg.goto(URL); pg.wait_for_selector('.kahraman'); basla(); sor('Ne değişti?'); bitir(pg, 'x'); g = kayit(pg)
+        ok('uzun geçmişte hiçbir ilk deneme silinmez', len([x for x in g if x['ilk']]) == 301 and g[0]['senaryoId'] == 's0')
+        ok('tekrarların son 200 kaydı kalır', [x['t'] for x in g if not x['ilk']] == list(range(1050, 1250)))
+        # Aradaki vekil 200 ile HTML döndürürse anlaşılır ileti çıkar.
+        pg.goto(URL); pg.wait_for_selector('.kahraman'); pg.route('**/api/oturum', lambda r: r.fulfill(status=200, content_type='text/html', body='<html>giriş</html>'))
+        pg.get_by_role('button', name='Günün senaryosunu oyna').click(); pg.wait_for_selector('.kutu.hata')
+        ok('JSON olmayan yanıtta Türkçe bağlantı iletisi', 'Sunucuya ulaşılamadı' in pg.locator('.kutu.hata').inner_text())
         ok('sayfa hatası yok', not hatalar)
         if hatalar: print(hatalar[:3])
         b.close()
