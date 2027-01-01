@@ -8,13 +8,21 @@ değerlendirme raporu ve sayfa/statik dosyalar. Gerçek modelin bekleme süresi 
 Roller (alan gözüyle, bir eğitim sitesinin ziyaretçileri):
 - pratik: senaryo seçer, 3-5 soru sorar (her soruyu yazmak 20-60 sn), bitirir ve tahminini yazıp değerlendirir.
 - gozatan: senaryolara ve örnek oturuma bakar, sonra bir oturum açıp birkaç soru sorup bırakır.
+
+Kurum kipi (kurulum/KURULUM.md): hesap ve rol yoktur; fark ayarlardadır ve çalışanlar kurumun ters vekilinin arkasından
+gelir. YUK_KURUM_IP verilirse (ör. 10.20.30.40) tarayıcı vekil gibi her isteğe X-Forwarded-For ekler: bütün çalışanlar
+tek ofis adresinden görünür, her tarayıcı bağlamı ayrı kişidir (kendi çerezi). Sunucu bu kipte yük testi anahtarı
+olmadan, kurulum kitinin ayarlarıyla (kurulum/.env.ornek) açılır; bir ofisin aynı gün açtığı oturumlar kitteki
+bağlantı ve site sınırlarına sığmalı (hata defteri 24 Aralık 2026: aynı ofisten dördüncü kişi oturum açamıyordu).
 """
+import os
 import random
 
 ROLLER = {"pratik": 3, "gozatan": 2}
 ROL_EKRAN = {"gozatan": 390}  # gözatanların bir kısmı telefondan gelir
 DUSUNME = {"pratik": (20, 60), "gozatan": (10, 30)}
 ADRES = {}
+KURUM_IP = os.environ.get("YUK_KURUM_IP")
 
 SORULAR = [
     "Bu durumu ilk ne zaman fark ettiniz?",
@@ -28,6 +36,8 @@ SORULAR = [
 
 def basla(sayfa, adres, rol):
     ADRES[id(sayfa)] = adres
+    if KURUM_IP:
+        sayfa.set_extra_http_headers({"X-Forwarded-For": KURUM_IP})
     sayfa.goto(adres)
     sayfa.wait_for_selector("text=Senaryolar")
 
