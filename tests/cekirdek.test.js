@@ -204,6 +204,16 @@ test('oturum: aynı numaralı soru yeniden gelince hak bir kez düşer, ilk ceva
   assert.equal(s.devam({ oturumId }).mesajlar.length, 10);
 });
 
+test('oturum: yalnız görünmez karakterden oluşan soru boştur, hak harcamaz; görünür metin aynen kalır', async () => {
+  const s = oturumServisi({ senaryolar, model: sahteModel(), limit: serbest, varyantSec: ilkVaryant });
+  const { oturumId, kalanSoru } = s.baslat({ senaryoId: depoTemel.id });
+  for (const soru of ['\u200b', ' \u200d\ufeff\u2060 ', '\u3164', '\u00ad']) await assert.rejects(s.soruSor({ oturumId, soru }), /boş olamaz/);
+  const aile = '👨\u200d👩\u200d👧 ne oldu?';
+  assert.equal((await s.soruSor({ oturumId, soru: aile })).kalanSoru, kalanSoru - 1);
+  assert.equal(s.devam({ oturumId }).mesajlar[0].metin, aile);
+  assert.equal((await s.degerlendir({ oturumId, tahmin: '\u200b' })).tahmin, '');
+});
+
 test('istem: karakter istemi gizli bilgileri ve kuralları içerir', () => {
   const istem = karakterIstemi(depo, ['adresleme']);
   assert.ok(istem.includes('kimlik: el-terminali'));

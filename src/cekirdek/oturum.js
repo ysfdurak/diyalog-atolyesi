@@ -48,7 +48,10 @@ function cevirDuzelt(c, senaryo) {
   };
 }
 
-const temizle = (v, uzunluk) => (typeof v === 'string' ? v.replace(/\s+/g, ' ').trim().slice(0, uzunluk + 1) : '');
+// Yalnız görünmez karakterden (sıfır genişlikli boşluk, yön işareti, boş Hangul/Braille) oluşan metin boş sayılır; görünür metnin
+// içindekilere dokunulmaz (birleşik emoji bozulmasın).
+const GORUNMEZ = /[\p{Cf}\p{Cc}\s\u115f\u1160\u2800\u3164\uffa0]/gu;
+const temizle = (v, uzunluk) => (typeof v === 'string' && v.replace(GORUNMEZ, '') ? v.replace(/\s+/g, ' ').trim().slice(0, uzunluk + 1) : '');
 
 /**
  * @param {object} o

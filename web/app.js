@@ -75,7 +75,7 @@ async function yarimBul() {
 }
 function yarimaDon(y) {
   if (y.rapor) {
-    gecmiseEkle(y.rapor);
+    gecmiseEkle(y.rapor, y.id);
     yarimYaz(null);
     durum.rapor = y.rapor;
     history.pushState(null, '', '#rapor');
@@ -127,16 +127,21 @@ const kayitVaryanti = (g) => g.varyant || 'v1';
 /** Bu tarayıcıda bir senaryonun oynanmış varyantları */
 const oynananVaryantlar = (senaryoId) => [...new Set(gecmisiOku().filter((g) => g.senaryoId === senaryoId).map(kayitVaryanti))];
 
-function gecmiseEkle(rapor) {
+/** `oturumId`: aynı konuşma iki sekmede açıkken (çoğaltılan sekme) rapor gelişime bir kez yazılır. */
+function gecmiseEkle(rapor, oturumId) {
   const gecmis = gecmisiOku();
+  if (oturumId && gecmis.some((g) => g.o === oturumId)) return;
   const varyant = rapor.senaryo.varyant || 'v1';
   gecmis.push({
-    t: Date.now(), senaryoId: rapor.senaryo.id, varyant, toplam: rapor.toplam,
+    t: Date.now(), o: oturumId, senaryoId: rapor.senaryo.id, varyant, toplam: rapor.toplam,
     boyutlar: Object.fromEntries(rapor.boyutlar.map((b) => [b.anahtar, b.puan])),
     // Gelişim grafiği her varyantın yalnızca ilk denemesini sayar: aynı kök nedeni ikinci kez bulmak beceri değil, hatırlamadır.
     ilk: !gecmis.some((g) => g.senaryoId === rapor.senaryo.id && kayitVaryanti(g) === varyant),
   });
-  bellek.gecmis = gecmis.slice(-200);
+  // İlk denemelerin hepsi kalır (en çok kök neden sayısı kadar): son 200 kayıt tutulurken eskiler siliniyor, oynanmış
+  // senaryo "hiç oynanmadı" oluyor, yeniden oynanınca da ilk deneme sayılıyordu. Yalnız tekrarların eskisi düşer.
+  const tekrarlar = gecmis.filter((g) => !g.ilk), dusen = new Set(tekrarlar.slice(0, Math.max(0, tekrarlar.length - 200)));
+  bellek.gecmis = gecmis.filter((g) => !dusen.has(g));
   try {
     localStorage.setItem(DEPO, JSON.stringify(bellek));
     durum.kayitHatasi = false;
@@ -200,8 +205,10 @@ async function istek(yol, govde) {
   } catch {
     throw new Error(__('Sunucuya ulaşılamadı. Bağlantını kontrol edip tekrar dene.'));
   }
-  const veri = await yanit.json().catch(() => ({}));
-  if (!yanit.ok) throw Object.assign(new Error(veri.hata || __('İstek işlenemedi.')), { kod: veri.kod, durum: yanit.status });
+  const veri = await yanit.json().catch(() => null);
+  // 200 ile gelen ama JSON olmayan yanıt uygulamadan değil, aradaki ağdandır (kurum giriş sayfası, vekil sunucu).
+  if (yanit.ok && (!veri || typeof veri !== 'object')) throw new Error(__('Sunucuya ulaşılamadı. Bağlantını kontrol edip tekrar dene.'));
+  if (!yanit.ok) throw Object.assign(new Error(veri?.hata || __('İstek işlenemedi.')), { kod: veri?.kod, durum: yanit.status });
   return veri;
 }
 
@@ -622,14 +629,16 @@ function oturumEkrani() {
         form.append(bekle);
         try {
           const rapor = await istek('/api/oturum/degerlendir', { oturumId: o.id, tahmin: metin });
-          gecmiseEkle(rapor);
+          gecmiseEkle(rapor, o.id);
           olc('islem:tamamladi');
           // Beklerken oturumdan çıkıldıysa puan kayda geçer ama rapor, açık olan ekranın (belki yeni bir oturumun) yerine geçmez.
           if (durum.oturum !== o) return;
           durum.rapor = rapor;
           oturumuBirak();
           history.replaceState(null, '', '#rapor');
-          raporEkrani(rapor);
+          // Sunucu aynı oturumu bir kez değerlendirir: başka sekmede bittiyse oradaki tahmin ve rapor gelir, ekran bunu söyler.
+          const ayni = (m) => m.replace(/[\s\p{Cf}]+/gu, '');
+          raporEkrani(rapor, { onceden: ayni(rapor.tahmin || '') !== ayni(metin) });
         } finally {
           bekle.remove();
         }
@@ -676,7 +685,7 @@ function dayanakKutusu(b, deneme = false) {
     el('p', { class: 'kucuk soluk' }, __('{0} Katılmıyorsan aşağıda "Soru soru" bölümündeki notlara bak; aynı soruyu yeniden deneyebilirsin.', [kaynak])));
 }
 
-function raporEkrani(rapor, { ornek = false } = {}) {
+function raporEkrani(rapor, { ornek = false, onceden = false } = {}) {
   const varyant = rapor.senaryo.varyant || 'v1';
   const varyantSayisi = rapor.senaryo.varyantSayisi || 1;
   const tekrar = !ornek && gecmisiOku().filter((g) => g.senaryoId === rapor.senaryo.id && kayitVaryanti(g) === varyant).length > 1;
@@ -685,6 +694,7 @@ function raporEkrani(rapor, { ornek = false } = {}) {
   goster(
     el('a', { class: 'geri', href: '#', onclick: (e) => { e.preventDefault(); anaSayfa(); } }, __('← Senaryolar')),
     ornek && el('p', { class: 'kutu bilgi' }, __('Bu, önceden hazırlanmış örnek bir oturumun raporudur; gerçek bir kullanıcıya ait değildir ve yapay zekâ çağrısı yapmaz.')),
+    onceden && el('p', { class: 'kutu bilgi uyari', role: 'status' }, __('Bu konuşma daha önce (büyük olasılıkla başka bir sekmede) değerlendirildi. Aşağıdaki rapor ve tahmin oradaki; burada yazdığın tahmin sayılmadı.')),
     !ornek && durum.kayitHatasi && el('p', { class: 'kutu bilgi uyari', role: 'alert' }, __('Bu oturumun skoru tarayıcıya kaydedilemedi (depo dolu ya da kapalı): gelişim grafiğine girmeyecek. Raporu saklamak istiyorsan sayfayı kapatmadan aşağıdaki düğmeyle indir.')),
     el('p', { class: 'ustbaslik' + (ornek ? ' ornek-serit' : '') }, ornek ? __('Örnek rapor') : __('Oturum raporu')),
     icerik('h1', { tabindex: '-1' }, rapor.senaryo.baslik),

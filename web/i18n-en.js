@@ -138,6 +138,7 @@ window.I18N_EN = {
  "Soruların değerlendiriliyor, birkaç saniye sürebilir…": "Assessing your questions; this may take a few seconds…",
  "Sorun, cevabı ya da suçlamayı içinde taşımıyor mu?": "Is your question free of a built-in answer or blame?",
  "Sorunu yaz…": "Type your question…",
+ "Bu konuşma daha önce (büyük olasılıkla başka bir sekmede) değerlendirildi. Aşağıdaki rapor ve tahmin oradaki; burada yazdığın tahmin sayılmadı.": "This conversation was already evaluated (most likely in another tab). The report and guess below come from there; the guess you typed here was not counted.",
  "Sunucuya ulaşılamadı. Bağlantını kontrol edip tekrar dene.": "Couldn't reach the server. Check your connection and try again.",
  "Tahmin en fazla {0} karakter olabilir.": "A guess can be at most {0} characters.",
  "Tahmin yazmadın.": "You didn't write a guess.",
